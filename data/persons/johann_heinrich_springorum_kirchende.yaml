@@ -27,11 +27,15 @@ parents:
     location: "PDF 49 / p. 36"
   - source_id: hoefken_vol2_1700_1800
     location: "PDF 13–14 / pp. 7–8"
+  - source_id: sec_knipsel_image_fd3457
+    location: "image_fd3457.jpg ('vermutlich Sohn des Pastors Johann Springorum zu Ende')"
 spouses:
-- name: Sibilla Vasolt
-  person_id: null
+- name: Sibylla Vasolt
+  person_id: sibylla_vasolt_1667
   status: secondary_only
   sources:
+  - source_id: sec_knipsel_image_fd3457
+    location: "image_fd3457.jpg ('h. [leeg] : Sibylla Vasolt aus ? ; * 1667; † 11. 12. 1704 in Ende')"
   - source_id: hoefken_1932_vol1
     location: "PDF 49 / p. 36 (ged. 24 apr. 1667 Dortmund, overl. 11 dec. 1704 Ende)"
   - source_id: hoefken_vol2_1700_1800
@@ -41,4 +45,6 @@ sources:
   location: "PDF 49 / p. 36 (incl. handgeschreven aantekening over nakomelingen in Gelsenkirchen, Mülheim, Duisburg)"
 - source_id: hoefken_vol2_1700_1800
   location: "PDF 13–14 / pp. 7–8"
-notes: "Lutherse zoon van Pastor Johannes in Kirchende. Volgens Höfken I (p. 36) en II (pp. 7–8) zijn zijn geboortejaar (ook géén 1665), beroep en sterfdatum onbekend; kinderen uit zijn huwelijk met Sibilla Vasolt († 11 dec. 1704) waren Helene Elisabeth, Bernhard Friedrich (1693, Unna) en Heinrich Johann (geb. 24 jan. 1698, luthers gehuwd in Herdecke 30 nov. 1730, zie scan_huwelijk_heinrich_johann_1730). De begraafscan Herdecke 20 feb. 1742 betreft NIET hem, maar een 1-jarig zoontje van Johann Bernhard sr. Strikt gescheiden van de katholieke koster in Henrichenburg (zie clm_two_johann_heinrichs_identity en research/notes/RB-002_johann_heinrich_splitsing.md)."
+- source_id: sec_knipsel_image_fd3457
+  location: "image_fd3457.jpg (herkomst/publicatie nog te verifiëren)"
+notes: "Lutherse zoon van Pastor Johannes in Kirchende — merk op dat ook de secundaire bronafbeelding image_fd3457.jpg zelf het voorbehoud 'vermutlich Sohn des Pastors Johann Springorum zu Ende' gebruikt en zijn geboorte- (*), huwelijks- (h.) en sterfdatum (†) leeg laat. Dit sluit aan bij Höfken I (p. 36) en II (pp. 7–8), die zijn geboortejaar (ook géén 1665), beroep en sterfdatum als onbekend opgeven. Kinderen uit zijn huwelijk met Sibylla Vasolt (* 1667 / ged. 24 apr. 1667, † 11 dec. 1704 Ende): Helene Elisabeth, Bernhard Friedrich (1693, Unna) en Heinrich Johann (geb. 24 jan. 1698, luthers gehuwd in Herdecke 30 nov. 1730, zie scan_huwelijk_heinrich_johann_1730). De begraafscan Herdecke 20 feb. 1742 betreft NIET hem, maar een 1-jarig zoontje van Johann Bernhard sr. Strikt gescheiden van de katholieke koster in Henrichenburg (zie clm_two_johann_heinrichs_identity en research/notes/RB-002_johann_heinrich_splitsing.md)."

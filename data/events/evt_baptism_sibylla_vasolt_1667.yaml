@@ -1,0 +1,17 @@
+id: evt_baptism_sibylla_vasolt_1667
+event_type: baptism
+person_ids:
+- sibylla_vasolt_1667
+date:
+  value: '1667-04-24'
+  precision: exact
+  date_end: null
+  raw_text: "getft. 24. April 1667 in Dortmund"
+place: Dortmund
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / p. 36"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 13–14 / pp. 7–8"
+notes: "Doopdatum volgens Höfken I en II; strikt gescheiden van het geboortejaar (* 1667) uit image_fd3457.jpg."

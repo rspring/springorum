@@ -1,0 +1,19 @@
+id: evt_death_sibylla_vasolt_1704
+event_type: death
+person_ids:
+- sibylla_vasolt_1667
+date:
+  value: '1704-12-11'
+  precision: exact
+  date_end: null
+  raw_text: "† 11. 12. 1704 in Ende"
+place: "Ende (Kirchende)"
+status: secondary_only
+sources:
+- source_id: sec_knipsel_image_fd3457
+  location: "image_fd3457.jpg ('† 11. 12. 1704 in Ende')"
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / p. 36"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 13–14 / pp. 7–8"
+notes: "Overlijdensdatum 11 december 1704 in Ende eensluidend vermeld in image_fd3457.jpg, Höfken I en Höfken II (nog niet primair geverifieerd via kerkboek Kirchende)."

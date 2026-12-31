@@ -30,6 +30,8 @@ positions:
     location: "St. Lambertus Sterberegister pag. 21 (23 sept. 1795: 'ætatis 84 annorum' -> geb. ca. 1711)"
   - source_id: scan_huwelijk_heinrich_johann_1730
     location: "Herdecke Trauregister p. 374 (30 nov. 1730: luthers huwelijk zoon Kirchende-tak)"
+  - source_id: sec_knipsel_image_fd3457
+    location: "image_fd3457.jpg (laat *, † en h. van Johann Heinrich blanco en gebruikt 'vermutlich Sohn'; bevestigt Sibylla Vasolt * 1667, † 11.12.1704 in Ende)"
 - label: "Alternatieve katholieke herkomstkandidaat: Herbern 1680 (Höfken I via Barich)"
   assertion: "Höfken I (p. 26 fn. 4) wijst expliciet op een waarschijnlijke verbinding met de katholieke familie van Johann Springorum × Katharina Melckes in Herbern (Kreis Lüdinghausen, ~25 km van Henrichenburg), in 1680 genoemd met kinderen Johann, Anna Berta en Johann Heinrich — chronologisch en confessioneel een sterke concurrerende kandidaat voor de Henrichenburgse koster."
   evidence:

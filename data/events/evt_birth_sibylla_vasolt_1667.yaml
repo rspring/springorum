@@ -1,0 +1,15 @@
+id: evt_birth_sibylla_vasolt_1667
+event_type: birth
+person_ids:
+- sibylla_vasolt_1667
+date:
+  value: '1667'
+  precision: year
+  date_end: null
+  raw_text: "* 1667"
+place: null
+status: secondary_only
+sources:
+- source_id: sec_knipsel_image_fd3457
+  location: "image_fd3457.jpg ('Sibylla Vasolt aus ? ; * 1667')"
+notes: "Geboortejaar 1667 volgens de secundaire bronafbeelding image_fd3457.jpg; strikt gescheiden van de doopdatum 24 april 1667 in Dortmund (Höfken I/II)."
