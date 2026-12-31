@@ -53,9 +53,9 @@ ISLAND_META = {
         "short_label": "Henrichenburg/NL",
         "subtitle": "Koppeling met Kirchende onbewezen (hypothese RB-002)",
         "anchor_id": "johann_heinrich_springorum_henrichenburg",
-        "accent": "#b45309",
-        "bg": "#fffbeb",
-        "border": "#fde68a",
+        "accent": "#475569",
+        "bg": "#f1f5f9",
+        "border": "#cbd5e1",
         "order": 3,
     },
 }
