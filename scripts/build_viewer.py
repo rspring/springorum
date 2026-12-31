@@ -1207,7 +1207,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     stroke: #0f172a;
   }
   .collapse-text {
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 700;
     fill: #0f172a;
     text-anchor: middle;
@@ -1215,6 +1215,68 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     pointer-events: none;
   }
   .collapse-btn:hover .collapse-text { fill: #ffffff; }
+
+  /* Prominent expandable children / parents hint pills (Focus & collapsed Canvas branches) */
+  .expand-hint-btn { cursor: pointer; }
+  .expand-hint-bg {
+    fill: #eff6ff;
+    stroke: #2563eb;
+    stroke-width: 1.6;
+    filter: drop-shadow(0 1px 3px rgba(37, 99, 235, 0.18));
+    transition: fill 0.15s, stroke 0.15s;
+  }
+  .expand-hint-text {
+    font-size: 10.5px;
+    font-weight: 700;
+    fill: #1d4ed8;
+    text-anchor: middle;
+    dominant-baseline: central;
+    pointer-events: none;
+  }
+  .expand-hint-btn:hover .expand-hint-bg {
+    fill: #2563eb;
+    stroke: #1d4ed8;
+  }
+  .expand-hint-btn:hover .expand-hint-text { fill: #ffffff; }
+
+  .expand-up-bg {
+    fill: #f0fdfa;
+    stroke: #0f766e;
+    stroke-width: 1.4;
+    transition: fill 0.15s, stroke 0.15s;
+  }
+  .expand-up-text {
+    font-size: 10px;
+    font-weight: 700;
+    fill: #0f766e;
+    text-anchor: middle;
+    dominant-baseline: central;
+    pointer-events: none;
+  }
+  .expand-hint-btn:hover .expand-up-bg {
+    fill: #0f766e;
+    stroke: #115e59;
+  }
+  .expand-hint-btn:hover .expand-up-text { fill: #ffffff; }
+
+  .tree-kids-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #1d4ed8;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    padding: 1px 7px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .tree-kids-pill:hover {
+    background: #2563eb;
+    border-color: #1d4ed8;
+    color: #ffffff;
+  }
 
   /* Edges */
   .edge-group { cursor: pointer; }
@@ -3001,6 +3063,80 @@ function renderSvgLayout(layout) {
       }, "!"));
     }
 
+    // Focus mode hints: clearly show hidden children (down) and hidden parents (up) outside the 2-gen window
+    if (isFocusMode && !isSpouse) {
+      const attachedSpouseId = (allSpousesOf[pid] || []).find(spId => layout.coupleMidpoints[`${pid}__${spId}`]);
+      const cMid = attachedSpouseId ? layout.coupleMidpoints[`${pid}__${attachedSpouseId}`] : null;
+
+      // Collect hidden children of pid (and of attached visible spouse) not currently visible in Focus view
+      const childSet = new Set(allChildrenByParent[pid] || []);
+      if (attachedSpouseId) {
+        (allChildrenByParent[attachedSpouseId] || []).forEach(cid => childSet.add(cid));
+      }
+      const hiddenKids = [...childSet].filter(cid => !layout.nodePos[cid]);
+      if (hiddenKids.length > 0) {
+        const lbl = `▾ ${hiddenKids.length} ${hiddenKids.length === 1 ? "kind" : "kinderen"}`;
+        const pw = Math.max(76, lbl.length * 6.5 + 16);
+        const btnTx = cMid ? (cMid.x - pos.x) : (CARD_W / 2);
+        const btnTy = cMid ? (CARD_H + 8) : (CARD_H + 6);
+        const hintG = svgEl("g", {
+          class: "expand-hint-btn",
+          transform: `translate(${btnTx}, ${btnTy})`,
+        });
+        hintG.appendChild(svgEl("title", {}, `${hiddenKids.length} verborgen ${hiddenKids.length === 1 ? "kind" : "kinderen"} — klik om op ${p.display_name} te focussen`));
+        hintG.appendChild(svgEl("rect", {
+          class: "expand-hint-bg",
+          x: -pw / 2,
+          y: -10.5,
+          width: pw,
+          height: 21,
+          rx: 10.5,
+        }));
+        hintG.appendChild(svgEl("text", {
+          class: "expand-hint-text",
+          x: 0,
+          y: 0.5,
+        }, lbl));
+        hintG.addEventListener("click", ev => {
+          ev.stopPropagation();
+          setFocusPerson(pid, true);
+          selectPerson(pid, true);
+        });
+        g.appendChild(hintG);
+      }
+
+      // Collect hidden parents of pid not currently visible in Focus view
+      const hiddenPars = (allParentsByChild[pid] || []).filter(parId => !layout.nodePos[parId]);
+      if (hiddenPars.length > 0) {
+        const lbl = `▴ ${hiddenPars.length === 1 ? "1 ouder" : hiddenPars.length + " ouders"}`;
+        const pw = Math.max(70, lbl.length * 6.4 + 14);
+        const upG = svgEl("g", {
+          class: "expand-hint-btn",
+          transform: `translate(${CARD_W / 2}, -6)`,
+        });
+        upG.appendChild(svgEl("title", {}, `${hiddenPars.length} verborgen ${hiddenPars.length === 1 ? "ouder" : "ouders"} — klik om op ${p.display_name} te focussen`));
+        upG.appendChild(svgEl("rect", {
+          class: "expand-up-bg",
+          x: -pw / 2,
+          y: -10,
+          width: pw,
+          height: 20,
+          rx: 10,
+        }));
+        upG.appendChild(svgEl("text", {
+          class: "expand-up-text",
+          x: 0,
+          y: 0.5,
+        }, lbl));
+        upG.addEventListener("click", ev => {
+          ev.stopPropagation();
+          setFocusPerson(pid, true);
+          selectPerson(pid, true);
+        });
+        g.appendChild(upG);
+      }
+    }
+
     // Collapse / expand toggle (Canvas mode only)
     const directChildren = (!isFocusMode && !isSpouse) ? (childrenByParent[pid] || []) : [];
     if (directChildren.length > 0) {
@@ -3010,27 +3146,43 @@ function renderSvgLayout(layout) {
       const attachedSpouseId = (spousesByPrimary[pid] || []).find(spId => layout.coupleMidpoints[`${pid}__${spId}`]);
       const cMid = attachedSpouseId ? layout.coupleMidpoints[`${pid}__${attachedSpouseId}`] : null;
       const btnTx = cMid ? (cMid.x - pos.x) : (CARD_W / 2);
-      const btnTy = cMid ? (CARD_H / 2 + 24) : CARD_H;
+      const btnTy = cMid ? (CARD_H / 2 + 26) : (CARD_H + 4);
 
-      const btnG = svgEl("g", {
-        class: "collapse-btn",
-        transform: `translate(${btnTx}, ${btnTy})`,
-      });
       if (isCol) {
+        const lbl = directChildren.length === hiddenDescCount
+          ? `▾ ${directChildren.length} ${directChildren.length === 1 ? "kind" : "kinderen"}`
+          : `▾ ${directChildren.length} kind. (+${hiddenDescCount})`;
+        const pw = Math.max(82, lbl.length * 6.4 + 16);
+        const btnG = svgEl("g", {
+          class: "expand-hint-btn",
+          transform: `translate(${btnTx}, ${btnTy})`,
+        });
+        btnG.appendChild(svgEl("title", {}, `${directChildren.length} directe kinderen (${hiddenDescCount} nakomelingen in totaal) — klik om uit te klappen`));
         btnG.appendChild(svgEl("rect", {
-          class: "collapse-circle",
-          x: -20,
-          y: -10,
-          width: 40,
-          height: 20,
-          rx: 10,
+          class: "expand-hint-bg",
+          x: -pw / 2,
+          y: -11,
+          width: pw,
+          height: 22,
+          rx: 11,
         }));
         btnG.appendChild(svgEl("text", {
-          class: "collapse-text",
+          class: "expand-hint-text",
           x: 0,
-          y: 0,
-        }, `+${hiddenDescCount}`));
+          y: 0.5,
+        }, lbl));
+        btnG.addEventListener("click", ev => {
+          ev.stopPropagation();
+          state.collapsed.delete(pid);
+          renderCanvasView();
+        });
+        g.appendChild(btnG);
       } else {
+        const btnG = svgEl("g", {
+          class: "collapse-btn",
+          transform: `translate(${btnTx}, ${cMid ? (CARD_H / 2 + 24) : CARD_H})`,
+        });
+        btnG.appendChild(svgEl("title", {}, `Klap ${directChildren.length} ${directChildren.length === 1 ? "kind" : "kinderen"} in`));
         btnG.appendChild(svgEl("circle", {
           class: "collapse-circle",
           cx: 0,
@@ -3042,14 +3194,13 @@ function renderSvgLayout(layout) {
           x: 0,
           y: 0,
         }, "−"));
+        btnG.addEventListener("click", ev => {
+          ev.stopPropagation();
+          state.collapsed.add(pid);
+          renderCanvasView();
+        });
+        g.appendChild(btnG);
       }
-      btnG.addEventListener("click", ev => {
-        ev.stopPropagation();
-        if (state.collapsed.has(pid)) state.collapsed.delete(pid);
-        else state.collapsed.add(pid);
-        renderCanvasView();
-      });
-      g.appendChild(btnG);
     }
 
     g.addEventListener("click", ev => {
@@ -3206,6 +3357,20 @@ function renderListView() {
       genEl.className = "tree-gen";
       genEl.textContent = p.gen_label;
       row.appendChild(genEl);
+
+      if (hasKids) {
+        const kidsBtn = document.createElement("button");
+        kidsBtn.className = "tree-kids-pill";
+        kidsBtn.title = isCol ? "Klik om kinderen uit te klappen" : "Klik om kinderen in te klappen";
+        kidsBtn.textContent = `${isCol ? "▸" : "▾"} ${kids.length} ${kids.length === 1 ? "kind" : "kinderen"}`;
+        kidsBtn.addEventListener("click", ev => {
+          ev.stopPropagation();
+          if (state.listCollapsed.has(pid)) state.listCollapsed.delete(pid);
+          else state.listCollapsed.add(pid);
+          renderListView();
+        });
+        row.appendChild(kidsBtn);
+      }
 
       // Inline spouse chips
       spouseIds.forEach(sid => {
