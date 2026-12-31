@@ -1,0 +1,15 @@
+id: evt_mention_johann_heinrich_henrichenburg_1725
+event_type: mention
+person_ids:
+- johann_heinrich_springorum_henrichenburg
+date:
+  value: '1725-01-16'
+  precision: exact
+  date_end: null
+  raw_text: "Testament des am 16. Januar 1725 verstorbenen Pfarrers Johann Gerhard Heinrich von Ahlen"
+place: Henrichenburg
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 39 / p. 26"
+notes: "Volgens Höfken I (naar Beyer 1922/24 en Dorider 1925) wordt Johann Heinrich Springorum als katholieke koster van Henrichenburg genoemd in het testament van de op 16 jan. 1725 overleden pastoor von Ahlen. Origineel testament nog extern op te vragen."

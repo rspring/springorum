@@ -2,27 +2,37 @@ id: clm_two_johann_heinrichs_identity
 claim_type: identity
 subject_id: johann_heinrich_springorum_kirchende
 related_id: johann_heinrich_springorum_henrichenburg
-statement: Identiteit van Johann Heinrich Springorum (lutherse zoon van Pastor Johannes, ∞ Sibilla Vasolt)
-  versus Johann Heinrich Springorum (katholieke koster te Henrichenburg, ∞ Helena Herdinck).
+statement: "Identiteit van Johann Heinrich Springorum (lutherse zoon van Pastor Johannes te Kirchende, ∞ Sibilla Vasolt † 11 dec. 1704) versus Johann Heinrich Springorum (katholieke koster te Henrichenburg, ∞ Helena Herdinck, vader van Johann Joseph ca. 1711)."
 status: conflict
 backlog_ref: RB-002
 positions:
-- label: Website springorum.nl
-  assertion: 'Eén en dezelfde persoon: na het overlijden van Sibilla Vasolt (1704) zou hij hertrouwd zijn
-    met Helena Herdinck en koster in Henrichenburg zijn geworden.'
+- label: "Website springorum.nl & DNA-hypothese (één persoon)"
+  assertion: "Gelijkstelling tot één en dezelfde persoon: na het overlijden van Sibilla Vasolt (11 dec. 1704) zou de lutherse zoon van Pastor Johannes zijn vertrokken, hertrouwd met Helena Herdinck en katholieke koster in Henrichenburg zijn geworden. Een MyHeritage DNA-match (2025) verbindt een nakomeling uit de Nederlandse tak biologisch met een nakomeling van Johann Bernhard sr. (Herdecke), al erkent de eigen DNA-notitie uitdrukkelijk dat één sluitend document ontbreekt én dat de match opvallend sterk is (mogelijk mede via een andere, onbekende voorouder)."
   evidence:
   - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/ & /research/dna/
+    location: "/people/johann_heinrich_springorum/ & /research/dna/"
   - source_id: myheritage_dna_2025
-    location: DNA-match ondersteunt algemene verwantschap, geen sluitend papieren spoor
-- label: Höfken Deel I & II
-  assertion: Twee afzonderlijk behandelde personen uit verschillende takken/confessies; van de zoon van
-    Pastor Johannes zijn geboorte, beroep en sterfdatum onbekend, en de koster wordt eerder aan Herbern
-    (1680) gekoppeld.
+    location: "resources/transcripts/audio/2025_dna_match.nl.txt (erkent ontbreken papieren bewijs en opvallend sterke match)"
+- label: "Höfken I & II + primaire scans Henrichenburg/Herdecke (twee afzonderlijke personen)"
+  assertion: "Twee strikt gescheiden personen uit verschillende confessies en netwerken: (1) Höfken I (p. 36) en II (pp. 7–8) kennen bij Pastor Johannes' zoon geen geboortejaar 1665, geen tweede huwelijk en geen link naar Henrichenburg, terwijl diens zonen luthers bleven (o.a. huwelijk Heinrich Johann te Herdecke 30 nov. 1730); (2) de primaire scans van St. Lambertus Henrichenburg (25 feb. 1726, 20 dec. 1728 ['20 xber'], 8 aug. 1742) tonen een volledig katholiek gezin met uitsluitend lokale katholieke peters (pastoor Wissing, Secretarius Monninghaus) en nul familienetwerk-overlap met Kirchende/Herdecke; (3) chronologisch zou de Kirchende-zoon (geb. ca. 1665–1670) bij de doop van zoon Johan Hinrich (dec. 1728) al ca. 58–63 jaar en op 8 aug. 1742 ca. 72–77 jaar zijn geweest."
   evidence:
   - source_id: hoefken_1932_vol1
-    location: PDF 39 / p. 26 en PDF 49 / p. 36
+    location: "PDF 39 / p. 26 (aparte katholieke tak Henrichenburg) en PDF 49 / p. 36 (zoon Pastor Johannes)"
   - source_id: hoefken_vol2_1700_1800
-    location: PDF 13–14 / pp. 7–8 en PDF 67–68 / pp. 61–62
-resolution_criteria: Primaire huwelijksakte met Helena Herdinck, doopakte van Johann Joseph (1711) of
-  een andere primaire akte uit Kirchende/Henrichenburg die de identiteit ondubbelzinnig bewijst of weerlegt.
+    location: "PDF 13–14 / pp. 7–8 (geboorte, beroep en sterfdatum onbekend) en PDF 67–68 / pp. 61–62"
+  - source_id: scan_doop_franciscus_antonius_1726
+    location: "St. Lambertus KB001a, p. 1 (25 feb. 1726; pastoor Wissing als peter)"
+  - source_id: scan_doop_johan_hinrich_1728
+    location: "St. Lambertus KB001a, p. 10 (20 xber = 20 dec. 1728; Secretarius Monninghaus als peter)"
+  - source_id: scan_doop_barend_1742
+    location: "St. Lambertus KB001b_2, p. 25/26 (8 aug. 1742; nog in leven als grootvader/peter)"
+  - source_id: scan_begraven_joseph_1795
+    location: "St. Lambertus Sterberegister pag. 21 (23 sept. 1795: 'ætatis 84 annorum' -> geb. ca. 1711)"
+  - source_id: scan_huwelijk_heinrich_johann_1730
+    location: "Herdecke Trauregister p. 374 (30 nov. 1730: luthers huwelijk zoon Kirchende-tak)"
+- label: "Alternatieve katholieke herkomstkandidaat: Herbern 1680 (Höfken I via Barich)"
+  assertion: "Höfken I (p. 26 fn. 4) wijst expliciet op een waarschijnlijke verbinding met de katholieke familie van Johann Springorum × Katharina Melckes in Herbern (Kreis Lüdinghausen, ~25 km van Henrichenburg), in 1680 genoemd met kinderen Johann, Anna Berta en Johann Heinrich — chronologisch en confessioneel een sterke concurrerende kandidaat voor de Henrichenburgse koster."
+  evidence:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 39 / p. 26 fn. 4 (verwijzend naar Lehrer Barich)"
+resolution_criteria: "Primaire huwelijksakte Johann Heinrich Springorum × Helena Herdinck (omliggende katholieke parochies 1705–1711), primaire doopakte Johann Joseph (ca. 1711), aanstellings-/kosterakte (StA Düsseldorf Bestand Essen 68 1/2), Barichs bron voor Herbern 1680, of een Kirchende/Herdecke-akte over het verdere leven/overlijden van Pastor Johannes' zoon. Aanvullend: Y-DNA-vergelijking tussen Nederlandse/Henrichenburgse en bewezen Reinhard-tak. Zie research/notes/RB-002_johann_heinrich_splitsing.md."

@@ -1,0 +1,40 @@
+id: franciscus_antonius_springorum_1726
+names:
+  given: Franciscus Antonius
+  surname: Springorum
+  call: Franciscus Antonius
+  variants:
+  - Franz Anton Springorum
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Gedoopt 25 feb. 1726 als zoon van de Henrichenburgse koster Johann Heinrich en Helena Herdinck; exacte generatie t.o.v. Reinhard hangt af van clm_two_johann_heinrichs_identity (RB-002)."
+active_period:
+  first_mention: '1726-02-25'
+  last_mention: '1726-02-25'
+vital_events:
+  birth: null
+  baptism: evt_baptism_franciscus_antonius_1726
+  death: null
+  burial: null
+parents:
+- person_id: johann_heinrich_springorum_henrichenburg
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_franciscus_antonius_1726
+    location: "KB001a, p. 1 (25 feb. 1726)"
+  - source_id: matricula_henrichenburg_kb001a
+    location: "p. 1 (25 feb. 1726)"
+spouses: []
+sources:
+- source_id: scan_doop_franciscus_antonius_1726
+  location: "KB001a, p. 1 (25 feb. 1726)"
+- source_id: matricula_henrichenburg_kb001a
+  location: "p. 1 (25 feb. 1726)"
+notes: "Katholiek gedoopt in St. Lambertus Henrichenburg (25 feb. 1726) met pastoor Johan Berndt Wissing en Maria Henningfelt als doopgetuigen. 25 feb. 1726 is strikt de doopdatum."

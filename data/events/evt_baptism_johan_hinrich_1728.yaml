@@ -1,0 +1,17 @@
+id: evt_baptism_johan_hinrich_1728
+event_type: baptism
+person_ids:
+- johan_hinrich_springorum_1728
+date:
+  value: '1728-12-20'
+  precision: exact
+  date_end: null
+  raw_text: "1728 d 20 xber (20 december 1728)"
+place: "Henrichenburg (St. Lambertus)"
+status: proven_primary
+sources:
+- source_id: scan_doop_johan_hinrich_1728
+  location: "KB001a, p. 10 (20 xber = 20 dec. 1728)"
+- source_id: matricula_henrichenburg_kb001a
+  location: "p. 10 (20 dec. 1728)"
+notes: "Strikt geregistreerd als doopdatum (baptism). Paleografische correctie: '20 xber' in de scan betekent 20 december 1728 (niet 20 oktober zoals in de oorspronkelijke bestandsnaam). Ouders: 'Johan Hinrich Springorum und Helena Herdinck'. Peters: 'Dem Herrn Secretario Monninghaus und Jungfer Catharina Lotte'."

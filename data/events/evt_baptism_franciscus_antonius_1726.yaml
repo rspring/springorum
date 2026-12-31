@@ -1,0 +1,17 @@
+id: evt_baptism_franciscus_antonius_1726
+event_type: baptism
+person_ids:
+- franciscus_antonius_springorum_1726
+date:
+  value: '1726-02-25'
+  precision: exact
+  date_end: null
+  raw_text: "25 februa: 1726"
+place: "Henrichenburg (St. Lambertus)"
+status: proven_primary
+sources:
+- source_id: scan_doop_franciscus_antonius_1726
+  location: "KB001a, p. 1 (25 feb. 1726)"
+- source_id: matricula_henrichenburg_kb001a
+  location: "p. 1 (25 feb. 1726)"
+notes: "Strikt geregistreerd als doopdatum (baptism). Ouders: 'Johan henricus Springorum et helena herdinck'. Peters: 'Johan: Berndt Wissing pastor et Maria Henningfelt'. (Corrigeert tikfout '1925' in losse notitie Kerkboeken Henrichenburg.txt.)"

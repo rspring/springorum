@@ -6,6 +6,7 @@ names:
   variants:
   - Johann Josef Springorum
   - Jan Joseph Springorum
+  - Josephus Springorum
 sex: male
 branch: henrichenburg_nl
 generation: null
@@ -13,8 +14,7 @@ estimated_generation:
   value: 3
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Geboren 1711, zoon van de Henrichenburgse koster Johann Heinrich; aansluiting op Reinhard hangt
-    af van clm_two_johann_heinrichs_identity.
+  basis: "Geboren ca. 1711 (berekend uit 'ætatis 84 annorum' bij begrafenis 23 sept. 1795), zoon van de Henrichenburgse koster Johann Heinrich; aansluiting op Reinhard hangt af van clm_two_johann_heinrichs_identity (RB-002)."
 active_period:
   first_mention: '1711'
   last_mention: '1795-09-23'
@@ -30,23 +30,23 @@ parents:
   claim_id: null
   sources:
   - source_id: scan_doop_barend_1742
-    location: KB001b_2, 8 aug. 1742
+    location: "KB001b_2, p. 25/26 (8 aug. 1742)"
   - source_id: hoefken_1932_vol1
-    location: PDF 39 / p. 26
+    location: "PDF 39 / p. 26"
 spouses:
 - name: Anna Maria Stratmanns
   person_id: null
   status: proven_primary
   sources:
   - source_id: scan_doop_barend_1742
-    location: KB001b_2, 8 aug. 1742
+    location: "KB001b_2, p. 25/26 (8 aug. 1742)"
 sources:
 - source_id: scan_begraven_joseph_1795
-  location: 23 sept. 1795
+  location: "St. Lambertus Sterberegister, pag. 21 (23 sept. 1795, 'ætatis 84 annorum')"
 - source_id: scan_doop_barend_1742
-  location: 8 aug. 1742
+  location: "KB001b_2, p. 25/26 (8 aug. 1742)"
 - source_id: hoefken_1932_vol1
-  location: PDF 39 / p. 26
+  location: "PDF 39 / p. 26"
 - source_id: hoefken_vol2_1700_1800
-  location: PDF 67 / p. 61
-notes: Koster en onderwijzer in Henrichenburg (opvolger van zijn vader). 23 september 1795 is begrafenisdatum.
+  location: "PDF 67 / p. 61"
+notes: "Katholieke koster (custos) en onderwijzer in Henrichenburg (opvolger van zijn vader). 23 september 1795 is strikt de begrafenisdatum; het geboortejaar ca. 1711 is berekend uit de leeftijdsopgave 'ætatis 84 annorum' op pag. 21 (kerkboeken Henrichenburg beginnen pas eind 1725)."

@@ -1,0 +1,41 @@
+id: johan_hinrich_springorum_1728
+names:
+  given: Johan Hinrich
+  surname: Springorum
+  call: Johan Hinrich (1728)
+  variants:
+  - Johann Henrich Springorum
+  - Johann Heinrich Springorum
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Gedoopt 20 dec. 1728 als zoon van de Henrichenburgse koster Johann Heinrich en Helena Herdinck; exacte generatie t.o.v. Reinhard hangt af van clm_two_johann_heinrichs_identity (RB-002)."
+active_period:
+  first_mention: '1728-12-20'
+  last_mention: '1728-12-20'
+vital_events:
+  birth: null
+  baptism: evt_baptism_johan_hinrich_1728
+  death: null
+  burial: null
+parents:
+- person_id: johann_heinrich_springorum_henrichenburg
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_johan_hinrich_1728
+    location: "KB001a, p. 10 (20 xber = 20 dec. 1728)"
+  - source_id: matricula_henrichenburg_kb001a
+    location: "p. 10 (20 dec. 1728)"
+spouses: []
+sources:
+- source_id: scan_doop_johan_hinrich_1728
+  location: "KB001a, p. 10 (20 xber = 20 dec. 1728)"
+- source_id: matricula_henrichenburg_kb001a
+  location: "p. 10 (20 dec. 1728)"
+notes: "Katholiek gedoopt in St. Lambertus Henrichenburg op '20 xber' = 20 december 1728 (niet oktober zoals in de bestandsnaam van de scan). Peters: 'Dem Herrn Secretario Monninghaus und Jungfer Catharina Lotte'. 20 dec. 1728 is strikt de doopdatum."

@@ -4,13 +4,14 @@ person_ids:
 - johann_joseph_springorum_1711
 date:
   value: '1711'
-  precision: year
+  precision: circa
   date_end: null
-  raw_text: '1711'
+  raw_text: "berekend uit 'ætatis 84 annorum' bij begrafenis 23 sept. 1795"
 place: Henrichenburg
 status: secondary_only
 sources:
+- source_id: scan_begraven_joseph_1795
+  location: "St. Lambertus Sterberegister, pag. 21 (23 sept. 1795: 'ætatis 84 annorum')"
 - source_id: hoefken_1932_vol1
-  location: PDF 39 / p. 26
-notes: Geboortejaar 1711 volgens Höfken I; nog primair te verifiëren indien ouder kerkboek beschikbaar
-  is.
+  location: "PDF 39 / p. 26"
+notes: "Geboortejaar ca. 1711 is berekend uit de leeftijdsopgave 'ætatis 84 annorum' op de primaire begraafakte (23 sept. 1795) en overgenomen door Höfken I; kerkboeken van Henrichenburg beginnen pas eind 1725."

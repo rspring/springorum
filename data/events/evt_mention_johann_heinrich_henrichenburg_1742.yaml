@@ -1,0 +1,17 @@
+id: evt_mention_johann_heinrich_henrichenburg_1742
+event_type: mention
+person_ids:
+- johann_heinrich_springorum_henrichenburg
+date:
+  value: '1742-08-08'
+  precision: exact
+  date_end: null
+  raw_text: "Anno 1742 d 8t august ... deß Kindes großVatter Johan Henrich Springorum und dessen großmutter helena Herdinck Ehefrau Springorum"
+place: "Henrichenburg (St. Lambertus)"
+status: proven_primary
+sources:
+- source_id: scan_doop_barend_1742
+  location: "KB001b_2, p. 25/26 (8 aug. 1742)"
+- source_id: matricula_henrichenburg_kb001b2
+  location: "1742-08-08"
+notes: "Laatste lokaal bekende primaire vermelding: Johann Heinrich treedt samen met zijn vrouw Helena Herdinck en pastoor Johannes Bernardus Wissing op als grootouder/doopgetuige bij kleinzoon Josephus Bernhardus Henricus (Barend)."
