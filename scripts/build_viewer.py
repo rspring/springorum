@@ -185,12 +185,65 @@ def compute_birth_sort_key(
     return [2, "9999-99-99", pid]
 
 
-def build_payload(project_root: Path) -> dict[str, Any]:
+def build_payload(
+    project_root: Path,
+    include_living: bool = False,
+    anonymize_living: bool = False,
+) -> dict[str, Any]:
     data_dir = project_root / "data"
     persons = load_yaml_dir(data_dir / "persons")
     events = load_yaml_dir(data_dir / "events")
     sources = load_yaml_dir(data_dir / "sources")
     claims = load_yaml_dir(data_dir / "claims")
+
+    # Optional private overlay (data/private/ is gitignored) loaded only in local private builds
+    if include_living:
+        priv_dir = data_dir / "private"
+        for sub, target in (
+            ("persons", persons),
+            ("events", events),
+            ("sources", sources),
+            ("claims", claims),
+        ):
+            target.update(load_yaml_dir(priv_dir / sub))
+
+    living_ids = {pid for pid, p in persons.items() if p.get("living") is True}
+    privacy_mode = (
+        "private_local"
+        if include_living
+        else ("public_anonymized" if anonymize_living else "public_omit")
+    )
+
+    if living_ids and not include_living:
+        if not anonymize_living:
+            # Public omit: strip living persons & all references/events involving them
+            persons = {pid: p for pid, p in persons.items() if pid not in living_ids}
+            for p in persons.values():
+                p["parents"] = [par for par in (p.get("parents") or []) if par.get("person_id") not in living_ids]
+                p["spouses"] = [sp for sp in (p.get("spouses") or []) if sp.get("person_id") not in living_ids]
+            cleaned_events: dict[str, dict[str, Any]] = {}
+            for eid, ev in events.items():
+                pids = [x for x in (ev.get("person_ids") or []) if x not in living_ids]
+                if pids and not any(x in living_ids for x in (ev.get("person_ids") or [])):
+                    cleaned_events[eid] = ev
+            events = cleaned_events
+            claims = {
+                cid: cl
+                for cid, cl in claims.items()
+                if cl.get("subject_id") not in living_ids and cl.get("related_id") not in living_ids
+            }
+        else:
+            # Public anonymized: keep structural nodes without any personal/identifying details
+            events = {
+                eid: ev
+                for eid, ev in events.items()
+                if not any(x in living_ids for x in (ev.get("person_ids") or []))
+            }
+            for p in persons.values():
+                for sp in p.get("spouses") or []:
+                    if sp.get("person_id") in living_ids:
+                        sp["name"] = "Privé (levend)"
+                        sp["sources"] = []
 
     backlog: dict[str, dict[str, Any]] = {}
     backlog_path = project_root / "research" / "research_backlog.yaml"
@@ -357,37 +410,85 @@ def build_payload(project_root: Path) -> dict[str, Any]:
 
         birth_sort_key = compute_birth_sort_key(pid, p, vital_resolved, other_events)
 
-        enriched_persons[pid] = {
-            "id": pid,
-            "display_name": display_name,
-            "full_name": full_name,
-            "names": names,
-            "sex": p.get("sex", "unknown"),
-            "branch": branch,
-            "island": island_id,
-            "generation": p.get("generation"),
-            "estimated_generation": p.get("estimated_generation"),
-            "gen_row": gen_row,
-            "gen_label": gen_label,
-            "gen_is_estimated": gen_is_estimated,
-            "birth_sort_key": birth_sort_key,
-            "is_spouse_node": False,
-            "partner_of": None,
-            "spouse_role_label": None,
-            "active_period": ap,
-            "date_summary": date_summary,
-            "vital_events": ve,
-            "other_event_ids": [ev["id"] for ev in other_events],
-            "parents": p.get("parents") or [],
-            "spouses": p.get("spouses") or [],
-            "sources": p.get("sources") or [],
-            "claim_ids": claims_by_person[pid],
-            "has_conflict": has_conflict,
-            "evidence_status": evidence_status,
-            "vital_evidence_status": vital_evidence_status,
-            "notes": p.get("notes") or "",
-            "search_text": " ".join(search_parts).lower(),
-        }
+        is_living = p.get("living") is True
+        is_anonymized = is_living and anonymize_living and not include_living
+
+        if is_anonymized:
+            enriched_persons[pid] = {
+                "id": pid,
+                "display_name": "Privé (levend)",
+                "full_name": "Privé (levend)",
+                "names": {"given": "Privé", "surname": "(levend)", "variants": []},
+                "sex": "unknown",
+                "branch": branch,
+                "island": island_id,
+                "living": True,
+                "generation": p.get("generation"),
+                "estimated_generation": p.get("estimated_generation"),
+                "gen_row": gen_row,
+                "gen_label": gen_label,
+                "gen_is_estimated": gen_is_estimated,
+                "birth_sort_key": [2, "9999-99-99", pid],
+                "is_spouse_node": False,
+                "partner_of": None,
+                "spouse_role_label": None,
+                "active_period": {"first_mention": None, "last_mention": None},
+                "date_summary": "Levend (privé)",
+                "vital_events": {"birth": None, "baptism": None, "death": None, "burial": None},
+                "other_event_ids": [],
+                "parents": [
+                    {**par, "sources": []}
+                    for par in (p.get("parents") or [])
+                ],
+                "spouses": [
+                    {
+                        **sp,
+                        "name": "Privé (levend)" if sp.get("person_id") in living_ids else sp.get("name"),
+                        "sources": [],
+                    }
+                    for sp in (p.get("spouses") or [])
+                ],
+                "sources": [],
+                "claim_ids": [],
+                "has_conflict": False,
+                "evidence_status": "secondary_only",
+                "vital_evidence_status": "secondary_only",
+                "notes": "Gegevens verborgen wegens privacy (living: true).",
+                "search_text": "prive levend",
+            }
+        else:
+            enriched_persons[pid] = {
+                "id": pid,
+                "display_name": display_name,
+                "full_name": full_name,
+                "names": names,
+                "sex": p.get("sex", "unknown"),
+                "branch": branch,
+                "island": island_id,
+                "living": is_living,
+                "generation": p.get("generation"),
+                "estimated_generation": p.get("estimated_generation"),
+                "gen_row": gen_row,
+                "gen_label": gen_label,
+                "gen_is_estimated": gen_is_estimated,
+                "birth_sort_key": birth_sort_key,
+                "is_spouse_node": False,
+                "partner_of": None,
+                "spouse_role_label": None,
+                "active_period": ap,
+                "date_summary": date_summary,
+                "vital_events": ve,
+                "other_event_ids": [ev["id"] for ev in other_events],
+                "parents": p.get("parents") or [],
+                "spouses": p.get("spouses") or [],
+                "sources": p.get("sources") or [],
+                "claim_ids": claims_by_person[pid],
+                "has_conflict": has_conflict,
+                "evidence_status": evidence_status,
+                "vital_evidence_status": vital_evidence_status,
+                "notes": p.get("notes") or "",
+                "search_text": " ".join(search_parts).lower(),
+            }
 
     # Detect linked spouse pairs and distinguish married-in spouses from lineage children
     edges: list[dict[str, Any]] = []
@@ -505,6 +606,9 @@ def build_payload(project_root: Path) -> dict[str, Any]:
 
     return {
         "generated_at": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "privacy_mode": privacy_mode,
+        "living_included_count": len(living_ids) if include_living else 0,
+        "living_filtered_count": len(living_ids) if not include_living else 0,
         "islands": sorted(islands.values(), key=lambda x: (x["order"], x["id"])),
         "persons": enriched_persons,
         "events": events,
@@ -3641,9 +3745,10 @@ function selectPerson(pid, skipRender = false) {
 
   const body = document.getElementById("sidebar-body");
   body.innerHTML = `
-    <div class="section" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
+    <div class="section" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px;">
       <button class="btn" id="sidebar-set-focus" style="border-color:#93c5fd;background:#eff6ff;color:#1d4ed8;font-weight:600;">🎯 Open in Focus-weergave</button>
       <button class="btn" id="sidebar-show-canvas" style="font-weight:500;">🗺️ Toon op volledige kaart</button>
+      ${p.living ? `<span class="badge" style="background:#fef3c7;color:#92400e;">🔒 Levend (privé)</span>` : ""}
     </div>
 
     ${variants.length ? `<div class="section"><div class="section-title">Naamvarianten</div><div style="font-size:12.5px;color:#334155;">${variants.map(escapeHtml).join(" · ")}</div></div>` : ""}
@@ -4020,8 +4125,11 @@ function init() {
   const nPersons = Object.keys(DATA.persons).length;
   const nSources = Object.keys(DATA.sources).length;
   const nConflicts = Object.values(DATA.claims).filter(c => c.status === "conflict").length;
+  const privTag = DATA.privacy_mode === "private_local"
+    ? " · 🔒 Privé-build (incl. levende personen)"
+    : (DATA.privacy_mode === "public_anonymized" ? " · Privé geanonimiseerd" : "");
   document.getElementById("meta-summary").textContent =
-    `${nPersons} personen · ${DATA.islands.length} eilanden · ${nSources} bronnen · ${nConflicts} open conflicten · gegenereerd ${DATA.generated_at}`;
+    `${nPersons} personen · ${DATA.islands.length} eilanden · ${nSources} bronnen · ${nConflicts} open conflicten · gegenereerd ${DATA.generated_at}${privTag}`;
 
   renderLegend();
   renderIslandNav();
@@ -4053,12 +4161,27 @@ def main() -> None:
         default="site/stamboom_viewer.html",
         help="Uitvoerpad relatief t.o.v. --root (standaard: site/stamboom_viewer.html)",
     )
+    priv_group = parser.add_mutually_exclusive_group()
+    priv_group.add_argument(
+        "--include-living",
+        action="store_true",
+        help="Lokale privé-build: toon personen met living: true (en laad optioneel data/private/)",
+    )
+    priv_group.add_argument(
+        "--anonymize-living",
+        action="store_true",
+        help="Publieke structuur-build: vervang personen met living: true door 'Privé (levend)' zonder persoonsgegevens",
+    )
     args = parser.parse_args()
 
     project_root = Path(args.root).resolve()
     out_path = project_root / args.output
 
-    payload = build_payload(project_root)
+    payload = build_payload(
+        project_root,
+        include_living=args.include_living,
+        anonymize_living=args.anonymize_living,
+    )
     if not payload["persons"]:
         sys.exit(f"FOUT: Geen personen gevonden onder {project_root / 'data' / 'persons'}")
 
@@ -4071,6 +4194,7 @@ def main() -> None:
 
     print("=== STAMBOOMVIEWER GEGENEREERD ===")
     print(f"Uitvoer:    {out_path}")
+    print(f"Privacymodus: {payload['privacy_mode']}")
     print(f"Grootte:    {out_path.stat().st_size / 1024:.1f} KB")
     print(
         f"Inhoud:     {len(payload['persons'])} personen, {len(payload['edges'])} verbindingen, "

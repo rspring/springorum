@@ -9,6 +9,10 @@ research/book/
 research/reports/*.pdf
 data/spreadsheets/voc 1750-1780.xlsx
 
+# Privédata van levende personen en lokale privé-viewer (nooit naar Git)
+data/private/
+site/stamboom_viewer_prive.html
+
 # Eenmalig lokaal migratielog
 migration_manifest.json
 

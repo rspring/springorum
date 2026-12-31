@@ -406,6 +406,23 @@ def validate_persons_and_chronology(
             if b:
                 vital_bounds[pid][vkey] = b
 
+        # Optional privacy flag: living (boolean); living: true cannot have death/burial
+        living = p.get("living")
+        if living is not None and not isinstance(living, bool):
+            findings.append(
+                Finding("ERROR", "schema", f"person:{pid}", "Veld 'living' moet een boolean zijn (true of false).")
+            )
+        if living is True:
+            if isinstance(ve, dict) and (ve.get("death") or ve.get("burial")):
+                findings.append(
+                    Finding(
+                        "ERROR",
+                        "chronology",
+                        f"person:{pid}",
+                        "Persoon heeft 'living: true', maar vital_events.death of vital_events.burial is ingevuld.",
+                    )
+                )
+
         # Generation & estimated_generation checks
         gen = p.get("generation")
         est = p.get("estimated_generation")
@@ -617,7 +634,11 @@ def validate_persons_and_chronology(
     detect_parent_cycles(persons, findings)
 
 
-def run_validation(project_root: Path, data_dir: Path | None = None) -> tuple[dict[str, int], list[Finding]]:
+def run_validation(
+    project_root: Path,
+    data_dir: Path | None = None,
+    include_private: bool = False,
+) -> tuple[dict[str, int], list[Finding]]:
     ddir = data_dir or (project_root / "data")
     findings: list[Finding] = []
 
@@ -625,6 +646,25 @@ def run_validation(project_root: Path, data_dir: Path | None = None) -> tuple[di
     events = load_collection(ddir / "events", findings, "events")
     claims = load_collection(ddir / "claims", findings, "claims")
     persons = load_collection(ddir / "persons", findings, "persons")
+
+    if include_private:
+        priv_dir = ddir / "private"
+        for sub, target in (
+            ("sources", sources),
+            ("events", events),
+            ("claims", claims),
+            ("persons", persons),
+        ):
+            sub_dir = priv_dir / sub
+            if sub_dir.is_dir():
+                extra = load_collection(sub_dir, findings, f"private/{sub}")
+                for rec_id, rec in extra.items():
+                    if rec_id in target:
+                        findings.append(
+                            Finding("ERROR", "schema", rec_id, f"Dubbele ID '{rec_id}' in data/{sub} en data/private/{sub}.")
+                        )
+                    else:
+                        target[rec_id] = rec
 
     backlog_ids: set[str] = set()
     backlog_path = project_root / "research" / "research_backlog.yaml"
@@ -658,6 +698,11 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Valideer het Springorum YAML-datamodel")
     parser.add_argument("--root", default=str(Path(__file__).resolve().parent.parent), help="Projectroot (standaard: bovenliggende map van scripts/)")
     parser.add_argument("--data-dir", default=None, help="Optioneel afwijkend pad naar data/")
+    parser.add_argument(
+        "--include-private",
+        action="store_true",
+        help="Valideer ook optionele privé-YAML's in data/private/ (buiten Git) samen met data/",
+    )
     parser.add_argument("--strict", action="store_true", help="Exitcode 1 bij waarschuwingen")
     parser.add_argument("--fail-on-conflicts", action="store_true", help="Exitcode 1 bij openstaande status='conflict' bevindingen")
     parser.add_argument("--json", action="store_true", help="Output als JSON")
@@ -665,7 +710,7 @@ def main() -> None:
 
     root = Path(args.root).resolve()
     ddir = Path(args.data_dir).resolve() if args.data_dir else None
-    counts, findings = run_validation(root, ddir)
+    counts, findings = run_validation(root, ddir, include_private=args.include_private)
 
     if args.json:
         print(json.dumps({"counts": counts, "findings": [asdict(f) for f in findings]}, indent=2, ensure_ascii=False))

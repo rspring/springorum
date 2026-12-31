@@ -47,6 +47,18 @@ estimated_generation:
   basis: "Korte chronologische onderbouwing van de schatting."
 ```
 
+### 4. Privacy & levende personen (`living: true`)
+Levende personen kunnen veilig in het datamodel worden vastgelegd met het optionele booleaanse veld `living: true` in het persoonsrecord (standaard `false` wanneer weggelaten):
+
+- **Validatie (`scripts/validate_tree.py`):**
+  - `living` moet een boolean (`true`/`false`) zijn.
+  - Een persoon met `living: true` mag geen ingevulde `vital_events.death` of `vital_events.burial` hebben.
+- **Publieke vs. lokale privé-viewer (`scripts/build_viewer.py`):**
+  - **Standaard (publiek-veilig):** `python3 scripts/build_viewer.py` laat alle personen met `living: true` én hun gekoppelde gebeurtenissen/verwijzingen volledig weg uit `site/stamboom_viewer.html`.
+  - **Geanonimiseerde structuur:** `python3 scripts/build_viewer.py --anonymize-living` toont levende personen als `"Privé (levend)"` zonder naam, geboortedatum, plaats, notities of bronnen.
+  - **Lokale privé-build:** `python3 scripts/build_viewer.py --include-living --output site/stamboom_viewer_prive.html` toont levende personen volledig voor eigen lokaal gebruik (en leest desgewenst ook extra privé-YAML's uit `data/private/persons/` en `data/private/events/`).
+- **Git-hygiëne:** `data/private/` en `site/stamboom_viewer_prive.html` staan in `.gitignore`, zodat persoonsgegevens van levende familieleden niet per ongeluk in Git terechtkomen wanneer je die buiten Git wilt houden.
+
 ## Datumformaat (`events/*.yaml`)
 
 ```yaml
