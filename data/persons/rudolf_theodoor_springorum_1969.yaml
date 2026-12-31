@@ -1,0 +1,46 @@
+id: rudolf_theodoor_springorum_1969
+living: true
+names:
+  given: Rudolf Theodoor
+  surname: Springorum
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 11
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Zoon van Theodorus Petrus Alphonsus Franciscus (Dick) Springorum (gen. ~10 ±1 in tak henrichenburg_nl).
+active_period:
+  first_mention: '1969-06-29'
+  last_mention: null
+vital_events:
+  birth: evt_birth_rudolf_theodoor_springorum_1969
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: theodorus_petrus_alphonsus_franciscus_spring_1941
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0001@ / INDI @I0027@
+  - source_id: springorum_nl_website
+    location: /people/dick_springorum_1941/
+- person_id: anna_maria_gerarda_soppe_1943
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0001@ / INDI @I0027@
+  - source_id: springorum_nl_website
+    location: /people/dick_springorum_1941/
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0027@
+- source_id: springorum_nl_website
+  location: /people/dick_springorum_1941/
+notes: 'Levende persoon (living: true); wordt standaard weggelaten uit publieke viewer-exports en alleen lokaal getoond met --include-living.'

@@ -1,0 +1,17 @@
+id: evt_birth_maaike_annemarie_springorum_1971
+event_type: birth
+person_ids:
+- maaike_annemarie_springorum_1971
+date:
+  value: '1971-12-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 DEC 1971
+place: Nijmegen, Gelderland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0056@ (BIRT)
+- source_id: springorum_nl_website
+  location: /people/dick_springorum_1941/
+notes: Overgenomen uit GEDCOM (INDI @I0056@) en springorum.nl; privégegeven (levende persoon).

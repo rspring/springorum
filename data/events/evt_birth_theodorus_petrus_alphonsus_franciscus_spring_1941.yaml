@@ -10,9 +10,11 @@ date:
 place: Castricum, Noord-Holland, Nederland
 status: secondary_only
 sources:
+- source_id: krant_geboorte_dick_springorum_1941
+  location: Nieuwe Haarlemsche Courant, 9 mei 1941 (Burgerlijke stand, "Theodorus P. A. F., z. van P. Springorum en J. Oldenboom")
 - source_id: gedcom_springorum_2026
   location: INDI @I0008@ (BIRTH)
 - source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0008@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+  location: /people/dick_springorum_1941/
+notes: Overgenomen uit GEDCOM (INDI @I0008@), springorum.nl (/people/dick_springorum_1941/) en eigentijds
+  krantenbericht van de Burgerlijke Stand (9 mei 1941); originele BS-akte nog niet lokaal aanwezig (zie RB-016).

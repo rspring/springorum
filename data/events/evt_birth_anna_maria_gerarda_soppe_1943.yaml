@@ -1,0 +1,17 @@
+id: evt_birth_anna_maria_gerarda_soppe_1943
+event_type: birth
+person_ids:
+- anna_maria_gerarda_soppe_1943
+date:
+  value: '1943-11-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 NOV 1943
+place: Coevorden, Drenthe, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0000@ (BIRT)
+- source_id: springorum_nl_website
+  location: /people/dick_springorum_1941/
+notes: Overgenomen uit GEDCOM (INDI @I0000@) en springorum.nl; privégegeven (levende persoon).

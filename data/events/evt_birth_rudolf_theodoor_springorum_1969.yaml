@@ -1,0 +1,17 @@
+id: evt_birth_rudolf_theodoor_springorum_1969
+event_type: birth
+person_ids:
+- rudolf_theodoor_springorum_1969
+date:
+  value: '1969-06-29'
+  precision: exact
+  date_end: null
+  raw_text: 29 JUN 1969
+place: Nijmegen, Gelderland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0027@ (BIRT)
+- source_id: springorum_nl_website
+  location: /people/dick_springorum_1941/
+notes: Overgenomen uit GEDCOM (INDI @I0027@) en springorum.nl; privégegeven (levende persoon).

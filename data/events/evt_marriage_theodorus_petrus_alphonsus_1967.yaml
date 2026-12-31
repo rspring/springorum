@@ -1,0 +1,18 @@
+id: evt_marriage_theodorus_petrus_alphonsus_1967
+event_type: marriage
+person_ids:
+- theodorus_petrus_alphonsus_franciscus_spring_1941
+- anna_maria_gerarda_soppe_1943
+date:
+  value: '1967-05-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 MAY 1967
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0001@ (MARR)
+- source_id: springorum_nl_website
+  location: /people/dick_springorum_1941/
+notes: Huwelijk van Theodorus Petrus Alphonsus Franciscus (Dick) Springorum en Anna Maria Gerarda (Ger) Soppe; overgenomen uit GEDCOM (FAM @F0001@) en springorum.nl.

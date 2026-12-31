@@ -1,0 +1,39 @@
+id: anna_maria_gerarda_soppe_1943
+living: true
+names:
+  given: Anna Maria Gerarda
+  surname: Soppe
+  call: Ger
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 10
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Theodorus Petrus Alphonsus Franciscus (Dick) Springorum (generatie ~10 ±1 in tak henrichenburg_nl); geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1943-11-03'
+  last_mention: '1967-05-10'
+vital_events:
+  birth: evt_birth_anna_maria_gerarda_soppe_1943
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Theodorus Petrus Alphonsus Franciscus Springorum
+  person_id: theodorus_petrus_alphonsus_franciscus_spring_1941
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0001@
+  - source_id: springorum_nl_website
+    location: /people/dick_springorum_1941/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0000@
+- source_id: springorum_nl_website
+  location: /people/dick_springorum_1941/
+notes: 'Levende persoon (living: true); wordt standaard weggelaten uit publieke viewer-exports en alleen lokaal getoond met --include-living.'
