@@ -27,9 +27,9 @@ Datagedreven, bronkritisch genealogisch project voor de familienaam **Springorum
 ## Verplichte workflow
 
 1. **Oriëntatie:** Lees bij aanvang van werk aan het datamodel altijd `data/SCHEMA.md` en (indien relevant) `research/research_backlog.yaml`.
-2. **Validatie:** Draai na elke wijziging in `data/` verplicht:
-   ```bash
-   python3 scripts/validate_tree.py --strict
-   ```
-   Los alle `ERROR`- en `WARNING`-meldingen op vóórdat je werk als klaar meldt (open `CONFLICT`-meldingen blijven bewust zichtbaar totdat primaire bronnen het conflict beslechten).
+2. **Validatie & viewer bijwerken (na iedere nieuwe of bijgewerkte familie):** Draai na elke wijziging in `data/` — en in het bijzonder direct **na het toevoegen of bijwerken van iedere nieuwe familie** — verplicht de volgende drie stappen:
+   1. `python3 scripts/validate_tree.py --strict` — los alle `ERROR`- en `WARNING`-meldingen op vóórdat je werk als klaar meldt (open `CONFLICT`-meldingen blijven bewust zichtbaar totdat primaire bronnen het conflict beslechten).
+   2. `python3 scripts/build_viewer.py` — genereer `site/stamboom_viewer.html` opnieuw vanuit `data/`.
+   3. `node --check` op het gegenereerde script uit `site/stamboom_viewer.html` — controleer de JavaScript-syntaxis van het gegenereerde `<script>`-blok.
+   Geef na elke familie direct een korte melding dat `site/stamboom_viewer.html` klaar is om te refreshen in de browser.
 3. **Git-hygiëne:** Commit uitsluitend lichte tekst-, YAML-, Markdown- en codebestanden. Voeg nooit PDF's, grote afbeeldingen, archiefscans, audio of andere binaire media toe aan Git.
