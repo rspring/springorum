@@ -1,10 +1,13 @@
 # Grote binaire archiefbronnen, publicaties en transcripties
 resources/
 
-# Grote media-, kaartbron- en boekbestanden (lokaal bewaren buiten Git)
-site/assets/maps/source/full_map.xcf
+# Grote media-, kaart-, boek-, rapport- en databestanden (lokaal bewaren buiten Git)
+site/assets/maps/
+site/assets/images/
 site/assets/audio/
 research/book/
+research/reports/*.pdf
+data/spreadsheets/voc 1750-1780.xlsx
 
 # Eenmalig lokaal migratielog
 migration_manifest.json
