@@ -1,0 +1,1785 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Springorum — Bronkritische Stamboomviewer</title>
+<style>
+  :root {
+    --bg: #f6f5f0;
+    --surface: #ffffff;
+    --surface-muted: #f8fafc;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --text-light: #64748b;
+
+    --c-proven: #15803d;
+    --c-proven-bg: #dcfce7;
+    --c-secondary: #1d4ed8;
+    --c-secondary-bg: #dbeafe;
+    --c-hypothesis: #d97706;
+    --c-hypothesis-bg: #fef3c7;
+    --c-conflict: #dc2626;
+    --c-conflict-bg: #fee2e2;
+
+    --radius: 10px;
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.10);
+    --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    color: var(--text);
+    background: var(--bg);
+  }
+
+  /* Layout */
+  .app {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Topbar */
+  .topbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 10px 16px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    z-index: 30;
+  }
+
+  .brand {
+    display: flex;
+    flex-direction: column;
+    margin-right: 6px;
+  }
+  .brand-title {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--text);
+  }
+  .brand-sub {
+    font-size: 11px;
+    color: var(--text-light);
+  }
+
+  /* Search box */
+  .search-wrap {
+    position: relative;
+    flex: 1 1 220px;
+    max-width: 320px;
+  }
+  .search-input {
+    width: 100%;
+    padding: 7px 30px 7px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 13px;
+    background: var(--surface-muted);
+    color: var(--text);
+    outline: none;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .search-input:focus {
+    border-color: #3b82f6;
+    background: #fff;
+  }
+  .search-clear {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: var(--text-light);
+    font-size: 15px;
+    cursor: pointer;
+    display: none;
+    padding: 2px 5px;
+  }
+  .search-clear.visible { display: block; }
+
+  .search-results {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: var(--shadow-md);
+    max-height: 300px;
+    overflow-y: auto;
+    display: none;
+    z-index: 50;
+  }
+  .search-results.open { display: block; }
+  .search-item {
+    padding: 8px 12px;
+    cursor: pointer;
+    border-bottom: 1px solid #f1f5f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .search-item:last-child { border-bottom: none; }
+  .search-item:hover { background: #f1f5f9; }
+  .search-item-name { font-size: 13px; font-weight: 600; }
+  .search-item-meta { font-size: 11px; color: var(--text-light); }
+
+  /* Legend filter bar */
+  .legend {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .legend-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+    transition: opacity 0.15s, transform 0.1s, box-shadow 0.15s;
+  }
+  .legend-pill:hover { box-shadow: var(--shadow-sm); }
+  .legend-pill.inactive { opacity: 0.38; text-decoration: line-through; }
+  .legend-line { width: 22px; height: 10px; flex-shrink: 0; }
+  .legend-count {
+    font-size: 10px;
+    font-family: var(--font-mono);
+    padding: 1px 5px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: var(--text-muted);
+  }
+
+  /* Controls */
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
+  }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    padding: 6px 10px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+  .btn-icon { width: 30px; padding: 6px 0; text-align: center; font-weight: 700; }
+
+  /* Workspace */
+  .workspace {
+    position: relative;
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+  }
+
+  /* Canvas */
+  .canvas-container {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    cursor: grab;
+    background-color: var(--bg);
+    background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .canvas-container.dragging { cursor: grabbing; }
+  svg#tree-svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  /* SVG elements */
+  .island-box {
+    rx: 16;
+    ry: 16;
+    stroke-width: 1.5;
+  }
+  .island-title {
+    font-size: 14px;
+    font-weight: 700;
+    fill: #0f172a;
+  }
+  .island-subtitle {
+    font-size: 11px;
+    fill: #475569;
+  }
+
+  .gen-line {
+    stroke: #e2e8f0;
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
+  }
+  .gen-label {
+    font-size: 11px;
+    font-family: var(--font-mono);
+    fill: #64748b;
+    font-weight: 600;
+  }
+  .gen-label.anchor {
+    fill: #0f766e;
+    font-weight: 700;
+  }
+
+  /* Node cards */
+  .node-group { cursor: pointer; }
+  .node-card {
+    fill: #ffffff;
+    stroke: #cbd5e1;
+    stroke-width: 1.5;
+    rx: 10;
+    ry: 10;
+    filter: drop-shadow(0 2px 4px rgba(15, 23, 42, 0.07));
+    transition: stroke 0.15s, stroke-width 0.15s;
+  }
+  .node-group:hover .node-card {
+    stroke: #3b82f6;
+    stroke-width: 2.2;
+  }
+  .node-group.selected .node-card {
+    stroke: #0f172a;
+    stroke-width: 2.8;
+    filter: drop-shadow(0 4px 12px rgba(15, 23, 42, 0.18));
+  }
+  .node-group.anchor .node-card {
+    stroke: #0f766e;
+    stroke-width: 2.4;
+    fill: #f0fdfa;
+  }
+  .node-group.unlinked .node-card {
+    stroke-dasharray: 5 3;
+  }
+  .node-group.dimmed { opacity: 0.22; }
+  .node-group.match .node-card {
+    stroke: #f59e0b;
+    stroke-width: 3;
+  }
+
+  .node-name {
+    font-size: 12.5px;
+    font-weight: 700;
+    fill: #0f172a;
+  }
+  .node-dates {
+    font-size: 10.5px;
+    fill: #475569;
+  }
+  .node-gen {
+    font-size: 10px;
+    font-family: var(--font-mono);
+    fill: #475569;
+  }
+  .node-conflict-dot {
+    fill: #dc2626;
+  }
+  .node-conflict-txt {
+    font-size: 10px;
+    font-weight: 700;
+    fill: #ffffff;
+    text-anchor: middle;
+  }
+
+  /* Collapse button */
+  .collapse-btn { cursor: pointer; }
+  .collapse-circle {
+    fill: #ffffff;
+    stroke: #475569;
+    stroke-width: 1.5;
+  }
+  .collapse-btn:hover .collapse-circle {
+    fill: #0f172a;
+    stroke: #0f172a;
+  }
+  .collapse-text {
+    font-size: 12px;
+    font-weight: 700;
+    fill: #0f172a;
+    text-anchor: middle;
+    dominant-baseline: central;
+    pointer-events: none;
+  }
+  .collapse-btn:hover .collapse-text { fill: #ffffff; }
+
+  /* Edges */
+  .edge-group { cursor: pointer; }
+  .edge-hit {
+    fill: none;
+    stroke: transparent;
+    stroke-width: 16;
+  }
+  .edge-path {
+    fill: none;
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    transition: stroke-width 0.15s, opacity 0.15s;
+  }
+  .edge-group:hover .edge-path,
+  .edge-group.selected .edge-path {
+    stroke-width: 4;
+  }
+  .edge-group.dimmed { opacity: 0.14; }
+  .edge-proven_primary { stroke: var(--c-proven); }
+  .edge-secondary_only { stroke: var(--c-secondary); }
+  .edge-hypothesis { stroke: var(--c-hypothesis); stroke-dasharray: 3 5; stroke-width: 2.6; }
+  .edge-conflict { stroke: var(--c-conflict); stroke-dasharray: 8 5; stroke-width: 2.6; }
+
+  .edge-badge-bg {
+    fill: #fee2e2;
+    stroke: #dc2626;
+    stroke-width: 1.2;
+    rx: 9;
+    ry: 9;
+  }
+  .edge-badge-text {
+    font-size: 10px;
+    font-weight: 700;
+    fill: #991b1b;
+    text-anchor: middle;
+    dominant-baseline: central;
+  }
+  .edge-badge-hyp-bg {
+    fill: #fef3c7;
+    stroke: #d97706;
+    stroke-width: 1.2;
+    rx: 9;
+    ry: 9;
+  }
+  .edge-badge-hyp-text {
+    font-size: 10px;
+    font-weight: 700;
+    fill: #92400e;
+    text-anchor: middle;
+    dominant-baseline: central;
+  }
+
+  /* Floating canvas hint */
+  .canvas-hint {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 11px;
+    color: var(--text-muted);
+    box-shadow: var(--shadow-sm);
+    pointer-events: none;
+  }
+
+  /* Side panel */
+  .sidebar {
+    width: 440px;
+    max-width: 92vw;
+    background: var(--surface);
+    border-left: 1px solid var(--border);
+    box-shadow: -4px 0 20px rgba(15, 23, 42, 0.08);
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: transform 0.2s ease;
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    z-index: 25;
+  }
+  .sidebar.open { transform: translateX(0); }
+
+  .sidebar-header {
+    padding: 16px 18px 12px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .sidebar-title {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .sidebar-subtitle {
+    margin-top: 4px;
+    font-size: 12px;
+    color: var(--text-light);
+    font-family: var(--font-mono);
+  }
+  .sidebar-close {
+    border: 1px solid var(--border);
+    background: var(--surface-muted);
+    color: var(--text-muted);
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+  .sidebar-close:hover { background: #e2e8f0; color: var(--text); }
+
+  .sidebar-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px 18px 28px;
+  }
+
+  .section { margin-bottom: 18px; }
+  .section-title {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-light);
+    margin: 0 0 8px;
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .badge-proven_primary { background: var(--c-proven-bg); color: var(--c-proven); }
+  .badge-secondary_only { background: var(--c-secondary-bg); color: var(--c-secondary); }
+  .badge-hypothesis { background: var(--c-hypothesis-bg); color: #92400e; }
+  .badge-conflict { background: var(--c-conflict-bg); color: var(--c-conflict); }
+  .badge-primary { background: #dcfce7; color: #166534; }
+  .badge-secondary { background: #dbeafe; color: #1e40af; }
+  .badge-manuscript { background: #f3e8ff; color: #6b21a8; }
+  .badge-online_database { background: #f1f5f9; color: #475569; }
+  .badge-dna { background: #fce7f3; color: #9d174d; }
+
+  /* Vital events 2x2 grid */
+  .vitals-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .vital-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 10px;
+    background: var(--surface-muted);
+  }
+  .vital-card.known { background: #ffffff; }
+  .vital-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+  }
+  .vital-date {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .vital-empty {
+    font-size: 12px;
+    font-style: italic;
+    color: #94a3b8;
+  }
+  .vital-place {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .vital-raw {
+    font-size: 10.5px;
+    color: var(--text-light);
+    margin-top: 3px;
+    font-style: italic;
+  }
+
+  /* Generation box */
+  .gen-box {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    background: #f8fafc;
+    font-size: 12.5px;
+    line-height: 1.45;
+  }
+  .gen-box.anchor {
+    background: #f0fdfa;
+    border-color: #99f6e4;
+  }
+
+  /* Link buttons inside sidebar */
+  .person-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 9px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: #fff;
+    color: var(--text);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 2px 4px 4px 0;
+  }
+  .person-link:hover { border-color: #3b82f6; background: #eff6ff; }
+
+  /* Source cards */
+  .source-item {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 10px;
+    margin-bottom: 6px;
+    background: #fff;
+    font-size: 12px;
+  }
+  .source-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 3px;
+  }
+  .source-id {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  .source-title { color: var(--text-muted); font-size: 11.5px; }
+  .source-loc {
+    margin-top: 3px;
+    font-size: 11px;
+    color: #1e40af;
+    font-weight: 500;
+  }
+  .source-path {
+    margin-top: 2px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--text-light);
+    word-break: break-all;
+  }
+
+  /* Claim & side-by-side positions */
+  .claim-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 12px;
+    margin-bottom: 10px;
+    background: #fff;
+  }
+  .claim-card.conflict {
+    border-color: #fca5a5;
+    background: #fff5f5;
+  }
+  .claim-card.hypothesis {
+    border-color: #fcd34d;
+    background: #fffbeb;
+  }
+  .claim-statement {
+    font-size: 12.5px;
+    font-weight: 600;
+    margin: 6px 0 8px;
+    line-height: 1.4;
+  }
+  .positions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .position-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 9px;
+    font-size: 11.5px;
+    line-height: 1.4;
+  }
+  .position-label {
+    font-weight: 700;
+    font-size: 11px;
+    color: #0f172a;
+    margin-bottom: 4px;
+    padding-bottom: 3px;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  .position-ev {
+    margin-top: 6px;
+    padding-top: 4px;
+    border-top: 1px dashed #e2e8f0;
+    font-size: 10.5px;
+    color: var(--text-muted);
+  }
+  .resolution-box {
+    margin-top: 8px;
+    padding: 7px 9px;
+    background: rgba(255,255,255,0.85);
+    border-left: 3px solid #64748b;
+    font-size: 11.5px;
+    color: var(--text-muted);
+  }
+  .notes-box {
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: var(--text-muted);
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 11px;
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-title">Springorum — Stamboomviewer</div>
+      <div class="brand-sub" id="meta-summary">Laden…</div>
+    </div>
+
+    <div class="search-wrap">
+      <input id="search-input" class="search-input" type="text" placeholder="Zoek op naam, variant of jaartal (bijv. 1625, Sibertus)…" autocomplete="off">
+      <button id="search-clear" class="search-clear" title="Wis zoekopdracht">&times;</button>
+      <div id="search-results" class="search-results"></div>
+    </div>
+
+    <div class="legend" id="legend-bar" title="Klik om relatietypes te filteren"></div>
+
+    <div class="controls">
+      <button class="btn" id="btn-expand-all" title="Alle takken uitklappen">Alles +</button>
+      <button class="btn" id="btn-collapse-all" title="Subtakken inklappen">Alles −</button>
+      <button class="btn btn-icon" id="btn-zoom-out" title="Uitzoomen">−</button>
+      <button class="btn btn-icon" id="btn-zoom-in" title="Inzoomen">+</button>
+      <button class="btn" id="btn-fit" title="Passend in venster">Passend</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <div class="canvas-container" id="canvas-container">
+      <svg id="tree-svg" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arrow-proven_primary" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+          </marker>
+          <marker id="arrow-secondary_only" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+          </marker>
+          <marker id="arrow-hypothesis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+          </marker>
+          <marker id="arrow-conflict" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+          </marker>
+        </defs>
+        <g id="viewport"></g>
+      </svg>
+      <div class="canvas-hint">Sleep om te pannen · Scroll om te zoomen · Klik op persoon of lijn voor bronnen &amp; conflicten</div>
+    </div>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div>
+          <h2 class="sidebar-title" id="sidebar-title">Details</h2>
+          <div class="sidebar-subtitle" id="sidebar-subtitle"></div>
+        </div>
+        <button class="sidebar-close" id="sidebar-close" title="Sluiten">&times;</button>
+      </div>
+      <div class="sidebar-body" id="sidebar-body"></div>
+    </aside>
+  </main>
+</div>
+
+<script>
+const DATA = {"generated_at": "2026-12-31 16:21", "islands": [{"id": "bochum", "title": "Vroeg- & 17e-eeuws Bochum", "subtitle": "Geen bewezen directe ouderlijn naar Reinhard (0)", "accent": "#6366f1", "bg": "#eef2ff", "border": "#c7d2fe", "order": 1}, {"id": "dortmund_kirchende", "title": "Dortmund & Kirchende", "subtitle": "Ankerlijn vanaf Reinhard Springorum (generatie 0)", "accent": "#0f766e", "bg": "#f0fdfa", "border": "#99f6e4", "order": 2}, {"id": "henrichenburg_nl", "title": "Herbern, Henrichenburg & Amsterdam", "subtitle": "Koppeling met Kirchende onbewezen (conflict RB-002)", "accent": "#b45309", "bg": "#fffbeb", "border": "#fde68a", "order": 3}], "persons": {"barend_springorum_1742": {"id": "barend_springorum_1742", "display_name": "Barend", "full_name": "Josephus Bernhardus Henricus Springorum", "names": {"given": "Josephus Bernhardus Henricus", "surname": "Springorum", "call": "Barend", "variants": ["Barent Springhoorn", "Barend Springorum"]}, "sex": "male", "branch": "henrichenburg_nl", "island": "henrichenburg_nl", "generation": null, "estimated_generation": {"value": 4, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Gedoopt 8 aug. 1742 als zoon van Joseph Springorum; exacte generatie t.o.v. Reinhard pas zeker na oplossing RB-002."}, "gen_row": 4, "gen_label": "Gen. ~4 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1742-08-08", "last_mention": "1787-01-05"}, "date_summary": "ged. 1742-08-08 – begr. 1787-01-05", "vital_events": {"birth": null, "baptism": "evt_baptism_barend_1742", "death": null, "burial": "evt_burial_barend_1787"}, "other_event_ids": [], "parents": [{"person_id": "johann_joseph_springorum_1711", "role": "father", "status": "proven_primary", "claim_id": null, "sources": [{"source_id": "scan_doop_barend_1742", "location": "KB001b_2, 8 aug. 1742"}]}], "spouses": [], "sources": [{"source_id": "scan_doop_barend_1742", "location": "8 aug. 1742"}, {"source_id": "scan_begraven_barend_1787", "location": "5 jan. 1787"}], "claim_ids": [], "has_conflict": false, "notes": "8 aug. 1742 is strikt de doopdatum; 5 jan. 1787 is strikt de begrafenisdatum.", "search_text": "barend_springorum_1742 barend josephus bernhardus henricus springorum josephus bernhardus henricus springorum barent springhoorn barend springorum ged. 1742-08-08 – begr. 1787-01-05 1742 1787 8 aug. 1742 is strikt de doopdatum; 5 jan. 1787 is strikt de begrafenisdatum. henrichenburg_nl"}, "dietrich_springorum_1441": {"id": "dietrich_springorum_1441", "display_name": "Dietrich Springorum", "full_name": "Dietrich Springorum", "names": {"given": "Dietrich", "surname": "Springorum", "variants": ["Diedrich Spryngorum", "Dirick Springorum", "Diderick Springorum"]}, "sex": "male", "branch": "bochum_early", "island": "bochum", "generation": null, "estimated_generation": {"value": -5, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Actief in Bochum 1441–1461; vader van burgemeester Johann (1476). Geen bewezen ouders."}, "gen_row": -5, "gen_label": "Gen. ~-5 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1441-02-14", "last_mention": "1461"}, "date_summary": "verm. 1441–1461", "vital_events": {"birth": null, "baptism": null, "death": null, "burial": null}, "other_event_ids": ["evt_mention_dietrich_1441", "evt_mention_dietrich_1454"], "parents": [], "spouses": [{"name": "Karde (Karden van Beckum)", "person_id": null, "status": "secondary_only", "sources": [{"source_id": "darpe_3a_urkunden", "location": "Nr. 59, PDF 53 / p. 48*"}]}], "sources": [{"source_id": "darpe_3a_urkunden", "location": "Nrs. 59, 90, 94"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 19–20 / pp. 6–7"}], "claim_ids": [], "has_conflict": false, "notes": "Geboortejaar c. 1395 op website is een schatting zonder bron. Kinderen: Bate (meisjesnaam) en Johann.", "search_text": "dietrich_springorum_1441 dietrich springorum dietrich springorum dietrich springorum diedrich spryngorum dirick springorum diderick springorum verm. 1441–1461 1441 1454 1461 geboortejaar c. 1395 op website is een schatting zonder bron. kinderen: bate (meisjesnaam) en johann. bochum_early karde (karden van beckum)"}, "hermann_springorum_1637": {"id": "hermann_springorum_1637", "display_name": "Hermann Springorum", "full_name": "Hermann Springorum", "names": {"given": "Hermann", "surname": "Springorum", "variants": ["Hermann Springorum"]}, "sex": "male", "branch": "dortmund_kirchende", "island": "dortmund_kirchende", "generation": 1, "estimated_generation": null, "gen_row": 1, "gen_label": "Gen. 1", "gen_is_estimated": false, "active_period": {"first_mention": "1637-04-06", "last_mention": "1637-09-02"}, "date_summary": "ged. 1637-04-06 – begr. 1637-09-02", "vital_events": {"birth": null, "baptism": "evt_baptism_hermann_1637", "death": null, "burial": "evt_burial_hermann_1637"}, "other_event_ids": [], "parents": [{"person_id": "reinhard_springorum_1593", "role": "father", "status": "proven_primary", "claim_id": null, "sources": [{"source_id": "scan_doop_hermann_1637", "location": "Taufregister St. Nicolai 6 apr. 1637"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 45 / p. 32"}]}], "spouses": [], "sources": [{"source_id": "scan_doop_hermann_1637", "location": "Taufregister St. Nicolai 1637"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 45 / p. 32"}], "claim_ids": ["clm_hermann_vs_philipp_hermann"], "has_conflict": true, "notes": "Stierf als baby van 5 maanden (begr. 2 sept. 1637). Niet te verwarren met notaris Philipp Hermann in Bochum.", "search_text": "hermann_springorum_1637 hermann springorum hermann springorum hermann springorum hermann springorum ged. 1637-04-06 – begr. 1637-09-02 1637 stierf als baby van 5 maanden (begr. 2 sept. 1637). niet te verwarren met notaris philipp hermann in bochum. dortmund_kirchende"}, "joan_wilhelm_springorum_1744": {"id": "joan_wilhelm_springorum_1744", "display_name": "Willem", "full_name": "Joan Wilhelm Springorum", "names": {"given": "Joan Wilhelm", "surname": "Springorum", "call": "Willem", "variants": ["Joan Wilm Springorum", "Willem Springorum"]}, "sex": "male", "branch": "henrichenburg_nl", "island": "henrichenburg_nl", "generation": null, "estimated_generation": {"value": 4, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Geboren 21 nov. 1744 als zoon van Joseph Springorum; stamvater Amsterdamse tak. Exacte generatie t.o.v. Reinhard afhankelijk van RB-002."}, "gen_row": 4, "gen_label": "Gen. ~4 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1744-11-21", "last_mention": "1788"}, "date_summary": "geb. 1744-11-21", "vital_events": {"birth": "evt_birth_willem_1744", "baptism": "evt_baptism_willem_1744", "death": null, "burial": null}, "other_event_ids": [], "parents": [{"person_id": "johann_joseph_springorum_1711", "role": "father", "status": "proven_primary", "claim_id": null, "sources": [{"source_id": "scan_doop_willem_1744", "location": "KB001b_2, 23 nov. 1744"}]}], "spouses": [], "sources": [{"source_id": "scan_doop_willem_1744", "location": "21/23 nov. 1744"}], "claim_ids": [], "has_conflict": false, "notes": "Voorbeeld van strikte scheiding geboorte (21 nov. 1744) en doop (23 nov. 1744).", "search_text": "joan_wilhelm_springorum_1744 willem joan wilhelm springorum joan wilhelm springorum joan wilm springorum willem springorum geb. 1744-11-21 1744 1788 voorbeeld van strikte scheiding geboorte (21 nov. 1744) en doop (23 nov. 1744). henrichenburg_nl"}, "johann_heinrich_springorum_henrichenburg": {"id": "johann_heinrich_springorum_henrichenburg", "display_name": "Johann Heinrich (koster Henrichenburg)", "full_name": "Johann Heinrich Springorum", "names": {"given": "Johann Heinrich", "surname": "Springorum", "call": "Johann Heinrich (koster Henrichenburg)", "variants": ["Johan Henrich Springorum"]}, "sex": "male", "branch": "henrichenburg_nl", "island": "henrichenburg_nl", "generation": null, "estimated_generation": {"value": 2, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Katholiek koster in Henrichenburg (vermeld 1725), vader van Johann Joseph (geb. 1711). Gelijkstelling met zoon van Pastor Johannes is onbewezen (conflict)."}, "gen_row": 2, "gen_label": "Gen. ~2 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1711", "last_mention": "1742-08-08"}, "date_summary": "verm. 1711–1742", "vital_events": {"birth": null, "baptism": null, "death": null, "burial": null}, "other_event_ids": [], "parents": [], "spouses": [{"name": "Helena Herdinck", "person_id": null, "status": "proven_primary", "sources": [{"source_id": "scan_doop_barend_1742", "location": "Grootouders vermeld in doopakte 8 aug. 1742"}]}], "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 39 / p. 26"}, {"source_id": "scan_doop_barend_1742", "location": "KB001b_2, 8 aug. 1742"}], "claim_ids": ["clm_two_johann_heinrichs_identity"], "has_conflict": true, "notes": "Strikt gescheiden van johann_heinrich_springorum_kirchende zolang een primaire akte hun identiteit niet bewijst.", "search_text": "johann_heinrich_springorum_henrichenburg johann heinrich (koster henrichenburg) johann heinrich springorum johann heinrich springorum johan henrich springorum verm. 1711–1742 1711 1742 strikt gescheiden van johann_heinrich_springorum_kirchende zolang een primaire akte hun identiteit niet bewijst. henrichenburg_nl helena herdinck"}, "johann_heinrich_springorum_kirchende": {"id": "johann_heinrich_springorum_kirchende", "display_name": "Johann Heinrich (Kirchende)", "full_name": "Johann Heinrich Springorum", "names": {"given": "Johann Heinrich", "surname": "Springorum", "call": "Johann Heinrich (Kirchende)", "variants": ["Johann Heinrich Springorum"]}, "sex": "male", "branch": "dortmund_kirchende", "island": "dortmund_kirchende", "generation": 2, "estimated_generation": null, "gen_row": 2, "gen_label": "Gen. 2", "gen_is_estimated": false, "active_period": {"first_mention": "1693", "last_mention": "1704"}, "date_summary": "verm. 1693–1704", "vital_events": {"birth": null, "baptism": null, "death": null, "burial": null}, "other_event_ids": [], "parents": [{"person_id": "johannes_springorum_1625", "role": "father", "status": "secondary_only", "claim_id": null, "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 49 / p. 36"}, {"source_id": "hoefken_vol2_1700_1800", "location": "PDF 13–14 / pp. 7–8"}]}], "spouses": [{"name": "Sibilla Vasolt", "person_id": null, "status": "secondary_only", "sources": [{"source_id": "hoefken_vol2_1700_1800", "location": "PDF 13–14 / pp. 7–8"}]}], "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 49 / p. 36"}, {"source_id": "hoefken_vol2_1700_1800", "location": "PDF 13–14 / pp. 7–8"}], "claim_ids": ["clm_two_johann_heinrichs_identity"], "has_conflict": true, "notes": "Zoon van Pastor Johannes. Geboortejaar, beroep en sterfdatum onbekend volgens Höfken II. Strikt gescheiden van de katholieke koster in Henrichenburg (zie clm_two_johann_heinrichs_identity).", "search_text": "johann_heinrich_springorum_kirchende johann heinrich (kirchende) johann heinrich springorum johann heinrich springorum johann heinrich springorum verm. 1693–1704 1693 1704 zoon van pastor johannes. geboortejaar, beroep en sterfdatum onbekend volgens höfken ii. strikt gescheiden van de katholieke koster in henrichenburg (zie clm_two_johann_heinrichs_identity). dortmund_kirchende sibilla vasolt"}, "johann_joseph_springorum_1711": {"id": "johann_joseph_springorum_1711", "display_name": "Joseph", "full_name": "Johannes Josephus Springorum", "names": {"given": "Johannes Josephus", "surname": "Springorum", "call": "Joseph", "variants": ["Johann Josef Springorum", "Jan Joseph Springorum"]}, "sex": "male", "branch": "henrichenburg_nl", "island": "henrichenburg_nl", "generation": null, "estimated_generation": {"value": 3, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Geboren 1711, zoon van de Henrichenburgse koster Johann Heinrich; aansluiting op Reinhard hangt af van clm_two_johann_heinrichs_identity."}, "gen_row": 3, "gen_label": "Gen. ~3 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1711", "last_mention": "1795-09-23"}, "date_summary": "geb. 1711 – begr. 1795-09-23", "vital_events": {"birth": "evt_birth_joseph_1711", "baptism": null, "death": null, "burial": "evt_burial_joseph_1795"}, "other_event_ids": [], "parents": [{"person_id": "johann_heinrich_springorum_henrichenburg", "role": "father", "status": "proven_primary", "claim_id": null, "sources": [{"source_id": "scan_doop_barend_1742", "location": "KB001b_2, 8 aug. 1742"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 39 / p. 26"}]}], "spouses": [{"name": "Anna Maria Stratmanns", "person_id": null, "status": "proven_primary", "sources": [{"source_id": "scan_doop_barend_1742", "location": "KB001b_2, 8 aug. 1742"}]}], "sources": [{"source_id": "scan_begraven_joseph_1795", "location": "23 sept. 1795"}, {"source_id": "scan_doop_barend_1742", "location": "8 aug. 1742"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 39 / p. 26"}, {"source_id": "hoefken_vol2_1700_1800", "location": "PDF 67 / p. 61"}], "claim_ids": [], "has_conflict": false, "notes": "Koster en onderwijzer in Henrichenburg (opvolger van zijn vader). 23 september 1795 is begrafenisdatum.", "search_text": "johann_joseph_springorum_1711 joseph johannes josephus springorum johannes josephus springorum johann josef springorum jan joseph springorum geb. 1711 – begr. 1795-09-23 1711 1795 koster en onderwijzer in henrichenburg (opvolger van zijn vader). 23 september 1795 is begrafenisdatum. henrichenburg_nl anna maria stratmanns"}, "johann_schriver_dictus_springorum_1518": {"id": "johann_schriver_dictus_springorum_1518", "display_name": "Johannes Schryver dictus Springhorum", "full_name": "Johannes Schryver dictus Springhorum", "names": {"given": "Johannes", "surname": "Schryver dictus Springhorum", "variants": ["Johann Schriver genannt Springorum", "Joh. Schryver"]}, "sex": "male", "branch": "bochum_early", "island": "bochum", "generation": null, "estimated_generation": {"value": -3, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Burgemeester Bochum 1510, 1515, 1516; Werdener leenregister 1513/1518."}, "gen_row": -3, "gen_label": "Gen. ~-3 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1510", "last_mention": "1518"}, "date_summary": "verm. 1510–1518", "vital_events": {"birth": null, "baptism": null, "death": null, "burial": null}, "other_event_ids": ["evt_mention_schriver_springorum_1518"], "parents": [{"person_id": "nese_springorum_kaland", "role": "mother", "status": "hypothesis", "claim_id": "clm_nese_schriver_descent", "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 9 / getypte p. 6"}]}], "spouses": [{"name": "Anna von Eickel", "person_id": null, "status": "secondary_only", "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 8 en PDF 10 / getypte p. 7"}]}], "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 8–10"}, {"source_id": "darpe_1_bochum", "location": "PDF 79 / p. 74"}], "claim_ids": ["clm_nese_schriver_descent"], "has_conflict": false, "notes": "Naam en vrouw Anna von Eickel secundair ondersteund door NAP 1965; datering 1513 vs. 1518 en volledige ouder-/kindkoppeling vragen primaire verificatie.", "search_text": "johann_schriver_dictus_springorum_1518 johannes schryver dictus springhorum johannes schryver dictus springhorum johannes schryver dictus springhorum johann schriver genannt springorum joh. schryver verm. 1510–1518 1510 1513 1518 naam en vrouw anna von eickel secundair ondersteund door nap 1965; datering 1513 vs. 1518 en volledige ouder-/kindkoppeling vragen primaire verificatie. bochum_early anna von eickel"}, "johann_springorum_der_aeltere_1476": {"id": "johann_springorum_der_aeltere_1476", "display_name": "Johann der Ältere", "full_name": "Johann Springorum", "names": {"given": "Johann", "surname": "Springorum", "call": "Johann der Ältere", "variants": ["Johan Spryngorum", "Joh. Springorum"]}, "sex": "male", "branch": "bochum_early", "island": "bochum", "generation": null, "estimated_generation": {"value": -4, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Genoemd als kind in 1441; burgemeester Bochum 1476; laatste zekere akte 1478. Keten naar Reinhard niet bewezen."}, "gen_row": -4, "gen_label": "Gen. ~-4 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1441-02-14", "last_mention": "1478-10-26"}, "date_summary": "verm. 1441–1478", "vital_events": {"birth": null, "baptism": null, "death": null, "burial": null}, "other_event_ids": ["evt_mention_dietrich_1441", "evt_office_johann_burgemeester_1476"], "parents": [{"person_id": "dietrich_springorum_1441", "role": "father", "status": "secondary_only", "claim_id": null, "sources": [{"source_id": "darpe_3a_urkunden", "location": "Nr. 59, PDF 53 / p. 48*"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 19–20 / pp. 6–7"}]}], "spouses": [], "sources": [{"source_id": "darpe_1_bochum", "location": "PDF 79 / p. 74 en PDF 84 / p. 79"}, {"source_id": "darpe_3a_urkunden", "location": "Nrs. 59, 113, 114, 115"}, {"source_id": "symann_1925_wanne", "location": "Nr. 16, PDF 18"}], "claim_ids": [], "has_conflict": false, "notes": "Burgemeester van Bochum (1476); oudste bewaarde zegel 26 okt. 1478.", "search_text": "johann_springorum_der_aeltere_1476 johann der ältere johann springorum johann springorum johan spryngorum joh. springorum verm. 1441–1478 1441 1476 1478 burgemeester van bochum (1476); oudste bewaarde zegel 26 okt. 1478. bochum_early"}, "johann_springorum_i_1534": {"id": "johann_springorum_i_1534", "display_name": "Johann I", "full_name": "Johann Springorum", "names": {"given": "Johann", "surname": "Springorum", "call": "Johann I", "variants": ["Johan Springorum", "Johan Sprenger (1543)"]}, "sex": "male", "branch": "bochum_early", "island": "bochum", "generation": null, "estimated_generation": {"value": -2, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Burger van Bochum 1534, overleden kort vóór 20 maart 1565. Ouders niet bewezen in Höfken I."}, "gen_row": -2, "gen_label": "Gen. ~-2 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1534", "last_mention": "1565-03-20"}, "date_summary": "† vóór 1565-03-20", "vital_events": {"birth": null, "baptism": null, "death": "evt_death_johann_i_before_1565", "burial": null}, "other_event_ids": [], "parents": [{"person_id": "johann_schriver_dictus_springorum_1518", "role": "father", "status": "hypothesis", "claim_id": "clm_nese_schriver_descent", "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 8–10"}]}], "spouses": [{"name": "Margarete (Eluden / von der Hembecke)", "person_id": "margarete_wife_of_johann_i", "status": "secondary_only", "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 21–24 / pp. 8–11"}, {"source_id": "nap_1965_hoefken", "location": "PDF 13 / p. 10"}]}], "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 21–23 / pp. 8–10"}, {"source_id": "symann_1925_wanne", "location": "Nr. 49 (PDF 34) & Nr. 85 (PDF 52)"}], "claim_ids": ["clm_margarete_maiden_name", "clm_nese_schriver_descent"], "has_conflict": true, "notes": "Vader van zes kinderen: Anna, Johann II, Gerhard/Gert, Agnes, Sibertus en Dietrich.", "search_text": "johann_springorum_i_1534 johann i johann springorum johann springorum johan springorum johan sprenger (1543) † vóór 1565-03-20 1534 1565 vader van zes kinderen: anna, johann ii, gerhard/gert, agnes, sibertus en dietrich. bochum_early margarete (eluden / von der hembecke)"}, "johann_springorum_ii_1569": {"id": "johann_springorum_ii_1569", "display_name": "Johann II", "full_name": "Johann Springorum", "names": {"given": "Johann", "surname": "Springorum", "call": "Johann II", "variants": ["Johan Springorum"]}, "sex": "male", "branch": "bochum_early", "island": "bochum", "generation": null, "estimated_generation": {"value": -1, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Minderjarig in 1565; stadsecretaris & gerechtsschrijver Bochum 1569–1607. Volgens NAP 1965 vader van zowel Sibert als Reinhard (-1)."}, "gen_row": -1, "gen_label": "Gen. ~-1 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1565-03-20", "last_mention": "1607"}, "date_summary": "verm. 1565–1607", "vital_events": {"birth": null, "baptism": null, "death": null, "burial": null}, "other_event_ids": [], "parents": [{"person_id": "johann_springorum_i_1534", "role": "father", "status": "secondary_only", "claim_id": null, "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 23, 26–32 / pp. 10, 13–19"}]}, {"person_id": "margarete_wife_of_johann_i", "role": "mother", "status": "secondary_only", "claim_id": null, "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 23–25 / pp. 10–12"}]}], "spouses": [{"name": "Maria Beckmann", "person_id": null, "status": "secondary_only", "sources": [{"source_id": "symann_1925_wanne", "location": "Nr. 106, PDF 64 / p. 58"}, {"source_id": "darpe_3b_urkunden", "location": "Nr. 257, PDF 75"}]}], "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 26–32 / pp. 13–19"}, {"source_id": "darpe_3b_urkunden", "location": "Nrs. 244, 247, 257, 259, 261, 271, 277"}], "claim_ids": ["clm_sibertus_parent_johann_ii"], "has_conflict": false, "notes": "Op springorum.nl staat foutief Anna von Eickel als moeder; zijn moeder was Margarete.", "search_text": "johann_springorum_ii_1569 johann ii johann springorum johann springorum johan springorum verm. 1565–1607 1565 1607 op springorum.nl staat foutief anna von eickel als moeder; zijn moeder was margarete. bochum_early maria beckmann"}, "johannes_springorum_1625": {"id": "johannes_springorum_1625", "display_name": "Pastor Johannes", "full_name": "Johannes Springorum", "names": {"given": "Johannes", "surname": "Springorum", "call": "Pastor Johannes", "variants": ["Johann Springorum", "Johannis Springorum"]}, "sex": "male", "branch": "dortmund_kirchende", "island": "dortmund_kirchende", "generation": 1, "estimated_generation": null, "gen_row": 1, "gen_label": "Gen. 1", "gen_is_estimated": false, "active_period": {"first_mention": "1625-07-15", "last_mention": "1694-02-11"}, "date_summary": "ged. 1625-07-15 – † 1694-02-11", "vital_events": {"birth": null, "baptism": "evt_baptism_johannes_1625", "death": "evt_death_johannes_1694", "burial": null}, "other_event_ids": [], "parents": [{"person_id": "reinhard_springorum_1593", "role": "father", "status": "proven_primary", "claim_id": null, "sources": [{"source_id": "scan_doop_johannes_1625", "location": "Taufregister St. Nicolai 15 juli 1625"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 44 / p. 31"}]}], "spouses": [{"name": "Onbekend (website noemt Clara Reinermann — onbevestigd conflict)", "person_id": null, "status": "conflict", "claim_id": "clm_johannes_spouse_clara_reinermann", "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 48–50 / pp. 35–37"}, {"source_id": "springorum_nl_website", "location": "/people/johannes_springorum_1625/"}]}], "sources": [{"source_id": "scan_doop_johannes_1625", "location": "15 juli 1625"}, {"source_id": "scan_grabplatte_johannes_1694", "location": "11 feb. 1694"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 46–50 / pp. 33–37"}, {"source_id": "bauks_1980_pfarrer", "location": "PDF 511 / p. 483, nr. 5988"}], "claim_ids": ["clm_johannes_spouse_clara_reinermann"], "has_conflict": true, "notes": "Luthers pastoor in Kirchende (1660/1661–1694). 15 juli 1625 is doopdatum, geen geboortedatum.", "search_text": "johannes_springorum_1625 pastor johannes johannes springorum johannes springorum johann springorum johannis springorum ged. 1625-07-15 – † 1694-02-11 1625 1694 luthers pastoor in kirchende (1660/1661–1694). 15 juli 1625 is doopdatum, geen geboortedatum. dortmund_kirchende onbekend (website noemt clara reinermann — onbevestigd conflict)"}, "margarete_wife_of_johann_i": {"id": "margarete_wife_of_johann_i", "display_name": "Margarete onbekend (conflict: von der Hembecke / Eluden)", "full_name": "Margarete onbekend (conflict: von der Hembecke / Eluden)", "names": {"given": "Margarete", "surname": "onbekend (conflict: von der Hembecke / Eluden)", "variants": ["Margrete, Eluden", "Margarete von der Hembecke", "Margaretha Bluden (leesfout)"]}, "sex": "female", "branch": "bochum_early", "island": "bochum", "generation": null, "estimated_generation": {"value": -2, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Echtgenote van Johann Springorum I (burger 1534, † vóór mrt. 1565)."}, "gen_row": -2, "gen_label": "Gen. ~-2 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1542-06-09", "last_mention": "1568-01-14"}, "date_summary": "verm. 1542–1568", "vital_events": {"birth": null, "baptism": null, "death": null, "burial": null}, "other_event_ids": [], "parents": [], "spouses": [{"name": "Johann Springorum I", "person_id": "johann_springorum_i_1534", "status": "secondary_only", "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 21–24 / pp. 8–11"}]}], "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 21–24 / pp. 8–11"}, {"source_id": "nap_1965_hoefken", "location": "PDF 13 / getypte p. 10"}], "claim_ids": ["clm_margarete_maiden_name"], "has_conflict": true, "notes": "Zie clm_margarete_maiden_name: 'Bluden' op de website is een leesfout voor 'Eluden' (= echtelieden); NAP 1965 identificeert haar als Margarete von der Hembecke.", "search_text": "margarete_wife_of_johann_i margarete onbekend (conflict: von der hembecke / eluden) margarete onbekend (conflict: von der hembecke / eluden) margarete onbekend (conflict: von der hembecke / eluden) margrete, eluden margarete von der hembecke margaretha bluden (leesfout) verm. 1542–1568 1542 1568 zie clm_margarete_maiden_name: 'bluden' op de website is een leesfout voor 'eluden' (= echtelieden); nap 1965 identificeert haar als margarete von der hembecke. bochum_early johann springorum i"}, "nese_springorum_kaland": {"id": "nese_springorum_kaland", "display_name": "Nese (Agnes) Springorum", "full_name": "Nese (Agnes) Springorum", "names": {"given": "Nese (Agnes)", "surname": "Springorum", "variants": ["Nese", "Agnes"]}, "sex": "female", "branch": "bochum_early", "island": "bochum", "generation": null, "estimated_generation": {"value": -3, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Genoemd in Wattenscheider Kaland (via NAP 1965) als vrouw van Johann Schriver; waarschijnlijke maar onbewezen dochter van Johann der Ältere."}, "gen_row": -3, "gen_label": "Gen. ~-3 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": null, "last_mention": null}, "date_summary": "datering onbekend", "vital_events": {"birth": null, "baptism": null, "death": null, "burial": null}, "other_event_ids": [], "parents": [{"person_id": "johann_springorum_der_aeltere_1476", "role": "father", "status": "hypothesis", "claim_id": "clm_nese_schriver_descent", "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 9 / getypte p. 6"}]}], "spouses": [{"name": "Johann Schriver", "person_id": null, "status": "secondary_only", "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 9 / getypte p. 6"}]}], "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 9 / getypte p. 6"}], "claim_ids": [], "has_conflict": false, "notes": "Komt niet voor in Höfken I/II; wel in NAP 1965 op basis van Wattenscheider Kaland. Afstamming als dochter van Johann der Ältere is door Höfken alleen als waarschijnlijk geformuleerd.", "search_text": "nese_springorum_kaland nese (agnes) springorum nese (agnes) springorum nese (agnes) springorum nese agnes datering onbekend  komt niet voor in höfken i/ii; wel in nap 1965 op basis van wattenscheider kaland. afstamming als dochter van johann der ältere is door höfken alleen als waarschijnlijk geformuleerd. bochum_early johann schriver"}, "philipp_hermann_springorum_bochum": {"id": "philipp_hermann_springorum_bochum", "display_name": "Philipp Hermann Springorum", "full_name": "Philipp Hermann Springorum", "names": {"given": "Philipp Hermann", "surname": "Springorum", "variants": ["Philipp Hermann Springorum"]}, "sex": "male", "branch": "bochum_17c", "island": "bochum", "generation": null, "estimated_generation": {"value": 1, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Keizerlijk notaris en advocaat in Bochum, burger 1650, vermeld 1650–1666. Volgens NAP 1965 zoon van Sibert."}, "gen_row": 1, "gen_label": "Gen. ~1 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1650", "last_mention": "1666"}, "date_summary": "verm. 1650–1666", "vital_events": {"birth": null, "baptism": null, "death": null, "burial": null}, "other_event_ids": [], "parents": [{"person_id": "sibertus_springorum_bochum", "role": "father", "status": "secondary_only", "claim_id": null, "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 20 / getypte p. 16"}]}], "spouses": [], "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 34 / p. 21"}, {"source_id": "nap_1965_hoefken", "location": "PDF 20 / p. 16"}], "claim_ids": ["clm_hermann_vs_philipp_hermann"], "has_conflict": true, "notes": "Strikt gescheiden van Reinhards zuigeling Hermann (ged. apr. 1637, begr. sept. 1637). Zie clm_hermann_vs_philipp_hermann.", "search_text": "philipp_hermann_springorum_bochum philipp hermann springorum philipp hermann springorum philipp hermann springorum philipp hermann springorum verm. 1650–1666 1650 1666 strikt gescheiden van reinhards zuigeling hermann (ged. apr. 1637, begr. sept. 1637). zie clm_hermann_vs_philipp_hermann. bochum_17c"}, "reinhard_springorum_1593": {"id": "reinhard_springorum_1593", "display_name": "Reinhard Springorum", "full_name": "Reinhard Springorum", "names": {"given": "Reinhard", "surname": "Springorum", "variants": ["Reinert Springhorum", "Reinolt Springorum"]}, "sex": "male", "branch": "dortmund_kirchende", "island": "dortmund_kirchende", "generation": 0, "estimated_generation": null, "gen_row": 0, "gen_label": "Gen. 0 ★", "gen_is_estimated": false, "active_period": {"first_mention": "1624", "last_mention": "1666-09-27"}, "date_summary": "begr. 1666-09-27", "vital_events": {"birth": null, "baptism": null, "death": null, "burial": "evt_burial_reinhard_1666"}, "other_event_ids": [], "parents": [{"person_id": "sibertus_springorum_bochum", "role": "father", "status": "conflict", "claim_id": "clm_sibertus_reinhard_relation", "sources": [{"source_id": "springorum_nl_website", "location": "/people/reinhard_springorum_1593/"}, {"source_id": "nap_1965_hoefken", "location": "PDF 23 / p. 18 (spreekt dit tegen: noemt hem broer)"}]}], "spouses": [{"name": "Katharina Vasolt", "person_id": null, "status": "secondary_only", "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 43–44 / pp. 30–31"}, {"source_id": "scan_doop_johannes_1625", "location": "Noemt moeder 'Catrinen' (lezing achternaam te controleren)"}]}], "sources": [{"source_id": "scan_begraven_reinhard_1666", "location": "Begräbnisregister St. Nicolai Dortmund 1666"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 40–45 / pp. 27–32"}, {"source_id": "nap_1965_hoefken", "location": "PDF 23 / p. 18"}], "claim_ids": ["clm_sibertus_reinhard_relation"], "has_conflict": true, "notes": "Referentie-anker (generatie 0). Geboortejaar 1593 is niet primair of door Höfken bewezen. 27 sept. 1666 is begrafenisdatum.", "search_text": "reinhard_springorum_1593 reinhard springorum reinhard springorum reinhard springorum reinert springhorum reinolt springorum begr. 1666-09-27 1624 1666 referentie-anker (generatie 0). geboortejaar 1593 is niet primair of door höfken bewezen. 27 sept. 1666 is begrafenisdatum. dortmund_kirchende katharina vasolt"}, "sibertus_springorum_bochum": {"id": "sibertus_springorum_bochum", "display_name": "Sibert (Bochum)", "full_name": "Sibertus Springorum", "names": {"given": "Sibertus", "surname": "Springorum", "call": "Sibert (Bochum)", "variants": ["Sibert Springorum", "Sibertus"]}, "sex": "male", "branch": "bochum_17c", "island": "bochum", "generation": null, "estimated_generation": {"value": -1, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Stadssecretaris/notaris Bochum 1626–1636 (†1636). Volgens NAP 1965 broer van Reinhard (gen. 0), volgens website vader van Reinhard (-1)."}, "gen_row": -1, "gen_label": "Gen. ~-1 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1626", "last_mention": "1636"}, "date_summary": "† 1636", "vital_events": {"birth": null, "baptism": null, "death": "evt_death_sibertus_1636", "burial": null}, "other_event_ids": [], "parents": [{"person_id": "johann_springorum_ii_1569", "role": "father", "status": "secondary_only", "claim_id": "clm_sibertus_parent_johann_ii", "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 20 / p. 16 en PDF 23 / p. 18"}, {"source_id": "brinkmann_1936_bochum", "location": "PDF 48 / p. 39"}]}], "spouses": [], "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 32–33 / pp. 19–20"}, {"source_id": "nap_1965_hoefken", "location": "PDF 20, 23"}, {"source_id": "brinkmann_1936_bochum", "location": "PDF 48 / p. 39"}], "claim_ids": ["clm_sibertus_parent_johann_ii", "clm_sibertus_reinhard_relation"], "has_conflict": true, "notes": "Niet zonder bewijs samenvoegen met Sibert I (minderjarig 1568) of Sibertus burger van Iserlohn (1615). Zie clm_sibertus_reinhard_relation.", "search_text": "sibertus_springorum_bochum sibert (bochum) sibertus springorum sibertus springorum sibert springorum sibertus † 1636 1626 1636 niet zonder bewijs samenvoegen met sibert i (minderjarig 1568) of sibertus burger van iserlohn (1615). zie clm_sibertus_reinhard_relation. bochum_17c"}, "telse_springorum_1423": {"id": "telse_springorum_1423", "display_name": "Telse Springorum", "full_name": "Telse Springorum", "names": {"given": "Telse", "surname": "Springorum", "variants": ["Telse Springorum"]}, "sex": "female", "branch": "bochum_early", "island": "bochum", "generation": null, "estimated_generation": {"value": -6, "margin": 1, "reference": "reinhard_springorum_1593", "basis": "Oudst bekende akte 21 dec. 1423 (vermoedelijk weduwe); ca. 6 generaties (±1) vóór Reinhard (begr. 1666)."}, "gen_row": -6, "gen_label": "Gen. ~-6 (±1)", "gen_is_estimated": true, "active_period": {"first_mention": "1423-12-21", "last_mention": "1423-12-21"}, "date_summary": "verm. 1423", "vital_events": {"birth": null, "baptism": null, "death": null, "burial": null}, "other_event_ids": ["evt_mention_telse_1423"], "parents": [], "spouses": [], "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 18 / p. 5"}, {"source_id": "nap_1965_hoefken", "location": "PDF 5 / getypte p. 2"}], "claim_ids": [], "has_conflict": false, "notes": "Koopt de helft van het Brüggengut (niet een geheel goed). Verwantschap met Dietrich (1441) is niet bewezen.", "search_text": "telse_springorum_1423 telse springorum telse springorum telse springorum telse springorum verm. 1423 1423 koopt de helft van het brüggengut (niet een geheel goed). verwantschap met dietrich (1441) is niet bewezen. bochum_early"}}, "events": {"evt_baptism_barend_1742": {"id": "evt_baptism_barend_1742", "event_type": "baptism", "person_ids": ["barend_springorum_1742"], "date": {"value": "1742-08-08", "precision": "exact", "date_end": null, "raw_text": "8 aug. 1742"}, "place": "Henrichenburg (St. Lambertus)", "status": "proven_primary", "sources": [{"source_id": "scan_doop_barend_1742", "location": "KB001b_2, 8 aug. 1742"}, {"source_id": "matricula_henrichenburg_kb001b2", "location": "1742-08-08"}], "notes": "Strikt geregistreerd als doopdatum (baptism); geboortedatum staat niet in de akte."}, "evt_baptism_hermann_1637": {"id": "evt_baptism_hermann_1637", "event_type": "baptism", "person_ids": ["hermann_springorum_1637"], "date": {"value": "1637-04-06", "precision": "exact", "date_end": null, "raw_text": "6. April 1637"}, "place": "Dortmund (St. Nicolai)", "status": "proven_primary", "sources": [{"source_id": "scan_doop_hermann_1637", "location": "Taufregister St. Nicolai 1637"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 45 / p. 32"}], "notes": "Doop van Reinhards zoon Hermann, overleden als zuigeling na 5 maanden."}, "evt_baptism_johannes_1625": {"id": "evt_baptism_johannes_1625", "event_type": "baptism", "person_ids": ["johannes_springorum_1625"], "date": {"value": "1625-07-15", "precision": "exact", "date_end": null, "raw_text": "Den 15. Julii [1625] getauft Johannis"}, "place": "Dortmund (St. Nicolai)", "status": "proven_primary", "sources": [{"source_id": "scan_doop_johannes_1625", "location": "Taufregister St. Nicolai 1625"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 44 / p. 31"}], "notes": "Strikt geregistreerd als doopdatum (baptism); geboortedatum is niet overgeleverd."}, "evt_baptism_willem_1744": {"id": "evt_baptism_willem_1744", "event_type": "baptism", "person_ids": ["joan_wilhelm_springorum_1744"], "date": {"value": "1744-11-23", "precision": "exact", "date_end": null, "raw_text": "gedoopt 23 november 1744"}, "place": "Henrichenburg (St. Lambertus)", "status": "proven_primary", "sources": [{"source_id": "scan_doop_willem_1744", "location": "KB001b_2, 23 nov. 1744"}, {"source_id": "matricula_henrichenburg_kb001b2", "location": "1744-11-23"}], "notes": "Doopdatum twee dagen na geboorte (21 nov. 1744). Let op: Engelse tekst op website bevat foutief het transcript van Barend (1742)."}, "evt_birth_joseph_1711": {"id": "evt_birth_joseph_1711", "event_type": "birth", "person_ids": ["johann_joseph_springorum_1711"], "date": {"value": "1711", "precision": "year", "date_end": null, "raw_text": "1711"}, "place": "Henrichenburg", "status": "secondary_only", "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 39 / p. 26"}], "notes": "Geboortejaar 1711 volgens Höfken I; nog primair te verifiëren indien ouder kerkboek beschikbaar is."}, "evt_birth_willem_1744": {"id": "evt_birth_willem_1744", "event_type": "birth", "person_ids": ["joan_wilhelm_springorum_1744"], "date": {"value": "1744-11-21", "precision": "exact", "date_end": null, "raw_text": "geboren 21 november 1744"}, "place": "Henrichenburg", "status": "proven_primary", "sources": [{"source_id": "scan_doop_willem_1744", "location": "KB001b_2, 23 nov. 1744"}, {"source_id": "matricula_henrichenburg_kb001b2", "location": "1744-11-23"}], "notes": "Geboortedatum expliciet vermeld in de doopakte van 23 november 1744."}, "evt_burial_barend_1787": {"id": "evt_burial_barend_1787", "event_type": "burial", "person_ids": ["barend_springorum_1742"], "date": {"value": "1787-01-05", "precision": "exact", "date_end": null, "raw_text": "5 januari 1787"}, "place": "Amsterdam", "status": "proven_primary", "sources": [{"source_id": "scan_begraven_barend_1787", "location": "DTB Begraven Amsterdam, 5 jan. 1787"}], "notes": "Strikt geregistreerd als begrafenisdatum (burial), niet als exacte sterfdatum."}, "evt_burial_hermann_1637": {"id": "evt_burial_hermann_1637", "event_type": "burial", "person_ids": ["hermann_springorum_1637"], "date": {"value": "1637-09-02", "precision": "exact", "date_end": null, "raw_text": "2. September 1637"}, "place": "Dortmund (St. Nicolai)", "status": "secondary_only", "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 45 / p. 32"}], "notes": "Begraven op 2 september 1637 (5 maanden oud). Sluit identificatie met Bochumse notaris Philipp Hermann uit."}, "evt_burial_joseph_1795": {"id": "evt_burial_joseph_1795", "event_type": "burial", "person_ids": ["johann_joseph_springorum_1711"], "date": {"value": "1795-09-23", "precision": "exact", "date_end": null, "raw_text": "23. September 1795"}, "place": "Henrichenburg (St. Lambertus)", "status": "proven_primary", "sources": [{"source_id": "scan_begraven_joseph_1795", "location": "Sterberegister St. Lambertus 1795"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 39 / p. 26"}], "notes": "Strikt geregistreerd als begrafenisdatum (burial)."}, "evt_burial_reinhard_1666": {"id": "evt_burial_reinhard_1666", "event_type": "burial", "person_ids": ["reinhard_springorum_1593"], "date": {"value": "1666-09-27", "precision": "exact", "date_end": null, "raw_text": "27. September 1666 (begraven)"}, "place": "Dortmund (St. Nicolai)", "status": "proven_primary", "sources": [{"source_id": "scan_begraven_reinhard_1666", "location": "Begräbnisregister St. Nicolai 1666"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 43 / p. 30"}], "notes": "Strikt geregistreerd als begrafenisdatum (burial), niet als exacte sterfdatum (death)."}, "evt_death_johann_i_before_1565": {"id": "evt_death_johann_i_before_1565", "event_type": "death", "person_ids": ["johann_springorum_i_1534"], "date": {"value": "1565-03-20", "precision": "before", "date_end": null, "raw_text": "kort vóór 20 maart 1565"}, "place": "Bochum", "status": "secondary_only", "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 23 / p. 10"}, {"source_id": "symann_1925_wanne", "location": "Nr. 85, PDF 52"}], "notes": "Op 20 maart 1565 wordt zijn minderjarige zoon Johann II al beleend met de Naderhof; vader Johann I was kort daarvoor overleden."}, "evt_death_johannes_1694": {"id": "evt_death_johannes_1694", "event_type": "death", "person_ids": ["johannes_springorum_1625"], "date": {"value": "1694-02-11", "precision": "exact", "date_end": null, "raw_text": "11. Februar 1694"}, "place": "Kirchende (Herdecke-Ende)", "status": "proven_primary", "sources": [{"source_id": "scan_grabplatte_johannes_1694", "location": "Grafschrift Dorfkirche Kirchende"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 50 / p. 37"}, {"source_id": "bauks_1980_pfarrer", "location": "PDF 511 / p. 483, nr. 5988"}], "notes": "Overlijdensdatum bevestigd door grafplaat in Kirchende, Höfken I en Bauks."}, "evt_death_sibertus_1636": {"id": "evt_death_sibertus_1636", "event_type": "death", "person_ids": ["sibertus_springorum_bochum"], "date": {"value": "1636", "precision": "year", "date_end": null, "raw_text": "1636"}, "place": "Bochum", "status": "secondary_only", "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 33 / p. 20"}, {"source_id": "nap_1965_hoefken", "location": "PDF 20 / p. 16"}], "notes": "Overleden in 1636 volgens Höfken I (stadssecretaris en notaris van Bochum)."}, "evt_mention_dietrich_1441": {"id": "evt_mention_dietrich_1441", "event_type": "property", "person_ids": ["dietrich_springorum_1441", "johann_springorum_der_aeltere_1476"], "date": {"value": "1441-02-14", "precision": "circa", "date_end": null, "raw_text": "M°CCCC°[X]L primo in die S. Valentini martyris (Rasur vor L)"}, "place": "Bochum", "status": "secondary_only", "sources": [{"source_id": "darpe_3a_urkunden", "location": "Nr. 59, PDF 53 / p. 48*"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 19 / p. 6"}], "notes": "Dietrich Springorum en vrouw Karde verkopen erfrente met toestemming van hun kinderen Bate en Johann. Darpe meldt rasuur vóór L in het jaartal van origineel Stadtarchiv Bochum Urk. 13."}, "evt_mention_dietrich_1454": {"id": "evt_mention_dietrich_1454", "event_type": "mention", "person_ids": ["dietrich_springorum_1441"], "date": {"value": "1454-03-31", "precision": "exact", "date_end": null, "raw_text": "Zondag Laetare 1454 (31 maart)"}, "place": "Bochum", "status": "secondary_only", "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 16 / p. 3 en PDF 19 / p. 6 (drukfout 31 aug. op p. 6)"}, {"source_id": "springorum_nl_website", "location": "/events/1454_inheritance_dispute_notice/"}], "notes": "Afrekening verkoop 2 gepande paarden; heeft geen eigen zegel. 31 aug. op p. 6 van Höfken I is een aantoonbare drukfout voor Laetare = 31 maart 1454."}, "evt_mention_schriver_springorum_1518": {"id": "evt_mention_schriver_springorum_1518", "event_type": "property", "person_ids": ["johann_schriver_dictus_springorum_1518"], "date": {"value": "1513", "precision": "between", "date_end": "1518", "raw_text": "1518 (handschriftelijk gecorrigeerd naar 1513 op NAP PDF 10)"}, "place": "Werden / Bochum", "status": "conflict", "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 8 en PDF 10 / getypte p. 7"}], "notes": "Werdener leenregister noemt 'Johannes Schryver dictus Springhorum' en 'Anna von Eickel, syn husfrawe'. Datering 1513 vs. 1518 onzeker door handcorrectie in NAP."}, "evt_mention_telse_1423": {"id": "evt_mention_telse_1423", "event_type": "property", "person_ids": ["telse_springorum_1423"], "date": {"value": "1423-12-21", "precision": "exact", "date_end": null, "raw_text": "21. Dezember 1423"}, "place": "Bochum", "status": "secondary_only", "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 18 / p. 5"}, {"source_id": "nap_1965_hoefken", "location": "PDF 5 / getypte p. 2"}], "notes": "Telse Springorum koopt de helft van het Brüggengut aan de Brückpforte. Origineel (StA Düsseldorf Kleve-Mark Urk. Suppl. nr. 1288/1268) niet lokaal aanwezig."}, "evt_office_johann_burgemeester_1476": {"id": "evt_office_johann_burgemeester_1476", "event_type": "office", "person_ids": ["johann_springorum_der_aeltere_1476"], "date": {"value": "1476", "precision": "year", "date_end": null, "raw_text": "1476"}, "place": "Bochum", "status": "secondary_only", "sources": [{"source_id": "darpe_1_bochum", "location": "PDF 79 / p. 74"}, {"source_id": "darpe_3a_urkunden", "location": "Nr. 114, PDF 84-85 / pp. 79*-80*"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 20 / p. 7"}], "notes": "Vermeld als eerste burgemeester van Bochum in 1476 (niet als bewezen aaneengesloten periode 1476–1482). Let op: drukfout '1576' in Höfken II p. 1."}}, "sources": {"bauks_1980_pfarrer": {"id": "bauks_1980_pfarrer", "title": "Die evangelischen Pfarrer in Westfalen von der Reformationszeit bis 1945", "author": "Friedrich Wilhelm Bauks", "year": 1980, "source_type": "secondary", "archive": null, "signature": null, "local_path": "resources/secondary/Die evangelischen Pfarrer in Westfalen von der Reformationszeit bis 1945.pdf", "transcript_paths": [], "reliability_notes": "PDF 511 / p. 483 bevat nr. 5988 (Johannes Springorum) en nr. 5989 (Johann Georg Springorum); ondersteunt vooral ambtsgegevens."}, "brinkmann_1936_bochum": {"id": "brinkmann_1936_bochum", "title": "Das Schriftwesen in Bochum bis zur Mitte des 17. Jahrhunderts", "author": "Carl Brinkmann", "year": 1936, "source_type": "secondary", "archive": null, "signature": null, "local_path": "resources/secondary/Das Schriftwesen in Bochum bis zur Mitte des 17 Jahrhunderts.pdf", "transcript_paths": [], "reliability_notes": "Noemt Sibert op PDF 48 / p. 39 als zoon van stadsschrijver Johann (met verwijzing naar stadsrekening 1620), maar citeert elders ook Höfken."}, "darpe_1_bochum": {"id": "darpe_1_bochum", "title": "Geschichte der Stadt Bochum I: Bochum im Mittelalter", "author": "Franz Darpe", "year": 1888, "source_type": "secondary", "archive": null, "signature": null, "local_path": "resources/secondary/darpe/Geschichte der Stadt Bochum I Bochum im Mittelalter - Franz Darpe.pdf", "transcript_paths": [], "reliability_notes": "Bevat burgemeesterslijst (PDF 79 / p. 74) en vroege Bochumse familiepassage (PDF 84 / p. 79)."}, "darpe_2b_bochum": {"id": "darpe_2b_bochum", "title": "Geschichte der Stadt Bochum II-B: 1618–1740", "author": "Franz Darpe", "year": 1891, "source_type": "secondary", "archive": null, "signature": null, "local_path": "resources/secondary/darpe/Geschichte der Stadt Bochum II-B 1618-1740 - Franz Darpe.pdf", "transcript_paths": [], "reliability_notes": "PDF 54 / p. 275 bevat secundaire primissariuslijst (Joh. Springorum 1635–1668; Jodokus 1671–1678)."}, "darpe_3a_urkunden": {"id": "darpe_3a_urkunden", "title": "Geschichte der Stadt Bochum III-A: Urkundenbuch A. Mittelalter", "author": "Franz Darpe", "year": 1889, "source_type": "secondary", "archive": "Stadtarchiv Bochum (uitgave Darpe)", "signature": "Urkundenbuch A", "local_path": "resources/secondary/darpe/Geschichte der Stadt Bochum III-A Urkundenbuch A. Mittelalter - Franz Darpe.pdf", "transcript_paths": [], "reliability_notes": "Gepubliceerde oorkondenteksten (nrs. 59, 90, 94, 113–115). Bij nr. 59 (1441) vermeldt Darpe een onleesbare rasuur in het jaartal van origineel Urk. 13."}, "darpe_3b_urkunden": {"id": "darpe_3b_urkunden", "title": "Geschichte der Stadt Bochum III-B: Urkundenbuch B. Neuzeit", "author": "Franz Darpe", "year": 1894, "source_type": "secondary", "archive": "Stadtarchiv Bochum (uitgave Darpe)", "signature": "Urkundenbuch B", "local_path": "resources/secondary/darpe/Geschichte der Stadt Bochum III-B Urkundenbuch B. Neuzeit - Franz Darpe.pdf", "transcript_paths": [], "reliability_notes": "Bevat o.a. nr. 235 (testament Agnes Springorum 6 sept. 1568, origineel Urk. 34; noemt broers/zuster maar geen ouders)."}, "hoefken_1932_vol1": {"id": "hoefken_1932_vol1", "title": "Beiträge zur Geschichte der Familie Springorum bis zum Jahre 1700", "author": "Dr. G. Höfken", "year": 1932, "source_type": "secondary", "archive": null, "signature": null, "local_path": "resources/secondary/hoefken/Hoefken_I_1400-1700_searchable.pdf", "transcript_paths": ["resources/transcripts/hoefken/Beiträge zum Geschichte Springorum bis zum 1700.odt", "resources/transcripts/hoefken/Beiträge zum Geschichte Springorum bis zum 1700 (Gemini).odt", "resources/transcripts/hoefken/Beiträge zum Geschichte Springorum bis zum 1700 (Mistral).odt"], "reliability_notes": "Standaardwerk deel I (50 PDF-pagina's; gedrukte pagina = PDF - 13). Bevat enkele bekende drukfouten (o.a. 31 aug. i.p.v. 31 mrt. 1454; 1779 i.p.v. 1778 bij Johann Bernhard sr.)."}, "hoefken_vol2_1700_1800": {"id": "hoefken_vol2_1700_1800", "title": "Beiträge zur Geschichte der Familie Springorum in der Zeit von 1700 bis 1800", "author": "Dr. G. Höfken", "year": null, "source_type": "secondary", "archive": null, "signature": null, "local_path": "resources/secondary/hoefken/Hoefken_II_1700-1800_searchable.pdf", "transcript_paths": ["resources/transcripts/hoefken/Beiträge zum Geschichte Springorum1700-1800.odt", "resources/transcripts/hoefken/Beiträge zum Geschichte Springorum1700-1800 (Gemini).odt", "resources/transcripts/hoefken/Beiträge zum Geschichte Springorum1700-1800 (searchable) (Mistral).odt"], "reliability_notes": "Standaardwerk deel II (71 PDF-pagina's; gedrukte pagina = PDF - 6 vanaf p. 6). Drukjaar onzichtbaar in scan (website noemt zowel 1932 als 1935). Corrigeert delen van I (o.a. Henrichenburg/Barmen)."}, "matricula_henrichenburg_kb001b2": {"id": "matricula_henrichenburg_kb001b2", "title": "Kerkboek St. Lambertus Henrichenburg KB001b_2 (Taufen 1737–1781)", "author": "Kath. Kirchengemeinde St. Lambertus Henrichenburg", "year": 1737, "source_type": "primary", "archive": "Matricula Online / Bistumsarchiv Münster", "signature": "Henrichenburg St. Lambertus KB001b_2", "local_path": "resources/primary/kerkboeken_henrichenburg/Henrichenburg, St. Lambertus KB001b_2 (Taufen 1737-1781).pdf", "transcript_paths": [], "reliability_notes": "Primaire katholieke doopregisters Henrichenburg (bevat o.a. Barend 1742 en Joan Wilhelm 1744)."}, "myheritage_dna_2025": {"id": "myheritage_dna_2025", "title": "MyHeritage DNA-match (Nederlandse/Henrichenburgse tak en Duitse Springorum-tak)", "author": "Rudolf Springorum", "year": 2025, "source_type": "dna", "archive": "MyHeritage DNA", "signature": null, "local_path": "resources/transcripts/audio/2025_dna_match.nl.txt", "transcript_paths": [], "reliability_notes": "Ondersteunt gedeelde genetische verwantschap, maar bewijst op zichzelf geen specifieke enkelvoudige persoonskoppeling (zoals de gelijkstelling van beide Johann Heinrichs)."}, "nap_1965_hoefken": {"id": "nap_1965_hoefken", "title": "Die Stadtschreiberfamilie Springorum (brief aan Dr. Croon, 29 september 1965)", "author": "Dr. G. Höfken", "year": 1965, "source_type": "manuscript", "archive": "NAP (Nachlass / Anlage)", "signature": "NAP 39/6", "local_path": "resources/secondary/hoefken/NAP_39_6_Höfken_Springorum.pdf", "transcript_paths": [], "reliability_notes": "Later getypt manuscript met handgeschreven correcties en dubbele pagina's (24 PDF-p.). Geen primaire akte; spreekt website tegen op Sibertus–Reinhard (noemt Reinhard broer van Sibert)."}, "scan_begraven_barend_1787": {"id": "scan_begraven_barend_1787", "title": "Begraafinschrijving Barend Springorum, Amsterdam (5 januari 1787)", "author": "Stadsarchief Amsterdam (DTB Begraven)", "year": 1787, "source_type": "primary", "archive": "Stadsarchief Amsterdam", "signature": "DTB Begraven, 5 jan. 1787", "local_path": "resources/primary/overlijden_en_begraven/Overlijden - Springorum, Barend (05-01-1787).jpg", "transcript_paths": [], "reliability_notes": "Primaire begraafinschrijving in Amsterdam (5 januari 1787 = begrafenisdatum, niet exacte sterfdatum)."}, "scan_begraven_joseph_1795": {"id": "scan_begraven_joseph_1795", "title": "Begraafinschrijving Johann Joseph Springorum, Henrichenburg (23 september 1795)", "author": "Kath. Kirchengemeinde St. Lambertus Henrichenburg", "year": 1795, "source_type": "primary", "archive": "Matricula Online / St. Lambertus Henrichenburg", "signature": "Sterberegister 1795, 23 sept.", "local_path": "resources/primary/overlijden_en_begraven/Overlijden - Springorum, Joseph (23-9-1795).jpeg", "transcript_paths": [], "reliability_notes": "Primaire begraafinschrijving (23 september 1795 = begrafenisdatum)."}, "scan_begraven_reinhard_1666": {"id": "scan_begraven_reinhard_1666", "title": "Begraafinschrijving Reinhard Springorum, St. Nicolai Dortmund (27 september 1666)", "author": "Ev. Kirchengemeinde St. Nicolai Dortmund", "year": 1666, "source_type": "primary", "archive": "Archion / Ev. Kirchenbuch St. Nicolai Dortmund", "signature": "Begräbnisregister 1666", "local_path": "resources/primary/overlijden_en_begraven/Overlijden - Springorum, Reinhard (27-9-1666).jpg", "transcript_paths": [], "reliability_notes": "Primaire begraafinschrijving (27 september 1666 = begrafenisdatum, niet noodzakelijk exacte sterfdatum)."}, "scan_doop_barend_1742": {"id": "scan_doop_barend_1742", "title": "Doopinschrijving Josephus Bernhardus Henricus (Barend) Springorum (8 augustus 1742)", "author": "Kath. Kirchengemeinde St. Lambertus Henrichenburg", "year": 1742, "source_type": "primary", "archive": "Matricula Online / St. Lambertus Henrichenburg", "signature": "KB001b_2, 8 aug. 1742", "local_path": "resources/primary/dopen_en_getuigen/Doop - Springorum, Josephus Bernhardus Henricus (Barend) (8-8-1742).png", "transcript_paths": [], "reliability_notes": "Primaire doopakte (8 augustus 1742 = doopdatum). Noemt ouders Joseph Springorum & Anna Maria Stratmanns en grootouders Johann Heinrich & Helena Herdinck."}, "scan_doop_hermann_1637": {"id": "scan_doop_hermann_1637", "title": "Doopinschrijving Hermann Springorum, St. Nicolai Dortmund (6 april 1637)", "author": "Ev. Kirchengemeinde St. Nicolai Dortmund", "year": 1637, "source_type": "primary", "archive": "Archion / Ev. Kirchenbuch St. Nicolai Dortmund", "signature": "Taufregister 1637", "local_path": "resources/primary/dopen_en_getuigen/Doop - Springorum, Hermann (6-4-1637).jpg", "transcript_paths": [], "reliability_notes": "Primaire doopakte van Reinhards zoon Hermann (overleden/begraven 2 september 1637 volgens Höfken I p. 32)."}, "scan_doop_johannes_1625": {"id": "scan_doop_johannes_1625", "title": "Doopinschrijving Johannes Springorum, St. Nicolai Dortmund (15 juli 1625)", "author": "Ev. Kirchengemeinde St. Nicolai Dortmund", "year": 1625, "source_type": "primary", "archive": "Archion / Ev. Kirchenbuch St. Nicolai Dortmund", "signature": "Taufregister 1625", "local_path": "resources/primary/dopen_en_getuigen/Doop - Springorum, Johannes (15-7-1625).png", "transcript_paths": [], "reliability_notes": "Primaire kerkboekscan. Geeft doopdatum 15 juli 1625 (geen geboortedatum); lezing moeder 'Catrinen Sonlein' vs. Vasolt vereist paleografische verificatie."}, "scan_doop_willem_1744": {"id": "scan_doop_willem_1744", "title": "Doopinschrijving Joan Wilhelm Springorum (geb. 21 nov., ged. 23 nov. 1744)", "author": "Kath. Kirchengemeinde St. Lambertus Henrichenburg", "year": 1744, "source_type": "primary", "archive": "Matricula Online / St. Lambertus Henrichenburg", "signature": "KB001b_2, 23 nov. 1744", "local_path": "resources/primary/dopen_en_getuigen/Doop - Springorum, Joan Wilm (23-11-1744).jpg", "transcript_paths": [], "reliability_notes": "Primaire akte die expliciet onderscheid maakt tussen geboorte (21 nov. 1744) en doop (23 nov. 1744)."}, "scan_grabplatte_johannes_1694": {"id": "scan_grabplatte_johannes_1694", "title": "Grafplaat Pastor Johannes Springorum, Kirchende (11 februari 1694)", "author": "Ev. Kirche Kirchende (Herdecke-Ende)", "year": 1694, "source_type": "primary", "archive": "Ev. Dorfkirche Kirchende", "signature": "Grabplatte Johannes Springorum 1694", "local_path": "resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum, Johannes (Kirchende, 11-2-1694).jpg", "transcript_paths": [], "reliability_notes": "Primaire foto van het grafschrift te Kirchende; bevestigt sterfdatum 11 februari 1694."}, "springorum_nl_website": {"id": "springorum_nl_website", "title": "Website springorum.nl (stand 31 december 2026)", "author": "Rudolf Springorum", "year": 2026, "source_type": "online_database", "archive": "https://www.springorum.nl/", "signature": null, "local_path": "research/reports/Springorum_vergelijking_PDF_website.md", "transcript_paths": [], "reliability_notes": "Eigen onderzoekswebsite; bevat waardevolle primaire transcripties maar ook diverse hypothesen en persoonsverwisselingen die in het vergelijkingsrapport zijn geïdentificeerd."}, "symann_1925_wanne": {"id": "symann_1925_wanne", "title": "Die Urkunden des Stadtarchives Wanne-Eickel (Band II, Heft 1: 1361–1600)", "author": "Ernst Symann", "year": 1925, "source_type": "secondary", "archive": "Stadtarchiv Wanne-Eickel (ULB Münster)", "signature": "Band II, Heft 1", "local_path": "resources/secondary/Die Urkunden des Stadtarchives Wanne-Eickel.pdf", "transcript_paths": [], "reliability_notes": "Bevat nrs. 16, 49, 85, 106, 118. Latere door Höfken geciteerde nummers (156, 158, 289, 359) ontbreken in dit deel."}}, "claims": {"clm_hermann_vs_philipp_hermann": {"id": "clm_hermann_vs_philipp_hermann", "claim_type": "identity", "subject_id": "hermann_springorum_1637", "related_id": "philipp_hermann_springorum_bochum", "statement": "Verwisseling op springorum.nl van Reinhards zuigeling Hermann (ged. 6 apr., begr. 2 sept. 1637) met de Bochumse notaris Philipp Hermann Springorum (burger 1650, verm. 1650–1666).", "status": "conflict", "backlog_ref": "RB-001", "positions": [{"label": "Website springorum.nl", "assertion": "Combineert beide tot één zoon 'Philippus Hermann Springorum (1637–1673), notary in Bochum' onder Reinhard.", "evidence": [{"source_id": "springorum_nl_website", "location": "/people/reinhard_springorum_1593/"}]}, {"label": "Höfken I & NAP 1965", "assertion": "Twee verschillende personen: Reinhards zoon Hermann stierf na 5 maanden (begr. 2 sept. 1637); notaris Philipp Hermann was volgens NAP een zoon van stadssecretaris Sibert en werd al in 1650 burger van Bochum.", "evidence": [{"source_id": "hoefken_1932_vol1", "location": "PDF 34 / p. 21 en PDF 45 / p. 32"}, {"source_id": "nap_1965_hoefken", "location": "PDF 20 / p. 16"}]}], "resolution_criteria": "Primaire controle begraafregister St. Nicolai Dortmund (2 sept. 1637) en Bochumer Bürgerbuch (1650) om de splitsing definitief primair te verankeren."}, "clm_johannes_spouse_clara_reinermann": {"id": "clm_johannes_spouse_clara_reinermann", "claim_type": "spouse", "subject_id": "johannes_springorum_1625", "related_id": null, "statement": "Naam van de echtgenote van Pastor Johannes Springorum (1625–1694): 'Clara Reinermann' (website) vs. naam niet overgeleverd (Höfken I).", "status": "conflict", "backlog_ref": "RB-006", "positions": [{"label": "Website springorum.nl", "assertion": "Noemt 'Clara Reinermann (1632–?)' zonder concrete bronvermelding.", "evidence": [{"source_id": "springorum_nl_website", "location": "/people/johannes_springorum_1625/"}]}, {"label": "Höfken Deel I (1932)", "assertion": "Stelt uitdrukkelijk dat de naam van Johannes' echtgenote niet is overgeleverd.", "evidence": [{"source_id": "hoefken_1932_vol1", "location": "PDF 48–50 / pp. 35–37"}]}], "resolution_criteria": "Primaire huwelijks- of begraafakte (Wetter/Kirchende) of archiefstuk waaruit de naam van de echtgenote van Pastor Johannes blijkt."}, "clm_margarete_maiden_name": {"id": "clm_margarete_maiden_name", "claim_type": "name", "subject_id": "margarete_wife_of_johann_i", "related_id": "johann_springorum_i_1534", "statement": "Achternaam van Margarete, echtgenote van Johann Springorum I: 'Margrete, Eluden' (Eheleute) / 'Margaretha Bluden' vs. 'Margarete von der Hembecke'.", "status": "conflict", "backlog_ref": "RB-004", "positions": [{"label": "Höfken Deel I (contractweergave 14 jan. 1568)", "assertion": "Leest 'wilner Johans Springorum und Margrete, Eluden, dey Godt gnade' ('Eluden' = echtelieden; door website foutief als achternaam 'Bluden' gelezen).", "evidence": [{"source_id": "hoefken_1932_vol1", "location": "PDF 24 / p. 11"}]}, {"label": "Höfken NAP 1965 & website familieblok", "assertion": "Identificeert haar als 'Margarete von der Hembecke', dochter van Mattheis v.d. Hembecke en zuster van voogd Wessel von der Hembecke.", "evidence": [{"source_id": "nap_1965_hoefken", "location": "PDF 13 / getypte p. 10"}, {"source_id": "springorum_nl_website", "location": "/people/johann_springorum_1505/"}]}], "resolution_criteria": "Primaire inzage in het Bochumer Bürgerbuch (1568, pp. 277–278) en de Brackelse verkoopakte van 9 juni 1542 om zowel 'Eluden' als de familierelatie tot Mattheis/Wessel von der Hembecke definitief vast te stellen."}, "clm_nese_schriver_descent": {"id": "clm_nese_schriver_descent", "claim_type": "parent_child", "subject_id": "johann_springorum_i_1534", "related_id": "johann_schriver_dictus_springorum_1518", "statement": "Verbinding tussen de vroege Bochumse tak (Johann der Ältere 1476) en de latere reeks (Johann I 1534) via Nese Springorum × Johann Schriver II → Johann Schriver genannt Springorum × Anna von Eickel.", "status": "hypothesis", "backlog_ref": "RB-003", "positions": [{"label": "Höfken NAP 1965 (latere secundaire steun voor deelstappen)", "assertion": "Wattenscheider Kaland noemt Johann Schriver en vrouw Nese (Agnes); huwelijk met een dochter van Johann Springorum der Ältere wordt 'waarschijnlijk' geacht. Werdener leenregister (1518/1513) noemt Johannes Schryver dictus Springhorum & Anna von Eickel.", "evidence": [{"source_id": "nap_1965_hoefken", "location": "PDF 8–10 / getypte pp. 5–7"}]}, {"label": "Höfken Deel I (1932)", "assertion": "Signaleert een bronnenhiaat van bijna twee generaties na 1478; koppelt Johann I (burger 1534) niet aan Schriver.", "evidence": [{"source_id": "hoefken_1932_vol1", "location": "PDF 20–21 / pp. 7–8"}]}], "resolution_criteria": "Primaire controle van de Wattenscheider Kaland (en literatuur 1935 p. 145), het originele Werdener leenregister (1513/1518) en een akte die Johann I (1534) als zoon van Johann Schriver dictus Springorum aanwijst."}, "clm_sibertus_parent_johann_ii": {"id": "clm_sibertus_parent_johann_ii", "claim_type": "parent_child", "subject_id": "sibertus_springorum_bochum", "related_id": "johann_springorum_ii_1569", "statement": "Afstamming van stadssecretaris Sibertus Springorum (†1636): zoon van stadsschrijver Johann II (NAP 1965 & Brinkmann) vs. broer of zoon opengelaten (Höfken I).", "status": "secondary_only", "backlog_ref": "RB-001", "positions": [{"label": "NAP 1965 & Brinkmann 1936", "assertion": "Stadssecretaris Sibert is de zoon van stadsschrijver Johann (Brinkmann verwijst naar stadsrekening 1620).", "evidence": [{"source_id": "nap_1965_hoefken", "location": "PDF 20 / p. 16 en PDF 23 / p. 18"}, {"source_id": "brinkmann_1936_bochum", "location": "PDF 48 / p. 39"}]}, {"label": "Höfken Deel I (1932)", "assertion": "Laat open of de latere secretaris Sibert een broer of zoon van Johann II was.", "evidence": [{"source_id": "hoefken_1932_vol1", "location": "PDF 32–33 / pp. 19–20"}]}], "resolution_criteria": "Primaire inzage in de Bochumse stadsrekening van 1620 (geciteerd door Brinkmann p. 39) en scheiding van Sibertus Iserlohn (1615)."}, "clm_sibertus_reinhard_relation": {"id": "clm_sibertus_reinhard_relation", "claim_type": "parent_child", "subject_id": "reinhard_springorum_1593", "related_id": "sibertus_springorum_bochum", "statement": "Relatie tussen Sibertus Springorum (stadssecretaris Bochum, †1636) en Reinhard Springorum (Stallmeister Dortmund, begr. 1666): vader vs. broer.", "status": "conflict", "backlog_ref": "RB-001", "positions": [{"label": "Website springorum.nl (familieblok)", "assertion": "Sibertus is de vader van Reinhard (in de lopende tekst op de Sibertus-pagina wel een hypothese genoemd).", "evidence": [{"source_id": "springorum_nl_website", "location": "/people/sibertus_springorum_c1565/ & /people/reinhard_springorum_1593/"}]}, {"label": "Höfken NAP 1965", "assertion": "Reinhard ('Reinert') is een broer van Sibertus ('einen Bruder des Sibert'), niet zijn zoon; Sibertus' zoon is notaris Philipp Hermann.", "evidence": [{"source_id": "nap_1965_hoefken", "location": "PDF 20 / p. 16 en PDF 23 / p. 18"}]}, {"label": "Höfken Deel I (1932)", "assertion": "Vader van Reinhard onbekend; afkomst uit Bochum waarschijnlijk maar onbewezen.", "evidence": [{"source_id": "hoefken_1932_vol1", "location": "PDF 40–43 / pp. 27–30"}]}], "resolution_criteria": "Primaire akte (o.a. Mallinkrodt Urkundenbuch Bd. 2 nrs. 685/976/1124, Archiv Brünninghausen in StA Münster of Bochumse stadsrekening 1620) die de ouder- of broerrelatie rechtstreeks bevestigt."}, "clm_two_johann_heinrichs_identity": {"id": "clm_two_johann_heinrichs_identity", "claim_type": "identity", "subject_id": "johann_heinrich_springorum_kirchende", "related_id": "johann_heinrich_springorum_henrichenburg", "statement": "Identiteit van Johann Heinrich Springorum (lutherse zoon van Pastor Johannes, ∞ Sibilla Vasolt) versus Johann Heinrich Springorum (katholieke koster te Henrichenburg, ∞ Helena Herdinck).", "status": "conflict", "backlog_ref": "RB-002", "positions": [{"label": "Website springorum.nl", "assertion": "Eén en dezelfde persoon: na het overlijden van Sibilla Vasolt (1704) zou hij hertrouwd zijn met Helena Herdinck en koster in Henrichenburg zijn geworden.", "evidence": [{"source_id": "springorum_nl_website", "location": "/people/johann_heinrich_springorum/ & /research/dna/"}, {"source_id": "myheritage_dna_2025", "location": "DNA-match ondersteunt algemene verwantschap, geen sluitend papieren spoor"}]}, {"label": "Höfken Deel I & II", "assertion": "Twee afzonderlijk behandelde personen uit verschillende takken/confessies; van de zoon van Pastor Johannes zijn geboorte, beroep en sterfdatum onbekend, en de koster wordt eerder aan Herbern (1680) gekoppeld.", "evidence": [{"source_id": "hoefken_1932_vol1", "location": "PDF 39 / p. 26 en PDF 49 / p. 36"}, {"source_id": "hoefken_vol2_1700_1800", "location": "PDF 13–14 / pp. 7–8 en PDF 67–68 / pp. 61–62"}]}], "resolution_criteria": "Primaire huwelijksakte met Helena Herdinck, doopakte van Johann Joseph (1711) of een andere primaire akte uit Kirchende/Henrichenburg die de identiteit ondubbelzinnig bewijst of weerlegt."}}, "backlog": {"RB-001": {"id": "RB-001", "priority": "P1", "title": "Sibertus–Reinhard relatie (vader vs. broer) & verwarring Hermann (1637) vs. Philipp Hermann", "status": "open"}, "RB-002": {"id": "RB-002", "priority": "P1", "title": "Splitsing en verificatie van de twee Johann Heinrichs (Kirchende vs. koster Henrichenburg)", "status": "open"}, "RB-003": {"id": "RB-003", "priority": "P1", "title": "Nese Springorum & vroege Schriver-lijn (1476–1534; Kaland & Werdener Lehnsregister 1513/1518)", "status": "open"}, "RB-004": {"id": "RB-004", "priority": "P1", "title": "Margarete (vrouw Johann I): naamconflict 'Eluden' / 'Bluden' vs. 'von der Hembecke'", "status": "open"}, "RB-005": {"id": "RB-005", "priority": "P2", "title": "Zuid-Afrika-tak: Carl/Karl (1857–1911) ouders/naam & onjuiste Unna/Schwelm-keten", "status": "open"}, "RB-006": {"id": "RB-006", "priority": "P2", "title": "Echtgenote Pastor Johannes ('Clara Reinermann') & doopakte 1625 ('Catrinen Sonlein' vs. Vasolt)", "status": "open"}, "RB-007": {"id": "RB-007", "priority": "P2", "title": "Primissarius Johann (1635–1668) vs. Mersche-akten LAV NRW D 114u nrs. 73–75 (1667, 1671, 1682)", "status": "open"}, "RB-008": {"id": "RB-008", "priority": "P2", "title": "Strikte scheiding geboorte/doop en overlijden/begrafenis + vertaalfout Willem (1744)", "status": "open"}, "RB-009": {"id": "RB-009", "priority": "P3", "title": "Henrichenburg/Barmen-correctie volgens Höfken II (Theodor Heinrich 1793–1849; Herborn -> Herbern)", "status": "open"}, "RB-010": {"id": "RB-010", "priority": "P3", "title": "Vroege Bochumse oorkonden: Darpe nr. 59 (1441 rasuur Urk. 13), nr. 235 (Urk. 34) & Telse 1423", "status": "open"}, "RB-011": {"id": "RB-011", "priority": "P3", "title": "Ontbrekende Symann-oorkonden (nrs. 156, 158, 289, 359) & scancontrole Darpe II-A", "status": "open"}, "RB-012": {"id": "RB-012", "priority": "P3", "title": "Interne drukfouten en chronologische conflicten in Höfken I/II zelf", "status": "open"}, "RB-013": {"id": "RB-013", "priority": "P4", "title": "Redactionele website-omissies en kleine feitelijke correcties", "status": "open"}, "RB-014": {"id": "RB-014", "priority": "P4", "title": "Aanvullen ontbrekende 15e–17e-eeuwse naamdragers en zijtakken uit Höfken", "status": "open"}, "RB-015": {"id": "RB-015", "priority": "P4", "title": "Koppeling Hollandse adresboekinitialen (Höfken II p. 62) & vroege Amsterdamse vermeldingen", "status": "open"}}, "edges": [{"id": "edge_pc_johann_joseph_springorum_1711__barend_springorum_1742_0", "edge_type": "parent_child", "source": "johann_joseph_springorum_1711", "target": "barend_springorum_1742", "role": "father", "status": "proven_primary", "claim_id": null, "sources": [{"source_id": "scan_doop_barend_1742", "location": "KB001b_2, 8 aug. 1742"}], "cross_island": false}, {"id": "edge_pc_reinhard_springorum_1593__hermann_springorum_1637_0", "edge_type": "parent_child", "source": "reinhard_springorum_1593", "target": "hermann_springorum_1637", "role": "father", "status": "proven_primary", "claim_id": null, "sources": [{"source_id": "scan_doop_hermann_1637", "location": "Taufregister St. Nicolai 6 apr. 1637"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 45 / p. 32"}], "cross_island": false}, {"id": "edge_pc_johann_joseph_springorum_1711__joan_wilhelm_springorum_1744_0", "edge_type": "parent_child", "source": "johann_joseph_springorum_1711", "target": "joan_wilhelm_springorum_1744", "role": "father", "status": "proven_primary", "claim_id": null, "sources": [{"source_id": "scan_doop_willem_1744", "location": "KB001b_2, 23 nov. 1744"}], "cross_island": false}, {"id": "edge_pc_johannes_springorum_1625__johann_heinrich_springorum_kirchende_0", "edge_type": "parent_child", "source": "johannes_springorum_1625", "target": "johann_heinrich_springorum_kirchende", "role": "father", "status": "secondary_only", "claim_id": null, "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 49 / p. 36"}, {"source_id": "hoefken_vol2_1700_1800", "location": "PDF 13–14 / pp. 7–8"}], "cross_island": false}, {"id": "edge_pc_johann_heinrich_springorum_henrichenburg__johann_joseph_springorum_1711_0", "edge_type": "parent_child", "source": "johann_heinrich_springorum_henrichenburg", "target": "johann_joseph_springorum_1711", "role": "father", "status": "proven_primary", "claim_id": null, "sources": [{"source_id": "scan_doop_barend_1742", "location": "KB001b_2, 8 aug. 1742"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 39 / p. 26"}], "cross_island": false}, {"id": "edge_pc_nese_springorum_kaland__johann_schriver_dictus_springorum_1518_0", "edge_type": "parent_child", "source": "nese_springorum_kaland", "target": "johann_schriver_dictus_springorum_1518", "role": "mother", "status": "hypothesis", "claim_id": "clm_nese_schriver_descent", "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 9 / getypte p. 6"}], "cross_island": false}, {"id": "edge_pc_dietrich_springorum_1441__johann_springorum_der_aeltere_1476_0", "edge_type": "parent_child", "source": "dietrich_springorum_1441", "target": "johann_springorum_der_aeltere_1476", "role": "father", "status": "secondary_only", "claim_id": null, "sources": [{"source_id": "darpe_3a_urkunden", "location": "Nr. 59, PDF 53 / p. 48*"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 19–20 / pp. 6–7"}], "cross_island": false}, {"id": "edge_pc_johann_schriver_dictus_springorum_1518__johann_springorum_i_1534_0", "edge_type": "parent_child", "source": "johann_schriver_dictus_springorum_1518", "target": "johann_springorum_i_1534", "role": "father", "status": "hypothesis", "claim_id": "clm_nese_schriver_descent", "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 8–10"}], "cross_island": false}, {"id": "edge_pc_johann_springorum_i_1534__johann_springorum_ii_1569_0", "edge_type": "parent_child", "source": "johann_springorum_i_1534", "target": "johann_springorum_ii_1569", "role": "father", "status": "secondary_only", "claim_id": null, "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 23, 26–32 / pp. 10, 13–19"}], "cross_island": false}, {"id": "edge_pc_margarete_wife_of_johann_i__johann_springorum_ii_1569_1", "edge_type": "parent_child", "source": "margarete_wife_of_johann_i", "target": "johann_springorum_ii_1569", "role": "mother", "status": "secondary_only", "claim_id": null, "sources": [{"source_id": "hoefken_1932_vol1", "location": "PDF 23–25 / pp. 10–12"}], "cross_island": false}, {"id": "edge_pc_reinhard_springorum_1593__johannes_springorum_1625_0", "edge_type": "parent_child", "source": "reinhard_springorum_1593", "target": "johannes_springorum_1625", "role": "father", "status": "proven_primary", "claim_id": null, "sources": [{"source_id": "scan_doop_johannes_1625", "location": "Taufregister St. Nicolai 15 juli 1625"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 44 / p. 31"}], "cross_island": false}, {"id": "edge_pc_johann_springorum_der_aeltere_1476__nese_springorum_kaland_0", "edge_type": "parent_child", "source": "johann_springorum_der_aeltere_1476", "target": "nese_springorum_kaland", "role": "father", "status": "hypothesis", "claim_id": "clm_nese_schriver_descent", "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 9 / getypte p. 6"}], "cross_island": false}, {"id": "edge_pc_sibertus_springorum_bochum__philipp_hermann_springorum_bochum_0", "edge_type": "parent_child", "source": "sibertus_springorum_bochum", "target": "philipp_hermann_springorum_bochum", "role": "father", "status": "secondary_only", "claim_id": null, "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 20 / getypte p. 16"}], "cross_island": false}, {"id": "edge_pc_sibertus_springorum_bochum__reinhard_springorum_1593_0", "edge_type": "parent_child", "source": "sibertus_springorum_bochum", "target": "reinhard_springorum_1593", "role": "father", "status": "conflict", "claim_id": "clm_sibertus_reinhard_relation", "sources": [{"source_id": "springorum_nl_website", "location": "/people/reinhard_springorum_1593/"}, {"source_id": "nap_1965_hoefken", "location": "PDF 23 / p. 18 (spreekt dit tegen: noemt hem broer)"}], "cross_island": true}, {"id": "edge_pc_johann_springorum_ii_1569__sibertus_springorum_bochum_0", "edge_type": "parent_child", "source": "johann_springorum_ii_1569", "target": "sibertus_springorum_bochum", "role": "father", "status": "secondary_only", "claim_id": "clm_sibertus_parent_johann_ii", "sources": [{"source_id": "nap_1965_hoefken", "location": "PDF 20 / p. 16 en PDF 23 / p. 18"}, {"source_id": "brinkmann_1936_bochum", "location": "PDF 48 / p. 39"}], "cross_island": false}, {"id": "edge_clm_clm_hermann_vs_philipp_hermann", "edge_type": "identity", "source": "hermann_springorum_1637", "target": "philipp_hermann_springorum_bochum", "role": "identity", "status": "conflict", "claim_id": "clm_hermann_vs_philipp_hermann", "sources": [{"source_id": "springorum_nl_website", "location": "/people/reinhard_springorum_1593/"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 34 / p. 21 en PDF 45 / p. 32"}, {"source_id": "nap_1965_hoefken", "location": "PDF 20 / p. 16"}], "cross_island": true}, {"id": "edge_clm_clm_two_johann_heinrichs_identity", "edge_type": "identity", "source": "johann_heinrich_springorum_kirchende", "target": "johann_heinrich_springorum_henrichenburg", "role": "identity", "status": "conflict", "claim_id": "clm_two_johann_heinrichs_identity", "sources": [{"source_id": "springorum_nl_website", "location": "/people/johann_heinrich_springorum/ & /research/dna/"}, {"source_id": "myheritage_dna_2025", "location": "DNA-match ondersteunt algemene verwantschap, geen sluitend papieren spoor"}, {"source_id": "hoefken_1932_vol1", "location": "PDF 39 / p. 26 en PDF 49 / p. 36"}, {"source_id": "hoefken_vol2_1700_1800", "location": "PDF 13–14 / pp. 7–8 en PDF 67–68 / pp. 61–62"}], "cross_island": true}]};
+
+const STATUS_META = {
+  proven_primary: { label: "Primair bewezen", short: "proven_primary", color: "#15803d", dash: "" },
+  secondary_only: { label: "Secundaire bron", short: "secondary_only", color: "#1d4ed8", dash: "" },
+  hypothesis:     { label: "Hypothese",       short: "hypothesis",     color: "#d97706", dash: "3 5" },
+  conflict:       { label: "Conflict",        short: "conflict",       color: "#dc2626", dash: "8 5" },
+};
+
+const SOURCE_TYPE_LABEL = {
+  primary: "Primaire bron",
+  secondary: "Secundaire literatuur",
+  manuscript: "Manuscript",
+  online_database: "Online / Website",
+  dna: "DNA",
+};
+
+const state = {
+  activeStatuses: new Set(["proven_primary", "secondary_only", "hypothesis", "conflict"]),
+  collapsed: new Set(),
+  selectedType: null, // "person" | "edge"
+  selectedId: null,
+  searchQuery: "",
+  matchedPersonIds: new Set(),
+  transform: { x: 40, y: 40, k: 0.9 },
+  layout: null,
+};
+
+// Build non-conflict parent->children adjacency for collapsing
+const childrenByParent = {};
+const nonConflictParentsByChild = {};
+Object.keys(DATA.persons).forEach(pid => {
+  childrenByParent[pid] = [];
+  nonConflictParentsByChild[pid] = [];
+});
+DATA.edges.forEach(e => {
+  if (e.edge_type === "parent_child" && e.status !== "conflict") {
+    if (!childrenByParent[e.source].includes(e.target)) childrenByParent[e.source].push(e.target);
+    if (!nonConflictParentsByChild[e.target].includes(e.source)) nonConflictParentsByChild[e.target].push(e.source);
+  }
+});
+
+function getDescendants(pid) {
+  const seen = new Set();
+  const stack = [...(childrenByParent[pid] || [])];
+  while (stack.length) {
+    const cur = stack.pop();
+    if (!seen.has(cur)) {
+      seen.add(cur);
+      (childrenByParent[cur] || []).forEach(ch => stack.push(ch));
+    }
+  }
+  return seen;
+}
+
+function getHiddenPersons() {
+  // A person is hidden if ALL of their non-conflict parents are hidden or collapsed (and they have at least one non-conflict parent)
+  const hidden = new Set();
+  let changed = true;
+  while (changed) {
+    changed = false;
+    for (const pid of Object.keys(DATA.persons)) {
+      if (hidden.has(pid)) continue;
+      const pars = nonConflictParentsByChild[pid] || [];
+      if (pars.length === 0) continue;
+      const allBlocked = pars.every(par => state.collapsed.has(par) || hidden.has(par));
+      if (allBlocked) {
+        hidden.add(pid);
+        changed = true;
+      }
+    }
+  }
+  return hidden;
+}
+
+// Layout geometry constants
+const CARD_W = 224;
+const CARD_H = 78;
+const COL_GAP = 92;
+const ROW_H = 148;
+const ISLAND_PAD_X = 36;
+const ISLAND_PAD_TOP = 64;
+const ISLAND_PAD_BOT = 36;
+const ISLAND_GAP = 140;
+const LEFT_AXIS_W = 104;
+
+function computeLayout() {
+  const hidden = getHiddenPersons();
+  const visiblePersons = Object.values(DATA.persons).filter(p => !hidden.has(p.id));
+
+  const allRows = visiblePersons.map(p => p.gen_row);
+  const minRow = allRows.length ? Math.min(...allRows) : -6;
+  const maxRow = allRows.length ? Math.max(...allRows) : 4;
+
+  const nodePos = {};
+  const islandBoxes = [];
+  let cursorX = LEFT_AXIS_W + 24;
+
+  for (const isl of DATA.islands) {
+    const members = visiblePersons.filter(p => p.island === isl.id);
+    if (!members.length) continue;
+
+    // Group members by gen_row
+    const byRow = {};
+    members.forEach(m => {
+      if (!byRow[m.gen_row]) byRow[m.gen_row] = [];
+      byRow[m.gen_row].push(m);
+    });
+
+    const rows = Object.keys(byRow).map(Number).sort((a, b) => a - b);
+    // Deterministic stable ordering inside each row (put spouses/parents nicely ordered)
+    rows.forEach(r => {
+      byRow[r].sort((a, b) => {
+        // Put anchor or primary parents first
+        if (a.id === "reinhard_springorum_1593") return -1;
+        if (b.id === "reinhard_springorum_1593") return 1;
+        const aChildren = (childrenByParent[a.id] || []).length;
+        const bChildren = (childrenByParent[b.id] || []).length;
+        if (aChildren !== bChildren) return bChildren - aChildren;
+        return a.id.localeCompare(b.id);
+      });
+    });
+
+    const maxCols = Math.max(...rows.map(r => byRow[r].length), 1);
+    const innerW = Math.max(maxCols * CARD_W + (maxCols - 1) * COL_GAP, 260);
+    const boxW = innerW + ISLAND_PAD_X * 2;
+
+    const islMinRow = Math.min(...rows);
+    const islMaxRow = Math.max(...rows);
+    const topY = (islMinRow - minRow) * ROW_H + 30;
+    const botY = (islMaxRow - minRow) * ROW_H + 30 + ISLAND_PAD_TOP + CARD_H + ISLAND_PAD_BOT;
+
+    rows.forEach(r => {
+      const rowMembers = byRow[r];
+      const rowW = rowMembers.length * CARD_W + (rowMembers.length - 1) * COL_GAP;
+      const startX = cursorX + ISLAND_PAD_X + (innerW - rowW) / 2;
+      const y = (r - minRow) * ROW_H + 30 + ISLAND_PAD_TOP;
+      rowMembers.forEach((m, i) => {
+        nodePos[m.id] = {
+          x: startX + i * (CARD_W + COL_GAP),
+          y,
+          cx: startX + i * (CARD_W + COL_GAP) + CARD_W / 2,
+          cy: y + CARD_H / 2,
+        };
+      });
+    });
+
+    islandBoxes.push({
+      ...isl,
+      x: cursorX,
+      y: topY,
+      w: boxW,
+      h: botY - topY,
+      count: members.length,
+    });
+
+    cursorX += boxW + ISLAND_GAP;
+  }
+
+  const totalW = cursorX + 40;
+  const totalH = (maxRow - minRow + 1) * ROW_H + 140;
+
+  return { hidden, nodePos, islandBoxes, minRow, maxRow, totalW, totalH };
+}
+
+function svgEl(tag, attrs = {}, text = null) {
+  const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    el.setAttribute(k, String(v));
+  }
+  if (text !== null) el.textContent = text;
+  return el;
+}
+
+function truncate(str, max) {
+  return str && str.length > max ? str.slice(0, max - 1) + "…" : (str || "");
+}
+
+function renderLegend() {
+  const bar = document.getElementById("legend-bar");
+  bar.innerHTML = "";
+  const counts = { proven_primary: 0, secondary_only: 0, hypothesis: 0, conflict: 0 };
+  DATA.edges.forEach(e => {
+    if (counts[e.status] !== undefined) counts[e.status]++;
+  });
+
+  for (const [key, meta] of Object.entries(STATUS_META)) {
+    const pill = document.createElement("button");
+    pill.className = "legend-pill" + (state.activeStatuses.has(key) ? "" : " inactive");
+    pill.innerHTML = `
+      <svg class="legend-line" viewBox="0 0 22 10">
+        <line x1="1" y1="5" x2="21" y2="5" stroke="${meta.color}" stroke-width="2.6" stroke-linecap="round" ${meta.dash ? `stroke-dasharray="${meta.dash}"` : ""}/>
+      </svg>
+      <span>${meta.label}</span>
+      <span class="legend-count">${counts[key]}</span>
+    `;
+    pill.addEventListener("click", () => {
+      if (state.activeStatuses.has(key)) state.activeStatuses.delete(key);
+      else state.activeStatuses.add(key);
+      renderLegend();
+      renderGraph();
+    });
+    bar.appendChild(pill);
+  }
+}
+
+function applyTransform() {
+  const vp = document.getElementById("viewport");
+  const { x, y, k } = state.transform;
+  vp.setAttribute("transform", `translate(${x}, ${y}) scale(${k})`);
+}
+
+function fitToView() {
+  if (!state.layout) return;
+  const container = document.getElementById("canvas-container");
+  const cw = container.clientWidth;
+  const ch = container.clientHeight;
+  const { totalW, totalH } = state.layout;
+  const pad = 28;
+  const k = Math.min((cw - pad * 2) / totalW, (ch - pad * 2) / totalH, 1.05);
+  const clampedK = Math.max(0.28, k);
+  state.transform = {
+    k: clampedK,
+    x: (cw - totalW * clampedK) / 2,
+    y: Math.max(16, (ch - totalH * clampedK) / 2),
+  };
+  applyTransform();
+}
+
+function focusPerson(pid) {
+  // Expand any collapsed ancestors so pid becomes visible
+  let expandedAny = false;
+  const toVisit = [...(nonConflictParentsByChild[pid] || [])];
+  const visited = new Set();
+  while (toVisit.length) {
+    const cur = toVisit.pop();
+    if (visited.has(cur)) continue;
+    visited.add(cur);
+    if (state.collapsed.has(cur)) {
+      state.collapsed.delete(cur);
+      expandedAny = true;
+    }
+    (nonConflictParentsByChild[cur] || []).forEach(p => toVisit.push(p));
+  }
+  if (expandedAny) renderGraph();
+
+  const pos = state.layout && state.layout.nodePos[pid];
+  if (pos) {
+    const container = document.getElementById("canvas-container");
+    const sidebarW = 440;
+    const availW = Math.max(container.clientWidth - sidebarW, 300);
+    const ch = container.clientHeight;
+    const targetK = Math.max(state.transform.k, 0.92);
+    state.transform = {
+      k: targetK,
+      x: availW / 2 - pos.cx * targetK,
+      y: ch / 2 - pos.cy * targetK,
+    };
+    applyTransform();
+  }
+  selectPerson(pid);
+}
+
+function renderGraph() {
+  const layout = computeLayout();
+  state.layout = layout;
+  const vp = document.getElementById("viewport");
+  vp.innerHTML = "";
+
+  const hasSearch = state.searchQuery.trim().length > 0;
+
+  // 1. Horizontal generation axis guide lines
+  const axisGroup = svgEl("g", { class: "layer-axis" });
+  for (let r = layout.minRow; r <= layout.maxRow; r++) {
+    const y = (r - layout.minRow) * ROW_H + 30 + ISLAND_PAD_TOP + CARD_H / 2;
+    axisGroup.appendChild(svgEl("line", {
+      class: "gen-line",
+      x1: LEFT_AXIS_W,
+      y1: y,
+      x2: layout.totalW - 20,
+      y2: y,
+    }));
+    const lbl = r === 0 ? "★ Gen. 0" : `Gen. ${r > 0 ? "+" + r : r}`;
+    axisGroup.appendChild(svgEl("text", {
+      class: "gen-label" + (r === 0 ? " anchor" : ""),
+      x: 16,
+      y: y + 4,
+    }, lbl));
+  }
+  vp.appendChild(axisGroup);
+
+  // 2. Disconnected Island cards
+  const islandGroup = svgEl("g", { class: "layer-islands" });
+  for (const box of layout.islandBoxes) {
+    islandGroup.appendChild(svgEl("rect", {
+      class: "island-box",
+      x: box.x,
+      y: box.y,
+      width: box.w,
+      height: box.h,
+      fill: box.bg,
+      stroke: box.border,
+    }));
+    islandGroup.appendChild(svgEl("text", {
+      class: "island-title",
+      x: box.x + 18,
+      y: box.y + 25,
+    }, box.title));
+    islandGroup.appendChild(svgEl("text", {
+      class: "island-subtitle",
+      x: box.x + 18,
+      y: box.y + 42,
+    }, box.subtitle));
+  }
+  vp.appendChild(islandGroup);
+
+  // 3. Edges
+  const edgeLayer = svgEl("g", { class: "layer-edges" });
+  for (const e of DATA.edges) {
+    if (!state.activeStatuses.has(e.status)) continue;
+    const p1 = layout.nodePos[e.source];
+    const p2 = layout.nodePos[e.target];
+    if (!p1 || !p2) continue;
+
+    const g = svgEl("g", {
+      class: "edge-group" +
+        (state.selectedType === "edge" && state.selectedId === e.id ? " selected" : "") +
+        (hasSearch && !state.matchedPersonIds.has(e.source) && !state.matchedPersonIds.has(e.target) ? " dimmed" : ""),
+    });
+
+    let dPath = "";
+    let midX = 0, midY = 0;
+
+    if (e.edge_type === "parent_child" && !e.cross_island && Math.abs(p1.y - p2.y) >= 20) {
+      // Smooth vertical cubic bezier from parent bottom to child top
+      const x1 = p1.cx;
+      const y1 = p1.y + CARD_H;
+      const x2 = p2.cx;
+      const y2 = p2.y;
+      const dy = Math.max(36, Math.abs(y2 - y1) * 0.5);
+      dPath = `M ${x1} ${y1} C ${x1} ${y1 + dy}, ${x2} ${y2 - dy}, ${x2} ${y2}`;
+      midX = (x1 + x2) / 2;
+      midY = (y1 + y2) / 2;
+    } else if (e.edge_type === "parent_child" && !e.cross_island) {
+      // Same-row parent->child (due to estimated_generation rounding): clean side-to-side arrow
+      const leftToRight = p1.cx <= p2.cx;
+      const x1 = leftToRight ? p1.x + CARD_W : p1.x;
+      const y1 = p1.cy;
+      const x2 = leftToRight ? p2.x : p2.x + CARD_W;
+      const y2 = p2.cy;
+      const bend = Math.max(24, Math.abs(x2 - x1) * 0.4);
+      const cx1 = leftToRight ? x1 + bend : x1 - bend;
+      const cx2 = leftToRight ? x2 - bend : x2 + bend;
+      dPath = `M ${x1} ${y1} C ${cx1} ${y1}, ${cx2} ${y2}, ${x2} ${y2}`;
+      midX = (x1 + x2) / 2;
+      midY = y1 - 16;
+    } else {
+      // Cross-island or identity conflict arc (connect nearest left/right sides)
+      const leftToRight = p1.cx <= p2.cx;
+      const x1 = leftToRight ? p1.x + CARD_W : p1.x;
+      const y1 = p1.cy;
+      const x2 = leftToRight ? p2.x : p2.x + CARD_W;
+      const y2 = p2.cy;
+      const bend = Math.min(110, Math.abs(x2 - x1) * 0.35 + 24);
+      const lift = e.edge_type === "identity" ? -42 : 24;
+      const cx1 = leftToRight ? x1 + bend : x1 - bend;
+      const cx2 = leftToRight ? x2 - bend : x2 + bend;
+      dPath = `M ${x1} ${y1} C ${cx1} ${y1 + lift}, ${cx2} ${y2 + lift}, ${x2} ${y2}`;
+      midX = (x1 + x2) / 2;
+      midY = (y1 + y2) / 2 + lift * 0.72;
+    }
+
+    const markerAttr = e.edge_type === "parent_child"
+      ? { "marker-end": `url(#arrow-${e.status})` }
+      : {};
+
+    g.appendChild(svgEl("path", { class: "edge-hit", d: dPath }));
+    g.appendChild(svgEl("path", {
+      class: `edge-path edge-${e.status}`,
+      d: dPath,
+      ...markerAttr,
+    }));
+
+    if (e.status === "conflict") {
+      const lbl = e.edge_type === "identity" ? "⚠ Identiteitsconflict" : "⚠ Conflict";
+      const bw = lbl.length * 6.3 + 16;
+      g.appendChild(svgEl("rect", {
+        class: "edge-badge-bg",
+        x: midX - bw / 2,
+        y: midY - 10,
+        width: bw,
+        height: 20,
+      }));
+      g.appendChild(svgEl("text", {
+        class: "edge-badge-text",
+        x: midX,
+        y: midY,
+      }, lbl));
+    } else if (e.status === "hypothesis") {
+      const lbl = "? Hypothese";
+      const bw = 74;
+      g.appendChild(svgEl("rect", {
+        class: "edge-badge-hyp-bg",
+        x: midX - bw / 2,
+        y: midY - 9,
+        width: bw,
+        height: 18,
+      }));
+      g.appendChild(svgEl("text", {
+        class: "edge-badge-hyp-text",
+        x: midX,
+        y: midY,
+      }, lbl));
+    }
+
+    g.addEventListener("click", ev => {
+      ev.stopPropagation();
+      selectEdge(e.id);
+    });
+    edgeLayer.appendChild(g);
+  }
+  vp.appendChild(edgeLayer);
+
+  // 4. Person nodes
+  const nodeLayer = svgEl("g", { class: "layer-nodes" });
+  const islandAccentMap = {};
+  DATA.islands.forEach(i => { islandAccentMap[i.id] = i.accent; });
+
+  for (const [pid, pos] of Object.entries(layout.nodePos)) {
+    const p = DATA.persons[pid];
+    const isAnchor = pid === "reinhard_springorum_1593";
+    const isSelected = state.selectedType === "person" && state.selectedId === pid;
+    const isMatch = hasSearch && state.matchedPersonIds.has(pid);
+    const isDimmed = hasSearch && !isMatch;
+    const isUnlinked = p.gen_is_estimated && (nonConflictParentsByChild[pid] || []).length === 0 && (childrenByParent[pid] || []).length === 0;
+
+    const classes = ["node-group"];
+    if (isAnchor) classes.push("anchor");
+    if (isSelected) classes.push("selected");
+    if (isMatch) classes.push("match");
+    if (isDimmed) classes.push("dimmed");
+    if (isUnlinked) classes.push("unlinked");
+
+    const g = svgEl("g", {
+      class: classes.join(" "),
+      transform: `translate(${pos.x}, ${pos.y})`,
+    });
+
+    g.appendChild(svgEl("rect", {
+      class: "node-card",
+      width: CARD_W,
+      height: CARD_H,
+    }));
+
+    // Left accent bar
+    g.appendChild(svgEl("rect", {
+      x: 0,
+      y: 0,
+      width: 6,
+      height: CARD_H,
+      rx: 3,
+      fill: islandAccentMap[p.island] || "#64748b",
+    }));
+
+    // Name
+    g.appendChild(svgEl("text", {
+      class: "node-name",
+      x: 15,
+      y: 24,
+    }, truncate(p.display_name, 26)));
+
+    // Dates (strictly labeled)
+    g.appendChild(svgEl("text", {
+      class: "node-dates",
+      x: 15,
+      y: 43,
+    }, truncate(p.date_summary, 31)));
+
+    // Generation label
+    g.appendChild(svgEl("text", {
+      class: "node-gen",
+      x: 15,
+      y: 62,
+    }, p.gen_label));
+
+    // Conflict indicator badge on top-right of card
+    if (p.has_conflict) {
+      g.appendChild(svgEl("circle", {
+        class: "node-conflict-dot",
+        cx: CARD_W - 14,
+        cy: 14,
+        r: 8,
+      }));
+      g.appendChild(svgEl("text", {
+        class: "node-conflict-txt",
+        x: CARD_W - 14,
+        y: 17.5,
+      }, "!"));
+    }
+
+    // Collapse / expand toggle if person has non-conflict children
+    const directChildren = childrenByParent[pid] || [];
+    if (directChildren.length > 0) {
+      const isCol = state.collapsed.has(pid);
+      const hiddenDescCount = isCol ? getDescendants(pid).size : 0;
+      const btnG = svgEl("g", {
+        class: "collapse-btn",
+        transform: `translate(${CARD_W / 2}, ${CARD_H})`,
+      });
+      if (isCol) {
+        btnG.appendChild(svgEl("rect", {
+          class: "collapse-circle",
+          x: -20,
+          y: -10,
+          width: 40,
+          height: 20,
+          rx: 10,
+        }));
+        btnG.appendChild(svgEl("text", {
+          class: "collapse-text",
+          x: 0,
+          y: 0,
+        }, `+${hiddenDescCount}`));
+      } else {
+        btnG.appendChild(svgEl("circle", {
+          class: "collapse-circle",
+          cx: 0,
+          cy: 0,
+          r: 10,
+        }));
+        btnG.appendChild(svgEl("text", {
+          class: "collapse-text",
+          x: 0,
+          y: 0,
+        }, "−"));
+      }
+      btnG.addEventListener("click", ev => {
+        ev.stopPropagation();
+        if (state.collapsed.has(pid)) state.collapsed.delete(pid);
+        else state.collapsed.add(pid);
+        renderGraph();
+      });
+      g.appendChild(btnG);
+    }
+
+    g.addEventListener("click", ev => {
+      ev.stopPropagation();
+      selectPerson(pid);
+    });
+    nodeLayer.appendChild(g);
+  }
+  vp.appendChild(nodeLayer);
+
+  applyTransform();
+}
+
+function escapeHtml(s) {
+  return String(s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function statusBadge(status) {
+  const m = STATUS_META[status] || { label: status || "onbekend" };
+  return `<span class="badge badge-${escapeHtml(status)}">${escapeHtml(m.label)}</span>`;
+}
+
+function renderSourceList(sourceRefs) {
+  if (!sourceRefs || !sourceRefs.length) {
+    return `<div style="font-size:12px;color:#94a3b8;font-style:italic;">Geen bronverwijzingen opgegeven.</div>`;
+  }
+  return sourceRefs.map(ref => {
+    const src = DATA.sources[ref.source_id] || {};
+    const stype = src.source_type || "secondary";
+    return `
+      <div class="source-item">
+        <div class="source-head">
+          <span class="source-id">${escapeHtml(ref.source_id)}</span>
+          <span class="badge badge-${escapeHtml(stype)}">${escapeHtml(SOURCE_TYPE_LABEL[stype] || stype)}</span>
+        </div>
+        <div class="source-title">${escapeHtml(src.title || ref.source_id)}</div>
+        ${ref.location ? `<div class="source-loc">Verwijzing: ${escapeHtml(ref.location)}</div>` : ""}
+        ${src.local_path ? `<div class="source-path">Bestand: ${escapeHtml(src.local_path)}</div>` : ""}
+      </div>
+    `;
+  }).join("");
+}
+
+function renderClaimCard(cid) {
+  const cl = DATA.claims[cid];
+  if (!cl) return "";
+  const bItem = cl.backlog_ref && DATA.backlog[cl.backlog_ref];
+  const positionsHtml = (cl.positions || []).map(pos => `
+    <div class="position-card">
+      <div class="position-label">${escapeHtml(pos.label)}</div>
+      <div>${escapeHtml(pos.assertion)}</div>
+      <div class="position-ev">
+        ${(pos.evidence || []).map(ev => {
+          const src = DATA.sources[ev.source_id] || {};
+          return `<div><strong>${escapeHtml(ev.source_id)}</strong>${ev.location ? ` — ${escapeHtml(ev.location)}` : ""}${src.local_path ? `<br><span style="font-family:var(--font-mono);font-size:9.5px;color:#64748b;">${escapeHtml(src.local_path)}</span>` : ""}</div>`;
+        }).join("")}
+      </div>
+    </div>
+  `).join("");
+
+  return `
+    <div class="claim-card ${escapeHtml(cl.status)}">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+        <span style="font-family:var(--font-mono);font-size:11px;font-weight:700;">${escapeHtml(cl.id)}</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          ${bItem ? `<span class="badge" style="background:#e2e8f0;color:#334155;">${escapeHtml(bItem.id)} (${escapeHtml(bItem.priority)})</span>` : ""}
+          ${statusBadge(cl.status)}
+        </div>
+      </div>
+      <div class="claim-statement">${escapeHtml(cl.statement)}</div>
+      ${positionsHtml ? `<div class="positions-grid">${positionsHtml}</div>` : ""}
+      ${cl.resolution_criteria ? `<div class="resolution-box"><strong>Oplossingscriterium:</strong> ${escapeHtml(cl.resolution_criteria)}</div>` : ""}
+    </div>
+  `;
+}
+
+function selectPerson(pid) {
+  state.selectedType = "person";
+  state.selectedId = pid;
+  renderGraph();
+
+  const p = DATA.persons[pid];
+  if (!p) return;
+
+  document.getElementById("sidebar-title").textContent = p.full_name || p.display_name;
+  document.getElementById("sidebar-subtitle").textContent = `${p.id} · ${p.branch}`;
+
+  // 1. Vital events 2x2 grid (strictly separated)
+  const vitalDefs = [
+    ["birth", "Geboorte (birth)"],
+    ["baptism", "Doop (baptism)"],
+    ["death", "Overlijden (death)"],
+    ["burial", "Begrafenis (burial)"],
+  ];
+  const vitalsHtml = vitalDefs.map(([key, label]) => {
+    const eid = (p.vital_events || {})[key];
+    const ev = eid ? DATA.events[eid] : null;
+    if (!ev) {
+      return `
+        <div class="vital-card">
+          <div class="vital-label"><span>${label}</span></div>
+          <div class="vital-empty">Niet vastgesteld / onbekend</div>
+        </div>
+      `;
+    }
+    const d = ev.date || {};
+    const dateStr = d.value
+      ? (d.precision === "between" && d.date_end ? `${d.value}–${d.date_end}` : `${({circa:"ca. ",before:"vóór ",after:"na "}[d.precision]||"")}${d.value}`)
+      : "onbekend";
+    const srcShort = (ev.sources || []).map(s => `${s.source_id}${s.location ? ` (${s.location})` : ""}`).join("; ");
+    return `
+      <div class="vital-card known">
+        <div class="vital-label">
+          <span>${label}</span>
+          ${statusBadge(ev.status)}
+        </div>
+        <div class="vital-date">${escapeHtml(dateStr)}</div>
+        ${ev.place ? `<div class="vital-place">${escapeHtml(ev.place)}</div>` : ""}
+        ${d.raw_text ? `<div class="vital-raw">“${escapeHtml(d.raw_text)}”</div>` : ""}
+        ${srcShort ? `<div style="margin-top:4px;font-size:10px;font-family:var(--font-mono);color:#475569;">${escapeHtml(srcShort)}</div>` : ""}
+      </div>
+    `;
+  }).join("");
+
+  // 2. Generation box
+  let genHtml = "";
+  if (p.generation !== null && p.generation !== undefined) {
+    genHtml = `
+      <div class="gen-box ${p.generation === 0 ? "anchor" : ""}">
+        <strong>Vaste generatie: ${p.generation}</strong>
+        ${p.generation === 0
+          ? " — <strong>Referentie-anker</strong> van het hele Springorum-project."
+          : " (gedocumenteerde ouderlijn t.o.v. Reinhard Springorum = 0)."}
+      </div>
+    `;
+  } else if (p.estimated_generation) {
+    const eg = p.estimated_generation;
+    genHtml = `
+      <div class="gen-box">
+        <strong>Geschatte generatie: ${eg.value} (± ${eg.margin})</strong> t.o.v.
+        <span style="font-family:var(--font-mono);">${escapeHtml(eg.reference)}</span> (0)
+        <div style="margin-top:4px;color:#475569;"><strong>Motivering:</strong> ${escapeHtml(eg.basis)}</div>
+      </div>
+    `;
+  }
+
+  // 3. Relations (parents, children, spouses)
+  const parentsHtml = (p.parents || []).map(par => {
+    const parObj = DATA.persons[par.person_id];
+    const lbl = parObj ? parObj.display_name : par.person_id;
+    return `
+      <div style="margin-bottom:5px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+        <span style="font-size:11.5px;color:#64748b;min-width:52px;">${par.role === "father" ? "Vader" : "Moeder"}:</span>
+        <button class="person-link" data-jump="${escapeHtml(par.person_id)}">${escapeHtml(lbl)}</button>
+        ${statusBadge(par.status)}
+      </div>
+    `;
+  }).join("");
+
+  const childrenEdges = DATA.edges.filter(e => e.edge_type === "parent_child" && e.source === pid);
+  const childrenHtml = childrenEdges.map(e => {
+    const ch = DATA.persons[e.target];
+    return `
+      <div style="margin-bottom:5px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+        <span style="font-size:11.5px;color:#64748b;min-width:52px;">Kind:</span>
+        <button class="person-link" data-jump="${escapeHtml(e.target)}">${escapeHtml(ch ? ch.display_name : e.target)}</button>
+        ${statusBadge(e.status)}
+      </div>
+    `;
+  }).join("");
+
+  const spousesHtml = (p.spouses || []).map(sp => `
+    <div style="margin-bottom:5px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+      <span style="font-size:11.5px;color:#64748b;min-width:52px;">Partner:</span>
+      ${sp.person_id
+        ? `<button class="person-link" data-jump="${escapeHtml(sp.person_id)}">${escapeHtml(sp.name || sp.person_id)}</button>`
+        : `<span style="font-size:12.5px;font-weight:600;">${escapeHtml(sp.name)}</span>`}
+      ${statusBadge(sp.status)}
+    </div>
+  `).join("");
+
+  // 4. Other events
+  const otherEventsHtml = (p.other_event_ids || []).map(eid => {
+    const ev = DATA.events[eid];
+    if (!ev) return "";
+    const d = ev.date || {};
+    const dStr = d.value ? (d.precision === "between" && d.date_end ? `${d.value}–${d.date_end}` : d.value) : "?";
+    return `
+      <div class="source-item">
+        <div class="source-head">
+          <span style="font-weight:700;font-size:12px;">${escapeHtml(dStr)} · ${escapeHtml(ev.event_type)}</span>
+          ${statusBadge(ev.status)}
+        </div>
+        ${ev.place ? `<div class="vital-place">${escapeHtml(ev.place)}</div>` : ""}
+        ${ev.notes ? `<div style="margin-top:4px;font-size:11.5px;color:#475569;">${escapeHtml(ev.notes)}</div>` : ""}
+      </div>
+    `;
+  }).join("");
+
+  // 5. Claims
+  const claimsHtml = (p.claim_ids || []).map(renderClaimCard).join("");
+
+  // 6. Variants
+  const variants = (p.names && p.names.variants) || [];
+
+  const body = document.getElementById("sidebar-body");
+  body.innerHTML = `
+    ${variants.length ? `<div class="section"><div class="section-title">Naamvarianten</div><div style="font-size:12.5px;color:#334155;">${variants.map(escapeHtml).join(" · ")}</div></div>` : ""}
+
+    <div class="section">
+      <div class="section-title">Generatie t.o.v. Reinhard (0)</div>
+      ${genHtml}
+    </div>
+
+    <div class="section">
+      <div class="section-title">Levensgebeurtenissen (strikt gescheiden)</div>
+      <div class="vitals-grid">${vitalsHtml}</div>
+    </div>
+
+    ${(parentsHtml || spousesHtml || childrenHtml) ? `
+      <div class="section">
+        <div class="section-title">Familierelaties</div>
+        ${parentsHtml}${spousesHtml}${childrenHtml}
+      </div>
+    ` : ""}
+
+    ${claimsHtml ? `
+      <div class="section">
+        <div class="section-title">Gekoppelde claims &amp; conflicten (${p.claim_ids.length})</div>
+        ${claimsHtml}
+      </div>
+    ` : ""}
+
+    ${otherEventsHtml ? `
+      <div class="section">
+        <div class="section-title">Overige gebeurtenissen &amp; vermeldingen</div>
+        ${otherEventsHtml}
+      </div>
+    ` : ""}
+
+    ${p.notes ? `
+      <div class="section">
+        <div class="section-title">Notities</div>
+        <div class="notes-box">${escapeHtml(p.notes)}</div>
+      </div>
+    ` : ""}
+
+    <div class="section">
+      <div class="section-title">Bronverwijzingen (${(p.sources || []).length})</div>
+      ${renderSourceList(p.sources)}
+    </div>
+  `;
+
+  body.querySelectorAll("[data-jump]").forEach(btn => {
+    btn.addEventListener("click", () => focusPerson(btn.getAttribute("data-jump")));
+  });
+
+  document.getElementById("sidebar").classList.add("open");
+}
+
+function selectEdge(edgeId) {
+  state.selectedType = "edge";
+  state.selectedId = edgeId;
+  renderGraph();
+
+  const e = DATA.edges.find(x => x.id === edgeId);
+  if (!e) return;
+
+  const p1 = DATA.persons[e.source];
+  const p2 = DATA.persons[e.target];
+  const typeLabel = e.edge_type === "parent_child"
+    ? (e.role === "father" ? "Vader → Kind" : e.role === "mother" ? "Moeder → Kind" : "Ouder → Kind")
+    : "Identiteits- / bronconflict";
+
+  document.getElementById("sidebar-title").textContent = typeLabel;
+  document.getElementById("sidebar-subtitle").textContent = `${e.source} ↔ ${e.target}`;
+
+  const body = document.getElementById("sidebar-body");
+  body.innerHTML = `
+    <div class="section">
+      <div class="section-title">Status van deze verbinding</div>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        ${statusBadge(e.status)}
+        ${e.cross_island ? `<span class="badge" style="background:#f1f5f9;color:#334155;">Verbinding tussen eilanden</span>` : ""}
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Verbonden personen</div>
+      <div>
+        <button class="person-link" data-jump="${escapeHtml(e.source)}">${escapeHtml(p1 ? p1.display_name : e.source)}</button>
+        <span style="color:#64748b;margin:0 4px;">${e.edge_type === "parent_child" ? "→" : "↔"}</span>
+        <button class="person-link" data-jump="${escapeHtml(e.target)}">${escapeHtml(p2 ? p2.display_name : e.target)}</button>
+      </div>
+    </div>
+
+    ${e.claim_id ? `
+      <div class="section">
+        <div class="section-title">Gekoppelde claim &amp; concurrerende posities</div>
+        ${renderClaimCard(e.claim_id)}
+      </div>
+    ` : ""}
+
+    <div class="section">
+      <div class="section-title">Bronverwijzingen bij deze relatie</div>
+      ${renderSourceList(e.sources)}
+    </div>
+  `;
+
+  body.querySelectorAll("[data-jump]").forEach(btn => {
+    btn.addEventListener("click", () => focusPerson(btn.getAttribute("data-jump")));
+  });
+
+  document.getElementById("sidebar").classList.add("open");
+}
+
+function closeSidebar() {
+  document.getElementById("sidebar").classList.remove("open");
+  state.selectedType = null;
+  state.selectedId = null;
+  renderGraph();
+}
+
+// Pan & Zoom interactions
+function initPanZoom() {
+  const container = document.getElementById("canvas-container");
+  let dragging = false;
+  let startX = 0, startY = 0;
+  let origX = 0, origY = 0;
+
+  container.addEventListener("mousedown", ev => {
+    if (ev.button !== 0) return;
+    dragging = true;
+    startX = ev.clientX;
+    startY = ev.clientY;
+    origX = state.transform.x;
+    origY = state.transform.y;
+    container.classList.add("dragging");
+  });
+
+  window.addEventListener("mousemove", ev => {
+    if (!dragging) return;
+    state.transform.x = origX + (ev.clientX - startX);
+    state.transform.y = origY + (ev.clientY - startY);
+    applyTransform();
+  });
+
+  window.addEventListener("mouseup", () => {
+    if (!dragging) return;
+    dragging = false;
+    container.classList.remove("dragging");
+  });
+
+  container.addEventListener("wheel", ev => {
+    ev.preventDefault();
+    const rect = container.getBoundingClientRect();
+    const mx = ev.clientX - rect.left;
+    const my = ev.clientY - rect.top;
+    const factor = ev.deltaY < 0 ? 1.12 : 0.89;
+    const newK = Math.min(2.4, Math.max(0.25, state.transform.k * factor));
+    const ratio = newK / state.transform.k;
+    state.transform.x = mx - (mx - state.transform.x) * ratio;
+    state.transform.y = my - (my - state.transform.y) * ratio;
+    state.transform.k = newK;
+    applyTransform();
+  }, { passive: false });
+
+  container.addEventListener("click", () => closeSidebar());
+
+  // Touch pan support
+  let touchId = null;
+  container.addEventListener("touchstart", ev => {
+    if (ev.touches.length === 1) {
+      touchId = ev.touches[0].identifier;
+      startX = ev.touches[0].clientX;
+      startY = ev.touches[0].clientY;
+      origX = state.transform.x;
+      origY = state.transform.y;
+    }
+  }, { passive: true });
+  container.addEventListener("touchmove", ev => {
+    if (ev.touches.length === 1 && touchId !== null) {
+      state.transform.x = origX + (ev.touches[0].clientX - startX);
+      state.transform.y = origY + (ev.touches[0].clientY - startY);
+      applyTransform();
+    }
+  }, { passive: true });
+  container.addEventListener("touchend", () => { touchId = null; });
+}
+
+// Search interactions
+function initSearch() {
+  const input = document.getElementById("search-input");
+  const clearBtn = document.getElementById("search-clear");
+  const resultsEl = document.getElementById("search-results");
+
+  function updateSearch() {
+    const q = input.value.trim().toLowerCase();
+    state.searchQuery = q;
+    clearBtn.classList.toggle("visible", q.length > 0);
+    state.matchedPersonIds.clear();
+
+    if (!q) {
+      resultsEl.classList.remove("open");
+      resultsEl.innerHTML = "";
+      renderGraph();
+      return;
+    }
+
+    const matches = Object.values(DATA.persons).filter(p => p.search_text.includes(q));
+    matches.forEach(m => state.matchedPersonIds.add(m.id));
+    renderGraph();
+
+    if (!matches.length) {
+      resultsEl.innerHTML = `<div class="search-item"><span class="search-item-meta">Geen resultaten voor “${escapeHtml(input.value)}”</span></div>`;
+    } else {
+      resultsEl.innerHTML = matches.map(m => `
+        <div class="search-item" data-pid="${escapeHtml(m.id)}">
+          <div>
+            <div class="search-item-name">${escapeHtml(m.display_name)}</div>
+            <div class="search-item-meta">${escapeHtml(m.date_summary)} · ${escapeHtml(m.gen_label)}</div>
+          </div>
+          ${m.has_conflict ? `<span class="badge badge-conflict">Conflict</span>` : ""}
+        </div>
+      `).join("");
+      resultsEl.querySelectorAll("[data-pid]").forEach(item => {
+        item.addEventListener("click", () => {
+          resultsEl.classList.remove("open");
+          focusPerson(item.getAttribute("data-pid"));
+        });
+      });
+    }
+    resultsEl.classList.add("open");
+  }
+
+  input.addEventListener("input", updateSearch);
+  input.addEventListener("keydown", ev => {
+    if (ev.key === "Enter" && state.matchedPersonIds.size > 0) {
+      const first = [...state.matchedPersonIds][0];
+      resultsEl.classList.remove("open");
+      focusPerson(first);
+    } else if (ev.key === "Escape") {
+      input.value = "";
+      updateSearch();
+    }
+  });
+  clearBtn.addEventListener("click", () => {
+    input.value = "";
+    updateSearch();
+    input.focus();
+  });
+  document.addEventListener("click", ev => {
+    if (!ev.target.closest(".search-wrap")) resultsEl.classList.remove("open");
+  });
+}
+
+function initControls() {
+  document.getElementById("sidebar-close").addEventListener("click", closeSidebar);
+  document.getElementById("btn-fit").addEventListener("click", fitToView);
+  document.getElementById("btn-zoom-in").addEventListener("click", () => {
+    state.transform.k = Math.min(2.4, state.transform.k * 1.2);
+    applyTransform();
+  });
+  document.getElementById("btn-zoom-out").addEventListener("click", () => {
+    state.transform.k = Math.max(0.25, state.transform.k * 0.82);
+    applyTransform();
+  });
+  document.getElementById("btn-expand-all").addEventListener("click", () => {
+    state.collapsed.clear();
+    renderGraph();
+  });
+  document.getElementById("btn-collapse-all").addEventListener("click", () => {
+    // Collapse root parents of each island (nodes with children and no non-conflict parents)
+    Object.keys(DATA.persons).forEach(pid => {
+      if ((childrenByParent[pid] || []).length > 0 && (nonConflictParentsByChild[pid] || []).length === 0) {
+        state.collapsed.add(pid);
+      }
+    });
+    renderGraph();
+  });
+}
+
+function init() {
+  const nPersons = Object.keys(DATA.persons).length;
+  const nSources = Object.keys(DATA.sources).length;
+  const nConflicts = Object.values(DATA.claims).filter(c => c.status === "conflict").length;
+  document.getElementById("meta-summary").textContent =
+    `${nPersons} personen · ${DATA.islands.length} eilanden · ${nSources} bronnen · ${nConflicts} open conflicten · gegenereerd ${DATA.generated_at}`;
+
+  renderLegend();
+  renderGraph();
+  fitToView();
+  initPanZoom();
+  initSearch();
+  initControls();
+}
+
+window.addEventListener("resize", () => applyTransform());
+init();
+</script>
+</body>
+</html>
