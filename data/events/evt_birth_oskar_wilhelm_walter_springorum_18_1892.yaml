@@ -1,0 +1,15 @@
+id: evt_birth_oskar_wilhelm_walter_springorum_18_1892
+event_type: birth
+person_ids:
+- oskar_wilhelm_walter_springorum_1892
+date:
+  value: '1892-10-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 OCT 1892
+place: Dortmund, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0290@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0290@); primaire bronverificatie volgt.

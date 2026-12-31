@@ -1,0 +1,36 @@
+id: emma_springorum_1865
+names:
+  given: Emma
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 9
+estimated_generation: null
+active_period:
+  first_mention: '1865-08-13'
+  last_mention: '1865-09-03'
+vital_events:
+  birth: evt_birth_emma_springorum_1865
+  baptism: evt_baptism_emma_springorum_1865
+  death: null
+  burial: null
+parents:
+- person_id: carl_august_springorum_1837
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0565@ / FAMC @F0213@
+- person_id: caroline_alwine_cappel_1838
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0565@ / FAMC @F0213@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0565@
+notes: Overgenomen uit GEDCOM (@I0565@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

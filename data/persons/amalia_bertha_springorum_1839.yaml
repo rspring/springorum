@@ -1,0 +1,36 @@
+id: amalia_bertha_springorum_1839
+names:
+  given: Amalia Bertha
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1839-01-01'
+  last_mention: '1910-11-25'
+vital_events:
+  birth: evt_birth_amalia_bertha_springorum_1839
+  baptism: evt_baptism_amalia_bertha_springorum_1839
+  death: evt_death_amalia_bertha_springorum_1839_1910
+  burial: null
+parents:
+- person_id: wilhelm_springorum_1803
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0686@ / FAMC @F0224@
+- person_id: maria_gertraud_drieskamp_1806
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0686@ / FAMC @F0224@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0686@
+notes: Overgenomen uit GEDCOM (@I0686@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

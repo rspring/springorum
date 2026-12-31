@@ -1,0 +1,42 @@
+id: carl_philipp_theodor_springorum_1777
+names:
+  given: Carl Philipp Theodor
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1777-03-13'
+  last_mention: '1839-12-07'
+vital_events:
+  birth: evt_birth_carl_philipp_theodor_springorum_17_1777
+  baptism: evt_baptism_carl_philipp_theodor_springorum_17_1777
+  death: evt_death_carl_philipp_theodor_springorum_17_1839
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1726
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0204@ / FAMC @F0121@
+- person_id: adolphina_katharina_christiana_wilhelmina_schmit_1748
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0204@ / FAMC @F0121@
+spouses:
+- name: Johanna Friederike Catharine Margarete (Friederike) Overberg
+  person_id: johanna_friederike_catharine_margarete_overberg_1781
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0135@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0204@
+notes: Overgenomen uit GEDCOM (@I0204@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,16 @@
+id: evt_marriage_hans_wilhelm_springorum_1903_1933
+event_type: marriage
+person_ids:
+- hans_wilhelm_springorum_1903
+- joan_clement_1903
+date:
+  value: '1933-06-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 JUN 1933
+place: Manhattan, New York, New York, United States
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0260@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0260@); primaire bronverificatie volgt.

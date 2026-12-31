@@ -1,0 +1,36 @@
+id: friedrich_springorum_1798
+names:
+  given: Friedrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1798-05-17'
+  last_mention: '1798-05-20'
+vital_events:
+  birth: evt_birth_friedrich_springorum_1798
+  baptism: evt_baptism_friedrich_springorum_1798
+  death: null
+  burial: null
+parents:
+- person_id: thomas_melchior_springorum_1736
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0390@ / FAMC @F0169@
+- person_id: marie_kuppers_1770
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0390@ / FAMC @F0169@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0390@
+notes: Overgenomen uit GEDCOM (@I0390@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

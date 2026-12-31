@@ -1,0 +1,36 @@
+id: johan_heinrich_gottfried_springorum_1812
+names:
+  given: Johan Heinrich Gottfried
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1812-08-06'
+  last_mention: '1812-08-15'
+vital_events:
+  birth: evt_birth_johan_heinrich_gottfried_springoru_1812
+  baptism: evt_baptism_johan_heinrich_gottfried_springoru_1812
+  death: null
+  burial: null
+parents:
+- person_id: johann_friedrich_springorum_1778
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0328@ / FAMC @F0190@
+- person_id: anna_wilhelmina_christina_sophia_preller
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0328@ / FAMC @F0190@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0328@
+notes: Overgenomen uit GEDCOM (@I0328@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

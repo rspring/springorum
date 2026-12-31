@@ -1,0 +1,15 @@
+id: evt_birth_august_frederik_wilhelm_springorum_1890
+event_type: birth
+person_ids:
+- august_frederik_wilhelm_springorum_1890
+date:
+  value: '1890-08-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 AUG 1890
+place: Ermelo, Transvaal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0488@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0488@); primaire bronverificatie volgt.

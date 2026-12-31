@@ -1,0 +1,42 @@
+id: thomas_diedrich_anton_springorum_1784
+names:
+  given: Thomas Diedrich Anton
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1784-09-08'
+  last_mention: '1836-04-10'
+vital_events:
+  birth: evt_birth_thomas_diedrich_anton_springorum_1_1784
+  baptism: evt_baptism_thomas_diedrich_anton_springorum_1_1784
+  death: evt_death_thomas_diedrich_anton_springorum_1_1836
+  burial: null
+parents:
+- person_id: bernhard_diedrich_springorum_1747
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0370@ / FAMC @F0188@
+- person_id: anna_clara_katharina_bothe_1751
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0370@ / FAMC @F0188@
+spouses:
+- name: Friederike Theodore Sassenhoff
+  person_id: friederike_theodore_sassenhoff
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0215@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0370@
+notes: Overgenomen uit GEDCOM (@I0370@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

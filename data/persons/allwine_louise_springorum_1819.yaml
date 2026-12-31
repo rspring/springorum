@@ -1,0 +1,36 @@
+id: allwine_louise_springorum_1819
+names:
+  given: Allwine Louise
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1819-11-04'
+  last_mention: '1819-12-02'
+vital_events:
+  birth: evt_birth_allwine_louise_springorum_1819
+  baptism: evt_baptism_allwine_louise_springorum_1819
+  death: null
+  burial: null
+parents:
+- person_id: friedrich_wilhelm_springorum_1782
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0220@ / FAMC @F0138@
+- person_id: augusta_henriette_sternenberg_1797
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0220@ / FAMC @F0138@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0220@
+notes: Overgenomen uit GEDCOM (@I0220@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

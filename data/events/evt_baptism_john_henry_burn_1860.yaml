@@ -1,0 +1,15 @@
+id: evt_baptism_john_henry_burn_1860
+event_type: baptism
+person_ids:
+- john_henry_burn_1860
+date:
+  value: '1860-09-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 SEP 1860
+place: Newcastle upon Tyne, Northumberland, England, United Kingdom
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0731@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0731@); primaire bronverificatie volgt.

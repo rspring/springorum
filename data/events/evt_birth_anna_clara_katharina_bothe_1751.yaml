@@ -1,0 +1,15 @@
+id: evt_birth_anna_clara_katharina_bothe_1751
+event_type: birth
+person_ids:
+- anna_clara_katharina_bothe_1751
+date:
+  value: 1751-09
+  precision: month
+  date_end: null
+  raw_text: SEP 1751
+place: Opherdicke
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0320@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0320@); primaire bronverificatie volgt.

@@ -1,0 +1,35 @@
+id: gustav_busche_1807
+names:
+  given: Gustav
+  surname: Büsche
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Eugenie Ottilie Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1807-08-14'
+  last_mention: '1890-03-03'
+vital_events:
+  birth: evt_birth_gustav_busche_1807
+  baptism: null
+  death: evt_death_gustav_busche_1807_1890
+  burial: null
+parents: []
+spouses:
+- name: Eugenie Ottilie Springorum
+  person_id: eugenie_ottilie_springorum_1823
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0147@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0502@
+notes: Overgenomen uit GEDCOM (@I0502@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

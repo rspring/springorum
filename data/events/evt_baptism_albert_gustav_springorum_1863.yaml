@@ -1,0 +1,15 @@
+id: evt_baptism_albert_gustav_springorum_1863
+event_type: baptism
+person_ids:
+- albert_gustav_springorum_1863
+date:
+  value: '1863-04-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 APR 1863
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0564@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0564@); primaire bronverificatie volgt.

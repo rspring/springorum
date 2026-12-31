@@ -1,0 +1,15 @@
+id: evt_baptism_clara_christine_johanna_catharina_1782
+event_type: baptism
+person_ids:
+- clara_christine_johanna_catharina_natrop_1782
+date:
+  value: '1782-10-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 OCT 1782
+place: Opherdicke
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0174@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0174@); primaire bronverificatie volgt.

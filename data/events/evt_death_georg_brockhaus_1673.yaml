@@ -1,0 +1,15 @@
+id: evt_death_georg_brockhaus_1673
+event_type: death
+person_ids:
+- georg_brockhaus
+date:
+  value: '1673'
+  precision: year
+  date_end: null
+  raw_text: '1673'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0413@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0413@); primaire bronverificatie volgt.

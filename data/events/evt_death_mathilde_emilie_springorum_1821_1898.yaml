@@ -1,0 +1,15 @@
+id: evt_death_mathilde_emilie_springorum_1821_1898
+event_type: death
+person_ids:
+- mathilde_emilie_springorum_1821
+date:
+  value: '1898-08-18'
+  precision: exact
+  date_end: null
+  raw_text: 18 AUG 1898
+place: Mühlheim am Main, Offenbach, Hessen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0221@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0221@); primaire bronverificatie volgt.

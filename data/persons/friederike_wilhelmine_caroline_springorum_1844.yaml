@@ -1,0 +1,42 @@
+id: friederike_wilhelmine_caroline_springorum_1844
+names:
+  given: Friederike Wilhelmine Caroline
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1844-06-09'
+  last_mention: '1875-03-16'
+vital_events:
+  birth: evt_birth_friederike_wilhelmine_caroline_spr_1844
+  baptism: evt_baptism_friederike_wilhelmine_caroline_spr_1844
+  death: null
+  burial: null
+parents:
+- person_id: johann_gottfried_carl_springorum_1815
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0694@ / FAMC @F0193@
+- person_id: caroline_hopstensach_1809
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0694@ / FAMC @F0193@
+spouses:
+- name: August Sudhaus
+  person_id: august_sudhaus_1838
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0327@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0694@
+notes: Overgenomen uit GEDCOM (@I0694@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

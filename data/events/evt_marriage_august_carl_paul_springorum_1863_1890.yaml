@@ -1,0 +1,16 @@
+id: evt_marriage_august_carl_paul_springorum_1863_1890
+event_type: marriage
+person_ids:
+- august_carl_paul_springorum_1863
+- lina_martin_1864
+date:
+  value: '1890-06-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 JUN 1890
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0242@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0242@); primaire bronverificatie volgt.

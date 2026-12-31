@@ -1,0 +1,42 @@
+id: carl_heinrich_melchior_springorum_1821
+names:
+  given: Carl Heinrich Melchior
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1821-09-23'
+  last_mention: '1866-07-03'
+vital_events:
+  birth: evt_birth_carl_heinrich_melchior_springorum_1821
+  baptism: evt_baptism_carl_heinrich_melchior_springorum_1821
+  death: evt_death_carl_heinrich_melchior_springorum_1866
+  burial: null
+parents:
+- person_id: moritz_cardel_wilhelm_springorum_springorum_1775
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0268@ / FAMC @F0171@
+- person_id: johanna_wilhelmina_mummenhoff_1791
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0268@ / FAMC @F0171@
+spouses:
+- name: Emma Henriette Zapp
+  person_id: emma_henriette_zapp_1831
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0172@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0268@
+notes: Overgenomen uit GEDCOM (@I0268@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

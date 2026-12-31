@@ -1,0 +1,16 @@
+id: evt_marriage_wilhelm_springorum_1874_1901
+event_type: marriage
+person_ids:
+- wilhelm_springorum_1874
+- lotte_jordan_1880
+date:
+  value: '1901-04-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 APR 1901
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0258@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0258@); primaire bronverificatie volgt.

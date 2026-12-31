@@ -1,0 +1,15 @@
+id: evt_birth_carl_wilhelm_springorum_1842
+event_type: birth
+person_ids:
+- carl_wilhelm_springorum_1842
+date:
+  value: '1842-03-21'
+  precision: exact
+  date_end: null
+  raw_text: 21 MAR 1842
+place: Crefeld, Düsseldorf, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0437@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0437@); primaire bronverificatie volgt.

@@ -1,0 +1,16 @@
+id: evt_marriage_gustav_busche_1807_1844
+event_type: marriage
+person_ids:
+- gustav_busche_1807
+- eugenie_ottilie_springorum_1823
+date:
+  value: '1844-07-31'
+  precision: exact
+  date_end: null
+  raw_text: 31 JUL 1844
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0147@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0147@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_birth_catharine_elisabeth_springorum_bol_1713
+event_type: birth
+person_ids:
+- catharine_elisabeth_springorum_bolte_1713
+date:
+  value: '1713-11-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 NOV 1713
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0526@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0526@); primaire bronverificatie volgt.

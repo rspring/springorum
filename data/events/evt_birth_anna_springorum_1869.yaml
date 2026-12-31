@@ -1,0 +1,15 @@
+id: evt_birth_anna_springorum_1869
+event_type: birth
+person_ids:
+- anna_springorum_1869
+date:
+  value: '1869-09-21'
+  precision: exact
+  date_end: null
+  raw_text: 21 SEP 1869
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0567@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0567@); primaire bronverificatie volgt.

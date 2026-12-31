@@ -1,0 +1,36 @@
+id: ernst_julius_johannes_springorum_1873
+names:
+  given: Ernst Julius Johannes
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1873-02-03'
+  last_mention: '1947'
+vital_events:
+  birth: evt_birth_ernst_julius_johannes_springorum_1_1873
+  baptism: null
+  death: evt_death_ernst_julius_johannes_springorum_1_1947
+  burial: null
+parents:
+- person_id: hermann_wilhelm_springorum_1832
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0512@ / FAMC @F0151@
+- person_id: henriette_kratz_1833
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0512@ / FAMC @F0151@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0512@
+notes: Overgenomen uit GEDCOM (@I0512@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

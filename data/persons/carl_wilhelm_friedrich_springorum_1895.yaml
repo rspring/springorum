@@ -1,0 +1,36 @@
+id: carl_wilhelm_friedrich_springorum_1895
+names:
+  given: Carl Wilhelm Friedrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1895-08-27'
+  last_mention: '1895-08-27'
+vital_events:
+  birth: evt_birth_carl_wilhelm_friedrich_springorum_1895
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: carl_wilhelm_georg_springorum_1852
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0483@ / FAMC @F0249@
+- person_id: sabine_luise_marianne_schartow_1856
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0483@ / FAMC @F0249@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0483@
+notes: Overgenomen uit GEDCOM (@I0483@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,16 @@
+id: evt_marriage_johann_bernhard_springorum_1763_1803
+event_type: marriage
+person_ids:
+- johann_bernhard_springorum_1763
+- clara_christine_johanna_catharina_natrop_1782
+date:
+  value: '1803-12-14'
+  precision: exact
+  date_end: null
+  raw_text: 14 DEC 1803
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0115@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0115@); primaire bronverificatie volgt.

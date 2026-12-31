@@ -1,0 +1,36 @@
+id: kurt_friedrich_gustav_adolf_springorum_1890
+names:
+  given: Kurt Friedrich Gustav Adolf
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1890-05-20'
+  last_mention: '1890-05-20'
+vital_events:
+  birth: evt_birth_kurt_friedrich_gustav_adolf_spring_1890
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: karl_friedrich_springorum_1845
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0499@ / FAMC @F0153@
+- person_id: johanna_julia_sophia_waldthausen_1855
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0499@ / FAMC @F0153@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0499@
+notes: Overgenomen uit GEDCOM (@I0499@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

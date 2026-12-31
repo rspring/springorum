@@ -1,0 +1,15 @@
+id: evt_birth_wilhelmine_johanne_springorum_1855
+event_type: birth
+person_ids:
+- wilhelmine_johanne_springorum_1855
+date:
+  value: '1855-07-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 JUL 1855
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0675@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0675@); primaire bronverificatie volgt.

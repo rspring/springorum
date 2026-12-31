@@ -1,0 +1,36 @@
+id: gertraud_elisabeth_springorum_1846
+names:
+  given: Gertraud Elisabeth
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1846-11-19'
+  last_mention: '1917-09-25'
+vital_events:
+  birth: evt_birth_gertraud_elisabeth_springorum_1846
+  baptism: evt_baptism_gertraud_elisabeth_springorum_1846_1847
+  death: evt_death_gertraud_elisabeth_springorum_1846_1917
+  burial: null
+parents:
+- person_id: wilhelm_springorum_1803
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0689@ / FAMC @F0224@
+- person_id: maria_gertraud_drieskamp_1806
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0689@ / FAMC @F0224@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0689@
+notes: Overgenomen uit GEDCOM (@I0689@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

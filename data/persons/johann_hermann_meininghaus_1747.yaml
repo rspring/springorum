@@ -1,0 +1,35 @@
+id: johann_hermann_meininghaus_1747
+names:
+  given: Johann Hermann
+  surname: Meininghaus
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johanna Elisabeth Philippina Springorum (generatie 5 t.o.v. Reinhard = 0); geen
+    bloedverwant van Reinhard.
+active_period:
+  first_mention: '1747-09-30'
+  last_mention: '1799-10-29'
+vital_events:
+  birth: evt_birth_johann_hermann_meininghaus_1747
+  baptism: null
+  death: evt_death_johann_hermann_meininghaus_1747_1799
+  burial: null
+parents: []
+spouses:
+- name: Johanna Elisabeth Philippina Springorum
+  person_id: johanna_elisabeth_philippina_springorum_1771
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0132@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0469@
+notes: Overgenomen uit GEDCOM (@I0469@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_death_maud_amelia_sybilla_springorum_188_1956
+event_type: death
+person_ids:
+- maud_amelia_sybilla_springorum_1885
+date:
+  value: '1956-04-22'
+  precision: exact
+  date_end: null
+  raw_text: 22 APR 1956
+place: Durban, Durban Metro, KwaZulu-Natal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0485@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0485@); primaire bronverificatie volgt.

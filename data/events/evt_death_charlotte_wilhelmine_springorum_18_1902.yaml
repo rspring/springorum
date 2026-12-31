@@ -1,0 +1,15 @@
+id: evt_death_charlotte_wilhelmine_springorum_18_1902
+event_type: death
+person_ids:
+- charlotte_wilhelmine_springorum_1830
+date:
+  value: '1902-10-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 OCT 1902
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0681@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0681@); primaire bronverificatie volgt.

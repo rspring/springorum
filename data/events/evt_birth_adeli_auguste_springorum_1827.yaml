@@ -1,0 +1,15 @@
+id: evt_birth_adeli_auguste_springorum_1827
+event_type: birth
+person_ids:
+- adeli_auguste_springorum_1827
+date:
+  value: '1827-06-21'
+  precision: exact
+  date_end: null
+  raw_text: 21 JUN 1827
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0224@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0224@); primaire bronverificatie volgt.

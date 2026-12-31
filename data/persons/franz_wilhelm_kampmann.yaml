@@ -1,0 +1,35 @@
+id: franz_wilhelm_kampmann
+names:
+  given: Franz Wilhelm
+  surname: Kampmann
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johanna Wilhelmina Henrietta Springorum (generatie 5 t.o.v. Reinhard = 0); geen
+    bloedverwant van Reinhard.
+active_period:
+  first_mention: '1794-06-12'
+  last_mention: '1794-06-12'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Johanna Wilhelmina Henrietta Springorum
+  person_id: johanna_wilhelmina_henrietta_springorum_1768
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0131@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0468@
+notes: Overgenomen uit GEDCOM (@I0468@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

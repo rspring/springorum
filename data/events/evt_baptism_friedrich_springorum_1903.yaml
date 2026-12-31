@@ -1,0 +1,15 @@
+id: evt_baptism_friedrich_springorum_1903
+event_type: baptism
+person_ids:
+- friedrich_springorum_1903
+date:
+  value: '1903-02-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 FEB 1903
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0314@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0314@); primaire bronverificatie volgt.

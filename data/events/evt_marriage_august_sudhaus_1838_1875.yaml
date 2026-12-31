@@ -1,0 +1,16 @@
+id: evt_marriage_august_sudhaus_1838_1875
+event_type: marriage
+person_ids:
+- august_sudhaus_1838
+- friederike_wilhelmine_caroline_springorum_1844
+date:
+  value: '1875-03-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 MAR 1875
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0327@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0327@); primaire bronverificatie volgt.

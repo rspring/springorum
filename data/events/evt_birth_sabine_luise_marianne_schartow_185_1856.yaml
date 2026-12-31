@@ -1,0 +1,15 @@
+id: evt_birth_sabine_luise_marianne_schartow_185_1856
+event_type: birth
+person_ids:
+- sabine_luise_marianne_schartow_1856
+date:
+  value: '1856-10-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 OCT 1856
+place: Frankfurt (Oder), Brandenburg, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0479@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0479@); primaire bronverificatie volgt.

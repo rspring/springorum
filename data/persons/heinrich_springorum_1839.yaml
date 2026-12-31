@@ -1,0 +1,42 @@
+id: heinrich_springorum_1839
+names:
+  given: Heinrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1839-08-31'
+  last_mention: '1898-01-05'
+vital_events:
+  birth: evt_birth_heinrich_springorum_1839
+  baptism: evt_baptism_heinrich_springorum_1839
+  death: evt_death_heinrich_springorum_1839_1898
+  burial: null
+parents:
+- person_id: johannes_caspar_springorum_1812
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0300@ / FAMC @F0180@
+- person_id: karoline_drese_1816
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0300@ / FAMC @F0180@
+spouses:
+- name: Luise Krüger
+  person_id: luise_kruger
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0181@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0300@
+notes: Overgenomen uit GEDCOM (@I0300@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

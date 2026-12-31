@@ -1,0 +1,16 @@
+id: evt_marriage_johann_heinrich_springorum_1795_1841
+event_type: marriage
+person_ids:
+- johann_heinrich_springorum_1795
+- anna_amalia_renckhoff_1815
+date:
+  value: '1841-08-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 AUG 1841
+place: Crefeld, Düsseldorf, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0223@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0223@); primaire bronverificatie volgt.

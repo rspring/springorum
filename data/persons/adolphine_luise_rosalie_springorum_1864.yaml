@@ -1,0 +1,36 @@
+id: adolphine_luise_rosalie_springorum_1864
+names:
+  given: Adolphine Luise Rosalie
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1864-08-05'
+  last_mention: '1889-03-08'
+vital_events:
+  birth: evt_birth_adolphine_luise_rosalie_springorum_1864
+  baptism: null
+  death: evt_death_adolphine_luise_rosalie_springorum_1889
+  burial: null
+parents:
+- person_id: wilhelm_august_hermann_hermann_springorum_1830
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0494@ / FAMC @F0160@
+- person_id: pauline_henriette_becker_1840
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0494@ / FAMC @F0160@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0494@
+notes: Overgenomen uit GEDCOM (@I0494@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

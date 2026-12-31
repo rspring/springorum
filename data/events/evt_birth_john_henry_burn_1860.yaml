@@ -1,0 +1,15 @@
+id: evt_birth_john_henry_burn_1860
+event_type: birth
+person_ids:
+- john_henry_burn_1860
+date:
+  value: '1860'
+  precision: year
+  date_end: null
+  raw_text: '1860'
+place: Newcastle On Tyne England
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0731@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0731@); primaire bronverificatie volgt.

@@ -1,0 +1,42 @@
+id: bernhard_diedrich_springorum_1747
+names:
+  given: Bernhard Diedrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: 1747-12
+  last_mention: '1797-07-29'
+vital_events:
+  birth: evt_birth_bernhard_diedrich_springorum_1747
+  baptism: evt_baptism_bernhard_diedrich_springorum_1747
+  death: evt_death_bernhard_diedrich_springorum_1747_1797
+  burial: null
+parents:
+- person_id: bernhard_friedrich_springorum_1693
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0319@ / FAMC @F0168@
+- person_id: katharina_elisabeth_wunnemann
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0319@ / FAMC @F0168@
+spouses:
+- name: Anna Clara Katharina Bothe
+  person_id: anna_clara_katharina_bothe_1751
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0188@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0319@
+notes: Overgenomen uit GEDCOM (@I0319@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

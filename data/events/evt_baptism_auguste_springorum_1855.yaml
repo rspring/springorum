@@ -1,0 +1,15 @@
+id: evt_baptism_auguste_springorum_1855
+event_type: baptism
+person_ids:
+- auguste_springorum_1855
+date:
+  value: '1855-09-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 SEP 1855
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0367@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0367@); primaire bronverificatie volgt.

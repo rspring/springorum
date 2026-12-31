@@ -1,0 +1,15 @@
+id: evt_baptism_theodor_daniel_hermann_springorum_1826
+event_type: baptism
+person_ids:
+- theodor_daniel_hermann_springorum_1826
+date:
+  value: '1826-09-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 SEP 1826
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0235@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0235@); primaire bronverificatie volgt.

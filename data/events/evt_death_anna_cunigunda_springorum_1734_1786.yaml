@@ -1,0 +1,15 @@
+id: evt_death_anna_cunigunda_springorum_1734_1786
+event_type: death
+person_ids:
+- anna_cunigunda_springorum_1734
+date:
+  value: '1786-04-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 APR 1786
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0251@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0251@); primaire bronverificatie volgt.

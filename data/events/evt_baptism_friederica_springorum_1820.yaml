@@ -1,0 +1,15 @@
+id: evt_baptism_friederica_springorum_1820
+event_type: baptism
+person_ids:
+- friederica_springorum_1820
+date:
+  value: '1820-12-31'
+  precision: exact
+  date_end: null
+  raw_text: 31 DEC 1820
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0318@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0318@); primaire bronverificatie volgt.

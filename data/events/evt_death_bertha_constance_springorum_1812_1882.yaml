@@ -1,0 +1,15 @@
+id: evt_death_bertha_constance_springorum_1812_1882
+event_type: death
+person_ids:
+- bertha_constance_springorum_1812
+date:
+  value: '1882-02-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 FEB 1882
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0218@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0218@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_birth_wilhelm_julius_moeller_1815
+event_type: birth
+person_ids:
+- wilhelm_julius_moeller_1815
+date:
+  value: '1815-05-09'
+  precision: exact
+  date_end: null
+  raw_text: 9 MAY 1815
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0501@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0501@); primaire bronverificatie volgt.

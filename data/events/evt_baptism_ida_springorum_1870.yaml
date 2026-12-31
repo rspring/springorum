@@ -1,0 +1,15 @@
+id: evt_baptism_ida_springorum_1870
+event_type: baptism
+person_ids:
+- ida_springorum_1870
+date:
+  value: '1870-07-22'
+  precision: exact
+  date_end: null
+  raw_text: 22 JUL 1870
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0740@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0740@); primaire bronverificatie volgt.

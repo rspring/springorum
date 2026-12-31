@@ -1,0 +1,35 @@
+id: wilhelm_johann_adam_anton_coerschulte_1810
+names:
+  given: Wilhelm Johann Adam Anton
+  surname: Coerschulte
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Justina Wilhelmiena Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1810-12-11'
+  last_mention: '1848-08-09'
+vital_events:
+  birth: evt_birth_wilhelm_johann_adam_anton_coerschu_1810
+  baptism: null
+  death: evt_death_wilhelm_johann_adam_anton_coerschu_1848
+  burial: null
+parents: []
+spouses:
+- name: Justina Wilhelmiena Springorum
+  person_id: justina_wilhelmiena_springorum_1822
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0194@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0432@
+notes: Overgenomen uit GEDCOM (@I0432@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

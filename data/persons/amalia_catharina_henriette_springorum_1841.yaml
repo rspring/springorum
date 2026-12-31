@@ -1,0 +1,36 @@
+id: amalia_catharina_henriette_springorum_1841
+names:
+  given: Amalia Catharina Henriette
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1841-02-20'
+  last_mention: '1915-10-06'
+vital_events:
+  birth: evt_birth_amalia_catharina_henriette_springo_1841
+  baptism: evt_baptism_amalia_catharina_henriette_springo_1841
+  death: evt_death_amalia_catharina_henriette_springo_1915
+  burial: null
+parents:
+- person_id: wilhelm_springorum_1803
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0687@ / FAMC @F0224@
+- person_id: maria_gertraud_drieskamp_1806
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0687@ / FAMC @F0224@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0687@
+notes: Overgenomen uit GEDCOM (@I0687@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

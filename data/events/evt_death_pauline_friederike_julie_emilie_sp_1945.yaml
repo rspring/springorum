@@ -1,0 +1,15 @@
+id: evt_death_pauline_friederike_julie_emilie_sp_1945
+event_type: death
+person_ids:
+- pauline_friederike_julie_emilie_springorum_1873
+date:
+  value: '1945-11-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 NOV 1945
+place: Elberfeld, Wuppertal, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0337@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0337@); primaire bronverificatie volgt.

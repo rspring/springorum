@@ -1,0 +1,42 @@
+id: johannes_caspar_springorum_1812
+names:
+  given: Johannes Caspar
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1812-11-16'
+  last_mention: '1893-05-08'
+vital_events:
+  birth: evt_birth_johannes_caspar_springorum_1812
+  baptism: evt_baptism_johannes_caspar_springorum_1812
+  death: evt_death_johannes_caspar_springorum_1812_1893
+  burial: null
+parents:
+- person_id: johannes_abraham_springorum_1777
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0299@ / FAMC @F0179@
+- person_id: maria_catharina_pfeil_1780
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0299@ / FAMC @F0179@
+spouses:
+- name: Karoline Drese
+  person_id: karoline_drese_1816
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0180@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0299@
+notes: Overgenomen uit GEDCOM (@I0299@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

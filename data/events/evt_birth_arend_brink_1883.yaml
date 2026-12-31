@@ -1,0 +1,15 @@
+id: evt_birth_arend_brink_1883
+event_type: birth
+person_ids:
+- arend_brink_1883
+date:
+  value: '1883-03-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 MAR 1883
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0732@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0732@); primaire bronverificatie volgt.

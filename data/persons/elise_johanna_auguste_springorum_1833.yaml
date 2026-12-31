@@ -1,0 +1,36 @@
+id: elise_johanna_auguste_springorum_1833
+names:
+  given: Elise Johanna Auguste
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1833-10-24'
+  last_mention: '1833-11-08'
+vital_events:
+  birth: evt_birth_elise_johanna_auguste_springorum_1_1833
+  baptism: evt_baptism_elise_johanna_auguste_springorum_1_1833
+  death: null
+  burial: null
+parents:
+- person_id: hermann_heinrich_wilhelm_springorum_1790
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0239@ / FAMC @F0134@
+- person_id: rosalia_schnabel_1802
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0239@ / FAMC @F0134@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0239@
+notes: Overgenomen uit GEDCOM (@I0239@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

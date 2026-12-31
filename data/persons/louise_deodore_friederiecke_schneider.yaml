@@ -1,0 +1,35 @@
+id: louise_deodore_friederiecke_schneider
+names:
+  given: Louise Deodore Friederiecke
+  surname: Schneider
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Thomas Diedrich Friedrich Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1843-09-07'
+  last_mention: '1843-09-07'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Thomas Diedrich Friedrich Springorum
+  person_id: thomas_diedrich_friedrich_springorum_1806
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0191@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0394@
+notes: Overgenomen uit GEDCOM (@I0394@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

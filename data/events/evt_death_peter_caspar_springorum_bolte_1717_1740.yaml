@@ -1,0 +1,15 @@
+id: evt_death_peter_caspar_springorum_bolte_1717_1740
+event_type: death
+person_ids:
+- peter_caspar_springorum_bolte_1717
+date:
+  value: '1740-07-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 JUL 1740
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0528@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0528@); primaire bronverificatie volgt.

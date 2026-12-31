@@ -1,0 +1,15 @@
+id: evt_birth_ernst_julius_johannes_springorum_1_1873
+event_type: birth
+person_ids:
+- ernst_julius_johannes_springorum_1873
+date:
+  value: '1873-02-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 FEB 1873
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0512@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0512@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_birth_joan_clement_1903
+event_type: birth
+person_ids:
+- joan_clement_1903
+date:
+  value: '1903-12-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 DEC 1903
+place: Brookline, Brookline, Norfolk, Massachusetts, United States
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0725@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0725@); primaire bronverificatie volgt.

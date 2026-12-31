@@ -1,0 +1,15 @@
+id: evt_birth_casper_karl_gustav_springorum_1872
+event_type: birth
+person_ids:
+- casper_karl_gustav_springorum_1872
+date:
+  value: '1872-01-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 JAN 1872
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0568@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0568@); primaire bronverificatie volgt.

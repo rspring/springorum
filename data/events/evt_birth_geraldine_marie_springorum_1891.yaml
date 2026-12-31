@@ -1,0 +1,15 @@
+id: evt_birth_geraldine_marie_springorum_1891
+event_type: birth
+person_ids:
+- geraldine_marie_springorum_1891
+date:
+  value: '1891-04-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 APR 1891
+place: Ermelo, Transvaal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0489@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0489@); primaire bronverificatie volgt.

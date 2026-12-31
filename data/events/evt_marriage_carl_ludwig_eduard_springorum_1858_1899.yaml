@@ -1,0 +1,16 @@
+id: evt_marriage_carl_ludwig_eduard_springorum_1858_1899
+event_type: marriage
+person_ids:
+- carl_ludwig_eduard_springorum_1858
+- anna_ottilie_emilie_gerold_1872
+date:
+  value: '1899-05-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 MAY 1899
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0381@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0381@); primaire bronverificatie volgt.

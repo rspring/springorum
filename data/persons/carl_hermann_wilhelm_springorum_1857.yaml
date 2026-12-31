@@ -1,0 +1,42 @@
+id: carl_hermann_wilhelm_springorum_1857
+names:
+  given: Carl Hermann Wilhelm
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1857-03-16'
+  last_mention: '1911-01-27'
+vital_events:
+  birth: evt_birth_carl_hermann_wilhelm_springorum_18_1857
+  baptism: null
+  death: evt_death_carl_hermann_wilhelm_springorum_18_1911
+  burial: null
+parents:
+- person_id: wilhelm_august_hermann_hermann_springorum_1830
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0245@ / FAMC @F0158@
+- person_id: amalie_friedrike_schuberknecht_1824
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0245@ / FAMC @F0158@
+spouses:
+- name: Maria Anna de Gier
+  person_id: maria_anna_de_gier_1859
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0248@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0245@
+notes: Overgenomen uit GEDCOM (@I0245@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

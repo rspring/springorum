@@ -1,0 +1,15 @@
+id: evt_birth_theodore_caroline_schneider_1814
+event_type: birth
+person_ids:
+- theodore_caroline_schneider_1814
+date:
+  value: '1814-01-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 JAN 1814
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0392@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0392@); primaire bronverificatie volgt.

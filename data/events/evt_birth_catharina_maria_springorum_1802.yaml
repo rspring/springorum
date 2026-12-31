@@ -1,0 +1,15 @@
+id: evt_birth_catharina_maria_springorum_1802
+event_type: birth
+person_ids:
+- catharina_maria_springorum_1802
+date:
+  value: '1802-06-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 JUN 1802
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0294@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0294@); primaire bronverificatie volgt.

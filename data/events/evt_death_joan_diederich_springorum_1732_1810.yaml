@@ -1,0 +1,15 @@
+id: evt_death_joan_diederich_springorum_1732_1810
+event_type: death
+person_ids:
+- joan_diederich_springorum_1732
+date:
+  value: '1810-08-06'
+  precision: exact
+  date_end: null
+  raw_text: 6 AUG 1810
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0925@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0925@); primaire bronverificatie volgt.

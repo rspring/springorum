@@ -1,0 +1,15 @@
+id: evt_birth_johann_schriver_1418
+event_type: birth
+person_ids:
+- johann_schriver_1418
+date:
+  value: '1418'
+  precision: circa
+  date_end: null
+  raw_text: ABT 1418
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0995@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0995@); primaire bronverificatie volgt.

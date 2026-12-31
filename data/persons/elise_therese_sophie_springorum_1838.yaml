@@ -1,0 +1,36 @@
+id: elise_therese_sophie_springorum_1838
+names:
+  given: Elise Therese Sophie
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1838-09-22'
+  last_mention: '1838-10-25'
+vital_events:
+  birth: evt_birth_elise_therese_sophie_springorum_18_1838
+  baptism: evt_baptism_elise_therese_sophie_springorum_18_1838
+  death: null
+  burial: null
+parents:
+- person_id: hermann_heinrich_wilhelm_springorum_1790
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0240@ / FAMC @F0134@
+- person_id: rosalia_schnabel_1802
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0240@ / FAMC @F0134@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0240@
+notes: Overgenomen uit GEDCOM (@I0240@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

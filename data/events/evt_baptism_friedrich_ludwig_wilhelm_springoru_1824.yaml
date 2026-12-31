@@ -1,0 +1,15 @@
+id: evt_baptism_friedrich_ludwig_wilhelm_springoru_1824
+event_type: baptism
+person_ids:
+- friedrich_ludwig_wilhelm_springorum_1824
+date:
+  value: '1824-12-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 DEC 1824
+place: Dortmund, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0450@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0450@); primaire bronverificatie volgt.

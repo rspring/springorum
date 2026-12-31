@@ -1,0 +1,15 @@
+id: evt_death_wilhelm_rudolf_merten_1821_1890
+event_type: death
+person_ids:
+- wilhelm_rudolf_merten_1821
+date:
+  value: '1890-06-06'
+  precision: exact
+  date_end: null
+  raw_text: 6 JUN 1890
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0473@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0473@); primaire bronverificatie volgt.

@@ -1,0 +1,42 @@
+id: adeli_auguste_springorum_1827
+names:
+  given: Adeli Auguste
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1827-06-21'
+  last_mention: '1897-06-02'
+vital_events:
+  birth: evt_birth_adeli_auguste_springorum_1827
+  baptism: evt_baptism_adeli_auguste_springorum_1827
+  death: evt_death_adeli_auguste_springorum_1827_1897
+  burial: null
+parents:
+- person_id: friedrich_wilhelm_springorum_1782
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0224@ / FAMC @F0138@
+- person_id: augusta_henriette_sternenberg_1797
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0224@ / FAMC @F0138@
+spouses:
+- name: Julius Moeller
+  person_id: julius_moeller_1817
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0149@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0224@
+notes: Overgenomen uit GEDCOM (@I0224@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

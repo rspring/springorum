@@ -1,0 +1,44 @@
+id: johannes_peter_caspar_springorum_1784
+names:
+  given: Johannes Peter Caspar
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1784-04-29'
+  last_mention: '1820-03-23'
+vital_events:
+  birth: evt_birth_johannes_peter_caspar_springorum_1_1784
+  baptism: evt_baptism_johannes_peter_caspar_springorum_1_1784
+  death: null
+  burial: null
+parents:
+- person_id: johann_david_springorum_1760
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0277@ / FAMC @F0174@
+- person_id: maria_catharina_wuesterfeld
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0277@ / FAMC @F0174@
+spouses:
+- name: Maria Catharina Christina Hageman
+  person_id: maria_catharina_christina_hageman_1787
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0175@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0277@
+notes: 'Overgenomen uit GEDCOM (@I0277@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist. CHRONOLOGISCHE TEGENSTRIJDIGHEID IN GEDCOM: INDI @I0277@ geeft overlijden 23-03-1820
+  te Dahlhausen/Schwelm, maar in FAM @F0175@ staan nog kinderen uit 1822 en 1827. Sterfdatum is daarom losgekoppeld
+  van vital_events.death en gemarkeerd als conflict tot primaire controle in kerkboek Schwelm.'

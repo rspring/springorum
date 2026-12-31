@@ -1,0 +1,15 @@
+id: evt_death_johann_schriver_1418_1490
+event_type: death
+person_ids:
+- johann_schriver_1418
+date:
+  value: '1490'
+  precision: circa
+  date_end: null
+  raw_text: ABT 1490
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0995@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0995@); primaire bronverificatie volgt.

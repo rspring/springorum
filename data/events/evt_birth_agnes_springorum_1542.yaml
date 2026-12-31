@@ -1,0 +1,15 @@
+id: evt_birth_agnes_springorum_1542
+event_type: birth
+person_ids:
+- agnes_springorum_1542
+date:
+  value: '1542'
+  precision: year
+  date_end: null
+  raw_text: '1542'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0994@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0994@); primaire bronverificatie volgt.

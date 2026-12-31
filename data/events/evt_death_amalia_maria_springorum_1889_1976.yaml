@@ -1,0 +1,15 @@
+id: evt_death_amalia_maria_springorum_1889_1976
+event_type: death
+person_ids:
+- amalia_maria_springorum_1889
+date:
+  value: 1976-12
+  precision: month
+  date_end: null
+  raw_text: DEC 1976
+place: Transvaal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0487@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0487@); primaire bronverificatie volgt.

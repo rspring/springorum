@@ -1,0 +1,37 @@
+id: wilhelmine_caroline_springorum_1846
+names:
+  given: Wilhelmine Caroline
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1846-01-23'
+  last_mention: 1927-01
+vital_events:
+  birth: evt_birth_wilhelmine_caroline_springorum_184_1846
+  baptism: null
+  death: evt_death_wilhelmine_caroline_springorum_184_1927
+  burial: null
+parents:
+- person_id: caspar_wilhelm_springorum_1817
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0737@ / FAMC @F0176@
+- person_id: louise_dickhaus
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0737@ / FAMC @F0176@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0737@
+notes: 'Overgenomen uit GEDCOM (@I0737@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist. Let op: GEDCOM noemt CHR 1 JUN 1862 te Schwelm op 16-jarige leeftijd; betreft
+  vermoedelijk Konfirmation (vastgelegd als event_type: other) en geen kinderdoop.'

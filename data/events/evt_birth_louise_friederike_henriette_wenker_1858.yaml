@@ -1,0 +1,15 @@
+id: evt_birth_louise_friederike_henriette_wenker_1858
+event_type: birth
+person_ids:
+- louise_friederike_henriette_wenker_1858
+date:
+  value: '1858-12-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 DEC 1858
+place: Hörde, Dortmund, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0289@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0289@); primaire bronverificatie volgt.

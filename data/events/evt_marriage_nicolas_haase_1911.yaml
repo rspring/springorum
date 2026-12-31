@@ -1,0 +1,16 @@
+id: evt_marriage_nicolas_haase_1911
+event_type: marriage
+person_ids:
+- nicolas_haase
+- ruth_amalie_dorothea_springorum_1890
+date:
+  value: '1911-05-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 MAY 1911
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0250@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0250@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_death_emma_schmoll_1898_1961
+event_type: death
+person_ids:
+- emma_schmoll_1898
+date:
+  value: '1961-01-14'
+  precision: exact
+  date_end: null
+  raw_text: 14 JAN 1961
+place: Barmen, Wuppertal, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0813@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0813@); primaire bronverificatie volgt.

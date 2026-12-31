@@ -1,0 +1,16 @@
+id: evt_marriage_otto_gotthilf_kull_1938_1963
+event_type: marriage
+person_ids:
+- otto_gotthilf_kull_1938
+- inge_springorum_1935
+date:
+  value: '1963-05-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 MAY 1963
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0184@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0184@); primaire bronverificatie volgt.

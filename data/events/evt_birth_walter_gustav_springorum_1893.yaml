@@ -1,0 +1,15 @@
+id: evt_birth_walter_gustav_springorum_1893
+event_type: birth
+person_ids:
+- walter_gustav_springorum_1893
+date:
+  value: '1893-11-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 NOV 1893
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0309@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0309@); primaire bronverificatie volgt.

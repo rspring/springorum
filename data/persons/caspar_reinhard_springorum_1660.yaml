@@ -24,21 +24,25 @@ parents:
   claim_id: null
   sources:
   - source_id: hoefken_1932_vol1
-    location: "PDF 48, 50 / gedrukt pp. 35, 37"
+    location: PDF 48, 50 / gedrukt pp. 35, 37
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 13, 15 / gedrukt pp. 7, 9"
+    location: PDF 13, 15 / gedrukt pp. 7, 9
 spouses:
-- name: "Anna Catharina / Anna Margarete Mayland (geb. sept. 1659, † 3 feb. 1736 Herdecke; huw. ca. 1685)"
-  person_id: null
+- name: Anna Catharina / Anna Margarete Mayland (geb. sept. 1659, † 3 feb. 1736 Herdecke; huw. ca. 1685)
+  person_id: anna_margaretha_mayland_1659
   status: secondary_only
   sources:
   - source_id: hoefken_1932_vol1
-    location: "PDF 50 / gedrukt p. 37 ('Anna Margarete Mailand')"
+    location: PDF 50 / gedrukt p. 37 ('Anna Margarete Mailand')
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 15 / gedrukt p. 9 ('Anna Catharina Mayland', via Familienbuch Zahn 1850)"
+    location: PDF 15 / gedrukt p. 9 ('Anna Catharina Mayland', via Familienbuch Zahn 1850)
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0122@
 sources:
 - source_id: hoefken_1932_vol1
-  location: "PDF 48, 50 / gedrukt pp. 35, 37"
+  location: PDF 48, 50 / gedrukt pp. 35, 37
 - source_id: hoefken_vol2_1700_1800
-  location: "PDF 13, 15 / gedrukt pp. 7, 9"
-notes: "Oudste zoon van Pastor Johannes, gedoopt te Wetter op 18 maart 1660 (tijdens zijn vaders vicariaat); landbouwer op de Mayland-hof te Wickede en stamvater van de Herdecke-tak (via zoon Johann Bernhard sr.). Voornaamsverschil echtgenote (Margarete vs. Catharina) valt onder RB-012."
+  location: PDF 13, 15 / gedrukt pp. 7, 9
+notes: Oudste zoon van Pastor Johannes, gedoopt te Wetter op 18 maart 1660 (tijdens zijn vaders vicariaat); landbouwer
+  op de Mayland-hof te Wickede en stamvater van de Herdecke-tak (via zoon Johann Bernhard sr.). Voornaamsverschil
+  echtgenote (Margarete vs. Catharina) valt onder RB-012.

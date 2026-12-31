@@ -1,0 +1,36 @@
+id: johan_heinrich_wilhelm_springorum_1741
+names:
+  given: Johan Heinrich Wilhelm
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: '1741-01-17'
+  last_mention: '1742-02-20'
+vital_events:
+  birth: evt_birth_johan_heinrich_wilhelm_springorum_1741
+  baptism: null
+  death: evt_death_johan_heinrich_wilhelm_springorum_1742
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1696
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0253@ / FAMC @F0120@
+- person_id: gertrud_elisabeth_brenschede_1694
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0253@ / FAMC @F0120@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0253@
+notes: Overgenomen uit GEDCOM (@I0253@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

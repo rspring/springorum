@@ -1,0 +1,15 @@
+id: evt_birth_wilhelm_springorum_1874
+event_type: birth
+person_ids:
+- wilhelm_springorum_1874
+date:
+  value: '1874-04-29'
+  precision: exact
+  date_end: null
+  raw_text: 29 APR 1874
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0513@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0513@); primaire bronverificatie volgt.

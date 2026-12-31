@@ -1,0 +1,15 @@
+id: evt_birth_franz_eduard_karl_ludwig_muller_18_1800
+event_type: birth
+person_ids:
+- franz_eduard_karl_ludwig_muller_1800
+date:
+  value: '1800-05-05'
+  precision: exact
+  date_end: null
+  raw_text: 5 MAY 1800
+place: Sassendorf
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0523@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0523@); primaire bronverificatie volgt.

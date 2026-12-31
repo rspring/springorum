@@ -1,0 +1,15 @@
+id: evt_baptism_elise_therese_sophie_springorum_18_1838
+event_type: baptism
+person_ids:
+- elise_therese_sophie_springorum_1838
+date:
+  value: '1838-10-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 OCT 1838
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0240@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0240@); primaire bronverificatie volgt.

@@ -1,0 +1,16 @@
+id: evt_marriage_paul_moritz_springorum_1867_1908
+event_type: marriage
+person_ids:
+- paul_moritz_springorum_1867
+- lucie_margarethe_theodora_barthold_1884
+date:
+  value: '1908-04-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 APR 1908
+place: Halberstadt, Saksen-Anhalt, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0245@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0245@); primaire bronverificatie volgt.

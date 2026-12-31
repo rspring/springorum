@@ -1,0 +1,16 @@
+id: evt_marriage_august_jager_1869_1898
+event_type: marriage
+person_ids:
+- august_jager_1869
+- pauline_friederike_julie_emilie_springorum_1873
+date:
+  value: '1898-11-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 NOV 1898
+place: Elberfeld, Wuppertal, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0197@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0197@); primaire bronverificatie volgt.

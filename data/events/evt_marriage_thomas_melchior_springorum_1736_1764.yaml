@@ -1,0 +1,16 @@
+id: evt_marriage_thomas_melchior_springorum_1736_1764
+event_type: marriage
+person_ids:
+- thomas_melchior_springorum_1736
+- jannae_mariae_duallman
+date:
+  value: '1764-04-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 APR 1764
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0170@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0170@); primaire bronverificatie volgt.

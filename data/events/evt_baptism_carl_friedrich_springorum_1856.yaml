@@ -1,0 +1,15 @@
+id: evt_baptism_carl_friedrich_springorum_1856
+event_type: baptism
+person_ids:
+- carl_friedrich_springorum_1856
+date:
+  value: '1856-03-08'
+  precision: exact
+  date_end: null
+  raw_text: 8 MAR 1856
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0744@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0744@); primaire bronverificatie volgt.

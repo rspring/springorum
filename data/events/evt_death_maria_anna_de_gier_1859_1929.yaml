@@ -1,0 +1,15 @@
+id: evt_death_maria_anna_de_gier_1859_1929
+event_type: death
+person_ids:
+- maria_anna_de_gier_1859
+date:
+  value: '1929-08-22'
+  precision: exact
+  date_end: null
+  raw_text: 22 AUG 1929
+place: Rossburgh, Durban, Natal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0484@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0484@); primaire bronverificatie volgt.

@@ -1,0 +1,35 @@
+id: anna_buhren
+names:
+  given: Anna
+  surname: Bühren
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Heinrich Johann Springorum (generatie 3 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: null
+  last_mention: null
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Heinrich Johann Springorum
+  person_id: heinrich_johann_springorum_1698
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0395@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0952@
+notes: Overgenomen uit GEDCOM (@I0952@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

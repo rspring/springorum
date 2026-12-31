@@ -1,0 +1,15 @@
+id: evt_baptism_amalie_friedrike_schuberknecht_182_1824
+event_type: baptism
+person_ids:
+- amalie_friedrike_schuberknecht_1824
+date:
+  value: '1824-07-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 JUL 1824
+place: Mannheim, Baden, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0242@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0242@); primaire bronverificatie volgt.

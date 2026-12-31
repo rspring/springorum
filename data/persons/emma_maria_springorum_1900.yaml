@@ -1,0 +1,36 @@
+id: emma_maria_springorum_1900
+names:
+  given: Emma Maria
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1900-03-04'
+  last_mention: '1900-03-04'
+vital_events:
+  birth: evt_birth_emma_maria_springorum_1900
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: carl_gustav_ferdinand_springorum_1862
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0872@ / FAMC @F0382@
+- person_id: emma_viebahn_1876
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0872@ / FAMC @F0382@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0872@
+notes: Overgenomen uit GEDCOM (@I0872@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

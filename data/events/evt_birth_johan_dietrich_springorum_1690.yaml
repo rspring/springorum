@@ -1,0 +1,15 @@
+id: evt_birth_johan_dietrich_springorum_1690
+event_type: birth
+person_ids:
+- johan_dietrich_springorum_1690
+date:
+  value: '1690-12-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 DEC 1690
+place: Wickede, Arnsberg, NRW, Germany
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0255@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0255@); primaire bronverificatie volgt.

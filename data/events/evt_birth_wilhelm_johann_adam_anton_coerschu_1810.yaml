@@ -1,0 +1,15 @@
+id: evt_birth_wilhelm_johann_adam_anton_coerschu_1810
+event_type: birth
+person_ids:
+- wilhelm_johann_adam_anton_coerschulte_1810
+date:
+  value: '1810-12-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 DEC 1810
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0432@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0432@); primaire bronverificatie volgt.

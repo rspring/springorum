@@ -1,0 +1,36 @@
+id: catharine_elisabeth_springorum_bolte_1713
+names:
+  given: Catharine Elisabeth Springorum
+  surname: Bolte
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 3
+estimated_generation: null
+active_period:
+  first_mention: '1713-11-28'
+  last_mention: '1713-11-28'
+vital_events:
+  birth: evt_birth_catharine_elisabeth_springorum_bol_1713
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: bernhard_jacob_springorum_langendreer
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0526@ / FAMC @F0196@
+- person_id: margarete_bolte
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0526@ / FAMC @F0196@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0526@
+notes: Overgenomen uit GEDCOM (@I0526@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

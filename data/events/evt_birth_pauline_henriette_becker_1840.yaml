@@ -1,0 +1,15 @@
+id: evt_birth_pauline_henriette_becker_1840
+event_type: birth
+person_ids:
+- pauline_henriette_becker_1840
+date:
+  value: '1840-10-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 OCT 1840
+place: Stolberg Kreis Sangerhausen
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0246@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0246@); primaire bronverificatie volgt.

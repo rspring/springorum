@@ -1,0 +1,15 @@
+id: evt_birth_marie_kuppers_1770
+event_type: birth
+person_ids:
+- marie_kuppers_1770
+date:
+  value: '1770'
+  precision: circa
+  date_end: null
+  raw_text: ABT 1770
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0388@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0388@); primaire bronverificatie volgt.

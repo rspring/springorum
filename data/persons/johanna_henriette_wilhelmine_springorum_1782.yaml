@@ -1,0 +1,36 @@
+id: johanna_henriette_wilhelmine_springorum_1782
+names:
+  given: Johanna Henriette Wilhelmine
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1782-09-24'
+  last_mention: '1783-09-26'
+vital_events:
+  birth: evt_birth_johanna_henriette_wilhelmine_sprin_1782
+  baptism: evt_baptism_johanna_henriette_wilhelmine_sprin_1782
+  death: evt_death_johanna_henriette_wilhelmine_sprin_1783
+  burial: null
+parents:
+- person_id: bernhard_diedrich_springorum_1747
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0371@ / FAMC @F0188@
+- person_id: anna_clara_katharina_bothe_1751
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0371@ / FAMC @F0188@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0371@
+notes: Overgenomen uit GEDCOM (@I0371@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

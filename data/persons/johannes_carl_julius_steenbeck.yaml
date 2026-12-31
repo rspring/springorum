@@ -1,0 +1,36 @@
+id: johannes_carl_julius_steenbeck
+names:
+  given: Johannes Carl Julius
+  surname: Steenbeck
+  call: Jean
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Ottilie Rosalie Amalie Springorum (generatie 7 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1892-03-02'
+  last_mention: '1892-03-02'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Ottilie Rosalie Amalie Springorum
+  person_id: ottilie_rosalie_amalie_springorum_1860
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0241@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0474@
+notes: Overgenomen uit GEDCOM (@I0474@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

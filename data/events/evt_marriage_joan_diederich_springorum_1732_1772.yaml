@@ -1,0 +1,16 @@
+id: evt_marriage_joan_diederich_springorum_1732_1772
+event_type: marriage
+person_ids:
+- joan_diederich_springorum_1732
+- anna_catharina_holtzhey_1738
+date:
+  value: '1772-05-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 MAY 1772
+place: Weesp, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0332@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0332@); primaire bronverificatie volgt.

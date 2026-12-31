@@ -1,0 +1,36 @@
+id: mechthild_paula_theodora_springorum_1919
+names:
+  given: Mechthild Paula Theodora
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1919-02-01'
+  last_mention: '1919-02-01'
+vital_events:
+  birth: evt_birth_mechthild_paula_theodora_springoru_1919
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: paul_moritz_springorum_1867
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0849@ / FAMC @F0245@
+- person_id: lucie_margarethe_theodora_barthold_1884
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0849@ / FAMC @F0245@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0849@
+notes: Overgenomen uit GEDCOM (@I0849@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

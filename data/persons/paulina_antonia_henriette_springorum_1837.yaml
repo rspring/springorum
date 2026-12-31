@@ -1,0 +1,42 @@
+id: paulina_antonia_henriette_springorum_1837
+names:
+  given: Paulina Antonia Henriette
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1837-07-18'
+  last_mention: '1866'
+vital_events:
+  birth: evt_birth_paulina_antonia_henriette_springor_1837
+  baptism: evt_baptism_paulina_antonia_henriette_springor_1837
+  death: evt_death_paulina_antonia_henriette_springor_1866
+  burial: null
+parents:
+- person_id: friedrich_wilhelm_springorum_1782
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0229@ / FAMC @F0138@
+- person_id: augusta_henriette_sternenberg_1797
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0229@ / FAMC @F0138@
+spouses:
+- name: August Friedrich Georg Disselhoff
+  person_id: august_friedrich_georg_disselhoff_1829
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0152@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0229@
+notes: Overgenomen uit GEDCOM (@I0229@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

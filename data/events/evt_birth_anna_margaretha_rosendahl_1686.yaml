@@ -1,0 +1,15 @@
+id: evt_birth_anna_margaretha_rosendahl_1686
+event_type: birth
+person_ids:
+- anna_margaretha_rosendahl_1686
+date:
+  value: '1686-06-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 JUN 1686
+place: Wetter, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0962@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0962@); primaire bronverificatie volgt.

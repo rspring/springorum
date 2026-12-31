@@ -1,0 +1,15 @@
+id: evt_baptism_pauline_kukiolczinski_1901
+event_type: baptism
+person_ids:
+- pauline_kukiolczinski_1901
+date:
+  value: '1901-02-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 FEB 1901
+place: St. Barbara Essen (Kray)
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0306@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0306@); primaire bronverificatie volgt.

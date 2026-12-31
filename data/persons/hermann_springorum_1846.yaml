@@ -1,0 +1,36 @@
+id: hermann_springorum_1846
+names:
+  given: Hermann
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1846-08-12'
+  last_mention: '1846-08-12'
+vital_events:
+  birth: evt_birth_hermann_springorum_1846
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_heinrich_springorum_1795
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0440@ / FAMC @F0223@
+- person_id: anna_amalia_renckhoff_1815
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0440@ / FAMC @F0223@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0440@
+notes: Overgenomen uit GEDCOM (@I0440@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

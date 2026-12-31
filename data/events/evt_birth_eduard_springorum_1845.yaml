@@ -1,0 +1,15 @@
+id: evt_birth_eduard_springorum_1845
+event_type: birth
+person_ids:
+- eduard_springorum_1845
+date:
+  value: '1845-03-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 MAR 1845
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0364@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0364@); primaire bronverificatie volgt.

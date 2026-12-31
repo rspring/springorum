@@ -1,0 +1,16 @@
+id: evt_marriage_johann_friedrich_springorum_1672_1710
+event_type: marriage
+person_ids:
+- johann_friedrich_springorum_1672
+- anna_josine_guda_vaerst_1693
+date:
+  value: '1710-02-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 FEB 1710
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0195@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0195@); primaire bronverificatie volgt.

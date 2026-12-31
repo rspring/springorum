@@ -1,0 +1,35 @@
+id: anna_catharina_holtzhey_1738
+names:
+  given: Anna Catharina
+  surname: Holtzhey
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Joan Diederich (Didrig) Springorum (generatie 4 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1738'
+  last_mention: '1815-12-02'
+vital_events:
+  birth: evt_birth_anna_catharina_holtzhey_1738
+  baptism: null
+  death: evt_death_anna_catharina_holtzhey_1738_1815
+  burial: null
+parents: []
+spouses:
+- name: Joan Diederich (Didrig) Springorum
+  person_id: joan_diederich_springorum_1732
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0332@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0706@
+notes: Overgenomen uit GEDCOM (@I0706@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

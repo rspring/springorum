@@ -1,0 +1,15 @@
+id: evt_baptism_johann_bernhard_springorum_1763
+event_type: baptism
+person_ids:
+- johann_bernhard_springorum_1763
+date:
+  value: '1763-09-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 SEP 1763
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0173@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0173@); primaire bronverificatie volgt.

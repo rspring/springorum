@@ -1,0 +1,42 @@
+id: ernst_carl_springorum_1861
+names:
+  given: Ernst Carl
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1861-02-23'
+  last_mention: '1943-02-01'
+vital_events:
+  birth: evt_birth_ernst_carl_springorum_1861
+  baptism: evt_baptism_ernst_carl_springorum_1861
+  death: evt_death_ernst_carl_springorum_1861_1943
+  burial: null
+parents:
+- person_id: friedrich_moritz_august_springorum_1825
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0503@ / FAMC @F0148@
+- person_id: emma_jonghaus_1826
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0503@ / FAMC @F0148@
+spouses:
+- name: Anna Margaretha Diehl
+  person_id: anna_margaretha_diehl_1861
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0256@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0503@
+notes: Overgenomen uit GEDCOM (@I0503@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

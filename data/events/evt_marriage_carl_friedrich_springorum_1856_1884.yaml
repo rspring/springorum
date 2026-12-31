@@ -1,0 +1,16 @@
+id: evt_marriage_carl_friedrich_springorum_1856_1884
+event_type: marriage
+person_ids:
+- carl_friedrich_springorum_1856
+- wilhelmine_emma_kruger_1860
+date:
+  value: '1884-11-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 NOV 1884
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0341@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0341@); primaire bronverificatie volgt.

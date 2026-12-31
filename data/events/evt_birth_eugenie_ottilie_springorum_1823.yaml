@@ -1,0 +1,15 @@
+id: evt_birth_eugenie_ottilie_springorum_1823
+event_type: birth
+person_ids:
+- eugenie_ottilie_springorum_1823
+date:
+  value: '1823-06-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 JUN 1823
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0222@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0222@); primaire bronverificatie volgt.

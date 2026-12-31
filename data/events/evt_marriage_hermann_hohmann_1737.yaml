@@ -1,0 +1,16 @@
+id: evt_marriage_hermann_hohmann_1737
+event_type: marriage
+person_ids:
+- hermann_hohmann
+- margarete_sibilla_springorum_1713
+date:
+  value: '1737-03-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 MAR 1737
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0246@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0246@); primaire bronverificatie volgt.

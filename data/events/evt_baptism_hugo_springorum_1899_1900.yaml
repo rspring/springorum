@@ -1,0 +1,15 @@
+id: evt_baptism_hugo_springorum_1899_1900
+event_type: baptism
+person_ids:
+- hugo_springorum_1899
+date:
+  value: '1900-01-21'
+  precision: exact
+  date_end: null
+  raw_text: 21 JAN 1900
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0312@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0312@); primaire bronverificatie volgt.

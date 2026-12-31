@@ -1,0 +1,15 @@
+id: evt_baptism_carolina_springorum_1811
+event_type: baptism
+person_ids:
+- carolina_springorum_1811
+date:
+  value: '1811-05-12'
+  precision: exact
+  date_end: null
+  raw_text: 12 MAY 1811
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0298@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0298@); primaire bronverificatie volgt.

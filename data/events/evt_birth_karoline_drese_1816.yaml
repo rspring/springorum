@@ -1,0 +1,15 @@
+id: evt_birth_karoline_drese_1816
+event_type: birth
+person_ids:
+- karoline_drese_1816
+date:
+  value: '1816-03-31'
+  precision: exact
+  date_end: null
+  raw_text: 31 MAR 1816
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0301@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0301@); primaire bronverificatie volgt.

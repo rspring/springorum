@@ -1,0 +1,15 @@
+id: evt_birth_anna_amalia_renckhoff_1815
+event_type: birth
+person_ids:
+- anna_amalia_renckhoff_1815
+date:
+  value: '1815-12-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 DEC 1815
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0436@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0436@); primaire bronverificatie volgt.

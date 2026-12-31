@@ -1,0 +1,15 @@
+id: evt_birth_lina_auguste_rittinghaus_1872
+event_type: birth
+person_ids:
+- lina_auguste_rittinghaus_1872
+date:
+  value: '1872-11-09'
+  precision: exact
+  date_end: null
+  raw_text: 9 NOV 1872
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0305@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0305@); primaire bronverificatie volgt.

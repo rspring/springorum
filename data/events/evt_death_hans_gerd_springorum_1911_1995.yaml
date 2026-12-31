@@ -1,0 +1,15 @@
+id: evt_death_hans_gerd_springorum_1911_1995
+event_type: death
+person_ids:
+- hans_gerd_springorum_1911
+date:
+  value: '1995-11-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 NOV 1995
+place: Bochum, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0728@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0728@); primaire bronverificatie volgt.

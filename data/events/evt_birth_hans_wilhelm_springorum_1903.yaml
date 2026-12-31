@@ -1,0 +1,15 @@
+id: evt_birth_hans_wilhelm_springorum_1903
+event_type: birth
+person_ids:
+- hans_wilhelm_springorum_1903
+date:
+  value: '1903-01-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 JAN 1903
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0516@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0516@); primaire bronverificatie volgt.

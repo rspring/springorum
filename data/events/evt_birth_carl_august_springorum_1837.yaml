@@ -1,0 +1,15 @@
+id: evt_birth_carl_august_springorum_1837
+event_type: birth
+person_ids:
+- carl_august_springorum_1837
+date:
+  value: '1837-05-12'
+  precision: exact
+  date_end: null
+  raw_text: 12 MAY 1837
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0368@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0368@); primaire bronverificatie volgt.

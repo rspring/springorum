@@ -1,0 +1,15 @@
+id: evt_baptism_johanna_catharina_gertrud_springor_1761
+event_type: baptism
+person_ids:
+- johanna_catharina_gertrud_springorum_1761
+date:
+  value: '1761-11-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 NOV 1761
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0198@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0198@); primaire bronverificatie volgt.

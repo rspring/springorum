@@ -1,0 +1,36 @@
+id: clara_christine_johanna_catharina_natrop_1782
+names:
+  given: Clara Christine Johanna Catharina
+  surname: Natrop
+  call: Christine
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johann Bernhard Springorum (generatie 5 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: 1782-10
+  last_mention: '1861-03-13'
+vital_events:
+  birth: evt_birth_clara_christine_johanna_catharina_1782
+  baptism: evt_baptism_clara_christine_johanna_catharina_1782
+  death: evt_death_clara_christine_johanna_catharina_1861
+  burial: null
+parents: []
+spouses:
+- name: Johann Bernhard Springorum
+  person_id: johann_bernhard_springorum_1763
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0115@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0174@
+notes: Overgenomen uit GEDCOM (@I0174@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

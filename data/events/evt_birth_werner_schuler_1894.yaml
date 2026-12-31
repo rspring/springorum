@@ -1,0 +1,15 @@
+id: evt_birth_werner_schuler_1894
+event_type: birth
+person_ids:
+- werner_schuler_1894
+date:
+  value: '1894-06-29'
+  precision: exact
+  date_end: null
+  raw_text: 29 JUN 1894
+place: Erfurt
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0716@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0716@); primaire bronverificatie volgt.

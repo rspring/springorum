@@ -1,0 +1,15 @@
+id: evt_death_karl_friedrich_springorum_1845_1921
+event_type: death
+person_ids:
+- karl_friedrich_springorum_1845
+date:
+  value: '1921-12-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 DEC 1921
+place: Berlin, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0231@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0231@); primaire bronverificatie volgt.

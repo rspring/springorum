@@ -1,0 +1,15 @@
+id: evt_birth_lina_springorum_1901
+event_type: birth
+person_ids:
+- lina_springorum_1901
+date:
+  value: '1901-01-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 JAN 1901
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0313@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0313@); primaire bronverificatie volgt.

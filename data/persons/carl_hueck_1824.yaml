@@ -1,0 +1,35 @@
+id: carl_hueck_1824
+names:
+  given: Carl
+  surname: Hueck
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Friederike Wilhelmine Rosalie Springorum (generatie 6 t.o.v. Reinhard = 0); geen
+    bloedverwant van Reinhard.
+active_period:
+  first_mention: '1824-11-09'
+  last_mention: '1862-02-10'
+vital_events:
+  birth: evt_birth_carl_hueck_1824
+  baptism: evt_baptism_carl_hueck_1824
+  death: evt_death_carl_hueck_1824_1862
+  burial: null
+parents: []
+spouses:
+- name: Friederike Wilhelmine Rosalie Springorum
+  person_id: friederike_wilhelmine_rosalie_springorum_1828
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0157@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0493@
+notes: Overgenomen uit GEDCOM (@I0493@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

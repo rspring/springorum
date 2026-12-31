@@ -1,0 +1,15 @@
+id: evt_death_friedrich_springorum_1898_1979
+event_type: death
+person_ids:
+- friedrich_springorum_1898
+date:
+  value: '1979-01-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 JAN 1979
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0492@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0492@); primaire bronverificatie volgt.

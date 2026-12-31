@@ -1,0 +1,36 @@
+id: auguste_springorum_1855
+names:
+  given: Auguste
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1855-09-12'
+  last_mention: '1859-04-22'
+vital_events:
+  birth: evt_birth_auguste_springorum_1855
+  baptism: evt_baptism_auguste_springorum_1855
+  death: evt_death_auguste_springorum_1855_1859
+  burial: null
+parents:
+- person_id: johannes_caspar_springorum_1812
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0367@ / FAMC @F0180@
+- person_id: karoline_drese_1816
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0367@ / FAMC @F0180@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0367@
+notes: Overgenomen uit GEDCOM (@I0367@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

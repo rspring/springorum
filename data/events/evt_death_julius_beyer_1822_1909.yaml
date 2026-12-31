@@ -1,0 +1,15 @@
+id: evt_death_julius_beyer_1822_1909
+event_type: death
+person_ids:
+- julius_beyer_1822
+date:
+  value: '1909-01-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 JAN 1909
+place: Hagen, Arnsberg, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0409@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0409@); primaire bronverificatie volgt.

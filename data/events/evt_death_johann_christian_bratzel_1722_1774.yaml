@@ -1,0 +1,15 @@
+id: evt_death_johann_christian_bratzel_1722_1774
+event_type: death
+person_ids:
+- johann_christian_bratzel_1722
+date:
+  value: '1774-06-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 JUN 1774
+place: Ende, Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0465@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0465@); primaire bronverificatie volgt.

@@ -1,0 +1,36 @@
+id: wilhelm_thomas_heinrich_springorum_1826
+names:
+  given: Wilhelm Thomas Heinrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1826-11-26'
+  last_mention: '1831-02-15'
+vital_events:
+  birth: evt_birth_wilhelm_thomas_heinrich_springorum_1826
+  baptism: evt_baptism_wilhelm_thomas_heinrich_springorum_1826
+  death: evt_death_wilhelm_thomas_heinrich_springorum_1831
+  burial: null
+parents:
+- person_id: wilhelm_springorum_1803
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0679@ / FAMC @F0224@
+- person_id: maria_gertraud_drieskamp_1806
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0679@ / FAMC @F0224@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0679@
+notes: Overgenomen uit GEDCOM (@I0679@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

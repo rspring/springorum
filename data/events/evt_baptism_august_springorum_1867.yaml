@@ -1,0 +1,15 @@
+id: evt_baptism_august_springorum_1867
+event_type: baptism
+person_ids:
+- august_springorum_1867
+date:
+  value: '1867-05-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 MAY 1867
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0566@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0566@); primaire bronverificatie volgt.

@@ -1,0 +1,36 @@
+id: bernhard_diedrich_wilhelm_springorum_1790
+names:
+  given: Bernhard Diedrich Wilhelm
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1790'
+  last_mention: '1791-07-15'
+vital_events:
+  birth: evt_birth_bernhard_diedrich_wilhelm_springor_1790
+  baptism: evt_baptism_bernhard_diedrich_wilhelm_springor_1790
+  death: evt_death_bernhard_diedrich_wilhelm_springor_1791
+  burial: null
+parents:
+- person_id: bernhard_diedrich_springorum_1747
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0372@ / FAMC @F0188@
+- person_id: anna_clara_katharina_bothe_1751
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0372@ / FAMC @F0188@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0372@
+notes: Overgenomen uit GEDCOM (@I0372@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

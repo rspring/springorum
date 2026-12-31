@@ -1,0 +1,15 @@
+id: evt_birth_wilhelm_rudolf_merten_1821
+event_type: birth
+person_ids:
+- wilhelm_rudolf_merten_1821
+date:
+  value: '1821-08-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 AUG 1821
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0473@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0473@); primaire bronverificatie volgt.

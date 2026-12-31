@@ -1,0 +1,36 @@
+id: johanna_maria_springorum_1754
+names:
+  given: Johanna Maria
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1754-10-20'
+  last_mention: '1755-03-16'
+vital_events:
+  birth: evt_birth_johanna_maria_springorum_1754
+  baptism: evt_baptism_johanna_maria_springorum_1754
+  death: evt_death_johanna_maria_springorum_1754_1755
+  burial: null
+parents:
+- person_id: joan_diederich_springorum_1732
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0710@ / FAMC @F0336@
+- person_id: eva_kaa_1725
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0710@ / FAMC @F0336@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0710@
+notes: Overgenomen uit GEDCOM (@I0710@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

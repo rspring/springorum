@@ -1,0 +1,42 @@
+id: walter_gustav_springorum_1893
+names:
+  given: Walter Gustav
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 10
+estimated_generation: null
+active_period:
+  first_mention: '1893-11-04'
+  last_mention: '1935-12-04'
+vital_events:
+  birth: evt_birth_walter_gustav_springorum_1893
+  baptism: evt_baptism_walter_gustav_springorum_1893
+  death: evt_death_walter_gustav_springorum_1893_1935
+  burial: null
+parents:
+- person_id: august_springorum_1869
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0309@ / FAMC @F0182@
+- person_id: lina_auguste_rittinghaus_1872
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0309@ / FAMC @F0182@
+spouses:
+- name: Emma Schmoll
+  person_id: emma_schmoll_1898
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0185@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0309@
+notes: Overgenomen uit GEDCOM (@I0309@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,35 @@
+id: theodore_caroline_schneider_1814
+names:
+  given: Theodore Caroline
+  surname: Schneider
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Thomas Diedrich Friedrich Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1814-01-24'
+  last_mention: '1841-08-10'
+vital_events:
+  birth: evt_birth_theodore_caroline_schneider_1814
+  baptism: null
+  death: evt_death_theodore_caroline_schneider_1814_1841
+  burial: null
+parents: []
+spouses:
+- name: Thomas Diedrich Friedrich Springorum
+  person_id: thomas_diedrich_friedrich_springorum_1806
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0192@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0392@
+notes: Overgenomen uit GEDCOM (@I0392@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

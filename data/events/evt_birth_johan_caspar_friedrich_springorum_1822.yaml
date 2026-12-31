@@ -1,0 +1,15 @@
+id: evt_birth_johan_caspar_friedrich_springorum_1822
+event_type: birth
+person_ids:
+- johan_caspar_friedrich_springorum_1822
+date:
+  value: '1822-11-09'
+  precision: exact
+  date_end: null
+  raw_text: 9 NOV 1822
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0285@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0285@); primaire bronverificatie volgt.

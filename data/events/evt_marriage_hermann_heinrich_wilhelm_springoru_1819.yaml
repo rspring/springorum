@@ -1,0 +1,16 @@
+id: evt_marriage_hermann_heinrich_wilhelm_springoru_1819
+event_type: marriage
+person_ids:
+- hermann_heinrich_wilhelm_springorum_1790
+- rosalia_schnabel_1802
+date:
+  value: '1819-08-31'
+  precision: exact
+  date_end: null
+  raw_text: 31 AUG 1819
+place: Hückeswagen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0134@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0134@); primaire bronverificatie volgt.

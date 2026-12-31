@@ -31,15 +31,17 @@ parents:
     location: PDF 9 / getypte p. 6
 spouses:
 - name: Anna von Eickel
-  person_id: null
+  person_id: anna_von_eickel_1470
   status: secondary_only
   sources:
   - source_id: nap_1965_hoefken
     location: PDF 8 en PDF 10 / getypte p. 7
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0387@
 sources:
 - source_id: nap_1965_hoefken
   location: PDF 8–10
 - source_id: darpe_1_bochum
   location: PDF 79 / p. 74
-notes: Naam en vrouw Anna von Eickel secundair ondersteund door NAP 1965; datering 1513 vs. 1518 en volledige
-  ouder-/kindkoppeling vragen primaire verificatie.
+notes: Naam en vrouw Anna von Eickel secundair ondersteund door NAP 1965; datering 1513 vs. 1518 en volledige ouder-/kindkoppeling
+  vragen primaire verificatie.

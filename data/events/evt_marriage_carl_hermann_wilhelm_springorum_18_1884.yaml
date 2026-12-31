@@ -1,0 +1,16 @@
+id: evt_marriage_carl_hermann_wilhelm_springorum_18_1884
+event_type: marriage
+person_ids:
+- carl_hermann_wilhelm_springorum_1857
+- maria_anna_de_gier_1859
+date:
+  value: '1884-04-07'
+  precision: exact
+  date_end: null
+  raw_text: 7 APR 1884
+place: Pretoria, Transvaal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0248@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0248@); primaire bronverificatie volgt.

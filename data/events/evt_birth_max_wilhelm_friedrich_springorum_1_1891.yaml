@@ -1,0 +1,15 @@
+id: evt_birth_max_wilhelm_friedrich_springorum_1_1891
+event_type: birth
+person_ids:
+- max_wilhelm_friedrich_springorum_1891
+date:
+  value: '1891-07-06'
+  precision: exact
+  date_end: null
+  raw_text: 6 JUL 1891
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0506@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0506@); primaire bronverificatie volgt.

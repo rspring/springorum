@@ -1,0 +1,36 @@
+id: bertha_springorum_1856
+names:
+  given: Bertha
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1856-07-07'
+  last_mention: '1857-07-28'
+vital_events:
+  birth: evt_birth_bertha_springorum_1856
+  baptism: null
+  death: evt_death_bertha_springorum_1856_1857
+  burial: null
+parents:
+- person_id: carl_heinrich_melchior_springorum_1821
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0865@ / FAMC @F0172@
+- person_id: emma_henriette_zapp_1831
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0865@ / FAMC @F0172@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0865@
+notes: Overgenomen uit GEDCOM (@I0865@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

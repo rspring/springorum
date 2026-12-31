@@ -1,0 +1,15 @@
+id: evt_death_johanna_clara_maria_springorum_177_1859
+event_type: death
+person_ids:
+- johanna_clara_maria_springorum_1776
+date:
+  value: '1859-01-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 JAN 1859
+place: Asseln, Dortmund, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0369@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0369@); primaire bronverificatie volgt.

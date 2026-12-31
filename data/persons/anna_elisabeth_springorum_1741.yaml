@@ -1,0 +1,36 @@
+id: anna_elisabeth_springorum_1741
+names:
+  given: Anna Elisabeth
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: '1741-06-13'
+  last_mention: '1741-06-13'
+vital_events:
+  birth: evt_birth_anna_elisabeth_springorum_1741
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: heinrich_johann_springorum_1698
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0954@ / FAMC @F0395@
+- person_id: anna_buhren
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0954@ / FAMC @F0395@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0954@
+notes: Overgenomen uit GEDCOM (@I0954@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_baptism_wilhelm_friedrich_springorum_1835
+event_type: baptism
+person_ids:
+- wilhelm_friedrich_springorum_1835
+date:
+  value: '1835-02-09'
+  precision: exact
+  date_end: null
+  raw_text: 9 FEB 1835
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0258@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0258@); primaire bronverificatie volgt.

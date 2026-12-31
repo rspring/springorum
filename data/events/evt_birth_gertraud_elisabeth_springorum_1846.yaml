@@ -1,0 +1,15 @@
+id: evt_birth_gertraud_elisabeth_springorum_1846
+event_type: birth
+person_ids:
+- gertraud_elisabeth_springorum_1846
+date:
+  value: '1846-11-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 NOV 1846
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0689@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0689@); primaire bronverificatie volgt.

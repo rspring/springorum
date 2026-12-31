@@ -1,0 +1,35 @@
+id: emma_viebahn_1876
+names:
+  given: emma
+  surname: Viebahn
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Carl Gustav Ferdinand Springorum (generatie 7 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1876-08-09'
+  last_mention: '1897-08-19'
+vital_events:
+  birth: evt_birth_emma_viebahn_1876
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Carl Gustav Ferdinand Springorum
+  person_id: carl_gustav_ferdinand_springorum_1862
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0382@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0870@
+notes: Overgenomen uit GEDCOM (@I0870@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

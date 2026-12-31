@@ -1,0 +1,15 @@
+id: evt_death_wilhelm_thomas_heinrich_springorum_1831
+event_type: death
+person_ids:
+- wilhelm_thomas_heinrich_springorum_1826
+date:
+  value: '1831-02-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 FEB 1831
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0679@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0679@); primaire bronverificatie volgt.

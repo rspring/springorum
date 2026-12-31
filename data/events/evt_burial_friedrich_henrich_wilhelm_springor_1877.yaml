@@ -1,0 +1,15 @@
+id: evt_burial_friedrich_henrich_wilhelm_springor_1877
+event_type: burial
+person_ids:
+- friedrich_henrich_wilhelm_springorum_1820
+date:
+  value: '1877-11-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 NOV 1877
+place: Göcklingen, Landau, Pfalz, Bayern, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0449@ (BURI)
+notes: Overgenomen uit GEDCOM (INDI @I0449@); primaire bronverificatie volgt.

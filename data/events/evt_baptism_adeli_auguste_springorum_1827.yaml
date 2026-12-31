@@ -1,0 +1,15 @@
+id: evt_baptism_adeli_auguste_springorum_1827
+event_type: baptism
+person_ids:
+- adeli_auguste_springorum_1827
+date:
+  value: '1827-07-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 JUL 1827
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0224@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0224@); primaire bronverificatie volgt.

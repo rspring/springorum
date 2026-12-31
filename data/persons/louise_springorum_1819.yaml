@@ -1,0 +1,36 @@
+id: louise_springorum_1819
+names:
+  given: Louise
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1819-05-11'
+  last_mention: '1819-05-31'
+vital_events:
+  birth: evt_birth_louise_springorum_1819
+  baptism: evt_baptism_louise_springorum_1819
+  death: null
+  burial: null
+parents:
+- person_id: johannes_peter_caspar_springorum_1784
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0284@ / FAMC @F0175@
+- person_id: maria_catharina_christina_hageman_1787
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0284@ / FAMC @F0175@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0284@
+notes: Overgenomen uit GEDCOM (@I0284@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

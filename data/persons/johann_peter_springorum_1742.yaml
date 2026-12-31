@@ -1,0 +1,36 @@
+id: johann_peter_springorum_1742
+names:
+  given: Johann Peter
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: '1742-05-14'
+  last_mention: '1742-05-14'
+vital_events:
+  birth: evt_birth_johann_peter_springorum_1742
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_georg_springorum_1705
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0965@ / FAMC @F0399@
+- person_id: christine_gertrud_rosendahl_1700
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0965@ / FAMC @F0399@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0965@
+notes: Overgenomen uit GEDCOM (@I0965@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

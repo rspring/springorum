@@ -1,0 +1,15 @@
+id: evt_birth_maria_adolphina_springorum_1820
+event_type: birth
+person_ids:
+- maria_adolphina_springorum_1820
+date:
+  value: '1820-09-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 SEP 1820
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0232@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0232@); primaire bronverificatie volgt.

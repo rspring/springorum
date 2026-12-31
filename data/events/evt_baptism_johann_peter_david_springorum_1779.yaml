@@ -1,0 +1,15 @@
+id: evt_baptism_johann_peter_david_springorum_1779
+event_type: baptism
+person_ids:
+- johann_peter_david_springorum_1779
+date:
+  value: '1779-08-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 AUG 1779
+place: Elberfeld, Wuppertal, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0735@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0735@); primaire bronverificatie volgt.

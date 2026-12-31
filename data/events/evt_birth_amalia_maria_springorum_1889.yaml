@@ -1,0 +1,15 @@
+id: evt_birth_amalia_maria_springorum_1889
+event_type: birth
+person_ids:
+- amalia_maria_springorum_1889
+date:
+  value: '1889-01-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 JAN 1889
+place: South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0487@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0487@); primaire bronverificatie volgt.

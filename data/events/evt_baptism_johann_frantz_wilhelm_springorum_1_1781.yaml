@@ -1,0 +1,15 @@
+id: evt_baptism_johann_frantz_wilhelm_springorum_1_1781
+event_type: baptism
+person_ids:
+- johann_frantz_wilhelm_springorum_1781
+date:
+  value: '1781-01-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 JAN 1781
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0206@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0206@); primaire bronverificatie volgt.

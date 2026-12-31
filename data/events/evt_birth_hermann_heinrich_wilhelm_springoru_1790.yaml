@@ -1,0 +1,15 @@
+id: evt_birth_hermann_heinrich_wilhelm_springoru_1790
+event_type: birth
+person_ids:
+- hermann_heinrich_wilhelm_springorum_1790
+date:
+  value: '1790-01-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 JAN 1790
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0203@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0203@); primaire bronverificatie volgt.

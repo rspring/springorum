@@ -1,0 +1,15 @@
+id: evt_birth_heinrich_springorum_1839
+event_type: birth
+person_ids:
+- heinrich_springorum_1839
+date:
+  value: '1839-08-31'
+  precision: exact
+  date_end: null
+  raw_text: 31 AUG 1839
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0300@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0300@); primaire bronverificatie volgt.

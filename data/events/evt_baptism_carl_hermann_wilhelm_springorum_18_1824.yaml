@@ -1,0 +1,15 @@
+id: evt_baptism_carl_hermann_wilhelm_springorum_18_1824
+event_type: baptism
+person_ids:
+- carl_hermann_wilhelm_springorum_1824
+date:
+  value: '1824-08-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 AUG 1824
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0234@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0234@); primaire bronverificatie volgt.

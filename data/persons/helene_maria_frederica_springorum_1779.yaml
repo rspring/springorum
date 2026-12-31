@@ -1,0 +1,42 @@
+id: helene_maria_frederica_springorum_1779
+names:
+  given: Helene Maria Frederica
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1779-04-26'
+  last_mention: '1806'
+vital_events:
+  birth: evt_birth_helene_maria_frederica_springorum_1779
+  baptism: evt_baptism_helene_maria_frederica_springorum_1779
+  death: null
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1726
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0205@ / FAMC @F0121@
+- person_id: adolphina_katharina_christiana_wilhelmina_schmit_1748
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0205@ / FAMC @F0121@
+spouses:
+- name: Johann Friedrich Theodor Natorp
+  person_id: johann_friedrich_theodor_natorp
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0136@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0205@
+notes: Overgenomen uit GEDCOM (@I0205@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

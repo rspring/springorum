@@ -1,0 +1,35 @@
+id: emma_jonghaus_1826
+names:
+  given: Emma
+  surname: Jonghaus
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Friedrich Moritz August Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1826-01-19'
+  last_mention: '1885-07-27'
+vital_events:
+  birth: evt_birth_emma_jonghaus_1826
+  baptism: null
+  death: evt_death_emma_jonghaus_1826_1885
+  burial: null
+parents: []
+spouses:
+- name: Friedrich Moritz August Springorum
+  person_id: friedrich_moritz_august_springorum_1825
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0148@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0287@
+notes: Overgenomen uit GEDCOM (@I0287@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_birth_thomas_diedrich_friedrich_springor_1806
+event_type: birth
+person_ids:
+- thomas_diedrich_friedrich_springorum_1806
+date:
+  value: '1806-09-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 SEP 1806
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0326@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0326@); primaire bronverificatie volgt.

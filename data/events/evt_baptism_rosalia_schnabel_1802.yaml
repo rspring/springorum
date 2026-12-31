@@ -1,0 +1,15 @@
+id: evt_baptism_rosalia_schnabel_1802
+event_type: baptism
+person_ids:
+- rosalia_schnabel_1802
+date:
+  value: '1802-01-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 JAN 1802
+place: Hückeswagen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0230@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0230@); primaire bronverificatie volgt.

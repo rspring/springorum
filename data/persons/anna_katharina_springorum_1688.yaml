@@ -1,0 +1,42 @@
+id: anna_katharina_springorum_1688
+names:
+  given: Anna Katharina
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 3
+estimated_generation: null
+active_period:
+  first_mention: '1688'
+  last_mention: '1754-05-27'
+vital_events:
+  birth: evt_birth_anna_katharina_springorum_1688
+  baptism: null
+  death: evt_death_anna_katharina_springorum_1688_1754
+  burial: null
+parents:
+- person_id: caspar_reinhard_springorum_1660
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0959@ / FAMC @F0122@
+- person_id: anna_margaretha_mayland_1659
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0959@ / FAMC @F0122@
+spouses:
+- name: Bernhard Hellmann
+  person_id: bernhard_hellmann
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0397@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0959@
+notes: Overgenomen uit GEDCOM (@I0959@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

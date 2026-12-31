@@ -1,0 +1,15 @@
+id: evt_birth_anna_sophie_auguste_pauline_spring_1868
+event_type: birth
+person_ids:
+- anna_sophie_auguste_pauline_springorum_1868
+date:
+  value: '1868-01-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 JAN 1868
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0495@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0495@); primaire bronverificatie volgt.

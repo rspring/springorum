@@ -1,0 +1,43 @@
+id: wilhelm_springorum_1874
+names:
+  given: Wilhelm
+  surname: Springorum
+  call: Willy
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1874-04-29'
+  last_mention: '1958-09-21'
+vital_events:
+  birth: evt_birth_wilhelm_springorum_1874
+  baptism: null
+  death: evt_death_wilhelm_springorum_1874_1958
+  burial: null
+parents:
+- person_id: wilhelm_friedrich_springorum_1835
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0513@ / FAMC @F0165@
+- person_id: emilie_groneweg_1851
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0513@ / FAMC @F0165@
+spouses:
+- name: Lotte Jordan
+  person_id: lotte_jordan_1880
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0258@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0513@
+notes: Overgenomen uit GEDCOM (@I0513@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,36 @@
+id: maria_catharina_springorum_1805
+names:
+  given: Maria Catharina
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1805-06-06'
+  last_mention: '1881-10-13'
+vital_events:
+  birth: evt_birth_maria_catharina_springorum_1805
+  baptism: evt_baptism_maria_catharina_springorum_1805
+  death: evt_death_maria_catharina_springorum_1805_1881
+  burial: null
+parents:
+- person_id: johannes_abraham_springorum_1777
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0296@ / FAMC @F0179@
+- person_id: maria_catharina_pfeil_1780
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0296@ / FAMC @F0179@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0296@
+notes: Overgenomen uit GEDCOM (@I0296@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

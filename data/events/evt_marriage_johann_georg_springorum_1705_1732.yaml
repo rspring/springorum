@@ -1,0 +1,16 @@
+id: evt_marriage_johann_georg_springorum_1705_1732
+event_type: marriage
+person_ids:
+- johann_georg_springorum_1705
+- christine_gertrud_rosendahl_1700
+date:
+  value: '1732-09-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 SEP 1732
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0399@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0399@); primaire bronverificatie volgt.

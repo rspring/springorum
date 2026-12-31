@@ -1,0 +1,15 @@
+id: evt_birth_friedrich_ludwig_wilhelm_springoru_1824
+event_type: birth
+person_ids:
+- friedrich_ludwig_wilhelm_springorum_1824
+date:
+  value: '1824-11-05'
+  precision: exact
+  date_end: null
+  raw_text: 5 NOV 1824
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0450@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0450@); primaire bronverificatie volgt.

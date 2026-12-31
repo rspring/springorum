@@ -1,0 +1,35 @@
+id: hermann_mollenhoff
+names:
+  given: Hermann
+  surname: Möllenhoff
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 2
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Anna Sophie Adelheid Springorum (generatie 2 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1706-05-14'
+  last_mention: '1706-05-14'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Anna Sophie Adelheid Springorum
+  person_id: anna_sophie_adelheid_springorum_1669
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0225@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0459@
+notes: Overgenomen uit GEDCOM (@I0459@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

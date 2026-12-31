@@ -1,0 +1,15 @@
+id: evt_birth_kurt_friedrich_gustav_adolf_spring_1890
+event_type: birth
+person_ids:
+- kurt_friedrich_gustav_adolf_springorum_1890
+date:
+  value: '1890-05-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 MAY 1890
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0499@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0499@); primaire bronverificatie volgt.

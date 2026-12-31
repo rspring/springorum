@@ -1,0 +1,15 @@
+id: evt_birth_maria_gertraud_drieskamp_1806
+event_type: birth
+person_ids:
+- maria_gertraud_drieskamp_1806
+date:
+  value: '1806-03-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 MAR 1806
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0678@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0678@); primaire bronverificatie volgt.

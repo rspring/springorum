@@ -1,0 +1,42 @@
+id: carl_gustav_ferdinand_springorum_1862
+names:
+  given: Carl Gustav Ferdinand
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1862-05-20'
+  last_mention: '1897-08-19'
+vital_events:
+  birth: evt_birth_carl_gustav_ferdinand_springorum_1_1862
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: carl_heinrich_melchior_springorum_1821
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0869@ / FAMC @F0172@
+- person_id: emma_henriette_zapp_1831
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0869@ / FAMC @F0172@
+spouses:
+- name: emma Viebahn
+  person_id: emma_viebahn_1876
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0382@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0869@
+notes: Overgenomen uit GEDCOM (@I0869@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

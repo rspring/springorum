@@ -1,0 +1,15 @@
+id: evt_birth_anna_margaretha_mayland_1659
+event_type: birth
+person_ids:
+- anna_margaretha_mayland_1659
+date:
+  value: 1659-09
+  precision: month
+  date_end: null
+  raw_text: SEP 1659
+place: Wickede, Westphalen, Prussia
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0187@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0187@); primaire bronverificatie volgt.

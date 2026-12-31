@@ -1,0 +1,16 @@
+id: evt_marriage_carl_wilhelm_georg_springorum_1852_1889
+event_type: marriage
+person_ids:
+- carl_wilhelm_georg_springorum_1852
+- sabine_luise_marianne_schartow_1856
+date:
+  value: '1889-09-21'
+  precision: exact
+  date_end: null
+  raw_text: 21 SEP 1889
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0249@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0249@); primaire bronverificatie volgt.

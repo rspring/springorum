@@ -1,0 +1,15 @@
+id: evt_birth_friederike_wilhelmine_rosalie_spri_1828
+event_type: birth
+person_ids:
+- friederike_wilhelmine_rosalie_springorum_1828
+date:
+  value: '1828-06-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 JUN 1828
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0236@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0236@); primaire bronverificatie volgt.

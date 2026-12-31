@@ -1,0 +1,15 @@
+id: evt_birth_lucie_margarethe_theodora_barthold_1884
+event_type: birth
+person_ids:
+- lucie_margarethe_theodora_barthold_1884
+date:
+  value: '1884-08-14'
+  precision: exact
+  date_end: null
+  raw_text: 14 AUG 1884
+place: Halberstadt, Saksen-Anhalt, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0726@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0726@); primaire bronverificatie volgt.

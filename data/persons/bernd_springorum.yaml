@@ -1,0 +1,36 @@
+id: bernd_springorum
+names:
+  given: Bernd
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: null
+  last_mention: null
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: wilhelm_springorum_1874
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0517@ / FAMC @F0258@
+- person_id: lotte_jordan_1880
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0517@ / FAMC @F0258@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0517@
+notes: Overgenomen uit GEDCOM (@I0517@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

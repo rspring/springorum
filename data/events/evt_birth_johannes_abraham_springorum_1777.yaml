@@ -1,0 +1,15 @@
+id: evt_birth_johannes_abraham_springorum_1777
+event_type: birth
+person_ids:
+- johannes_abraham_springorum_1777
+date:
+  value: 1777-11
+  precision: month
+  date_end: null
+  raw_text: NOV 1777
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0292@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0292@); primaire bronverificatie volgt.

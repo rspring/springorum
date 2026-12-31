@@ -1,0 +1,42 @@
+id: friederike_wilhelmine_christine_springorum_1807
+names:
+  given: Friederike Wilhelmine Christine
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1807-07-11'
+  last_mention: '1860-11-12'
+vital_events:
+  birth: evt_birth_friederike_wilhelmine_christine_sp_1807
+  baptism: evt_baptism_friederike_wilhelmine_christine_sp_1807
+  death: evt_death_friederike_wilhelmine_christine_sp_1860
+  burial: null
+parents:
+- person_id: carl_philipp_theodor_springorum_1777
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0214@ / FAMC @F0135@
+- person_id: johanna_friederike_catharine_margarete_overberg_1781
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0214@ / FAMC @F0135@
+spouses:
+- name: Johann Diedrich Wilhelm Frielinghaus
+  person_id: johann_diedrich_wilhelm_frielinghaus_1804
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0143@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0214@
+notes: Overgenomen uit GEDCOM (@I0214@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,42 @@
+id: johanna_clara_maria_springorum_1776
+names:
+  given: Johanna Clara Maria
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: 1776-06
+  last_mention: '1859-01-20'
+vital_events:
+  birth: evt_birth_johanna_clara_maria_springorum_177_1776
+  baptism: evt_baptism_johanna_clara_maria_springorum_177_1776
+  death: evt_death_johanna_clara_maria_springorum_177_1859
+  burial: null
+parents:
+- person_id: bernhard_diedrich_springorum_1747
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0369@ / FAMC @F0188@
+- person_id: anna_clara_katharina_bothe_1751
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0369@ / FAMC @F0188@
+spouses:
+- name: Gottfried Henrich Mathias Lähnemann
+  person_id: gottfried_henrich_mathias_lahnemann_1767
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0214@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0369@
+notes: Overgenomen uit GEDCOM (@I0369@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,35 @@
+id: lina_martin_1864
+names:
+  given: Lina
+  surname: Martin
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van August Carl Paul Springorum (generatie 7 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1864-08-19'
+  last_mention: '1890-06-26'
+vital_events:
+  birth: evt_birth_lina_martin_1864
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: August Carl Paul Springorum
+  person_id: august_carl_paul_springorum_1863
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0242@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0475@
+notes: Overgenomen uit GEDCOM (@I0475@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

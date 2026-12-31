@@ -1,0 +1,15 @@
+id: evt_birth_johann_heinrich_springorum_1795
+event_type: birth
+person_ids:
+- johann_heinrich_springorum_1795
+date:
+  value: '1795-09-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 SEP 1795
+place: Crefeld, Düsseldorf, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0389@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0389@); primaire bronverificatie volgt.

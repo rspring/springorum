@@ -1,0 +1,15 @@
+id: evt_birth_maria_katharina_henriette_springor_1832
+event_type: birth
+person_ids:
+- maria_katharina_henriette_springorum_1832
+date:
+  value: '1832-08-08'
+  precision: exact
+  date_end: null
+  raw_text: 8 AUG 1832
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0682@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0682@); primaire bronverificatie volgt.

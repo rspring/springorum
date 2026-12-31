@@ -1,0 +1,15 @@
+id: evt_death_anna_catharina_holtzhey_1738_1815
+event_type: death
+person_ids:
+- anna_catharina_holtzhey_1738
+date:
+  value: '1815-12-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 DEC 1815
+place: Weesp, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0706@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0706@); primaire bronverificatie volgt.

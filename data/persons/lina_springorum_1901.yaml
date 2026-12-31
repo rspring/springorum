@@ -1,0 +1,42 @@
+id: lina_springorum_1901
+names:
+  given: Lina
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 10
+estimated_generation: null
+active_period:
+  first_mention: '1901-01-11'
+  last_mention: '1990-08-09'
+vital_events:
+  birth: evt_birth_lina_springorum_1901
+  baptism: evt_baptism_lina_springorum_1901
+  death: evt_death_lina_springorum_1901_1990
+  burial: null
+parents:
+- person_id: august_springorum_1869
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0313@ / FAMC @F0182@
+- person_id: lina_auguste_rittinghaus_1872
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0313@ / FAMC @F0182@
+spouses:
+- name: Otto Ernst Schneider
+  person_id: otto_ernst_schneider_1897
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0186@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0313@
+notes: Overgenomen uit GEDCOM (@I0313@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

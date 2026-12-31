@@ -1,0 +1,15 @@
+id: evt_birth_johannes_caspar_springorum_1812
+event_type: birth
+person_ids:
+- johannes_caspar_springorum_1812
+date:
+  value: '1812-11-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 NOV 1812
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0299@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0299@); primaire bronverificatie volgt.

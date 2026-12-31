@@ -1,0 +1,48 @@
+id: anna_helena_gertrud_springorum_1724
+names:
+  given: Anna Helena Gertrud
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: '1724-12-16'
+  last_mention: '1801'
+vital_events:
+  birth: evt_birth_anna_helena_gertrud_springorum_172_1724
+  baptism: null
+  death: evt_death_anna_helena_gertrud_springorum_172_1801
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1696
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0210@ / FAMC @F0120@
+- person_id: gertrud_elisabeth_brenschede_1694
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0210@ / FAMC @F0120@
+spouses:
+- name: Johann Abraham Eickelkamp
+  person_id: johann_abraham_eickelkamp_1720
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0141@
+- name: Johann Peter Keuchen
+  person_id: johann_peter_keuchen_1705
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0140@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0210@
+notes: Overgenomen uit GEDCOM (@I0210@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

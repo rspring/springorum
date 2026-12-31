@@ -1,0 +1,15 @@
+id: evt_birth_johann_melchior_rath_1675
+event_type: birth
+person_ids:
+- johann_melchior_rath_1675
+date:
+  value: '1675'
+  precision: year
+  date_end: null
+  raw_text: '1675'
+place: Eckesey, Hagen-Nord, Hagen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0257@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0257@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_birth_carl_wilhelm_friedrich_springorum_1895
+event_type: birth
+person_ids:
+- carl_wilhelm_friedrich_springorum_1895
+date:
+  value: '1895-08-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 AUG 1895
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0483@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0483@); primaire bronverificatie volgt.

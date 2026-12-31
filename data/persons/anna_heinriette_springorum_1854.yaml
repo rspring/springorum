@@ -1,0 +1,36 @@
+id: anna_heinriette_springorum_1854
+names:
+  given: Anna Heinriette
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1854-02-13'
+  last_mention: '1854-04-30'
+vital_events:
+  birth: evt_birth_anna_heinriette_springorum_1854
+  baptism: evt_baptism_anna_heinriette_springorum_1854
+  death: null
+  burial: null
+parents:
+- person_id: johann_heinrich_springorum_1795
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0442@ / FAMC @F0223@
+- person_id: anna_amalia_renckhoff_1815
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0442@ / FAMC @F0223@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0442@
+notes: Overgenomen uit GEDCOM (@I0442@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

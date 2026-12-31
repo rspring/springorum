@@ -1,0 +1,36 @@
+id: anna_sophie_auguste_pauline_springorum_1868
+names:
+  given: Anna Sophie Auguste Pauline
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1868-01-10'
+  last_mention: '1868-01-10'
+vital_events:
+  birth: evt_birth_anna_sophie_auguste_pauline_spring_1868
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: wilhelm_august_hermann_hermann_springorum_1830
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0495@ / FAMC @F0160@
+- person_id: pauline_henriette_becker_1840
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0495@ / FAMC @F0160@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0495@
+notes: Overgenomen uit GEDCOM (@I0495@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,42 @@
+id: friedrich_springorum_1903
+names:
+  given: Friedrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 10
+estimated_generation: null
+active_period:
+  first_mention: '1903-01-10'
+  last_mention: '1962-01-07'
+vital_events:
+  birth: evt_birth_friedrich_springorum_1903
+  baptism: evt_baptism_friedrich_springorum_1903
+  death: evt_death_friedrich_springorum_1903_1962
+  burial: null
+parents:
+- person_id: august_springorum_1869
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0314@ / FAMC @F0182@
+- person_id: lina_auguste_rittinghaus_1872
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0314@ / FAMC @F0182@
+spouses:
+- name: Hedwig Theresia Amalie Stiller
+  person_id: hedwig_theresia_amalie_stiller_1902
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0187@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0314@
+notes: Overgenomen uit GEDCOM (@I0314@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

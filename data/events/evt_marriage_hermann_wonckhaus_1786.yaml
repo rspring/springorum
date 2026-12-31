@@ -1,0 +1,16 @@
+id: evt_marriage_hermann_wonckhaus_1786
+event_type: marriage
+person_ids:
+- hermann_wonckhaus
+- johanna_clara_elisabeth_springorum_1765
+date:
+  value: '1786'
+  precision: year
+  date_end: null
+  raw_text: '1786'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0130@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0130@); primaire bronverificatie volgt.

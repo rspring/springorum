@@ -1,0 +1,16 @@
+id: evt_marriage_johann_bernhard_springorum_1696_1725
+event_type: marriage
+person_ids:
+- johann_bernhard_springorum_1696
+- gertrud_elisabeth_brenschede_1694
+date:
+  value: '1725-01-08'
+  precision: exact
+  date_end: null
+  raw_text: 8 JAN 1725
+place: Dortmund, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0120@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0120@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_baptism_johanna_elisabeth_philippina_sprin_1771
+event_type: baptism
+person_ids:
+- johanna_elisabeth_philippina_springorum_1771
+date:
+  value: '1771-02-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 FEB 1771
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0201@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0201@); primaire bronverificatie volgt.

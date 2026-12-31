@@ -1,0 +1,15 @@
+id: evt_baptism_anna_cunigunda_springorum_1734
+event_type: baptism
+person_ids:
+- anna_cunigunda_springorum_1734
+date:
+  value: '1734-04-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 APR 1734
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0251@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0251@); primaire bronverificatie volgt.

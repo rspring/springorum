@@ -1,0 +1,15 @@
+id: evt_baptism_maria_adolphina_springorum_1820
+event_type: baptism
+person_ids:
+- maria_adolphina_springorum_1820
+date:
+  value: '1820-10-18'
+  precision: exact
+  date_end: null
+  raw_text: 18 OCT 1820
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0232@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0232@); primaire bronverificatie volgt.

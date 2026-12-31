@@ -1,0 +1,36 @@
+id: moritz_august_bernhard_springorum_1829
+names:
+  given: Moritz August Bernhard
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1829-04-24'
+  last_mention: '1901-11-23'
+vital_events:
+  birth: evt_birth_moritz_august_bernhard_springorum_1829
+  baptism: evt_baptism_moritz_august_bernhard_springorum_1829
+  death: evt_death_moritz_august_bernhard_springorum_1901
+  burial: null
+parents:
+- person_id: friedrich_wilhelm_springorum_1782
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0225@ / FAMC @F0138@
+- person_id: augusta_henriette_sternenberg_1797
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0225@ / FAMC @F0138@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0225@
+notes: Overgenomen uit GEDCOM (@I0225@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

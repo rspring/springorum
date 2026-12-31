@@ -25,15 +25,18 @@ parents:
   claim_id: null
   sources:
   - source_id: hoefken_1932_vol1
-    location: "PDF 48 / gedrukt p. 35"
+    location: PDF 48 / gedrukt p. 35
 spouses:
 - name: Jost Hansemann (Kirchende)
-  person_id: null
+  person_id: jost_hansemann
   status: secondary_only
   sources:
   - source_id: hoefken_1932_vol1
-    location: "PDF 48 / gedrukt p. 35"
+    location: PDF 48 / gedrukt p. 35
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0166@
 sources:
 - source_id: hoefken_1932_vol1
-  location: "PDF 48 / gedrukt p. 35"
-notes: "Dochter van Pastor Johannes. 8 feb. 1728 is strikt de begrafenisdatum volgens Höfken I p. 35 (corrigeert de websitefout † 1706, RB-013)."
+  location: PDF 48 / gedrukt p. 35
+notes: Dochter van Pastor Johannes. 8 feb. 1728 is strikt de begrafenisdatum volgens Höfken I p. 35 (corrigeert
+  de websitefout † 1706, RB-013).

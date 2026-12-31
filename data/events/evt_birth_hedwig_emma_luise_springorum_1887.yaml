@@ -1,0 +1,15 @@
+id: evt_birth_hedwig_emma_luise_springorum_1887
+event_type: birth
+person_ids:
+- hedwig_emma_luise_springorum_1887
+date:
+  value: '1887-12-12'
+  precision: exact
+  date_end: null
+  raw_text: 12 DEC 1887
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0874@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0874@); primaire bronverificatie volgt.

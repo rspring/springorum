@@ -1,0 +1,36 @@
+id: otto_ernst_fritz_springorum_1890
+names:
+  given: Otto Ernst Fritz
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1890-11-08'
+  last_mention: '1955-04-08'
+vital_events:
+  birth: evt_birth_otto_ernst_fritz_springorum_1890
+  baptism: null
+  death: evt_death_otto_ernst_fritz_springorum_1890_1955
+  burial: null
+parents:
+- person_id: friedrich_johannes_springorum_1858
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0377@ / FAMC @F0177@
+- person_id: louise_friederike_henriette_wenker_1858
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0377@ / FAMC @F0177@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0377@
+notes: Overgenomen uit GEDCOM (@I0377@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,36 @@
+id: auguste_wilhelmine_caecilie_springorum_1892
+names:
+  given: Auguste Wilhelmine Caecilie
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1892-01-25'
+  last_mention: '1892-01-25'
+vital_events:
+  birth: evt_birth_auguste_wilhelmine_caecilie_spring_1892
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: carl_wilhelm_georg_springorum_1852
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0482@ / FAMC @F0249@
+- person_id: sabine_luise_marianne_schartow_1856
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0482@ / FAMC @F0249@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0482@
+notes: Overgenomen uit GEDCOM (@I0482@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

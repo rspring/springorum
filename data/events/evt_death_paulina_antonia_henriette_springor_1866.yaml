@@ -1,0 +1,15 @@
+id: evt_death_paulina_antonia_henriette_springor_1866
+event_type: death
+person_ids:
+- paulina_antonia_henriette_springorum_1837
+date:
+  value: '1866'
+  precision: year
+  date_end: null
+  raw_text: '1866'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0229@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0229@); primaire bronverificatie volgt.

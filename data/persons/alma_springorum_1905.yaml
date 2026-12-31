@@ -1,0 +1,36 @@
+id: alma_springorum_1905
+names:
+  given: Alma
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 10
+estimated_generation: null
+active_period:
+  first_mention: '1905-04-11'
+  last_mention: '1981-09-16'
+vital_events:
+  birth: evt_birth_alma_springorum_1905
+  baptism: evt_baptism_alma_springorum_1905
+  death: evt_death_alma_springorum_1905_1981
+  burial: null
+parents:
+- person_id: august_springorum_1869
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0315@ / FAMC @F0182@
+- person_id: lina_auguste_rittinghaus_1872
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0315@ / FAMC @F0182@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0315@
+notes: Overgenomen uit GEDCOM (@I0315@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

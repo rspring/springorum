@@ -1,0 +1,42 @@
+id: justina_wilhelmiena_springorum_1822
+names:
+  given: Justina Wilhelmiena
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1822-12-29'
+  last_mention: '1847-01-14'
+vital_events:
+  birth: evt_birth_justina_wilhelmiena_springorum_182_1822
+  baptism: evt_baptism_justina_wilhelmiena_springorum_182_1823
+  death: null
+  burial: null
+parents:
+- person_id: johann_friedrich_springorum_1778
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0332@ / FAMC @F0190@
+- person_id: anna_wilhelmina_christina_sophia_preller
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0332@ / FAMC @F0190@
+spouses:
+- name: Wilhelm Johann Adam Anton Coerschulte
+  person_id: wilhelm_johann_adam_anton_coerschulte_1810
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0194@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0332@
+notes: Overgenomen uit GEDCOM (@I0332@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

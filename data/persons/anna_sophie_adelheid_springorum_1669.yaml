@@ -24,15 +24,18 @@ parents:
   claim_id: null
   sources:
   - source_id: hoefken_1932_vol1
-    location: "PDF 49 / gedrukt p. 36 (hs. gecorrigeerd als 5e kind)"
+    location: PDF 49 / gedrukt p. 36 (hs. gecorrigeerd als 5e kind)
 spouses:
 - name: Hermann Möllenhoff (gehuwd 14 mei 1706)
-  person_id: null
+  person_id: hermann_mollenhoff
   status: secondary_only
   sources:
   - source_id: hoefken_1932_vol1
-    location: "PDF 49 / gedrukt p. 36"
+    location: PDF 49 / gedrukt p. 36
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0225@
 sources:
 - source_id: hoefken_1932_vol1
-  location: "PDF 49 / gedrukt p. 36"
-notes: "Dochter van Pastor Johannes; trouwde op 14 mei 1706 met Hermann Möllenhoff en overleed op 5 maart 1712 in Herdecke (Höfken I p. 36)."
+  location: PDF 49 / gedrukt p. 36
+notes: Dochter van Pastor Johannes; trouwde op 14 mei 1706 met Hermann Möllenhoff en overleed op 5 maart 1712 in
+  Herdecke (Höfken I p. 36).

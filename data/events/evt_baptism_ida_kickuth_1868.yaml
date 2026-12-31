@@ -1,0 +1,15 @@
+id: evt_baptism_ida_kickuth_1868
+event_type: baptism
+person_ids:
+- ida_kickuth_1868
+date:
+  value: '1868-06-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 JUN 1868
+place: Wengern, Westfalen, Prussia
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0746@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0746@); primaire bronverificatie volgt.

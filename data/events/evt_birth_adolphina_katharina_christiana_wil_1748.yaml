@@ -1,0 +1,15 @@
+id: evt_birth_adolphina_katharina_christiana_wil_1748
+event_type: birth
+person_ids:
+- adolphina_katharina_christiana_wilhelmina_schmit_1748
+date:
+  value: '1748-01-14'
+  precision: exact
+  date_end: null
+  raw_text: 14 JAN 1748
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0202@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0202@); primaire bronverificatie volgt.

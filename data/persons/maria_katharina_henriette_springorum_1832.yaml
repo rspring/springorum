@@ -1,0 +1,36 @@
+id: maria_katharina_henriette_springorum_1832
+names:
+  given: Maria Katharina Henriette
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1832-08-08'
+  last_mention: '1913-09-25'
+vital_events:
+  birth: evt_birth_maria_katharina_henriette_springor_1832
+  baptism: evt_baptism_maria_katharina_henriette_springor_1832
+  death: evt_death_maria_katharina_henriette_springor_1913
+  burial: null
+parents:
+- person_id: wilhelm_springorum_1803
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0682@ / FAMC @F0224@
+- person_id: maria_gertraud_drieskamp_1806
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0682@ / FAMC @F0224@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0682@
+notes: Overgenomen uit GEDCOM (@I0682@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

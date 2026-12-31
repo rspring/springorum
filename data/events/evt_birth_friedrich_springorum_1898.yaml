@@ -1,0 +1,15 @@
+id: evt_birth_friedrich_springorum_1898
+event_type: birth
+person_ids:
+- friedrich_springorum_1898
+date:
+  value: '1898-12-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 DEC 1898
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0492@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0492@); primaire bronverificatie volgt.

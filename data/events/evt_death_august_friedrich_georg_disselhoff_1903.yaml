@@ -1,0 +1,15 @@
+id: evt_death_august_friedrich_georg_disselhoff_1903
+event_type: death
+person_ids:
+- august_friedrich_georg_disselhoff_1829
+date:
+  value: '1903-03-09'
+  precision: exact
+  date_end: null
+  raw_text: 9 MAR 1903
+place: Allstedt, Mansfeld-Südharz, Sachsen-Anhalt, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0520@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0520@); primaire bronverificatie volgt.

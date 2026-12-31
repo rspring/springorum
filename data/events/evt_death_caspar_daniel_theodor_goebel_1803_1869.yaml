@@ -1,0 +1,15 @@
+id: evt_death_caspar_daniel_theodor_goebel_1803_1869
+event_type: death
+person_ids:
+- caspar_daniel_theodor_goebel_1803
+date:
+  value: '1869-08-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 AUG 1869
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0454@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0454@); primaire bronverificatie volgt.

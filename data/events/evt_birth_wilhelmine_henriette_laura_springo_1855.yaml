@@ -1,0 +1,15 @@
+id: evt_birth_wilhelmine_henriette_laura_springo_1855
+event_type: birth
+person_ids:
+- wilhelmine_henriette_laura_springorum_1855
+date:
+  value: '1855-01-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 JAN 1855
+place: Deutz, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0863@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0863@); primaire bronverificatie volgt.

@@ -1,0 +1,36 @@
+id: walther_springorum_1898
+names:
+  given: Walther
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1898-09-20'
+  last_mention: '1899-02-23'
+vital_events:
+  birth: evt_birth_walther_springorum_1898
+  baptism: null
+  death: evt_death_walther_springorum_1898_1899
+  burial: null
+parents:
+- person_id: carl_gustav_ferdinand_springorum_1862
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0871@ / FAMC @F0382@
+- person_id: emma_viebahn_1876
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0871@ / FAMC @F0382@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0871@
+notes: Overgenomen uit GEDCOM (@I0871@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

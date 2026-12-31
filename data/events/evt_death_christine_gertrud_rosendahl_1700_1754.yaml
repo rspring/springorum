@@ -1,0 +1,15 @@
+id: evt_death_christine_gertrud_rosendahl_1700_1754
+event_type: death
+person_ids:
+- christine_gertrud_rosendahl_1700
+date:
+  value: '1754-03-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 MAR 1754
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0963@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0963@); primaire bronverificatie volgt.

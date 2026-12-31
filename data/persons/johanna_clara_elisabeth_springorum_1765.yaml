@@ -1,0 +1,42 @@
+id: johanna_clara_elisabeth_springorum_1765
+names:
+  given: Johanna Clara Elisabeth
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1765-11-24'
+  last_mention: '1786'
+vital_events:
+  birth: evt_birth_johanna_clara_elisabeth_springorum_1765
+  baptism: evt_baptism_johanna_clara_elisabeth_springorum_1765
+  death: null
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1726
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0199@ / FAMC @F0114@
+- person_id: anna_eva_catharina_gertrud_steinhaus_1739
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0199@ / FAMC @F0114@
+spouses:
+- name: Hermann Wönckhaus
+  person_id: hermann_wonckhaus
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0130@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0199@
+notes: Overgenomen uit GEDCOM (@I0199@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

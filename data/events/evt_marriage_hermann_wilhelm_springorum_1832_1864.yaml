@@ -1,0 +1,16 @@
+id: evt_marriage_hermann_wilhelm_springorum_1832_1864
+event_type: marriage
+person_ids:
+- hermann_wilhelm_springorum_1832
+- henriette_kratz_1833
+date:
+  value: '1864-08-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 AUG 1864
+place: Gräfrath, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0151@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0151@); primaire bronverificatie volgt.

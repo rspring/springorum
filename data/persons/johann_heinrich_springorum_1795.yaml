@@ -1,0 +1,42 @@
+id: johann_heinrich_springorum_1795
+names:
+  given: Johann Heinrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1795-09-15'
+  last_mention: '1876-05-25'
+vital_events:
+  birth: evt_birth_johann_heinrich_springorum_1795
+  baptism: evt_baptism_johann_heinrich_springorum_1795
+  death: evt_death_johann_heinrich_springorum_1795_1876
+  burial: null
+parents:
+- person_id: thomas_melchior_springorum_1736
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0389@ / FAMC @F0169@
+- person_id: marie_kuppers_1770
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0389@ / FAMC @F0169@
+spouses:
+- name: Anna Amalia Renckhoff
+  person_id: anna_amalia_renckhoff_1815
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0223@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0389@
+notes: Overgenomen uit GEDCOM (@I0389@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

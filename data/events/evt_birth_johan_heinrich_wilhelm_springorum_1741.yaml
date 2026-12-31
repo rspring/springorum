@@ -1,0 +1,15 @@
+id: evt_birth_johan_heinrich_wilhelm_springorum_1741
+event_type: birth
+person_ids:
+- johan_heinrich_wilhelm_springorum_1741
+date:
+  value: '1741-01-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 JAN 1741
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0253@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0253@); primaire bronverificatie volgt.

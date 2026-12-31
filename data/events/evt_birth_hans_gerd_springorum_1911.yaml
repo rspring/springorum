@@ -1,0 +1,15 @@
+id: evt_birth_hans_gerd_springorum_1911
+event_type: birth
+person_ids:
+- hans_gerd_springorum_1911
+date:
+  value: '1911-11-05'
+  precision: exact
+  date_end: null
+  raw_text: 5 NOV 1911
+place: Halberstadt, Saksen-Anhalt, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0728@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0728@); primaire bronverificatie volgt.

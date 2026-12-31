@@ -1,0 +1,15 @@
+id: evt_birth_frederica_romer_1834
+event_type: birth
+person_ids:
+- frederica_romer_1834
+date:
+  value: '1834'
+  precision: year
+  date_end: null
+  raw_text: '1834'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0674@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0674@); primaire bronverificatie volgt.

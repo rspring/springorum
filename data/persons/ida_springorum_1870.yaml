@@ -1,0 +1,36 @@
+id: ida_springorum_1870
+names:
+  given: Ida
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1870-07-11'
+  last_mention: '1870-07-23'
+vital_events:
+  birth: evt_birth_ida_springorum_1870
+  baptism: evt_baptism_ida_springorum_1870
+  death: evt_death_ida_springorum_1870
+  burial: null
+parents:
+- person_id: caspar_wilhelm_springorum_1817
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0740@ / FAMC @F0176@
+- person_id: louise_dickhaus
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0740@ / FAMC @F0176@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0740@
+notes: Overgenomen uit GEDCOM (@I0740@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,16 @@
+id: evt_marriage_georg_philipp_overweg_1722_1758
+event_type: marriage
+person_ids:
+- georg_philipp_overweg_1722
+- anna_catharina_elisabeth_springorum_1736
+date:
+  value: '1758-11-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 NOV 1758
+place: Westhofen, Schwerte, Hörde, Westphalia, Prussia, Germany
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0163@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0163@); primaire bronverificatie volgt.

@@ -1,0 +1,35 @@
+id: anna_margaretha_mayland_1659
+names:
+  given: Anna Margaretha
+  surname: Mayland
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 2
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Caspar Reinhard Springorum (generatie 2 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: 1659-09
+  last_mention: '1736-02-05'
+vital_events:
+  birth: evt_birth_anna_margaretha_mayland_1659
+  baptism: null
+  death: evt_death_anna_margaretha_mayland_1659_1736
+  burial: evt_burial_anna_margaretha_mayland_1659_1736
+parents: []
+spouses:
+- name: Caspar Reinhard Springorum
+  person_id: caspar_reinhard_springorum_1660
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0122@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0187@
+notes: Overgenomen uit GEDCOM (@I0187@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

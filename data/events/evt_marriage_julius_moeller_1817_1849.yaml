@@ -1,0 +1,16 @@
+id: evt_marriage_julius_moeller_1817_1849
+event_type: marriage
+person_ids:
+- julius_moeller_1817
+- adeli_auguste_springorum_1827
+date:
+  value: '1849-06-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 JUN 1849
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0149@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0149@); primaire bronverificatie volgt.

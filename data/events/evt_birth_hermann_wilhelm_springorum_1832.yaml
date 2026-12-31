@@ -1,0 +1,15 @@
+id: evt_birth_hermann_wilhelm_springorum_1832
+event_type: birth
+person_ids:
+- hermann_wilhelm_springorum_1832
+date:
+  value: '1832-10-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 OCT 1832
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0227@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0227@); primaire bronverificatie volgt.

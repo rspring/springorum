@@ -1,0 +1,15 @@
+id: evt_birth_horst_schuler_springorum_1928
+event_type: birth
+person_ids:
+- horst_schuler_springorum_1928
+date:
+  value: '1928-10-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 OCT 1928
+place: Tehran, Tehran, Tehran Province, Iran
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0717@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0717@); primaire bronverificatie volgt.

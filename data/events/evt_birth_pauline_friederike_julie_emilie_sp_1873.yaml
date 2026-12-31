@@ -1,0 +1,15 @@
+id: evt_birth_pauline_friederike_julie_emilie_sp_1873
+event_type: birth
+person_ids:
+- pauline_friederike_julie_emilie_springorum_1873
+date:
+  value: '1873-04-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 APR 1873
+place: Elberfeld, Wuppertal, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0337@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0337@); primaire bronverificatie volgt.

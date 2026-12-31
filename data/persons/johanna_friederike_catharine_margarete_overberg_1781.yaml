@@ -1,0 +1,36 @@
+id: johanna_friederike_catharine_margarete_overberg_1781
+names:
+  given: Johanna Friederike Catharine Margarete
+  surname: Overberg
+  call: Friederike
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Carl Philipp Theodor Springorum (generatie 5 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1781-03-25'
+  last_mention: '1831-05-14'
+vital_events:
+  birth: evt_birth_johanna_friederike_catharine_marga_1781
+  baptism: evt_baptism_johanna_friederike_catharine_marga_1781
+  death: evt_death_johanna_friederike_catharine_marga_1831
+  burial: null
+parents: []
+spouses:
+- name: Carl Philipp Theodor Springorum
+  person_id: carl_philipp_theodor_springorum_1777
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0135@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0213@
+notes: Overgenomen uit GEDCOM (@I0213@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

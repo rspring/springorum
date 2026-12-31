@@ -1,0 +1,36 @@
+id: johann_friedrich_springorum_1774
+names:
+  given: Johann Friedrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1774-04-28'
+  last_mention: '1778-05-07'
+vital_events:
+  birth: evt_birth_johann_friedrich_springorum_1774
+  baptism: null
+  death: evt_death_johann_friedrich_springorum_1774_1778
+  burial: null
+parents:
+- person_id: bernhard_diedrich_springorum_1747
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0373@ / FAMC @F0188@
+- person_id: anna_clara_katharina_bothe_1751
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0373@ / FAMC @F0188@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0373@
+notes: Overgenomen uit GEDCOM (@I0373@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

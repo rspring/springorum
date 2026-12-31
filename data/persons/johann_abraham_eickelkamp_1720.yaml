@@ -1,0 +1,35 @@
+id: johann_abraham_eickelkamp_1720
+names:
+  given: Johann Abraham
+  surname: Eickelkamp
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Anna Helena Gertrud Springorum (generatie 4 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: 1720-03
+  last_mention: '1752-05-12'
+vital_events:
+  birth: evt_birth_johann_abraham_eickelkamp_1720
+  baptism: evt_baptism_johann_abraham_eickelkamp_1720
+  death: evt_death_johann_abraham_eickelkamp_1720_1752
+  burial: null
+parents: []
+spouses:
+- name: Anna Helena Gertrud Springorum
+  person_id: anna_helena_gertrud_springorum_1724
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0141@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0466@
+notes: Overgenomen uit GEDCOM (@I0466@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

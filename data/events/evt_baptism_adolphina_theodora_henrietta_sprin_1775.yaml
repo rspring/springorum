@@ -1,0 +1,15 @@
+id: evt_baptism_adolphina_theodora_henrietta_sprin_1775
+event_type: baptism
+person_ids:
+- adolphina_theodora_henrietta_springorum_1775
+date:
+  value: '1775-12-22'
+  precision: exact
+  date_end: null
+  raw_text: 22 DEC 1775
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0211@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0211@); primaire bronverificatie volgt.

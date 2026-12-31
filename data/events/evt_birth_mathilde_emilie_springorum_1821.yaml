@@ -1,0 +1,15 @@
+id: evt_birth_mathilde_emilie_springorum_1821
+event_type: birth
+person_ids:
+- mathilde_emilie_springorum_1821
+date:
+  value: '1821-06-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 JUN 1821
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0221@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0221@); primaire bronverificatie volgt.

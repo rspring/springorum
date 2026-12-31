@@ -1,0 +1,15 @@
+id: evt_baptism_paulina_antonia_henriette_springor_1837
+event_type: baptism
+person_ids:
+- paulina_antonia_henriette_springorum_1837
+date:
+  value: '1837-08-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 AUG 1837
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0229@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0229@); primaire bronverificatie volgt.

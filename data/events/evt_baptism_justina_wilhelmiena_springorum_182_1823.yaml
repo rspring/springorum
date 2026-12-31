@@ -1,0 +1,15 @@
+id: evt_baptism_justina_wilhelmiena_springorum_182_1823
+event_type: baptism
+person_ids:
+- justina_wilhelmiena_springorum_1822
+date:
+  value: '1823-01-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 JAN 1823
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0332@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0332@); primaire bronverificatie volgt.

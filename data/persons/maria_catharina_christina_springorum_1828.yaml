@@ -1,0 +1,36 @@
+id: maria_catharina_christina_springorum_1828
+names:
+  given: Maria Catharina Christina
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1828-10-12'
+  last_mention: '1867'
+vital_events:
+  birth: evt_birth_maria_catharina_christina_springor_1828
+  baptism: evt_baptism_maria_catharina_christina_springor_1828
+  death: evt_death_maria_catharina_christina_springor_1867
+  burial: null
+parents:
+- person_id: wilhelm_springorum_1803
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0680@ / FAMC @F0224@
+- person_id: maria_gertraud_drieskamp_1806
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0680@ / FAMC @F0224@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0680@
+notes: Overgenomen uit GEDCOM (@I0680@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

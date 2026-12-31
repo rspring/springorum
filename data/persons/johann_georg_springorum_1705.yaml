@@ -1,0 +1,42 @@
+id: johann_georg_springorum_1705
+names:
+  given: Johann Georg
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 3
+estimated_generation: null
+active_period:
+  first_mention: '1705'
+  last_mention: '1754-03-24'
+vital_events:
+  birth: evt_birth_johann_georg_springorum_1705
+  baptism: null
+  death: evt_death_johann_georg_springorum_1705_1754
+  burial: null
+parents:
+- person_id: johann_friedrich_springorum_1672
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0947@ / FAMC @F0393@
+spouses:
+- name: Anna Margaretha Rosendahl
+  person_id: anna_margaretha_rosendahl_1686
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0398@
+- name: Christine Gertrud Rosendahl
+  person_id: christine_gertrud_rosendahl_1700
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0399@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0947@
+notes: Overgenomen uit GEDCOM (@I0947@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

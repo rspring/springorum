@@ -1,0 +1,15 @@
+id: evt_death_johann_caspar_hundeicker_rese_1727_1778
+event_type: death
+person_ids:
+- johann_caspar_hundeicker_rese_1727
+date:
+  value: '1778-05-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 MAY 1778
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0448@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0448@); primaire bronverificatie volgt.

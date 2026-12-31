@@ -1,0 +1,36 @@
+id: wilhelmina_springorum_1815
+names:
+  given: Wilhelmina
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1815-01-02'
+  last_mention: '1815-01-09'
+vital_events:
+  birth: evt_birth_wilhelmina_springorum_1815
+  baptism: evt_baptism_wilhelmina_springorum_1815
+  death: null
+  burial: null
+parents:
+- person_id: johannes_peter_caspar_springorum_1784
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0282@ / FAMC @F0175@
+- person_id: maria_catharina_christina_hageman_1787
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0282@ / FAMC @F0175@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0282@
+notes: Overgenomen uit GEDCOM (@I0282@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

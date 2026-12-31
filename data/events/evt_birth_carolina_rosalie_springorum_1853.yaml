@@ -1,0 +1,15 @@
+id: evt_birth_carolina_rosalie_springorum_1853
+event_type: birth
+person_ids:
+- carolina_rosalie_springorum_1853
+date:
+  value: '1853-04-09'
+  precision: exact
+  date_end: null
+  raw_text: 9 APR 1853
+place: Düsseldorf, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0244@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0244@); primaire bronverificatie volgt.

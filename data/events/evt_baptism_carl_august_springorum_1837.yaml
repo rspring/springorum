@@ -1,0 +1,15 @@
+id: evt_baptism_carl_august_springorum_1837
+event_type: baptism
+person_ids:
+- carl_august_springorum_1837
+date:
+  value: '1837-05-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 MAY 1837
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0368@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0368@); primaire bronverificatie volgt.

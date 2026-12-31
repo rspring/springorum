@@ -1,0 +1,16 @@
+id: evt_marriage_ernst_carl_springorum_1861_1886
+event_type: marriage
+person_ids:
+- ernst_carl_springorum_1861
+- anna_margaretha_diehl_1861
+date:
+  value: '1886-03-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 MAR 1886
+place: Main-Kastel, Hesse, Germany
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0256@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0256@); primaire bronverificatie volgt.

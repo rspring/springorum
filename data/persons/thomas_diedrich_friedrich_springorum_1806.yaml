@@ -1,0 +1,48 @@
+id: thomas_diedrich_friedrich_springorum_1806
+names:
+  given: Thomas Diedrich Friedrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1806-09-03'
+  last_mention: '1848-11-26'
+vital_events:
+  birth: evt_birth_thomas_diedrich_friedrich_springor_1806
+  baptism: evt_baptism_thomas_diedrich_friedrich_springor_1806
+  death: evt_death_thomas_diedrich_friedrich_springor_1848
+  burial: null
+parents:
+- person_id: johann_friedrich_springorum_1778
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0326@ / FAMC @F0189@
+- person_id: johanna_maria_catharin_lappa_1777
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0326@ / FAMC @F0189@
+spouses:
+- name: Theodore Caroline Schneider
+  person_id: theodore_caroline_schneider_1814
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0192@
+- name: Louise Deodore Friederiecke Schneider
+  person_id: louise_deodore_friederiecke_schneider
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0191@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0326@
+notes: Overgenomen uit GEDCOM (@I0326@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,16 @@
+id: evt_marriage_wilhelm_karl_heinrich_coster_1798_1836
+event_type: marriage
+person_ids:
+- wilhelm_karl_heinrich_coster_1798
+- julie_auguste_springorum_1817
+date:
+  value: '1836-08-08'
+  precision: exact
+  date_end: null
+  raw_text: 8 AUG 1836
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0145@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0145@); primaire bronverificatie volgt.

@@ -1,0 +1,35 @@
+id: anna_josine_guda_vaerst_1693
+names:
+  given: Anna Josine Guda
+  surname: Vaerst
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 2
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johann Friedrich Springorum (generatie 2 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1693'
+  last_mention: '1763-01-02'
+vital_events:
+  birth: evt_birth_anna_josine_guda_vaerst_1693
+  baptism: null
+  death: evt_death_anna_josine_guda_vaerst_1693_1763
+  burial: evt_burial_anna_josine_guda_vaerst_1693_1763
+parents: []
+spouses:
+- name: Johann Friedrich Springorum
+  person_id: johann_friedrich_springorum_1672
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0195@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0458@
+notes: Overgenomen uit GEDCOM (@I0458@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

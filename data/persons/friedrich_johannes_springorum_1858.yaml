@@ -1,0 +1,42 @@
+id: friedrich_johannes_springorum_1858
+names:
+  given: Friedrich Johannes
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1858-04-01'
+  last_mention: '1938-05-18'
+vital_events:
+  birth: evt_birth_friedrich_johannes_springorum_1858
+  baptism: null
+  death: evt_death_friedrich_johannes_springorum_1858_1938
+  burial: null
+parents:
+- person_id: friedrich_moritz_august_springorum_1825
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0288@ / FAMC @F0148@
+- person_id: emma_jonghaus_1826
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0288@ / FAMC @F0148@
+spouses:
+- name: Louise Friederike Henriette Wenker
+  person_id: louise_friederike_henriette_wenker_1858
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0177@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0288@
+notes: Overgenomen uit GEDCOM (@I0288@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

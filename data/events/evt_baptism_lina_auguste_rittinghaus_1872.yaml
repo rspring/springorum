@@ -1,0 +1,15 @@
+id: evt_baptism_lina_auguste_rittinghaus_1872
+event_type: baptism
+person_ids:
+- lina_auguste_rittinghaus_1872
+date:
+  value: '1872-12-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 DEC 1872
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0305@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0305@); primaire bronverificatie volgt.

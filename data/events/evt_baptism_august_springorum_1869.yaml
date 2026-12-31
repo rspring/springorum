@@ -1,0 +1,15 @@
+id: evt_baptism_august_springorum_1869
+event_type: baptism
+person_ids:
+- august_springorum_1869
+date:
+  value: '1869-11-07'
+  precision: exact
+  date_end: null
+  raw_text: 7 NOV 1869
+place: Gevelsberg, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0302@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0302@); primaire bronverificatie volgt.

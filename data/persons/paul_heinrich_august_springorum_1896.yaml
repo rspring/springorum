@@ -1,0 +1,36 @@
+id: paul_heinrich_august_springorum_1896
+names:
+  given: Paul Heinrich August
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 10
+estimated_generation: null
+active_period:
+  first_mention: '1896-06-03'
+  last_mention: '1917-10-13'
+vital_events:
+  birth: evt_birth_paul_heinrich_august_springorum_18_1896
+  baptism: evt_baptism_paul_heinrich_august_springorum_18_1896
+  death: evt_death_paul_heinrich_august_springorum_18_1917
+  burial: null
+parents:
+- person_id: august_springorum_1869
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0310@ / FAMC @F0182@
+- person_id: lina_auguste_rittinghaus_1872
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0310@ / FAMC @F0182@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0310@
+notes: Overgenomen uit GEDCOM (@I0310@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

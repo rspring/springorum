@@ -1,0 +1,15 @@
+id: evt_birth_paul_moritz_springorum_1867
+event_type: birth
+person_ids:
+- paul_moritz_springorum_1867
+date:
+  value: '1867-04-29'
+  precision: exact
+  date_end: null
+  raw_text: 29 APR 1867
+place: Grefrath, Düsseldorf, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0453@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0453@); primaire bronverificatie volgt.

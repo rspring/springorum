@@ -1,0 +1,15 @@
+id: evt_birth_amalie_johanna_emma_springorum_189_1895
+event_type: birth
+person_ids:
+- amalie_johanna_emma_springorum_1895
+date:
+  value: '1895-08-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 AUG 1895
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0496@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0496@); primaire bronverificatie volgt.

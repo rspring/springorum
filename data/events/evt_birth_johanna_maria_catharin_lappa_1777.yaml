@@ -1,0 +1,15 @@
+id: evt_birth_johanna_maria_catharin_lappa_1777
+event_type: birth
+person_ids:
+- johanna_maria_catharin_lappa_1777
+date:
+  value: '1777'
+  precision: year
+  date_end: null
+  raw_text: '1777'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0322@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0322@); primaire bronverificatie volgt.

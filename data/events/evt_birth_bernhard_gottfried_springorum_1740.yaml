@@ -1,0 +1,15 @@
+id: evt_birth_bernhard_gottfried_springorum_1740
+event_type: birth
+person_ids:
+- bernhard_gottfried_springorum_1740
+date:
+  value: '1740'
+  precision: year
+  date_end: null
+  raw_text: '1740'
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0270@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0270@); primaire bronverificatie volgt.

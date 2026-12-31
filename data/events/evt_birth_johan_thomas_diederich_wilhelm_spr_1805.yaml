@@ -1,0 +1,15 @@
+id: evt_birth_johan_thomas_diederich_wilhelm_spr_1805
+event_type: birth
+person_ids:
+- johan_thomas_diederich_wilhelm_springorum_1805
+date:
+  value: '1805-02-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 FEB 1805
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0325@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0325@); primaire bronverificatie volgt.

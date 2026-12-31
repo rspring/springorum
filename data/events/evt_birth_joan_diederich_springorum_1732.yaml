@@ -1,0 +1,15 @@
+id: evt_birth_joan_diederich_springorum_1732
+event_type: birth
+person_ids:
+- joan_diederich_springorum_1732
+date:
+  value: '1732-05-07'
+  precision: exact
+  date_end: null
+  raw_text: 7 MAY 1732
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0925@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0925@); primaire bronverificatie volgt.

@@ -1,0 +1,35 @@
+id: anna_margaretha_rosendahl_1686
+names:
+  given: Anna Margaretha
+  surname: Rosendahl
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johann Georg Springorum (generatie 3 t.o.v. Reinhard = 0); geen bloedverwant van
+    Reinhard.
+active_period:
+  first_mention: '1686-06-26'
+  last_mention: '1732-02-13'
+vital_events:
+  birth: evt_birth_anna_margaretha_rosendahl_1686
+  baptism: null
+  death: evt_death_anna_margaretha_rosendahl_1686_1732
+  burial: null
+parents: []
+spouses:
+- name: Johann Georg Springorum
+  person_id: johann_georg_springorum_1705
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0398@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0962@
+notes: Overgenomen uit GEDCOM (@I0962@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

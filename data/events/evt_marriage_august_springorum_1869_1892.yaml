@@ -1,0 +1,16 @@
+id: evt_marriage_august_springorum_1869_1892
+event_type: marriage
+person_ids:
+- august_springorum_1869
+- lina_auguste_rittinghaus_1872
+date:
+  value: '1892-08-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 AUG 1892
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0182@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0182@); primaire bronverificatie volgt.

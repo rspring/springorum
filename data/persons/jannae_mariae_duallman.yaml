@@ -1,0 +1,35 @@
+id: jannae_mariae_duallman
+names:
+  given: Jannae Mariae
+  surname: Duallman
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Thomas Melchior (Melcher) Springorum (generatie 4 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1764-04-01'
+  last_mention: '1764-04-01'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Thomas Melchior (Melcher) Springorum
+  person_id: thomas_melchior_springorum_1736
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0170@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0265@
+notes: Overgenomen uit GEDCOM (@I0265@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

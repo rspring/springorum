@@ -1,0 +1,42 @@
+id: wilhelmine_henriette_laura_springorum_1855
+names:
+  given: Wilhelmine Henriette Laura
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1855-01-23'
+  last_mention: '1855-01-23'
+vital_events:
+  birth: evt_birth_wilhelmine_henriette_laura_springo_1855
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: carl_heinrich_melchior_springorum_1821
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0863@ / FAMC @F0172@
+- person_id: emma_henriette_zapp_1831
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0863@ / FAMC @F0172@
+spouses:
+- name: Theodor Vosswinkel
+  person_id: theodor_vosswinkel
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0380@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0863@
+notes: Overgenomen uit GEDCOM (@I0863@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

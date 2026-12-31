@@ -1,0 +1,35 @@
+id: anna_ottilie_emilie_gerold_1872
+names:
+  given: Anna Ottilie Emilie
+  surname: Gerold
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Carl Ludwig Eduard Springorum (generatie 7 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1872-08-20'
+  last_mention: '1899-05-25'
+vital_events:
+  birth: evt_birth_anna_ottilie_emilie_gerold_1872
+  baptism: evt_baptism_anna_ottilie_emilie_gerold_1872
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Carl Ludwig Eduard Springorum
+  person_id: carl_ludwig_eduard_springorum_1858
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0381@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0868@
+notes: Overgenomen uit GEDCOM (@I0868@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

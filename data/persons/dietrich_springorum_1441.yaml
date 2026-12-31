@@ -25,15 +25,16 @@ vital_events:
 parents: []
 spouses:
 - name: Karde (Karden van Beckum)
-  person_id: null
+  person_id: karden_1395
   status: secondary_only
   sources:
   - source_id: darpe_3a_urkunden
     location: Nr. 59, PDF 53 / p. 48*
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0389@
 sources:
 - source_id: darpe_3a_urkunden
   location: Nrs. 59, 90, 94
 - source_id: hoefken_1932_vol1
   location: PDF 19–20 / pp. 6–7
-notes: 'Geboortejaar c. 1395 op website is een schatting zonder bron. Kinderen: Bate (meisjesnaam) en
-  Johann.'
+notes: 'Geboortejaar c. 1395 op website is een schatting zonder bron. Kinderen: Bate (meisjesnaam) en Johann.'

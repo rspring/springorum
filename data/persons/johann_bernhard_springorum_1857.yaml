@@ -1,0 +1,36 @@
+id: johann_bernhard_springorum_1857
+names:
+  given: Johann Bernhard
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1857-08-12'
+  last_mention: '1857-10-03'
+vital_events:
+  birth: evt_birth_johann_bernhard_springorum_1857
+  baptism: evt_baptism_johann_bernhard_springorum_1857
+  death: null
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1822
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0445@ / FAMC @F0155@
+- person_id: ottilie_rosalie_wilhelmine_striegnitz_1831
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0445@ / FAMC @F0155@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0445@
+notes: Overgenomen uit GEDCOM (@I0445@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

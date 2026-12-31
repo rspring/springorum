@@ -1,0 +1,35 @@
+id: klara_wenker_1888
+names:
+  given: Klara
+  surname: Wenker
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Friedrich August Johannes "Fritz" Springorum (generatie 8 t.o.v. Reinhard = 0);
+    geen bloedverwant van Reinhard.
+active_period:
+  first_mention: '1888'
+  last_mention: '1942'
+vital_events:
+  birth: evt_birth_klara_wenker_1888
+  baptism: null
+  death: evt_death_klara_wenker_1888_1942
+  burial: null
+parents: []
+spouses:
+- name: Friedrich August Johannes "Fritz" Springorum
+  person_id: friedrich_august_johannes_fritz_springorum_1886
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0216@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0406@
+notes: Overgenomen uit GEDCOM (@I0406@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,36 @@
+id: ludwig_eduard_springorum_1857
+names:
+  given: Ludwig Eduard
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1857-04-02'
+  last_mention: '1857-05-03'
+vital_events:
+  birth: evt_birth_ludwig_eduard_springorum_1857
+  baptism: evt_baptism_ludwig_eduard_springorum_1857
+  death: null
+  burial: null
+parents:
+- person_id: friedrich_henrich_wilhelm_springorum_1820
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0676@ / FAMC @F0243@
+- person_id: frederica_romer_1834
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0676@ / FAMC @F0243@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0676@
+notes: Overgenomen uit GEDCOM (@I0676@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

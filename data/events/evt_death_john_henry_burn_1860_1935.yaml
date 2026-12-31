@@ -1,0 +1,15 @@
+id: evt_death_john_henry_burn_1860_1935
+event_type: death
+person_ids:
+- john_henry_burn_1860
+date:
+  value: '1935-04-05'
+  precision: exact
+  date_end: null
+  raw_text: 5 APR 1935
+place: Clairwood, Durban, Natal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0731@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0731@); primaire bronverificatie volgt.

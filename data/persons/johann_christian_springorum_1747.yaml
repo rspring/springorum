@@ -1,0 +1,36 @@
+id: johann_christian_springorum_1747
+names:
+  given: Johann Christian
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: '1747-05-19'
+  last_mention: '1747-05-19'
+vital_events:
+  birth: evt_birth_johann_christian_springorum_1747
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: heinrich_johann_springorum_1698
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0955@ / FAMC @F0395@
+- person_id: anna_buhren
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0955@ / FAMC @F0395@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0955@
+notes: Overgenomen uit GEDCOM (@I0955@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_death_carl_friedrich_springorum_1856_1920
+event_type: death
+person_ids:
+- carl_friedrich_springorum_1856
+date:
+  value: '1920-08-22'
+  precision: exact
+  date_end: null
+  raw_text: 22 AUG 1920
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0744@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0744@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_birth_anna_gertrud_springorum_1842
+event_type: birth
+person_ids:
+- anna_gertrud_springorum_1842
+date:
+  value: '1842-01-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 JAN 1842
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0241@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0241@); primaire bronverificatie volgt.

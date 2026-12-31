@@ -1,0 +1,16 @@
+id: evt_marriage_johann_friedrich_springorum_1778_1802
+event_type: marriage
+person_ids:
+- johann_friedrich_springorum_1778
+- johanna_maria_catharin_lappa_1777
+date:
+  value: '1802'
+  precision: year
+  date_end: null
+  raw_text: '1802'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0189@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0189@); primaire bronverificatie volgt.

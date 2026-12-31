@@ -1,0 +1,36 @@
+id: else_springorum_bolte
+names:
+  given: Else Springorum
+  surname: Bolte
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 3
+estimated_generation: null
+active_period:
+  first_mention: '1739-02-15'
+  last_mention: '1739-02-15'
+vital_events:
+  birth: null
+  baptism: null
+  death: evt_death_else_springorum_bolte_1739
+  burial: null
+parents:
+- person_id: bernhard_jacob_springorum_langendreer
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0527@ / FAMC @F0196@
+- person_id: margarete_bolte
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0527@ / FAMC @F0196@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0527@
+notes: Overgenomen uit GEDCOM (@I0527@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,42 @@
+id: ottilie_rosalie_amalie_springorum_1860
+names:
+  given: Ottilie Rosalie Amalie
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1860-05-17'
+  last_mention: '1892-03-02'
+vital_events:
+  birth: evt_birth_ottilie_rosalie_amalie_springorum_1860
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1822
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0446@ / FAMC @F0155@
+- person_id: ottilie_rosalie_wilhelmine_striegnitz_1831
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0446@ / FAMC @F0155@
+spouses:
+- name: Johannes Carl Julius (Jean) Steenbeck
+  person_id: johannes_carl_julius_steenbeck
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0241@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0446@
+notes: Overgenomen uit GEDCOM (@I0446@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

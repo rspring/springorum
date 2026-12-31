@@ -1,0 +1,15 @@
+id: evt_baptism_heinrich_springorum_1839
+event_type: baptism
+person_ids:
+- heinrich_springorum_1839
+date:
+  value: '1839-09-18'
+  precision: exact
+  date_end: null
+  raw_text: 18 SEP 1839
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0300@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0300@); primaire bronverificatie volgt.

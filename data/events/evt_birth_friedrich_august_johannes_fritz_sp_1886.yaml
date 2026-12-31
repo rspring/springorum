@@ -1,0 +1,15 @@
+id: evt_birth_friedrich_august_johannes_fritz_sp_1886
+event_type: birth
+person_ids:
+- friedrich_august_johannes_fritz_springorum_1886
+date:
+  value: '1886-06-06'
+  precision: exact
+  date_end: null
+  raw_text: 6 JUN 1886
+place: Ruhrort, Germany
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0376@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0376@); primaire bronverificatie volgt.

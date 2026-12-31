@@ -1,0 +1,15 @@
+id: evt_death_eduard_springorum_1845_1849
+event_type: death
+person_ids:
+- eduard_springorum_1845
+date:
+  value: '1849-02-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 FEB 1849
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0364@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0364@); primaire bronverificatie volgt.

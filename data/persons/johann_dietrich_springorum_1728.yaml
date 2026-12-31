@@ -1,0 +1,36 @@
+id: johann_dietrich_springorum_1728
+names:
+  given: Johann Dietrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: '1728-09-04'
+  last_mention: '1732-02-24'
+vital_events:
+  birth: evt_birth_johann_dietrich_springorum_1728
+  baptism: evt_baptism_johann_dietrich_springorum_1728
+  death: evt_death_johann_dietrich_springorum_1728_1732
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1696
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0249@ / FAMC @F0120@
+- person_id: gertrud_elisabeth_brenschede_1694
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0249@ / FAMC @F0120@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0249@
+notes: Overgenomen uit GEDCOM (@I0249@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

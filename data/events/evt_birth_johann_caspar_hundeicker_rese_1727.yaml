@@ -1,0 +1,15 @@
+id: evt_birth_johann_caspar_hundeicker_rese_1727
+event_type: birth
+person_ids:
+- johann_caspar_hundeicker_rese_1727
+date:
+  value: '1727'
+  precision: between
+  date_end: '1729'
+  raw_text: BET 1727 AND 1729
+place: Wengern
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0448@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0448@); primaire bronverificatie volgt.

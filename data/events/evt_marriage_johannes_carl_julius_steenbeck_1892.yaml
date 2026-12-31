@@ -1,0 +1,16 @@
+id: evt_marriage_johannes_carl_julius_steenbeck_1892
+event_type: marriage
+person_ids:
+- johannes_carl_julius_steenbeck
+- ottilie_rosalie_amalie_springorum_1860
+date:
+  value: '1892-03-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 MAR 1892
+place: Hagen, Arnsberg, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0241@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0241@); primaire bronverificatie volgt.

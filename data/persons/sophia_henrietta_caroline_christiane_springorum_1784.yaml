@@ -1,0 +1,36 @@
+id: sophia_henrietta_caroline_christiane_springorum_1784
+names:
+  given: Sophia Henrietta Caroline Christiane
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1784-11-24'
+  last_mention: '1868-07-24'
+vital_events:
+  birth: evt_birth_sophia_henrietta_caroline_christia_1784
+  baptism: evt_baptism_sophia_henrietta_caroline_christia_1784
+  death: evt_death_sophia_henrietta_caroline_christia_1868
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1726
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0208@ / FAMC @F0121@
+- person_id: adolphina_katharina_christiana_wilhelmina_schmit_1748
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0208@ / FAMC @F0121@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0208@
+notes: Overgenomen uit GEDCOM (@I0208@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

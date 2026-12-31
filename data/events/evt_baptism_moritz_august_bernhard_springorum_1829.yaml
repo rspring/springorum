@@ -1,0 +1,15 @@
+id: evt_baptism_moritz_august_bernhard_springorum_1829
+event_type: baptism
+person_ids:
+- moritz_august_bernhard_springorum_1829
+date:
+  value: '1829-05-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 MAY 1829
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0225@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0225@); primaire bronverificatie volgt.

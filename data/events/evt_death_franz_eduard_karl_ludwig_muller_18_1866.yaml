@@ -1,0 +1,15 @@
+id: evt_death_franz_eduard_karl_ludwig_muller_18_1866
+event_type: death
+person_ids:
+- franz_eduard_karl_ludwig_muller_1800
+date:
+  value: '1866-05-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 MAY 1866
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0523@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0523@); primaire bronverificatie volgt.

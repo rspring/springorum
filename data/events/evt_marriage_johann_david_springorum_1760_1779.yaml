@@ -1,0 +1,16 @@
+id: evt_marriage_johann_david_springorum_1760_1779
+event_type: marriage
+person_ids:
+- johann_david_springorum_1760
+- maria_catharina_wuesterfeld
+date:
+  value: '1779-05-29'
+  precision: exact
+  date_end: null
+  raw_text: 29 MAY 1779
+place: Wipperfeld, Wipperfürth, Rheinprovinz, Preußen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0174@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0174@); primaire bronverificatie volgt.

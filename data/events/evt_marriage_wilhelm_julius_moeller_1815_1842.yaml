@@ -1,0 +1,16 @@
+id: evt_marriage_wilhelm_julius_moeller_1815_1842
+event_type: marriage
+person_ids:
+- wilhelm_julius_moeller_1815
+- mathilde_emilie_springorum_1821
+date:
+  value: '1842-05-18'
+  precision: exact
+  date_end: null
+  raw_text: 18 MAY 1842
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0146@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0146@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_birth_martha_springorum_1901
+event_type: birth
+person_ids:
+- martha_springorum_1901
+date:
+  value: '1901'
+  precision: year
+  date_end: null
+  raw_text: '1901'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0873@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0873@); primaire bronverificatie volgt.

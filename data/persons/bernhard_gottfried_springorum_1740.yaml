@@ -1,0 +1,36 @@
+id: bernhard_gottfried_springorum_1740
+names:
+  given: Bernhard Gottfried
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: '1740'
+  last_mention: '1740-02-18'
+vital_events:
+  birth: evt_birth_bernhard_gottfried_springorum_1740
+  baptism: evt_baptism_bernhard_gottfried_springorum_1740
+  death: null
+  burial: null
+parents:
+- person_id: bernhard_friedrich_springorum_1693
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0270@ / FAMC @F0168@
+- person_id: katharina_elisabeth_wunnemann
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0270@ / FAMC @F0168@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0270@
+notes: Overgenomen uit GEDCOM (@I0270@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

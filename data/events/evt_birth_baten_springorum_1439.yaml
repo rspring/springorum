@@ -1,0 +1,15 @@
+id: evt_birth_baten_springorum_1439
+event_type: birth
+person_ids:
+- baten_springorum_1439
+date:
+  value: '1439'
+  precision: circa
+  date_end: null
+  raw_text: ABT 1439
+place: Bochum, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0943@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0943@); primaire bronverificatie volgt.

@@ -1,0 +1,30 @@
+id: elisabeth_katharina_springorum
+names:
+  given: Elisabeth Katharina
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 3
+estimated_generation: null
+active_period:
+  first_mention: null
+  last_mention: null
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_friedrich_springorum_1672
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0966@ / FAMC @F0393@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0966@
+notes: Overgenomen uit GEDCOM (@I0966@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

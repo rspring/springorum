@@ -1,0 +1,15 @@
+id: evt_baptism_johanna_clara_elisabeth_springorum_1765
+event_type: baptism
+person_ids:
+- johanna_clara_elisabeth_springorum_1765
+date:
+  value: '1765-12-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 DEC 1765
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0199@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0199@); primaire bronverificatie volgt.

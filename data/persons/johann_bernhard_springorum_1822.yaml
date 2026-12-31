@@ -1,0 +1,42 @@
+id: johann_bernhard_springorum_1822
+names:
+  given: Johann Bernhard
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1822-08-31'
+  last_mention: '1894-07-15'
+vital_events:
+  birth: evt_birth_johann_bernhard_springorum_1822
+  baptism: evt_baptism_johann_bernhard_springorum_1822
+  death: evt_death_johann_bernhard_springorum_1822_1894
+  burial: null
+parents:
+- person_id: hermann_heinrich_wilhelm_springorum_1790
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0233@ / FAMC @F0134@
+- person_id: rosalia_schnabel_1802
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0233@ / FAMC @F0134@
+spouses:
+- name: Ottilie Rosalie Wilhelmine Striegnitz
+  person_id: ottilie_rosalie_wilhelmine_striegnitz_1831
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0155@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0233@
+notes: Overgenomen uit GEDCOM (@I0233@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

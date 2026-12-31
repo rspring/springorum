@@ -1,0 +1,43 @@
+id: anna_theodore_margarete_springorum_1787
+names:
+  given: Anna Theodore Margarete
+  surname: Springorum
+  call: Anna
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1787-02-19'
+  last_mention: '1807-09-06'
+vital_events:
+  birth: evt_birth_anna_theodore_margarete_springorum_1787
+  baptism: evt_baptism_anna_theodore_margarete_springorum_1787
+  death: null
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1726
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0209@ / FAMC @F0121@
+- person_id: adolphina_katharina_christiana_wilhelmina_schmit_1748
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0209@ / FAMC @F0121@
+spouses:
+- name: Arnold Theodor Reinoldt
+  person_id: arnold_theodor_reinoldt_1782
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0139@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0209@
+notes: Overgenomen uit GEDCOM (@I0209@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

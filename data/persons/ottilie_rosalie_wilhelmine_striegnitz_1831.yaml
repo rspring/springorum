@@ -1,0 +1,35 @@
+id: ottilie_rosalie_wilhelmine_striegnitz_1831
+names:
+  given: Ottilie Rosalie Wilhelmine
+  surname: Striegnitz
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johann Bernhard Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1831-01-06'
+  last_mention: '1856-11-06'
+vital_events:
+  birth: evt_birth_ottilie_rosalie_wilhelmine_striegn_1831
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Johann Bernhard Springorum
+  person_id: johann_bernhard_springorum_1822
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0155@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0444@
+notes: Overgenomen uit GEDCOM (@I0444@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

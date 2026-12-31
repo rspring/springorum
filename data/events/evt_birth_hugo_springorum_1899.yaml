@@ -1,0 +1,15 @@
+id: evt_birth_hugo_springorum_1899
+event_type: birth
+person_ids:
+- hugo_springorum_1899
+date:
+  value: '1899-12-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 DEC 1899
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0312@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0312@); primaire bronverificatie volgt.

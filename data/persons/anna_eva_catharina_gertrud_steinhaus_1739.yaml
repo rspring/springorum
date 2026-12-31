@@ -1,0 +1,35 @@
+id: anna_eva_catharina_gertrud_steinhaus_1739
+names:
+  given: Anna Eva Catharina Gertrud
+  surname: Steinhaus
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johann Bernhard Springorum (generatie 4 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1739-10-03'
+  last_mention: '1772-12-20'
+vital_events:
+  birth: evt_birth_anna_eva_catharina_gertrud_steinha_1739
+  baptism: evt_baptism_anna_eva_catharina_gertrud_steinha_1739
+  death: evt_death_anna_eva_catharina_gertrud_steinha_1772
+  burial: null
+parents: []
+spouses:
+- name: Johann Bernhard Springorum
+  person_id: johann_bernhard_springorum_1726
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0114@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0184@
+notes: Overgenomen uit GEDCOM (@I0184@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

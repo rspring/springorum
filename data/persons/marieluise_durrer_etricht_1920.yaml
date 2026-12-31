@@ -1,0 +1,35 @@
+id: marieluise_durrer_etricht_1920
+names:
+  given: Marieluise
+  surname: Durrer-Etricht
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 9
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Friedrich A. Springorum (generatie 9 t.o.v. Reinhard = 0); geen bloedverwant van
+    Reinhard.
+active_period:
+  first_mention: '1920'
+  last_mention: '2009'
+vital_events:
+  birth: evt_birth_marieluise_durrer_etricht_1920
+  baptism: null
+  death: evt_death_marieluise_durrer_etricht_1920_2009
+  burial: null
+parents: []
+spouses:
+- name: Friedrich A. Springorum
+  person_id: friedrich_a_springorum_1912
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0229@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0529@
+notes: Overgenomen uit GEDCOM (@I0529@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

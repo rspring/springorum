@@ -1,0 +1,15 @@
+id: evt_baptism_paul_moritz_springorum_1867
+event_type: baptism
+person_ids:
+- paul_moritz_springorum_1867
+date:
+  value: '1867-07-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 JUL 1867
+place: Grefrath, Düsseldorf, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0453@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0453@); primaire bronverificatie volgt.

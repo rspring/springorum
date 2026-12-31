@@ -1,0 +1,16 @@
+id: evt_marriage_wilhelm_heine_1870_1900
+event_type: marriage
+person_ids:
+- wilhelm_heine_1870
+- anna_maria_elisabeth_springorum_1879
+date:
+  value: '1900-10-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 OCT 1900
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0259@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0259@); primaire bronverificatie volgt.

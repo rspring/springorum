@@ -1,0 +1,15 @@
+id: evt_birth_amalia_bertha_springorum_1839
+event_type: birth
+person_ids:
+- amalia_bertha_springorum_1839
+date:
+  value: '1839-01-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 JAN 1839
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0686@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0686@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_burial_alfred_abbott_dickens_1893_1950
+event_type: burial
+person_ids:
+- alfred_abbott_dickens_1893
+date:
+  value: '1950-02-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 FEB 1950
+place: Zululand, Hlabisa, Natal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0733@ (BURI)
+notes: Overgenomen uit GEDCOM (INDI @I0733@); primaire bronverificatie volgt.

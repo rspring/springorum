@@ -1,0 +1,15 @@
+id: evt_birth_carolina_wilhelmina_luise_springor_1810
+event_type: birth
+person_ids:
+- carolina_wilhelmina_luise_springorum_1810
+date:
+  value: '1810-09-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 SEP 1810
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0215@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0215@); primaire bronverificatie volgt.

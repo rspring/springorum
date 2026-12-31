@@ -1,0 +1,15 @@
+id: evt_birth_emma_jonghaus_1826
+event_type: birth
+person_ids:
+- emma_jonghaus_1826
+date:
+  value: '1826-01-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 JAN 1826
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0287@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0287@); primaire bronverificatie volgt.

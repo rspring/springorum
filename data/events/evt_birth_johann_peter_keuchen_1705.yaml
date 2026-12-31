@@ -1,0 +1,15 @@
+id: evt_birth_johann_peter_keuchen_1705
+event_type: birth
+person_ids:
+- johann_peter_keuchen_1705
+date:
+  value: '1705'
+  precision: year
+  date_end: null
+  raw_text: '1705'
+place: Barmen, Wuppertal, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0777@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0777@); primaire bronverificatie volgt.

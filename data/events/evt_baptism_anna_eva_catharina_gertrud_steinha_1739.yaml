@@ -1,0 +1,15 @@
+id: evt_baptism_anna_eva_catharina_gertrud_steinha_1739
+event_type: baptism
+person_ids:
+- anna_eva_catharina_gertrud_steinhaus_1739
+date:
+  value: '1739-11-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 NOV 1739
+place: Wengern, Amt Volmarstein, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0184@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0184@); primaire bronverificatie volgt.

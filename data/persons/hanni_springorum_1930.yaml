@@ -1,0 +1,36 @@
+id: hanni_springorum_1930
+names:
+  given: Hanni
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 11
+estimated_generation: null
+active_period:
+  first_mention: '1930-05-11'
+  last_mention: '2006-10-24'
+vital_events:
+  birth: evt_birth_hanni_springorum_1930
+  baptism: null
+  death: evt_death_hanni_springorum_1930_2006
+  burial: null
+parents:
+- person_id: friedrich_springorum_1903
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0817@ / FAMC @F0187@
+- person_id: hedwig_theresia_amalie_stiller_1902
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0817@ / FAMC @F0187@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0817@
+notes: Overgenomen uit GEDCOM (@I0817@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

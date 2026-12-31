@@ -1,0 +1,42 @@
+id: johanna_wilhelmina_henrietta_springorum_1768
+names:
+  given: Johanna Wilhelmina Henrietta
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1768-05-11'
+  last_mention: '1827-02-19'
+vital_events:
+  birth: evt_birth_johanna_wilhelmina_henrietta_sprin_1768
+  baptism: evt_baptism_johanna_wilhelmina_henrietta_sprin_1768
+  death: evt_death_johanna_wilhelmina_henrietta_sprin_1827
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1726
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0200@ / FAMC @F0114@
+- person_id: anna_eva_catharina_gertrud_steinhaus_1739
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0200@ / FAMC @F0114@
+spouses:
+- name: Franz Wilhelm Kampmann
+  person_id: franz_wilhelm_kampmann
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0131@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0200@
+notes: Overgenomen uit GEDCOM (@I0200@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

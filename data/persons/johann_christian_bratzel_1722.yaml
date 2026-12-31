@@ -1,0 +1,35 @@
+id: johann_christian_bratzel_1722
+names:
+  given: Johann Christian
+  surname: Bratzel
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Elisabeth Margarete Springorum (generatie 3 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1722'
+  last_mention: '1774-06-24'
+vital_events:
+  birth: evt_birth_johann_christian_bratzel_1722
+  baptism: null
+  death: evt_death_johann_christian_bratzel_1722_1774
+  burial: null
+parents: []
+spouses:
+- name: Elisabeth Margarete Springorum
+  person_id: elisabeth_margarete_springorum_1716
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0247@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0465@
+notes: Overgenomen uit GEDCOM (@I0465@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_baptism_julie_auguste_springorum_1817_1818
+event_type: baptism
+person_ids:
+- julie_auguste_springorum_1817
+date:
+  value: '1818-01-29'
+  precision: exact
+  date_end: null
+  raw_text: 29 JAN 1818
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0219@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0219@); primaire bronverificatie volgt.

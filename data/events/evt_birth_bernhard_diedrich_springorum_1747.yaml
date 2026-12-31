@@ -1,0 +1,15 @@
+id: evt_birth_bernhard_diedrich_springorum_1747
+event_type: birth
+person_ids:
+- bernhard_diedrich_springorum_1747
+date:
+  value: 1747-12
+  precision: month
+  date_end: null
+  raw_text: DEC 1747
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0319@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0319@); primaire bronverificatie volgt.

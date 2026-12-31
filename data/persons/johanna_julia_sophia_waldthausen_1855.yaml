@@ -1,0 +1,35 @@
+id: johanna_julia_sophia_waldthausen_1855
+names:
+  given: Johanna Julia Sophia
+  surname: Waldthausen
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Karl Friedrich Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1855-02-20'
+  last_mention: '1929-01-29'
+vital_events:
+  birth: evt_birth_johanna_julia_sophia_waldthausen_1_1855
+  baptism: null
+  death: evt_death_johanna_julia_sophia_waldthausen_1_1929
+  burial: null
+parents: []
+spouses:
+- name: Karl Friedrich Springorum
+  person_id: karl_friedrich_springorum_1845
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0153@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0248@
+notes: Overgenomen uit GEDCOM (@I0248@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

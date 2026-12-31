@@ -1,0 +1,36 @@
+id: walter_otto_springorum_1922
+names:
+  given: Walter Otto
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 11
+estimated_generation: null
+active_period:
+  first_mention: '1922-04-29'
+  last_mention: '1944'
+vital_events:
+  birth: evt_birth_walter_otto_springorum_1922
+  baptism: null
+  death: evt_death_walter_otto_springorum_1922_1944
+  burial: null
+parents:
+- person_id: walter_gustav_springorum_1893
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0814@ / FAMC @F0185@
+- person_id: emma_schmoll_1898
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0814@ / FAMC @F0185@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0814@
+notes: Overgenomen uit GEDCOM (@I0814@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

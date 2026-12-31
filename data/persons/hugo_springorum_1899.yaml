@@ -1,0 +1,36 @@
+id: hugo_springorum_1899
+names:
+  given: Hugo
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 10
+estimated_generation: null
+active_period:
+  first_mention: '1899-12-25'
+  last_mention: '1900-01-28'
+vital_events:
+  birth: evt_birth_hugo_springorum_1899
+  baptism: evt_baptism_hugo_springorum_1899_1900
+  death: evt_death_hugo_springorum_1899_1900
+  burial: null
+parents:
+- person_id: august_springorum_1869
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0312@ / FAMC @F0182@
+- person_id: lina_auguste_rittinghaus_1872
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0312@ / FAMC @F0182@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0312@
+notes: Overgenomen uit GEDCOM (@I0312@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

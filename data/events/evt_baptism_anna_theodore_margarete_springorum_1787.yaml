@@ -1,0 +1,15 @@
+id: evt_baptism_anna_theodore_margarete_springorum_1787
+event_type: baptism
+person_ids:
+- anna_theodore_margarete_springorum_1787
+date:
+  value: '1787-02-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 FEB 1787
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0209@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0209@); primaire bronverificatie volgt.

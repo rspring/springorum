@@ -1,0 +1,15 @@
+id: evt_baptism_amalia_catharina_henriette_springo_1841
+event_type: baptism
+person_ids:
+- amalia_catharina_henriette_springorum_1841
+date:
+  value: '1841-03-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 MAR 1841
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0687@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0687@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_birth_carl_philipp_theodor_springorum_17_1777
+event_type: birth
+person_ids:
+- carl_philipp_theodor_springorum_1777
+date:
+  value: '1777-03-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 MAR 1777
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0204@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0204@); primaire bronverificatie volgt.

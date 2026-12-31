@@ -1,0 +1,36 @@
+id: carl_friedrich_springorum_1860
+names:
+  given: Carl Friedrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1860-09-09'
+  last_mention: '1889-01-10'
+vital_events:
+  birth: evt_birth_carl_friedrich_springorum_1860
+  baptism: null
+  death: evt_death_carl_friedrich_springorum_1860_1889
+  burial: null
+parents:
+- person_id: carl_heinrich_melchior_springorum_1821
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0677@ / FAMC @F0172@
+- person_id: emma_henriette_zapp_1831
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0677@ / FAMC @F0172@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0677@
+notes: Overgenomen uit GEDCOM (@I0677@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

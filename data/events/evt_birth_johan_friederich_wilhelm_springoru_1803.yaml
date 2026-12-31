@@ -1,0 +1,15 @@
+id: evt_birth_johan_friederich_wilhelm_springoru_1803
+event_type: birth
+person_ids:
+- johan_friederich_wilhelm_springorum_1803
+date:
+  value: '1803-03-21'
+  precision: exact
+  date_end: null
+  raw_text: 21 MAR 1803
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0324@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0324@); primaire bronverificatie volgt.

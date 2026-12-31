@@ -1,0 +1,15 @@
+id: evt_baptism_eduard_springorum_1845
+event_type: baptism
+person_ids:
+- eduard_springorum_1845
+date:
+  value: '1845-04-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 APR 1845
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0364@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0364@); primaire bronverificatie volgt.

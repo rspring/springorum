@@ -1,0 +1,15 @@
+id: evt_death_charlotte_augusta_georgina_springo_1960
+event_type: death
+person_ids:
+- charlotte_augusta_georgina_springorum_1887
+date:
+  value: '1960-12-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 DEC 1960
+place: Liverpool, Lancashire, England, United Kingdom
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0486@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0486@); primaire bronverificatie volgt.

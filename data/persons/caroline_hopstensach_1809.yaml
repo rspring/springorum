@@ -1,0 +1,35 @@
+id: caroline_hopstensach_1809
+names:
+  given: Caroline
+  surname: Hopstensach
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johann Gottfried Carl Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1809'
+  last_mention: '1880-12-12'
+vital_events:
+  birth: evt_birth_caroline_hopstensach_1809
+  baptism: null
+  death: evt_death_caroline_hopstensach_1809_1880
+  burial: null
+parents: []
+spouses:
+- name: Johann Gottfried Carl Springorum
+  person_id: johann_gottfried_carl_springorum_1815
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0193@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0443@
+notes: Overgenomen uit GEDCOM (@I0443@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

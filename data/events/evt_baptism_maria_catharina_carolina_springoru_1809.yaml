@@ -1,0 +1,15 @@
+id: evt_baptism_maria_catharina_carolina_springoru_1809
+event_type: baptism
+person_ids:
+- maria_catharina_carolina_springorum_1809
+date:
+  value: '1809-09-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 SEP 1809
+place: Luttringhausen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0280@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0280@); primaire bronverificatie volgt.

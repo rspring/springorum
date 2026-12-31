@@ -1,0 +1,15 @@
+id: evt_death_maria_katharina_henriette_springor_1913
+event_type: death
+person_ids:
+- maria_katharina_henriette_springorum_1832
+date:
+  value: '1913-09-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 SEP 1913
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0682@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0682@); primaire bronverificatie volgt.

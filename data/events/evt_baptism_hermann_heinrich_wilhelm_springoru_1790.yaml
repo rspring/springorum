@@ -1,0 +1,15 @@
+id: evt_baptism_hermann_heinrich_wilhelm_springoru_1790
+event_type: baptism
+person_ids:
+- hermann_heinrich_wilhelm_springorum_1790
+date:
+  value: '1790-02-05'
+  precision: exact
+  date_end: null
+  raw_text: 5 FEB 1790
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0203@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0203@); primaire bronverificatie volgt.

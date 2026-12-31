@@ -1,0 +1,15 @@
+id: evt_death_auguste_springorum_1855_1859
+event_type: death
+person_ids:
+- auguste_springorum_1855
+date:
+  value: '1859-04-22'
+  precision: exact
+  date_end: null
+  raw_text: 22 APR 1859
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0367@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0367@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_baptism_johanna_wilhelmina_henrietta_sprin_1768
+event_type: baptism
+person_ids:
+- johanna_wilhelmina_henrietta_springorum_1768
+date:
+  value: '1768-05-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 MAY 1768
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0200@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0200@); primaire bronverificatie volgt.

@@ -1,0 +1,42 @@
+id: anna_maria_elisabeth_springorum_1879
+names:
+  given: Anna Maria Elisabeth
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1879-01-27'
+  last_mention: '1900-10-23'
+vital_events:
+  birth: evt_birth_anna_maria_elisabeth_springorum_18_1879
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: wilhelm_friedrich_springorum_1835
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0514@ / FAMC @F0165@
+- person_id: emilie_groneweg_1851
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0514@ / FAMC @F0165@
+spouses:
+- name: Wilhelm Heine
+  person_id: wilhelm_heine_1870
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0259@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0514@
+notes: Overgenomen uit GEDCOM (@I0514@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

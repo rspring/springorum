@@ -1,0 +1,35 @@
+id: wilhelm_heine_1870
+names:
+  given: Wilhelm
+  surname: Heine
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Anna Maria Elisabeth Springorum (generatie 7 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1870-04-30'
+  last_mention: '1900-10-23'
+vital_events:
+  birth: evt_birth_wilhelm_heine_1870
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Anna Maria Elisabeth Springorum
+  person_id: anna_maria_elisabeth_springorum_1879
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0259@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0519@
+notes: Overgenomen uit GEDCOM (@I0519@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

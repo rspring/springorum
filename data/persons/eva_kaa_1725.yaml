@@ -1,0 +1,35 @@
+id: eva_kaa_1725
+names:
+  given: Eva
+  surname: Kaa
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Joan Diederich (Didrig) Springorum (generatie 4 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1725-03-11'
+  last_mention: '1797-04-04'
+vital_events:
+  birth: evt_birth_eva_kaa_1725
+  baptism: evt_baptism_eva_kaa_1725
+  death: evt_death_eva_kaa_1725_1797
+  burial: null
+parents: []
+spouses:
+- name: Joan Diederich (Didrig) Springorum
+  person_id: joan_diederich_springorum_1732
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0336@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0709@
+notes: Overgenomen uit GEDCOM (@I0709@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

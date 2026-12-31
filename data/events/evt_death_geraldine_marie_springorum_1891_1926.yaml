@@ -1,0 +1,15 @@
+id: evt_death_geraldine_marie_springorum_1891_1926
+event_type: death
+person_ids:
+- geraldine_marie_springorum_1891
+date:
+  value: '1926-07-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 JUL 1926
+place: Highflats, Ixopo, Natal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0489@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0489@); primaire bronverificatie volgt.

@@ -1,0 +1,42 @@
+id: anna_sofia_springorum_1693
+names:
+  given: Anna Sofia
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 3
+estimated_generation: null
+active_period:
+  first_mention: '1693-11-04'
+  last_mention: '1726-03-24'
+vital_events:
+  birth: evt_birth_anna_sofia_springorum_1693
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: caspar_reinhard_springorum_1660
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0254@ / FAMC @F0122@
+- person_id: anna_margaretha_mayland_1659
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0254@ / FAMC @F0122@
+spouses:
+- name: Johann Melchior Rath
+  person_id: johann_melchior_rath_1675
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0164@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0254@
+notes: Overgenomen uit GEDCOM (@I0254@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

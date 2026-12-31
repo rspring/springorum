@@ -1,0 +1,15 @@
+id: evt_birth_carl_friedrich_springorum_1860
+event_type: birth
+person_ids:
+- carl_friedrich_springorum_1860
+date:
+  value: '1860-09-09'
+  precision: exact
+  date_end: null
+  raw_text: 9 SEP 1860
+place: Deutz, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0677@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0677@); primaire bronverificatie volgt.

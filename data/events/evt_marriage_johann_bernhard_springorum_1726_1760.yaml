@@ -1,0 +1,16 @@
+id: evt_marriage_johann_bernhard_springorum_1726_1760
+event_type: marriage
+person_ids:
+- johann_bernhard_springorum_1726
+- anna_eva_catharina_gertrud_steinhaus_1739
+date:
+  value: '1760-05-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 MAY 1760
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0114@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0114@); primaire bronverificatie volgt.

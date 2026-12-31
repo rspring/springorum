@@ -1,0 +1,42 @@
+id: caspar_wilhelm_springorum_1817
+names:
+  given: Caspar Wilhelm
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1817-03-05'
+  last_mention: '1889-09-23'
+vital_events:
+  birth: evt_birth_caspar_wilhelm_springorum_1817
+  baptism: evt_baptism_caspar_wilhelm_springorum_1817
+  death: evt_death_caspar_wilhelm_springorum_1817_1889
+  burial: null
+parents:
+- person_id: johannes_peter_caspar_springorum_1784
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0283@ / FAMC @F0175@
+- person_id: maria_catharina_christina_hageman_1787
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0283@ / FAMC @F0175@
+spouses:
+- name: Louise Dickhaus
+  person_id: louise_dickhaus
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0176@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0283@
+notes: Overgenomen uit GEDCOM (@I0283@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

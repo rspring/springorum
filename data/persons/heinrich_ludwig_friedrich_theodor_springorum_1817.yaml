@@ -1,0 +1,36 @@
+id: heinrich_ludwig_friedrich_theodor_springorum_1817
+names:
+  given: Heinrich Ludwig Friedrich Theodor
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1817-06-25'
+  last_mention: '1817-06-28'
+vital_events:
+  birth: evt_birth_heinrich_ludwig_friedrich_theodor_1817
+  baptism: evt_baptism_heinrich_ludwig_friedrich_theodor_1817
+  death: null
+  burial: null
+parents:
+- person_id: johann_friedrich_springorum_1778
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0330@ / FAMC @F0190@
+- person_id: anna_wilhelmina_christina_sophia_preller
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0330@ / FAMC @F0190@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0330@
+notes: Overgenomen uit GEDCOM (@I0330@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

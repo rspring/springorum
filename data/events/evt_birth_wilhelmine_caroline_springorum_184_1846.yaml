@@ -1,0 +1,15 @@
+id: evt_birth_wilhelmine_caroline_springorum_184_1846
+event_type: birth
+person_ids:
+- wilhelmine_caroline_springorum_1846
+date:
+  value: '1846-01-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 JAN 1846
+place: Langerfeld,Westfalen,Prussia
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0737@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0737@); primaire bronverificatie volgt.

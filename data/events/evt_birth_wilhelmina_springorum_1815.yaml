@@ -1,0 +1,15 @@
+id: evt_birth_wilhelmina_springorum_1815
+event_type: birth
+person_ids:
+- wilhelmina_springorum_1815
+date:
+  value: '1815-01-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 JAN 1815
+place: Dahlhausen, Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0282@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0282@); primaire bronverificatie volgt.

@@ -1,0 +1,35 @@
+id: carl_anton_valsechi_1840
+names:
+  given: Carl Anton
+  surname: Valsechi
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Anna Gertrud Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant van
+    Reinhard.
+active_period:
+  first_mention: '1840-02-08'
+  last_mention: '1872-05-08'
+vital_events:
+  birth: evt_birth_carl_anton_valsechi_1840
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Anna Gertrud Springorum
+  person_id: anna_gertrud_springorum_1842
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0161@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0497@
+notes: Overgenomen uit GEDCOM (@I0497@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

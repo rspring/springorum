@@ -1,0 +1,15 @@
+id: evt_baptism_wilhelm_karl_heinrich_coster_1798
+event_type: baptism
+person_ids:
+- wilhelm_karl_heinrich_coster_1798
+date:
+  value: '1798-05-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 MAY 1798
+place: Katholisch, Elten, Rheinland, Prussia
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0385@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0385@); primaire bronverificatie volgt.

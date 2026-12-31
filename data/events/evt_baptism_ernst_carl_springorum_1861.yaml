@@ -1,0 +1,15 @@
+id: evt_baptism_ernst_carl_springorum_1861
+event_type: baptism
+person_ids:
+- ernst_carl_springorum_1861
+date:
+  value: '1861-04-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 APR 1861
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0503@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0503@); primaire bronverificatie volgt.

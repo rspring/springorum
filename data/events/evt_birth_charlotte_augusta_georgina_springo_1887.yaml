@@ -1,0 +1,15 @@
+id: evt_birth_charlotte_augusta_georgina_springo_1887
+event_type: birth
+person_ids:
+- charlotte_augusta_georgina_springorum_1887
+date:
+  value: '1887-04-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 APR 1887
+place: Ermelo, Transvaal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0486@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0486@); primaire bronverificatie volgt.

@@ -1,0 +1,48 @@
+id: irene_springorum_1896
+names:
+  given: Irene
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1896-06-11'
+  last_mention: 1983-09
+vital_events:
+  birth: evt_birth_irene_springorum_1896
+  baptism: null
+  death: evt_death_irene_springorum_1896_1983
+  burial: null
+parents:
+- person_id: carl_hermann_wilhelm_springorum_1857
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0491@ / FAMC @F0248@
+- person_id: maria_anna_de_gier_1859
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0491@ / FAMC @F0248@
+spouses:
+- name: Alfred Sidney Steel
+  person_id: alfred_sidney_steel
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0253@
+- name: Alfred Abbott Dickens
+  person_id: alfred_abbott_dickens_1893
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0254@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0491@
+notes: Overgenomen uit GEDCOM (@I0491@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_baptism_elise_johanna_auguste_springorum_1_1833
+event_type: baptism
+person_ids:
+- elise_johanna_auguste_springorum_1833
+date:
+  value: '1833-11-08'
+  precision: exact
+  date_end: null
+  raw_text: 8 NOV 1833
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0239@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0239@); primaire bronverificatie volgt.

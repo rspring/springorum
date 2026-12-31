@@ -1,0 +1,36 @@
+id: carolina_wilhelmina_luise_springorum_1810
+names:
+  given: Carolina Wilhelmina Luise
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1810-09-11'
+  last_mention: '1810-09-16'
+vital_events:
+  birth: evt_birth_carolina_wilhelmina_luise_springor_1810
+  baptism: evt_baptism_carolina_wilhelmina_luise_springor_1810
+  death: evt_death_carolina_wilhelmina_luise_springor_1810
+  burial: null
+parents:
+- person_id: carl_philipp_theodor_springorum_1777
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0215@ / FAMC @F0135@
+- person_id: johanna_friederike_catharine_margarete_overberg_1781
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0215@ / FAMC @F0135@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0215@
+notes: Overgenomen uit GEDCOM (@I0215@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

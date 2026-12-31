@@ -1,0 +1,36 @@
+id: horst_schuler_springorum_1928
+names:
+  given: Horst
+  surname: Schüler-Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 9
+estimated_generation: null
+active_period:
+  first_mention: '1928-10-15'
+  last_mention: '2015-09-05'
+vital_events:
+  birth: evt_birth_horst_schuler_springorum_1928
+  baptism: null
+  death: evt_death_horst_schuler_springorum_1928_2015
+  burial: null
+parents:
+- person_id: werner_schuler_1894
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0717@ / FAMC @F0261@
+- person_id: ilse_springorum_1905
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0717@ / FAMC @F0261@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0717@
+notes: Overgenomen uit GEDCOM (@I0717@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

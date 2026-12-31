@@ -1,0 +1,42 @@
+id: margarete_sibilla_springorum_1713
+names:
+  given: Margarete Sibilla
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 3
+estimated_generation: null
+active_period:
+  first_mention: '1713-10-22'
+  last_mention: '1737-03-19'
+vital_events:
+  birth: evt_birth_margarete_sibilla_springorum_1713
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_friedrich_springorum_1672
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0462@ / FAMC @F0195@
+- person_id: anna_josine_guda_vaerst_1693
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0462@ / FAMC @F0195@
+spouses:
+- name: Hermann Hohmann
+  person_id: hermann_hohmann
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0246@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0462@
+notes: Overgenomen uit GEDCOM (@I0462@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

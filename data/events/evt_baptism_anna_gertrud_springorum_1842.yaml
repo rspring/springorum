@@ -1,0 +1,15 @@
+id: evt_baptism_anna_gertrud_springorum_1842
+event_type: baptism
+person_ids:
+- anna_gertrud_springorum_1842
+date:
+  value: '1842-03-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 MAR 1842
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0241@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0241@); primaire bronverificatie volgt.

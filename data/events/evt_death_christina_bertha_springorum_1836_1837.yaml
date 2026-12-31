@@ -1,0 +1,15 @@
+id: evt_death_christina_bertha_springorum_1836_1837
+event_type: death
+person_ids:
+- christina_bertha_springorum_1836
+date:
+  value: '1837-03-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 MAR 1837
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0684@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0684@); primaire bronverificatie volgt.

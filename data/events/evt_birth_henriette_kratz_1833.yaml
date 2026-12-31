@@ -1,0 +1,15 @@
+id: evt_birth_henriette_kratz_1833
+event_type: birth
+person_ids:
+- henriette_kratz_1833
+date:
+  value: '1833-12-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 DEC 1833
+place: Mettmann, North Rhine-Westphalia, Germany
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0451@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0451@); primaire bronverificatie volgt.

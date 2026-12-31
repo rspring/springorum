@@ -1,0 +1,36 @@
+id: max_wilhelm_friedrich_springorum_1891
+names:
+  given: Max Wilhelm Friedrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1891-07-06'
+  last_mention: '1915'
+vital_events:
+  birth: evt_birth_max_wilhelm_friedrich_springorum_1_1891
+  baptism: null
+  death: evt_death_max_wilhelm_friedrich_springorum_1_1915
+  burial: null
+parents:
+- person_id: ernst_carl_springorum_1861
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0506@ / FAMC @F0256@
+- person_id: anna_margaretha_diehl_1861
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0506@ / FAMC @F0256@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0506@
+notes: Overgenomen uit GEDCOM (@I0506@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

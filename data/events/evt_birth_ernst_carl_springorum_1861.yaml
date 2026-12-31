@@ -1,0 +1,15 @@
+id: evt_birth_ernst_carl_springorum_1861
+event_type: birth
+person_ids:
+- ernst_carl_springorum_1861
+date:
+  value: '1861-02-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 FEB 1861
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0503@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0503@); primaire bronverificatie volgt.

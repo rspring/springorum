@@ -1,0 +1,36 @@
+id: johan_heindrich_springorum
+names:
+  given: Johan Heindrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: null
+  last_mention: null
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_david_springorum_1760
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0274@ / FAMC @F0174@
+- person_id: maria_catharina_wuesterfeld
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0274@ / FAMC @F0174@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0274@
+notes: Overgenomen uit GEDCOM (@I0274@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

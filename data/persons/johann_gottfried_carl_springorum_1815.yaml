@@ -1,0 +1,42 @@
+id: johann_gottfried_carl_springorum_1815
+names:
+  given: Johann Gottfried Carl
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1815-01-06'
+  last_mention: '1890-04-22'
+vital_events:
+  birth: evt_birth_johann_gottfried_carl_springorum_1_1815
+  baptism: evt_baptism_johann_gottfried_carl_springorum_1_1815
+  death: evt_death_johann_gottfried_carl_springorum_1_1890
+  burial: null
+parents:
+- person_id: johann_friedrich_springorum_1778
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0329@ / FAMC @F0190@
+- person_id: anna_wilhelmina_christina_sophia_preller
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0329@ / FAMC @F0190@
+spouses:
+- name: Caroline Hopstensach
+  person_id: caroline_hopstensach_1809
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0193@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0329@
+notes: Overgenomen uit GEDCOM (@I0329@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

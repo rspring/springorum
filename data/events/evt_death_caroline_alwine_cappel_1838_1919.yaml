@@ -1,0 +1,15 @@
+id: evt_death_caroline_alwine_cappel_1838_1919
+event_type: death
+person_ids:
+- caroline_alwine_cappel_1838
+date:
+  value: '1919-01-22'
+  precision: exact
+  date_end: null
+  raw_text: 22 JAN 1919
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0562@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0562@); primaire bronverificatie volgt.

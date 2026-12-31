@@ -1,0 +1,16 @@
+id: evt_marriage_thomas_diedrich_friedrich_springor_1836
+event_type: marriage
+person_ids:
+- thomas_diedrich_friedrich_springorum_1806
+- theodore_caroline_schneider_1814
+date:
+  value: '1836-11-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 NOV 1836
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0192@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0192@); primaire bronverificatie volgt.

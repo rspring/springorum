@@ -1,0 +1,15 @@
+id: evt_baptism_wilhelmine_johanne_springorum_1855
+event_type: baptism
+person_ids:
+- wilhelmine_johanne_springorum_1855
+date:
+  value: '1855-09-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 SEP 1855
+place: Evangelisch,Witten,Westfalen,Prussia
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0675@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0675@); primaire bronverificatie volgt.

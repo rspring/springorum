@@ -1,0 +1,15 @@
+id: evt_birth_theodor_daniel_hermann_springorum_1826
+event_type: birth
+person_ids:
+- theodor_daniel_hermann_springorum_1826
+date:
+  value: '1826-09-06'
+  precision: exact
+  date_end: null
+  raw_text: 6 SEP 1826
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0235@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0235@); primaire bronverificatie volgt.

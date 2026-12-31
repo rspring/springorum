@@ -1,0 +1,15 @@
+id: evt_birth_hermann_hugo_springorum_1898
+event_type: birth
+person_ids:
+- hermann_hugo_springorum_1898
+date:
+  value: '1898-03-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 MAR 1898
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0311@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0311@); primaire bronverificatie volgt.

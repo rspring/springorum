@@ -1,0 +1,36 @@
+id: johan_friederich_wilhelm_springorum_1803
+names:
+  given: Johan Friederich Wilhelm
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1803-03-21'
+  last_mention: '1832-05-03'
+vital_events:
+  birth: evt_birth_johan_friederich_wilhelm_springoru_1803
+  baptism: evt_baptism_johan_friederich_wilhelm_springoru_1803
+  death: evt_death_johan_friederich_wilhelm_springoru_1832
+  burial: null
+parents:
+- person_id: johann_friedrich_springorum_1778
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0324@ / FAMC @F0189@
+- person_id: johanna_maria_catharin_lappa_1777
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0324@ / FAMC @F0189@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0324@
+notes: Overgenomen uit GEDCOM (@I0324@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

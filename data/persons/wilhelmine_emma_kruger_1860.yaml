@@ -1,0 +1,35 @@
+id: wilhelmine_emma_kruger_1860
+names:
+  given: Wilhelmine Emma
+  surname: Krüger
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Carl Friedrich Springorum (generatie 8 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1860-03-02'
+  last_mention: '1884-11-15'
+vital_events:
+  birth: evt_birth_wilhelmine_emma_kruger_1860
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Carl Friedrich Springorum
+  person_id: carl_friedrich_springorum_1856
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0341@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0745@
+notes: Overgenomen uit GEDCOM (@I0745@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_burial_johann_peter_springorum_1730_1734
+event_type: burial
+person_ids:
+- johann_peter_springorum_1730
+date:
+  value: '1734-08-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 AUG 1734
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0250@ (BURI)
+notes: Overgenomen uit GEDCOM (INDI @I0250@); primaire bronverificatie volgt.

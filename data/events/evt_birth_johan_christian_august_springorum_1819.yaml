@@ -1,0 +1,15 @@
+id: evt_birth_johan_christian_august_springorum_1819
+event_type: birth
+person_ids:
+- johan_christian_august_springorum_1819
+date:
+  value: '1819-12-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 DEC 1819
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0331@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0331@); primaire bronverificatie volgt.

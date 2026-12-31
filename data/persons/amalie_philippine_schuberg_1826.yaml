@@ -1,0 +1,35 @@
+id: amalie_philippine_schuberg_1826
+names:
+  given: Amalie Philippine
+  surname: Schuberg
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Carl Hermann Wilhelm Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1826-03-07'
+  last_mention: '1851-05-27'
+vital_events:
+  birth: evt_birth_amalie_philippine_schuberg_1826
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Carl Hermann Wilhelm Springorum
+  person_id: carl_hermann_wilhelm_springorum_1824
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0156@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0476@
+notes: Overgenomen uit GEDCOM (@I0476@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

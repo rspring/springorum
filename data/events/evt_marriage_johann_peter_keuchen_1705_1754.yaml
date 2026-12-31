@@ -1,0 +1,16 @@
+id: evt_marriage_johann_peter_keuchen_1705_1754
+event_type: marriage
+person_ids:
+- johann_peter_keuchen_1705
+- anna_helena_gertrud_springorum_1724
+date:
+  value: '1754-01-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 JAN 1754
+place: Elberfeld, Wuppertal, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0140@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0140@); primaire bronverificatie volgt.

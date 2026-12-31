@@ -1,0 +1,16 @@
+id: evt_marriage_georg_brockhaus_1655
+event_type: marriage
+person_ids:
+- georg_brockhaus
+- goede_springorum_1633
+date:
+  value: '1655'
+  precision: year
+  date_end: null
+  raw_text: '1655'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0126@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0126@); primaire bronverificatie volgt.

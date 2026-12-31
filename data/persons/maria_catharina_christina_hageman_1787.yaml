@@ -1,0 +1,35 @@
+id: maria_catharina_christina_hageman_1787
+names:
+  given: Maria Catharina Christina
+  surname: Hageman
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johannes Peter Caspar Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1787-05-23'
+  last_mention: '1806-09-27'
+vital_events:
+  birth: evt_birth_maria_catharina_christina_hageman_1787
+  baptism: evt_baptism_maria_catharina_christina_hageman_1787
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Johannes Peter Caspar Springorum
+  person_id: johannes_peter_caspar_springorum_1784
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0175@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0278@
+notes: Overgenomen uit GEDCOM (@I0278@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

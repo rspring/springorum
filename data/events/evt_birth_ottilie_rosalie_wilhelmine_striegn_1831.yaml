@@ -1,0 +1,15 @@
+id: evt_birth_ottilie_rosalie_wilhelmine_striegn_1831
+event_type: birth
+person_ids:
+- ottilie_rosalie_wilhelmine_striegnitz_1831
+date:
+  value: '1831-01-06'
+  precision: exact
+  date_end: null
+  raw_text: 6 JAN 1831
+place: Güntersberge, Sachsen-Anhalt, Germany
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0444@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0444@); primaire bronverificatie volgt.

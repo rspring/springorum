@@ -1,0 +1,15 @@
+id: evt_death_friedrich_springorum_1903_1962
+event_type: death
+person_ids:
+- friedrich_springorum_1903
+date:
+  value: '1962-01-07'
+  precision: exact
+  date_end: null
+  raw_text: 7 JAN 1962
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0314@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0314@); primaire bronverificatie volgt.

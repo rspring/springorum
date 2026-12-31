@@ -1,0 +1,16 @@
+id: evt_marriage_johann_christian_bratzel_1722_1748
+event_type: marriage
+person_ids:
+- johann_christian_bratzel_1722
+- elisabeth_margarete_springorum_1716
+date:
+  value: '1748-11-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 NOV 1748
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0247@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0247@); primaire bronverificatie volgt.

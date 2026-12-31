@@ -1,0 +1,15 @@
+id: evt_baptism_johann_bernhard_springorum_1726
+event_type: baptism
+person_ids:
+- johann_bernhard_springorum_1726
+date:
+  value: '1726-10-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 OCT 1726
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0182@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0182@); primaire bronverificatie volgt.

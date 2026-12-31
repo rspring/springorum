@@ -1,0 +1,35 @@
+id: johann_caspar_hundeicker_rese_1727
+names:
+  given: Johann Caspar
+  surname: Hundeicker Rese
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Anna Cunigunda Springorum (generatie 4 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1727'
+  last_mention: '1778-05-26'
+vital_events:
+  birth: evt_birth_johann_caspar_hundeicker_rese_1727
+  baptism: null
+  death: evt_death_johann_caspar_hundeicker_rese_1727_1778
+  burial: null
+parents: []
+spouses:
+- name: Anna Cunigunda Springorum
+  person_id: anna_cunigunda_springorum_1734
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0162@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0448@
+notes: Overgenomen uit GEDCOM (@I0448@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_birth_ida_springorum_1870
+event_type: birth
+person_ids:
+- ida_springorum_1870
+date:
+  value: '1870-07-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 JUL 1870
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0740@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0740@); primaire bronverificatie volgt.

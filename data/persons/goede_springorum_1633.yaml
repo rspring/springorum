@@ -25,28 +25,33 @@ parents:
   claim_id: null
   sources:
   - source_id: scan_doop_goede_1633
-    location: "Taufregister St. Nicolai Dortmund 1633, p. 154 ('Dnica 24. [post Trinitatis] = 6 nov. 1633')"
+    location: Taufregister St. Nicolai Dortmund 1633, p. 154 ('Dnica 24. [post Trinitatis] = 6 nov. 1633')
   - source_id: hoefken_1932_vol1
-    location: "PDF 44–45 / gedrukt pp. 31–32"
+    location: PDF 44–45 / gedrukt pp. 31–32
 - person_id: katharina_vasolt
   role: mother
   status: secondary_only
   claim_id: null
   sources:
   - source_id: hoefken_1932_vol1
-    location: "PDF 44–45 / gedrukt pp. 31–32 (noemt Rentmeister Jacob Vasolt haar oom in Langendreer; moeder niet bij naam in doopakte 1633)"
+    location: PDF 44–45 / gedrukt pp. 31–32 (noemt Rentmeister Jacob Vasolt haar oom in Langendreer; moeder niet
+      bij naam in doopakte 1633)
 spouses:
 - name: Georg Brockhaus (Pastor te Langendreer; 1e afkondiging 23e zondag na Trinitatis 1655)
-  person_id: null
+  person_id: georg_brockhaus
   status: secondary_only
   sources:
   - source_id: hoefken_1932_vol1
-    location: "PDF 45 / gedrukt p. 32"
+    location: PDF 45 / gedrukt p. 32
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0126@
 sources:
 - source_id: scan_doop_goede_1633
-  location: "Taufregister St. Nicolai Dortmund 1633, p. 154"
+  location: Taufregister St. Nicolai Dortmund 1633, p. 154
 - source_id: hoefken_1932_vol1
-  location: "PDF 44–45 / gedrukt pp. 31–32"
+  location: PDF 44–45 / gedrukt pp. 31–32
 - source_id: hoefken_vol2_1700_1800
-  location: "PDF 10 / gedrukt p. 5"
-notes: "Dochter van Reinhard Springorum; een van de twee overlevende kinderen (naast Johannes). Primair bewezen gedoopt op Dominica 24 post Trinitatis 1633 (= 6 nov. 1633 greg.; corrigeert de foutieve bestandsnaam '24-6-1633' en Höfkens lezing '24. Sonntag des Jahres'). Huwde in 1655 met Pastor Georg Brockhaus in Langendreer."
+  location: PDF 10 / gedrukt p. 5
+notes: Dochter van Reinhard Springorum; een van de twee overlevende kinderen (naast Johannes). Primair bewezen gedoopt
+  op Dominica 24 post Trinitatis 1633 (= 6 nov. 1633 greg.; corrigeert de foutieve bestandsnaam '24-6-1633' en Höfkens
+  lezing '24. Sonntag des Jahres'). Huwde in 1655 met Pastor Georg Brockhaus in Langendreer.

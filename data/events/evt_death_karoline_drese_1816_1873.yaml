@@ -1,0 +1,15 @@
+id: evt_death_karoline_drese_1816_1873
+event_type: death
+person_ids:
+- karoline_drese_1816
+date:
+  value: '1873-05-14'
+  precision: exact
+  date_end: null
+  raw_text: 14 MAY 1873
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0301@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0301@); primaire bronverificatie volgt.

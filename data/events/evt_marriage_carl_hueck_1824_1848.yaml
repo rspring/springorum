@@ -1,0 +1,16 @@
+id: evt_marriage_carl_hueck_1824_1848
+event_type: marriage
+person_ids:
+- carl_hueck_1824
+- friederike_wilhelmine_rosalie_springorum_1828
+date:
+  value: '1848-12-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 DEC 1848
+place: Opherdicke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0157@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0157@); primaire bronverificatie volgt.

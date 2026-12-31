@@ -1,0 +1,16 @@
+id: evt_marriage_friedrich_henrich_wilhelm_springor_1850
+event_type: marriage
+person_ids:
+- friedrich_henrich_wilhelm_springorum_1820
+- frederica_romer_1834
+date:
+  value: '1850'
+  precision: circa
+  date_end: null
+  raw_text: ABT 1850
+place: Witten, Westfalia, Prussia
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0243@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0243@); primaire bronverificatie volgt.

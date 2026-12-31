@@ -1,0 +1,35 @@
+id: georg_philipp_overweg_1722
+names:
+  given: Georg Philipp
+  surname: Overweg
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Anna Catharina Elisabeth Springorum (generatie 4 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1722-03-07'
+  last_mention: '1811-09-05'
+vital_events:
+  birth: evt_birth_georg_philipp_overweg_1722
+  baptism: evt_baptism_georg_philipp_overweg_1722
+  death: evt_death_georg_philipp_overweg_1722_1811
+  burial: null
+parents: []
+spouses:
+- name: Anna Catharina Elisabeth Springorum
+  person_id: anna_catharina_elisabeth_springorum_1736
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0163@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0405@
+notes: Overgenomen uit GEDCOM (@I0405@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

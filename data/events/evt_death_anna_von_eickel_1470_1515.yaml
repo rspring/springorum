@@ -1,0 +1,15 @@
+id: evt_death_anna_von_eickel_1470_1515
+event_type: death
+person_ids:
+- anna_von_eickel_1470
+date:
+  value: '1515'
+  precision: circa
+  date_end: null
+  raw_text: ABT 1515
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0944@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0944@); primaire bronverificatie volgt.

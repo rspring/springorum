@@ -1,0 +1,15 @@
+id: evt_birth_ruth_amalie_dorothea_springorum_18_1890
+event_type: birth
+person_ids:
+- ruth_amalie_dorothea_springorum_1890
+date:
+  value: '1890-07-14'
+  precision: exact
+  date_end: null
+  raw_text: 14 JUL 1890
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0480@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0480@); primaire bronverificatie volgt.

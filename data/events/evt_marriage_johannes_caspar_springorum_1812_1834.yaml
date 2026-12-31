@@ -1,0 +1,16 @@
+id: evt_marriage_johannes_caspar_springorum_1812_1834
+event_type: marriage
+person_ids:
+- johannes_caspar_springorum_1812
+- karoline_drese_1816
+date:
+  value: '1834-11-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 NOV 1834
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0180@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0180@); primaire bronverificatie volgt.

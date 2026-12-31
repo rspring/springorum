@@ -1,0 +1,15 @@
+id: evt_birth_otto_ernst_schneider_1897
+event_type: birth
+person_ids:
+- otto_ernst_schneider_1897
+date:
+  value: '1897-11-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 NOV 1897
+place: Neckanitz / Sachsen
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0815@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0815@); primaire bronverificatie volgt.

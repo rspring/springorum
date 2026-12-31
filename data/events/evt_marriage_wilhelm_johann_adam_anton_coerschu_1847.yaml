@@ -1,0 +1,16 @@
+id: evt_marriage_wilhelm_johann_adam_anton_coerschu_1847
+event_type: marriage
+person_ids:
+- wilhelm_johann_adam_anton_coerschulte_1810
+- justina_wilhelmiena_springorum_1822
+date:
+  value: '1847-01-14'
+  precision: exact
+  date_end: null
+  raw_text: 14 JAN 1847
+place: Liebfrauen-Uberwasser Katholisch, Munster Stadt, Westfalen, Prussia
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0194@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0194@); primaire bronverificatie volgt.

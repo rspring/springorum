@@ -1,0 +1,16 @@
+id: evt_marriage_friedrich_wilhelm_springorum_1782_1811
+event_type: marriage
+person_ids:
+- friedrich_wilhelm_springorum_1782
+- theodora_heilenbeck_1791
+date:
+  value: '1811-04-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 APR 1811
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0137@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0137@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_baptism_maria_katharina_henriette_springor_1832
+event_type: baptism
+person_ids:
+- maria_katharina_henriette_springorum_1832
+date:
+  value: '1832-09-09'
+  precision: exact
+  date_end: null
+  raw_text: 9 SEP 1832
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0682@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0682@); primaire bronverificatie volgt.

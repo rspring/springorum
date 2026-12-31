@@ -1,0 +1,15 @@
+id: evt_birth_peter_caspar_springorum_bolte_1717
+event_type: birth
+person_ids:
+- peter_caspar_springorum_bolte_1717
+date:
+  value: '1717-05-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 MAY 1717
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0528@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0528@); primaire bronverificatie volgt.

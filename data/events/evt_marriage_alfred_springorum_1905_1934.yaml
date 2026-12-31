@@ -1,0 +1,16 @@
+id: evt_marriage_alfred_springorum_1905_1934
+event_type: marriage
+person_ids:
+- alfred_springorum_1905
+- pauline_kukiolczinski_1901
+date:
+  value: '1934-04-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 APR 1934
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0183@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0183@); primaire bronverificatie volgt.

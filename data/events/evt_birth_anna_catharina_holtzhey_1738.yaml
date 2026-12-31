@@ -1,0 +1,15 @@
+id: evt_birth_anna_catharina_holtzhey_1738
+event_type: birth
+person_ids:
+- anna_catharina_holtzhey_1738
+date:
+  value: '1738'
+  precision: circa
+  date_end: null
+  raw_text: ABT 1738
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0706@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0706@); primaire bronverificatie volgt.

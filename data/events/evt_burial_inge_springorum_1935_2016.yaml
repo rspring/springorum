@@ -1,0 +1,15 @@
+id: evt_burial_inge_springorum_1935_2016
+event_type: burial
+person_ids:
+- inge_springorum_1935
+date:
+  value: '2016-03-07'
+  precision: exact
+  date_end: null
+  raw_text: 7 MAR 2016
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0307@ (BURI)
+notes: Overgenomen uit GEDCOM (INDI @I0307@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_death_anna_eva_catharina_gertrud_steinha_1772
+event_type: death
+person_ids:
+- anna_eva_catharina_gertrud_steinhaus_1739
+date:
+  value: '1772-12-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 DEC 1772
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0184@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0184@); primaire bronverificatie volgt.

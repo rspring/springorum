@@ -1,0 +1,15 @@
+id: evt_birth_augusta_henriette_sternenberg_1797
+event_type: birth
+person_ids:
+- augusta_henriette_sternenberg_1797
+date:
+  value: '1797-05-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 MAY 1797
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0217@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0217@); primaire bronverificatie volgt.

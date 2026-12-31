@@ -1,0 +1,15 @@
+id: evt_birth_christine_gertrud_rosendahl_1700
+event_type: birth
+person_ids:
+- christine_gertrud_rosendahl_1700
+date:
+  value: '1700-10-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 OCT 1700
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0963@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0963@); primaire bronverificatie volgt.

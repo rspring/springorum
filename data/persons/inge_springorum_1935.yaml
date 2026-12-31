@@ -1,0 +1,42 @@
+id: inge_springorum_1935
+names:
+  given: Inge
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 11
+estimated_generation: null
+active_period:
+  first_mention: '1935-08-21'
+  last_mention: '2016-03-07'
+vital_events:
+  birth: evt_birth_inge_springorum_1935
+  baptism: evt_baptism_inge_springorum_1935
+  death: evt_death_inge_springorum_1935_2016
+  burial: evt_burial_inge_springorum_1935_2016
+parents:
+- person_id: alfred_springorum_1905
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0307@ / FAMC @F0183@
+- person_id: pauline_kukiolczinski_1901
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0307@ / FAMC @F0183@
+spouses:
+- name: Otto Gotthilf Kull
+  person_id: otto_gotthilf_kull_1938
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0184@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0307@
+notes: Overgenomen uit GEDCOM (@I0307@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

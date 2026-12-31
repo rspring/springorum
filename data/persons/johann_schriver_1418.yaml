@@ -1,0 +1,34 @@
+id: johann_schriver_1418
+names:
+  given: Johann
+  surname: Schriver
+  variants: []
+sex: male
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Nese Springorum (generatie -3 t.o.v. Reinhard = 0); geen bloedverwant van Reinhard.
+active_period:
+  first_mention: '1418'
+  last_mention: '1490'
+vital_events:
+  birth: evt_birth_johann_schriver_1418
+  baptism: null
+  death: evt_death_johann_schriver_1418_1490
+  burial: null
+parents: []
+spouses:
+- name: Nese Springorum
+  person_id: nese_springorum_kaland
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0411@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0995@
+notes: Overgenomen uit GEDCOM (@I0995@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

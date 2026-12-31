@@ -1,0 +1,35 @@
+id: theodor_vosswinkel
+names:
+  given: Theodor
+  surname: Vosswinkel
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Wilhelmine Henriette Laura Springorum (generatie 7 t.o.v. Reinhard = 0); geen
+    bloedverwant van Reinhard.
+active_period:
+  first_mention: null
+  last_mention: null
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Wilhelmine Henriette Laura Springorum
+  person_id: wilhelmine_henriette_laura_springorum_1855
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0380@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0864@
+notes: Overgenomen uit GEDCOM (@I0864@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

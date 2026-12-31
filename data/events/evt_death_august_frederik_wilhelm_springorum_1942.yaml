@@ -1,0 +1,15 @@
+id: evt_death_august_frederik_wilhelm_springorum_1942
+event_type: death
+person_ids:
+- august_frederik_wilhelm_springorum_1890
+date:
+  value: '1942-07-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 JUL 1942
+place: Durban, Durban Metro, KwaZulu-Natal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0488@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0488@); primaire bronverificatie volgt.

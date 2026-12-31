@@ -1,0 +1,15 @@
+id: evt_birth_karl_friedrich_springorum_1845
+event_type: birth
+person_ids:
+- karl_friedrich_springorum_1845
+date:
+  value: '1845-01-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 JAN 1845
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0231@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0231@); primaire bronverificatie volgt.

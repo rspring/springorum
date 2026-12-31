@@ -1,0 +1,16 @@
+id: evt_marriage_fransiscus_clemens_marcks_1770_1801
+event_type: marriage
+person_ids:
+- fransiscus_clemens_marcks_1770
+- johanna_elisabeth_philippina_springorum_1771
+date:
+  value: '1801-10-08'
+  precision: exact
+  date_end: null
+  raw_text: 8 OCT 1801
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0133@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0133@); primaire bronverificatie volgt.

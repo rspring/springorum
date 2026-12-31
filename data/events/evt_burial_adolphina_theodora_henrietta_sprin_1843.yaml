@@ -1,0 +1,15 @@
+id: evt_burial_adolphina_theodora_henrietta_sprin_1843
+event_type: burial
+person_ids:
+- adolphina_theodora_henrietta_springorum_1775
+date:
+  value: '1843-04-21'
+  precision: exact
+  date_end: null
+  raw_text: 21 APR 1843
+place: Breckerfeld, Arnsberg, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0211@ (BURI)
+notes: Overgenomen uit GEDCOM (INDI @I0211@); primaire bronverificatie volgt.

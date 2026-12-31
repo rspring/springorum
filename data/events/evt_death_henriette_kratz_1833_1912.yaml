@@ -1,0 +1,15 @@
+id: evt_death_henriette_kratz_1833_1912
+event_type: death
+person_ids:
+- henriette_kratz_1833
+date:
+  value: '1912-06-12'
+  precision: exact
+  date_end: null
+  raw_text: 12 JUN 1912
+place: Kaiserswerth, North Rhine-Westphalia, Germany
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0451@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0451@); primaire bronverificatie volgt.

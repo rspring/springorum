@@ -1,0 +1,15 @@
+id: evt_birth_carl_hermann_wilhelm_springorum_18_1857
+event_type: birth
+person_ids:
+- carl_hermann_wilhelm_springorum_1857
+date:
+  value: '1857-03-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 MAR 1857
+place: Dortmund, Arnsberg, North Rhine-Westphalia, Germany
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0245@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0245@); primaire bronverificatie volgt.

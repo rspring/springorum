@@ -1,0 +1,15 @@
+id: evt_birth_paul_werner_springorum_1910
+event_type: birth
+person_ids:
+- paul_werner_springorum_1910
+date:
+  value: '1910-04-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 APR 1910
+place: Halberstadt, Saksen-Anhalt, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0727@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0727@); primaire bronverificatie volgt.

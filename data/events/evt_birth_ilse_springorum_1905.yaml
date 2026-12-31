@@ -1,0 +1,15 @@
+id: evt_birth_ilse_springorum_1905
+event_type: birth
+person_ids:
+- ilse_springorum_1905
+date:
+  value: '1905-11-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 NOV 1905
+place: Fulda, Hesse, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0518@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0518@); primaire bronverificatie volgt.

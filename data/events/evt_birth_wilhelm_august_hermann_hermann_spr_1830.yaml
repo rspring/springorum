@@ -1,0 +1,15 @@
+id: evt_birth_wilhelm_august_hermann_hermann_spr_1830
+event_type: birth
+person_ids:
+- wilhelm_august_hermann_hermann_springorum_1830
+date:
+  value: '1830-11-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 NOV 1830
+place: Kirchende, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0237@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0237@); primaire bronverificatie volgt.

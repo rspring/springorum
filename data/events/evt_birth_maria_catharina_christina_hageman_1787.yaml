@@ -1,0 +1,15 @@
+id: evt_birth_maria_catharina_christina_hageman_1787
+event_type: birth
+person_ids:
+- maria_catharina_christina_hageman_1787
+date:
+  value: '1787-05-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 MAY 1787
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0278@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0278@); primaire bronverificatie volgt.

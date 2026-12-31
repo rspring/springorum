@@ -1,0 +1,15 @@
+id: evt_death_johanna_catharina_gertrud_springor_1835
+event_type: death
+person_ids:
+- johanna_catharina_gertrud_springorum_1761
+date:
+  value: '1835-02-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 FEB 1835
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0198@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0198@); primaire bronverificatie volgt.

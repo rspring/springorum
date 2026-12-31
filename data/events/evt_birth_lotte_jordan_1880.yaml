@@ -1,0 +1,15 @@
+id: evt_birth_lotte_jordan_1880
+event_type: birth
+person_ids:
+- lotte_jordan_1880
+date:
+  value: '1880-12-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 DEC 1880
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0515@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0515@); primaire bronverificatie volgt.

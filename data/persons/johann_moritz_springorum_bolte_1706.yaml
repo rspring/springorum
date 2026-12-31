@@ -1,0 +1,36 @@
+id: johann_moritz_springorum_bolte_1706
+names:
+  given: Johann Moritz Springorum
+  surname: Bolte
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 3
+estimated_generation: null
+active_period:
+  first_mention: '1706-07-12'
+  last_mention: '1786-05-29'
+vital_events:
+  birth: evt_birth_johann_moritz_springorum_bolte_170_1706
+  baptism: null
+  death: evt_death_johann_moritz_springorum_bolte_170_1786
+  burial: null
+parents:
+- person_id: bernhard_jacob_springorum_langendreer
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0525@ / FAMC @F0196@
+- person_id: margarete_bolte
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0525@ / FAMC @F0196@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0525@
+notes: Overgenomen uit GEDCOM (@I0525@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

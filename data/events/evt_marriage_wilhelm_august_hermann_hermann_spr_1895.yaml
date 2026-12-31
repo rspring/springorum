@@ -1,0 +1,16 @@
+id: evt_marriage_wilhelm_august_hermann_hermann_spr_1895
+event_type: marriage
+person_ids:
+- wilhelm_august_hermann_hermann_springorum_1830
+- theodora_luise_krupp_1864
+date:
+  value: '1895-04-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 APR 1895
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0159@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0159@); primaire bronverificatie volgt.

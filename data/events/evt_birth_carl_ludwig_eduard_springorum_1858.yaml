@@ -1,0 +1,15 @@
+id: evt_birth_carl_ludwig_eduard_springorum_1858
+event_type: birth
+person_ids:
+- carl_ludwig_eduard_springorum_1858
+date:
+  value: '1858-08-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 AUG 1858
+place: Deutz, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0867@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0867@); primaire bronverificatie volgt.

@@ -1,0 +1,40 @@
+id: agnes_springorum_1542
+names:
+  given: Agnes
+  surname: Springorum
+  variants: []
+sex: female
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -1
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Geschat op basis van ouder johann_springorum_i_1534 (gen. ~-2) in tak bochum_early.
+active_period:
+  first_mention: '1542'
+  last_mention: '1568'
+vital_events:
+  birth: evt_birth_agnes_springorum_1542
+  baptism: null
+  death: evt_death_agnes_springorum_1542_1568
+  burial: null
+parents:
+- person_id: johann_springorum_i_1534
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0994@ / FAMC @F0410@
+- person_id: margarete_wife_of_johann_i
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0994@ / FAMC @F0410@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0994@
+notes: Overgenomen uit GEDCOM (@I0994@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,42 @@
+id: friedrich_carl_springorum_1827
+names:
+  given: Friedrich Carl
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Vermoedelijke zoon van Johannes Peter Caspar Springorum (gen. 6) in FAM @F0175@, maar op hypothesis wegens
+    GEDCOM-conflict rond sterfdatum vader (1820 vs. 1822/1827).
+active_period:
+  first_mention: '1827-12-05'
+  last_mention: '1890'
+vital_events:
+  birth: evt_birth_friedrich_carl_springorum_1827
+  baptism: evt_baptism_friedrich_carl_springorum_1827
+  death: evt_death_friedrich_carl_springorum_1827_1890
+  burial: null
+parents:
+- person_id: johannes_peter_caspar_springorum_1784
+  role: father
+  status: hypothesis
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0286@ / FAMC @F0175@
+- person_id: maria_catharina_christina_hageman_1787
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0286@ / FAMC @F0175@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0286@
+notes: Overgenomen uit GEDCOM (@I0286@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist. Vaderrelatie op hypothesis gezet wegens GEDCOM-conflict rond sterfdatum vader
+  (1820 vs. geboorten 1822/1827).

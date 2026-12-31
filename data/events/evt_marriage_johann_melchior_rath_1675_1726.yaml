@@ -1,0 +1,16 @@
+id: evt_marriage_johann_melchior_rath_1675_1726
+event_type: marriage
+person_ids:
+- johann_melchior_rath_1675
+- anna_sofia_springorum_1693
+date:
+  value: '1726-03-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 MAR 1726
+place: Wickede, Dortmund, Westfalen, Preußen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0164@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0164@); primaire bronverificatie volgt.

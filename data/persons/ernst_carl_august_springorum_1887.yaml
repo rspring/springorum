@@ -1,0 +1,36 @@
+id: ernst_carl_august_springorum_1887
+names:
+  given: Ernst Carl August
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1887-04-14'
+  last_mention: '1966-05-05'
+vital_events:
+  birth: evt_birth_ernst_carl_august_springorum_1887
+  baptism: null
+  death: evt_death_ernst_carl_august_springorum_1887_1966
+  burial: null
+parents:
+- person_id: ernst_carl_springorum_1861
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0505@ / FAMC @F0256@
+- person_id: anna_margaretha_diehl_1861
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0505@ / FAMC @F0256@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0505@
+notes: Overgenomen uit GEDCOM (@I0505@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

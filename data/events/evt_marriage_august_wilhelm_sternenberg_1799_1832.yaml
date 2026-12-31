@@ -1,0 +1,16 @@
+id: evt_marriage_august_wilhelm_sternenberg_1799_1832
+event_type: marriage
+person_ids:
+- august_wilhelm_sternenberg_1799
+- bertha_constance_springorum_1812
+date:
+  value: '1832-05-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 MAY 1832
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0144@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0144@); primaire bronverificatie volgt.

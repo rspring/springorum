@@ -1,0 +1,15 @@
+id: evt_death_clara_christine_johanna_catharina_1861
+event_type: death
+person_ids:
+- clara_christine_johanna_catharina_natrop_1782
+date:
+  value: '1861-03-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 MAR 1861
+place: Ophericke
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0174@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0174@); primaire bronverificatie volgt.

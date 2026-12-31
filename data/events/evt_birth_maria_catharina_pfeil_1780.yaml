@@ -1,0 +1,15 @@
+id: evt_birth_maria_catharina_pfeil_1780
+event_type: birth
+person_ids:
+- maria_catharina_pfeil_1780
+date:
+  value: '1780'
+  precision: year
+  date_end: null
+  raw_text: '1780'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0293@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0293@); primaire bronverificatie volgt.

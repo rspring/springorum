@@ -1,0 +1,15 @@
+id: evt_birth_thomas_diedrich_anton_springorum_1_1784
+event_type: birth
+person_ids:
+- thomas_diedrich_anton_springorum_1784
+date:
+  value: '1784-09-08'
+  precision: exact
+  date_end: null
+  raw_text: 8 SEP 1784
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0370@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0370@); primaire bronverificatie volgt.

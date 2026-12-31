@@ -1,0 +1,42 @@
+id: johanna_catharina_gertrud_springorum_1761
+names:
+  given: Johanna Catharina Gertrud
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1761-11-24'
+  last_mention: '1835-02-04'
+vital_events:
+  birth: evt_birth_johanna_catharina_gertrud_springor_1761
+  baptism: evt_baptism_johanna_catharina_gertrud_springor_1761
+  death: evt_death_johanna_catharina_gertrud_springor_1835
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1726
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0198@ / FAMC @F0114@
+- person_id: anna_eva_catharina_gertrud_steinhaus_1739
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0198@ / FAMC @F0114@
+spouses:
+- name: Johann Heinrich Wilhelm Leithäuser
+  person_id: johann_heinrich_wilhelm_leithauser_1747
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0129@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0198@
+notes: Overgenomen uit GEDCOM (@I0198@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

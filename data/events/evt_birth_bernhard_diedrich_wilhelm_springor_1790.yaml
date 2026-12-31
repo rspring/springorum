@@ -1,0 +1,15 @@
+id: evt_birth_bernhard_diedrich_wilhelm_springor_1790
+event_type: birth
+person_ids:
+- bernhard_diedrich_wilhelm_springorum_1790
+date:
+  value: '1790'
+  precision: year
+  date_end: null
+  raw_text: '1790'
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0372@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0372@); primaire bronverificatie volgt.

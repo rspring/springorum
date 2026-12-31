@@ -1,0 +1,36 @@
+id: catharina_elisabeth_springorum_1808
+names:
+  given: Catharina Elisabeth
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1808-05-10'
+  last_mention: '1808-05-19'
+vital_events:
+  birth: evt_birth_catharina_elisabeth_springorum_180_1808
+  baptism: evt_baptism_catharina_elisabeth_springorum_180_1808
+  death: null
+  burial: null
+parents:
+- person_id: johannes_abraham_springorum_1777
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0297@ / FAMC @F0179@
+- person_id: maria_catharina_pfeil_1780
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0297@ / FAMC @F0179@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0297@
+notes: Overgenomen uit GEDCOM (@I0297@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

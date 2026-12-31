@@ -1,0 +1,36 @@
+id: carolina_rosalie_springorum_1853
+names:
+  given: Carolina Rosalie
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1853-04-09'
+  last_mention: '1853-04-09'
+vital_events:
+  birth: evt_birth_carolina_rosalie_springorum_1853
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: wilhelm_august_hermann_hermann_springorum_1830
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0244@ / FAMC @F0158@
+- person_id: amalie_friedrike_schuberknecht_1824
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0244@ / FAMC @F0158@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0244@
+notes: Overgenomen uit GEDCOM (@I0244@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

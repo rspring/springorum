@@ -1,0 +1,15 @@
+id: evt_death_amalia_bertha_springorum_1839_1910
+event_type: death
+person_ids:
+- amalia_bertha_springorum_1839
+date:
+  value: '1910-11-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 NOV 1910
+place: Duisburg, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0686@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0686@); primaire bronverificatie volgt.

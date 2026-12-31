@@ -1,0 +1,15 @@
+id: evt_birth_emma_schmoll_1898
+event_type: birth
+person_ids:
+- emma_schmoll_1898
+date:
+  value: '1898-03-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 MAR 1898
+place: Paderborn
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0813@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0813@); primaire bronverificatie volgt.

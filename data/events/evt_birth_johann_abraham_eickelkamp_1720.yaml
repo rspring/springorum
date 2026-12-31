@@ -1,0 +1,15 @@
+id: evt_birth_johann_abraham_eickelkamp_1720
+event_type: birth
+person_ids:
+- johann_abraham_eickelkamp_1720
+date:
+  value: 1720-03
+  precision: month
+  date_end: null
+  raw_text: MAR 1720
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0466@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0466@); primaire bronverificatie volgt.

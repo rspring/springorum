@@ -1,0 +1,36 @@
+id: martha_springorum_1901
+names:
+  given: Martha
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1901'
+  last_mention: '1901'
+vital_events:
+  birth: evt_birth_martha_springorum_1901
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: carl_ludwig_eduard_springorum_1858
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0873@ / FAMC @F0381@
+- person_id: anna_ottilie_emilie_gerold_1872
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0873@ / FAMC @F0381@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0873@
+notes: Overgenomen uit GEDCOM (@I0873@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,36 @@
+id: garnet_william_springorum_1923
+names:
+  given: Garnet William
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 9
+estimated_generation: null
+active_period:
+  first_mention: '1923-08-02'
+  last_mention: '1923-08-02'
+vital_events:
+  birth: evt_birth_garnet_william_springorum_1923
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: august_frederik_wilhelm_springorum_1890
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0004@ / FAMC @F0279@
+- person_id: maria_frederica_wilhelmina_hilda_1895
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0004@ / FAMC @F0279@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0004@
+notes: Overgenomen uit GEDCOM (@I0004@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

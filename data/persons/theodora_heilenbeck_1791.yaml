@@ -1,0 +1,35 @@
+id: theodora_heilenbeck_1791
+names:
+  given: Theodora
+  surname: Heilenbeck
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Friedrich Wilhelm Springorum (generatie 5 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1791-02-20'
+  last_mention: '1812-12-13'
+vital_events:
+  birth: evt_birth_theodora_heilenbeck_1791
+  baptism: evt_baptism_theodora_heilenbeck_1791
+  death: evt_death_theodora_heilenbeck_1791_1812
+  burial: null
+parents: []
+spouses:
+- name: Friedrich Wilhelm Springorum
+  person_id: friedrich_wilhelm_springorum_1782
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0137@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0216@
+notes: Overgenomen uit GEDCOM (@I0216@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

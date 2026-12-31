@@ -1,0 +1,35 @@
+id: karoline_drese_1816
+names:
+  given: Karoline
+  surname: Drese
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johannes Caspar Springorum (generatie 7 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1816-03-31'
+  last_mention: '1873-05-14'
+vital_events:
+  birth: evt_birth_karoline_drese_1816
+  baptism: evt_baptism_karoline_drese_1816
+  death: evt_death_karoline_drese_1816_1873
+  burial: null
+parents: []
+spouses:
+- name: Johannes Caspar Springorum
+  person_id: johannes_caspar_springorum_1812
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0180@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0301@
+notes: Overgenomen uit GEDCOM (@I0301@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

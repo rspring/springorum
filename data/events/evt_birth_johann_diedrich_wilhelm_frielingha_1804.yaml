@@ -1,0 +1,15 @@
+id: evt_birth_johann_diedrich_wilhelm_frielingha_1804
+event_type: birth
+person_ids:
+- johann_diedrich_wilhelm_frielinghaus_1804
+date:
+  value: '1804-09-14'
+  precision: exact
+  date_end: null
+  raw_text: 14 SEP 1804
+place: Bommern, Hagen, Westfalen, Preußen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0470@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0470@); primaire bronverificatie volgt.

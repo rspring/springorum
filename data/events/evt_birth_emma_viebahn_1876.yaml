@@ -1,0 +1,15 @@
+id: evt_birth_emma_viebahn_1876
+event_type: birth
+person_ids:
+- emma_viebahn_1876
+date:
+  value: '1876-08-09'
+  precision: exact
+  date_end: null
+  raw_text: 9 AUG 1876
+place: Bergneustadt, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0870@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0870@); primaire bronverificatie volgt.

@@ -1,0 +1,16 @@
+id: evt_marriage_johann_caspar_hundeicker_rese_1727_1761
+event_type: marriage
+person_ids:
+- johann_caspar_hundeicker_rese_1727
+- anna_cunigunda_springorum_1734
+date:
+  value: '1761'
+  precision: year
+  date_end: null
+  raw_text: '1761'
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0162@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0162@); primaire bronverificatie volgt.

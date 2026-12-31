@@ -1,0 +1,36 @@
+id: paul_kurt_otto_eberhard_springorum_1915
+names:
+  given: Paul Kurt Otto Eberhard
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1915'
+  last_mention: '1986'
+vital_events:
+  birth: evt_birth_paul_kurt_otto_eberhard_springorum_1915
+  baptism: null
+  death: evt_death_paul_kurt_otto_eberhard_springorum_1986
+  burial: null
+parents:
+- person_id: paul_moritz_springorum_1867
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0729@ / FAMC @F0245@
+- person_id: lucie_margarethe_theodora_barthold_1884
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0729@ / FAMC @F0245@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0729@
+notes: Overgenomen uit GEDCOM (@I0729@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

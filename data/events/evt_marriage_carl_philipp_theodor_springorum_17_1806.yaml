@@ -1,0 +1,16 @@
+id: evt_marriage_carl_philipp_theodor_springorum_17_1806
+event_type: marriage
+person_ids:
+- carl_philipp_theodor_springorum_1777
+- johanna_friederike_catharine_margarete_overberg_1781
+date:
+  value: '1806-10-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 OCT 1806
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0135@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0135@); primaire bronverificatie volgt.

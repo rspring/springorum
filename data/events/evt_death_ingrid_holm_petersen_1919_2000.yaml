@@ -1,0 +1,15 @@
+id: evt_death_ingrid_holm_petersen_1919_2000
+event_type: death
+person_ids:
+- ingrid_holm_petersen_1919
+date:
+  value: '2000'
+  precision: year
+  date_end: null
+  raw_text: '2000'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0730@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0730@); primaire bronverificatie volgt.

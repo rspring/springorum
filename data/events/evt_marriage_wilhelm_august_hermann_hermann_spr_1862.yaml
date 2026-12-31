@@ -1,0 +1,16 @@
+id: evt_marriage_wilhelm_august_hermann_hermann_spr_1862
+event_type: marriage
+person_ids:
+- wilhelm_august_hermann_hermann_springorum_1830
+- pauline_henriette_becker_1840
+date:
+  value: '1862-04-21'
+  precision: exact
+  date_end: null
+  raw_text: 21 APR 1862
+place: Dortmund, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0160@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0160@); primaire bronverificatie volgt.

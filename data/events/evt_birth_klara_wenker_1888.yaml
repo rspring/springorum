@@ -1,0 +1,15 @@
+id: evt_birth_klara_wenker_1888
+event_type: birth
+person_ids:
+- klara_wenker_1888
+date:
+  value: '1888'
+  precision: year
+  date_end: null
+  raw_text: '1888'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0406@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0406@); primaire bronverificatie volgt.

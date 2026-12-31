@@ -1,0 +1,15 @@
+id: evt_birth_sophia_wilhelmina_springorum_1805
+event_type: birth
+person_ids:
+- sophia_wilhelmina_springorum_1805
+date:
+  value: '1805-02-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 FEB 1805
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0197@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0197@); primaire bronverificatie volgt.

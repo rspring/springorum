@@ -1,0 +1,15 @@
+id: evt_baptism_august_springorum_1849
+event_type: baptism
+person_ids:
+- august_springorum_1849
+date:
+  value: '1849-03-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 MAR 1849
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0365@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0365@); primaire bronverificatie volgt.

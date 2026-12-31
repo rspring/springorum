@@ -1,0 +1,15 @@
+id: evt_baptism_johan_heinrich_gottfried_springoru_1812
+event_type: baptism
+person_ids:
+- johan_heinrich_gottfried_springorum_1812
+date:
+  value: '1812-08-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 AUG 1812
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0328@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0328@); primaire bronverificatie volgt.

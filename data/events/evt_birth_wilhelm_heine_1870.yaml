@@ -1,0 +1,15 @@
+id: evt_birth_wilhelm_heine_1870
+event_type: birth
+person_ids:
+- wilhelm_heine_1870
+date:
+  value: '1870-04-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 APR 1870
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0519@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0519@); primaire bronverificatie volgt.

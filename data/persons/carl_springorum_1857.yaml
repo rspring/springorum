@@ -1,0 +1,36 @@
+id: carl_springorum_1857
+names:
+  given: Carl
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1857-07-10'
+  last_mention: '1858-06-17'
+vital_events:
+  birth: evt_birth_carl_springorum_1857
+  baptism: null
+  death: evt_death_carl_springorum_1857_1858
+  burial: null
+parents:
+- person_id: carl_heinrich_melchior_springorum_1821
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0866@ / FAMC @F0172@
+- person_id: emma_henriette_zapp_1831
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0866@ / FAMC @F0172@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0866@
+notes: Overgenomen uit GEDCOM (@I0866@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,35 @@
+id: sabine_luise_marianne_schartow_1856
+names:
+  given: Sabine Luise Marianne
+  surname: Schartow
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Carl Wilhelm Georg Springorum (generatie 7 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1856-10-27'
+  last_mention: '1889-09-21'
+vital_events:
+  birth: evt_birth_sabine_luise_marianne_schartow_185_1856
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Carl Wilhelm Georg Springorum
+  person_id: carl_wilhelm_georg_springorum_1852
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0249@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0479@
+notes: Overgenomen uit GEDCOM (@I0479@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

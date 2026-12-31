@@ -1,0 +1,35 @@
+id: louise_dickhaus
+names:
+  given: Louise
+  surname: Dickhaus
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Caspar Wilhelm Springorum (generatie 7 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1845-10-11'
+  last_mention: '1845-10-11'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Caspar Wilhelm Springorum
+  person_id: caspar_wilhelm_springorum_1817
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0176@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0736@
+notes: Overgenomen uit GEDCOM (@I0736@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

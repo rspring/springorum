@@ -1,0 +1,15 @@
+id: evt_death_friederike_wilhelmine_rosalie_spri_1900
+event_type: death
+person_ids:
+- friederike_wilhelmine_rosalie_springorum_1828
+date:
+  value: '1900-02-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 FEB 1900
+place: Holzwickede, North Rhine-Westphalia, Germany
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0236@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0236@); primaire bronverificatie volgt.

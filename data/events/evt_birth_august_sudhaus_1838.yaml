@@ -1,0 +1,15 @@
+id: evt_birth_august_sudhaus_1838
+event_type: birth
+person_ids:
+- august_sudhaus_1838
+date:
+  value: '1838-07-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 JUL 1838
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0695@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0695@); primaire bronverificatie volgt.

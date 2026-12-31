@@ -1,0 +1,35 @@
+id: ida_kickuth_1868
+names:
+  given: Ida
+  surname: Kickuth
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Friedrich Wilhelm Ewald Springorum (generatie 8 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1868-04-23'
+  last_mention: '1896-08-15'
+vital_events:
+  birth: evt_birth_ida_kickuth_1868
+  baptism: evt_baptism_ida_kickuth_1868
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Friedrich Wilhelm Ewald Springorum
+  person_id: friedrich_wilhelm_ewald_springorum_1868
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0340@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0746@
+notes: Overgenomen uit GEDCOM (@I0746@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_birth_walther_springorum_1898
+event_type: birth
+person_ids:
+- walther_springorum_1898
+date:
+  value: '1898-09-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 SEP 1898
+place: Waldbröl
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0871@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0871@); primaire bronverificatie volgt.

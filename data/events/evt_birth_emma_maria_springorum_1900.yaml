@@ -1,0 +1,15 @@
+id: evt_birth_emma_maria_springorum_1900
+event_type: birth
+person_ids:
+- emma_maria_springorum_1900
+date:
+  value: '1900-03-04'
+  precision: exact
+  date_end: null
+  raw_text: 4 MAR 1900
+place: Waldbröl
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0872@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0872@); primaire bronverificatie volgt.

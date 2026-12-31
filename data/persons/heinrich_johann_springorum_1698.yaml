@@ -24,28 +24,33 @@ parents:
   claim_id: null
   sources:
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 13–14 / gedrukt pp. 7–8"
+    location: PDF 13–14 / gedrukt pp. 7–8
 - person_id: sibylla_vasolt_1667
   role: mother
   status: secondary_only
   claim_id: null
   sources:
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 13–14 / gedrukt pp. 7–8"
+    location: PDF 13–14 / gedrukt pp. 7–8
 spouses:
-- name: "Anna Catharina Bühren (uit Breckerfeld; luthers gehuwd Herdecke 30 nov. 1730)"
-  person_id: null
+- name: Anna Catharina Bühren (uit Breckerfeld; luthers gehuwd Herdecke 30 nov. 1730)
+  person_id: anna_buhren
   status: proven_primary
   sources:
   - source_id: scan_huwelijk_heinrich_johann_1730
-    location: "Ev. Kirchenbuch Herdecke, Trauregister 1730, p. 374 (30 nov. 1730)"
+    location: Ev. Kirchenbuch Herdecke, Trauregister 1730, p. 374 (30 nov. 1730)
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 14 / gedrukt p. 8"
+    location: PDF 14 / gedrukt p. 8
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0395@
 sources:
 - source_id: hoefken_vol2_1700_1800
-  location: "PDF 13–14 / gedrukt pp. 7–8"
+  location: PDF 13–14 / gedrukt pp. 7–8
 - source_id: scan_huwelijk_heinrich_johann_1730
-  location: "Ev. Kirchenbuch Herdecke, Trauregister 1730, p. 374 (30 nov. 1730)"
+  location: Ev. Kirchenbuch Herdecke, Trauregister 1730, p. 374 (30 nov. 1730)
 - source_id: abschrift_doop_helena_gerdrauth_1731
-  location: "Herdecke Taufregister 1731 (Abschrift), p. 154, nr. 30 (doop oudste dochter)"
-notes: "Zoon van Johann Heinrich Springorum (Kirchende) en Sibylla Vasolt (ouder-kindrelatie uitsluitend uit Höfken II, daarom secondary_only; zijn eigen huwelijk in Herdecke op 30 nov. 1730 is primair bewezen via scan_huwelijk_heinrich_johann_1730). Schoenmakermeester in Herdecke, na 1741 winkelier in Hagen; overlijden (12 jan. 1773) en begrafenis (16 jan. 1773) strikt gescheiden."
+  location: Herdecke Taufregister 1731 (Abschrift), p. 154, nr. 30 (doop oudste dochter)
+notes: Zoon van Johann Heinrich Springorum (Kirchende) en Sibylla Vasolt (ouder-kindrelatie uitsluitend uit Höfken
+  II, daarom secondary_only; zijn eigen huwelijk in Herdecke op 30 nov. 1730 is primair bewezen via scan_huwelijk_heinrich_johann_1730).
+  Schoenmakermeester in Herdecke, na 1741 winkelier in Hagen; overlijden (12 jan. 1773) en begrafenis (16 jan. 1773)
+  strikt gescheiden.

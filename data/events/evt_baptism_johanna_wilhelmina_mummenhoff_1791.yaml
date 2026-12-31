@@ -1,0 +1,15 @@
+id: evt_baptism_johanna_wilhelmina_mummenhoff_1791
+event_type: baptism
+person_ids:
+- johanna_wilhelmina_mummenhoff_1791
+date:
+  value: 1791-05
+  precision: month
+  date_end: null
+  raw_text: MAY 1791
+place: Bochum, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0267@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0267@); primaire bronverificatie volgt.

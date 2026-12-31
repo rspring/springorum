@@ -1,0 +1,42 @@
+id: friedrich_a_springorum_1912
+names:
+  given: Friedrich A.
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 9
+estimated_generation: null
+active_period:
+  first_mention: '1912-12-23'
+  last_mention: '2000'
+vital_events:
+  birth: evt_birth_friedrich_a_springorum_1912
+  baptism: null
+  death: evt_death_friedrich_a_springorum_1912_2000
+  burial: null
+parents:
+- person_id: friedrich_august_johannes_fritz_springorum_1886
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0407@ / FAMC @F0216@
+- person_id: klara_wenker_1888
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0407@ / FAMC @F0216@
+spouses:
+- name: Marieluise Durrer-Etricht
+  person_id: marieluise_durrer_etricht_1920
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0229@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0407@
+notes: Overgenomen uit GEDCOM (@I0407@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

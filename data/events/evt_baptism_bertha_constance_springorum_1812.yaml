@@ -1,0 +1,15 @@
+id: evt_baptism_bertha_constance_springorum_1812
+event_type: baptism
+person_ids:
+- bertha_constance_springorum_1812
+date:
+  value: '1812-02-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 FEB 1812
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0218@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0218@); primaire bronverificatie volgt.

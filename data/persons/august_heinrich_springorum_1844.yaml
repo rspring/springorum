@@ -1,0 +1,36 @@
+id: august_heinrich_springorum_1844
+names:
+  given: August Heinrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1844-07-27'
+  last_mention: '1844-07-27'
+vital_events:
+  birth: evt_birth_august_heinrich_springorum_1844
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_heinrich_springorum_1795
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0439@ / FAMC @F0223@
+- person_id: anna_amalia_renckhoff_1815
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0439@ / FAMC @F0223@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0439@
+notes: Overgenomen uit GEDCOM (@I0439@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

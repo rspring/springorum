@@ -1,0 +1,42 @@
+id: friedrich_moritz_august_springorum_1825
+names:
+  given: Friedrich Moritz August
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1825-06-21'
+  last_mention: '1890-03-14'
+vital_events:
+  birth: evt_birth_friedrich_moritz_august_springorum_1825
+  baptism: evt_baptism_friedrich_moritz_august_springorum_1825
+  death: evt_death_friedrich_moritz_august_springorum_1890
+  burial: null
+parents:
+- person_id: friedrich_wilhelm_springorum_1782
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0223@ / FAMC @F0138@
+- person_id: augusta_henriette_sternenberg_1797
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0223@ / FAMC @F0138@
+spouses:
+- name: Emma Jonghaus
+  person_id: emma_jonghaus_1826
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0148@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0223@
+notes: Overgenomen uit GEDCOM (@I0223@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

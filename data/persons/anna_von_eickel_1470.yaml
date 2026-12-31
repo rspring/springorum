@@ -1,0 +1,35 @@
+id: anna_von_eickel_1470
+names:
+  given: Anna
+  surname: von Eickel
+  variants: []
+sex: female
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johann Schriver genannt Springorum (generatie -3 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1470'
+  last_mention: '1515'
+vital_events:
+  birth: evt_birth_anna_von_eickel_1470
+  baptism: null
+  death: evt_death_anna_von_eickel_1470_1515
+  burial: null
+parents: []
+spouses:
+- name: Johann Schriver genannt Springorum
+  person_id: johann_schriver_dictus_springorum_1518
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0387@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0944@
+notes: Overgenomen uit GEDCOM (@I0944@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,36 @@
+id: albert_gustav_springorum_1863
+names:
+  given: Albert Gustav
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 9
+estimated_generation: null
+active_period:
+  first_mention: '1863-04-10'
+  last_mention: '1866-01-29'
+vital_events:
+  birth: evt_birth_albert_gustav_springorum_1863
+  baptism: evt_baptism_albert_gustav_springorum_1863
+  death: evt_death_albert_gustav_springorum_1863_1866
+  burial: null
+parents:
+- person_id: carl_august_springorum_1837
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0564@ / FAMC @F0213@
+- person_id: caroline_alwine_cappel_1838
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0564@ / FAMC @F0213@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0564@
+notes: Overgenomen uit GEDCOM (@I0564@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_death_rosalia_schnabel_1802_1861
+event_type: death
+person_ids:
+- rosalia_schnabel_1802
+date:
+  value: '1861-05-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 MAY 1861
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0230@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0230@); primaire bronverificatie volgt.

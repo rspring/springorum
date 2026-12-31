@@ -1,0 +1,15 @@
+id: evt_burial_caspar_daniel_theodor_goebel_1803_1869
+event_type: burial
+person_ids:
+- caspar_daniel_theodor_goebel_1803
+date:
+  value: '1869-08-31'
+  precision: exact
+  date_end: null
+  raw_text: 31 AUG 1869
+place: Breckerfeld, Arnsberg, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0454@ (BURI)
+notes: Overgenomen uit GEDCOM (INDI @I0454@); primaire bronverificatie volgt.

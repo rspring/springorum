@@ -1,0 +1,15 @@
+id: evt_birth_johanna_clara_maria_springorum_177_1776
+event_type: birth
+person_ids:
+- johanna_clara_maria_springorum_1776
+date:
+  value: '1776-06-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 JUN 1776
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0369@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0369@); primaire bronverificatie volgt.

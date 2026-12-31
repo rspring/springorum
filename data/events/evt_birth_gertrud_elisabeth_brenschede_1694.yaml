@@ -1,0 +1,15 @@
+id: evt_birth_gertrud_elisabeth_brenschede_1694
+event_type: birth
+person_ids:
+- gertrud_elisabeth_brenschede_1694
+date:
+  value: '1694-12-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 DEC 1694
+place: Dortmund, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0185@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0185@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_baptism_wilhelmina_springorum_1815
+event_type: baptism
+person_ids:
+- wilhelmina_springorum_1815
+date:
+  value: '1815-01-09'
+  precision: exact
+  date_end: null
+  raw_text: 9 JAN 1815
+place: Luttringhausen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0282@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0282@); primaire bronverificatie volgt.

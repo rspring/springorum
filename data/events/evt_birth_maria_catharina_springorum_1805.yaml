@@ -1,0 +1,15 @@
+id: evt_birth_maria_catharina_springorum_1805
+event_type: birth
+person_ids:
+- maria_catharina_springorum_1805
+date:
+  value: '1805-06-06'
+  precision: exact
+  date_end: null
+  raw_text: 6 JUN 1805
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0296@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0296@); primaire bronverificatie volgt.

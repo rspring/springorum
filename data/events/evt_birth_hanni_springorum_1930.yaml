@@ -1,0 +1,15 @@
+id: evt_birth_hanni_springorum_1930
+event_type: birth
+person_ids:
+- hanni_springorum_1930
+date:
+  value: '1930-05-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 MAY 1930
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0817@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0817@); primaire bronverificatie volgt.

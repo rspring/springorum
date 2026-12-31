@@ -1,0 +1,15 @@
+id: evt_birth_paul_heinrich_august_springorum_18_1896
+event_type: birth
+person_ids:
+- paul_heinrich_august_springorum_1896
+date:
+  value: '1896-06-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 JUN 1896
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0310@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0310@); primaire bronverificatie volgt.

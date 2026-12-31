@@ -1,0 +1,15 @@
+id: evt_birth_alma_springorum_1905
+event_type: birth
+person_ids:
+- alma_springorum_1905
+date:
+  value: '1905-04-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 APR 1905
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0315@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0315@); primaire bronverificatie volgt.

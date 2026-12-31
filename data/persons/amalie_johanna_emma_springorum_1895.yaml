@@ -1,0 +1,36 @@
+id: amalie_johanna_emma_springorum_1895
+names:
+  given: Amalie Johanna Emma
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1895-08-17'
+  last_mention: '1895-08-17'
+vital_events:
+  birth: evt_birth_amalie_johanna_emma_springorum_189_1895
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: wilhelm_august_hermann_hermann_springorum_1830
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0496@ / FAMC @F0159@
+- person_id: theodora_luise_krupp_1864
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0496@ / FAMC @F0159@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0496@
+notes: Overgenomen uit GEDCOM (@I0496@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

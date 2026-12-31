@@ -1,0 +1,15 @@
+id: evt_birth_caroline_hopstensach_1809
+event_type: birth
+person_ids:
+- caroline_hopstensach_1809
+date:
+  value: '1809'
+  precision: circa
+  date_end: null
+  raw_text: ABT 1809
+place: Frömern, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0443@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0443@); primaire bronverificatie volgt.

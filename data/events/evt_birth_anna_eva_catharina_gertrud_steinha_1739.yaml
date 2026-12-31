@@ -1,0 +1,15 @@
+id: evt_birth_anna_eva_catharina_gertrud_steinha_1739
+event_type: birth
+person_ids:
+- anna_eva_catharina_gertrud_steinhaus_1739
+date:
+  value: '1739-10-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 OCT 1739
+place: Wengern, Amt Volmarstein, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0184@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0184@); primaire bronverificatie volgt.

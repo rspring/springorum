@@ -1,0 +1,35 @@
+id: hermann_hohmann
+names:
+  given: Hermann
+  surname: Hohmann
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Margarete Sibilla Springorum (generatie 3 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1737-03-19'
+  last_mention: '1737-03-19'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Margarete Sibilla Springorum
+  person_id: margarete_sibilla_springorum_1713
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0246@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0464@
+notes: Overgenomen uit GEDCOM (@I0464@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

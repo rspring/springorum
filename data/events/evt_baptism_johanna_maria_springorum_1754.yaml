@@ -1,0 +1,15 @@
+id: evt_baptism_johanna_maria_springorum_1754
+event_type: baptism
+person_ids:
+- johanna_maria_springorum_1754
+date:
+  value: '1754-10-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 OCT 1754
+place: Lutherse Kerk, Amsterdam, North Holland, Netherlands
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0710@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0710@); primaire bronverificatie volgt.

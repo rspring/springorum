@@ -1,0 +1,35 @@
+id: henriette_kratz_1833
+names:
+  given: Henriette
+  surname: Kratz
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Hermann Wilhelm Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1833-12-30'
+  last_mention: '1912-06-12'
+vital_events:
+  birth: evt_birth_henriette_kratz_1833
+  baptism: null
+  death: evt_death_henriette_kratz_1833_1912
+  burial: null
+parents: []
+spouses:
+- name: Hermann Wilhelm Springorum
+  person_id: hermann_wilhelm_springorum_1832
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0151@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0451@
+notes: Overgenomen uit GEDCOM (@I0451@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,16 @@
+id: evt_marriage_friedrich_wilhelm_springorum_1782_1816
+event_type: marriage
+person_ids:
+- friedrich_wilhelm_springorum_1782
+- augusta_henriette_sternenberg_1797
+date:
+  value: '1816-04-18'
+  precision: exact
+  date_end: null
+  raw_text: 18 APR 1816
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0138@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0138@); primaire bronverificatie volgt.

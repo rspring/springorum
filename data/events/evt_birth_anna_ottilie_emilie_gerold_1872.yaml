@@ -1,0 +1,15 @@
+id: evt_birth_anna_ottilie_emilie_gerold_1872
+event_type: birth
+person_ids:
+- anna_ottilie_emilie_gerold_1872
+date:
+  value: '1872-08-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 AUG 1872
+place: Berlin, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0868@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0868@); primaire bronverificatie volgt.

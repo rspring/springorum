@@ -1,0 +1,36 @@
+id: johann_friedrich_springorum_1838
+names:
+  given: Johann Friedrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1838-07-23'
+  last_mention: '1881-05-27'
+vital_events:
+  birth: evt_birth_johann_friedrich_springorum_1838
+  baptism: evt_baptism_johann_friedrich_springorum_1838
+  death: evt_death_johann_friedrich_springorum_1838_1881
+  burial: null
+parents:
+- person_id: thomas_diedrich_friedrich_springorum_1806
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0393@ / FAMC @F0192@
+- person_id: theodore_caroline_schneider_1814
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0393@ / FAMC @F0192@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0393@
+notes: Overgenomen uit GEDCOM (@I0393@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

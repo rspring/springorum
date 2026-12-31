@@ -1,0 +1,42 @@
+id: friedrich_august_johannes_fritz_springorum_1886
+names:
+  given: Friedrich August Johannes "Fritz"
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1886-06-06'
+  last_mention: '1942-04-16'
+vital_events:
+  birth: evt_birth_friedrich_august_johannes_fritz_sp_1886
+  baptism: null
+  death: evt_death_friedrich_august_johannes_fritz_sp_1942
+  burial: null
+parents:
+- person_id: friedrich_johannes_springorum_1858
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0376@ / FAMC @F0177@
+- person_id: louise_friederike_henriette_wenker_1858
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0376@ / FAMC @F0177@
+spouses:
+- name: Klara Wenker
+  person_id: klara_wenker_1888
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0216@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0376@
+notes: Overgenomen uit GEDCOM (@I0376@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

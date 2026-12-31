@@ -1,0 +1,49 @@
+id: joan_diederich_springorum_1732
+names:
+  given: Joan Diederich
+  surname: Springorum
+  call: Didrig
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: '1732-05-07'
+  last_mention: '1810-08-06'
+vital_events:
+  birth: evt_birth_joan_diederich_springorum_1732
+  baptism: evt_baptism_joan_diederich_springorum_1732
+  death: evt_death_joan_diederich_springorum_1732_1810
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1696
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0925@ / FAMC @F0120@
+- person_id: gertrud_elisabeth_brenschede_1694
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0925@ / FAMC @F0120@
+spouses:
+- name: Eva Kaa
+  person_id: eva_kaa_1725
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0336@
+- name: Anna Catharina Holtzhey
+  person_id: anna_catharina_holtzhey_1738
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0332@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0925@
+notes: Overgenomen uit GEDCOM (@I0925@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_birth_johann_christian_bratzel_1722
+event_type: birth
+person_ids:
+- johann_christian_bratzel_1722
+date:
+  value: '1722'
+  precision: year
+  date_end: null
+  raw_text: '1722'
+place: Schozach
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0465@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0465@); primaire bronverificatie volgt.

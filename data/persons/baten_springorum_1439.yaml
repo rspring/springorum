@@ -1,0 +1,40 @@
+id: baten_springorum_1439
+names:
+  given: Baten
+  surname: Springorum
+  variants: []
+sex: male
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Geschat op basis van ouder dietrich_springorum_1441 (gen. ~-5) in tak bochum_early.
+active_period:
+  first_mention: '1439'
+  last_mention: '1439'
+vital_events:
+  birth: evt_birth_baten_springorum_1439
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: dietrich_springorum_1441
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0943@ / FAMC @F0389@
+- person_id: karden_1395
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0943@ / FAMC @F0389@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0943@
+notes: Overgenomen uit GEDCOM (@I0943@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

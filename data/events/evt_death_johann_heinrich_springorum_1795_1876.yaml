@@ -1,0 +1,15 @@
+id: evt_death_johann_heinrich_springorum_1795_1876
+event_type: death
+person_ids:
+- johann_heinrich_springorum_1795
+date:
+  value: '1876-05-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 MAY 1876
+place: Crefeld, Düsseldorf, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0389@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0389@); primaire bronverificatie volgt.

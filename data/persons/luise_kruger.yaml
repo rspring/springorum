@@ -1,0 +1,34 @@
+id: luise_kruger
+names:
+  given: Luise
+  surname: Krüger
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Heinrich Springorum (generatie 8 t.o.v. Reinhard = 0); geen bloedverwant van Reinhard.
+active_period:
+  first_mention: null
+  last_mention: null
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Heinrich Springorum
+  person_id: heinrich_springorum_1839
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0181@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0303@
+notes: Overgenomen uit GEDCOM (@I0303@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

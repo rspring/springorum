@@ -1,0 +1,15 @@
+id: evt_baptism_gottfried_henrich_mathias_lahneman_1767
+event_type: baptism
+person_ids:
+- gottfried_henrich_mathias_lahnemann_1767
+date:
+  value: '1767-10-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 OCT 1767
+place: Asseln, Dortmund, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0530@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0530@); primaire bronverificatie volgt.

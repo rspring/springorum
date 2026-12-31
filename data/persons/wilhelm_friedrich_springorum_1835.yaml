@@ -1,0 +1,42 @@
+id: wilhelm_friedrich_springorum_1835
+names:
+  given: Wilhelm Friedrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1835-01-01'
+  last_mention: '1908-10-07'
+vital_events:
+  birth: evt_birth_wilhelm_friedrich_springorum_1835
+  baptism: evt_baptism_wilhelm_friedrich_springorum_1835
+  death: evt_death_wilhelm_friedrich_springorum_1835_1908
+  burial: null
+parents:
+- person_id: friedrich_wilhelm_springorum_1782
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0258@ / FAMC @F0138@
+- person_id: augusta_henriette_sternenberg_1797
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0258@ / FAMC @F0138@
+spouses:
+- name: Emilie Groneweg
+  person_id: emilie_groneweg_1851
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0165@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0258@
+notes: Overgenomen uit GEDCOM (@I0258@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

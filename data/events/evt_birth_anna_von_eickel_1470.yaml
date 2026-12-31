@@ -1,0 +1,15 @@
+id: evt_birth_anna_von_eickel_1470
+event_type: birth
+person_ids:
+- anna_von_eickel_1470
+date:
+  value: '1470'
+  precision: circa
+  date_end: null
+  raw_text: ABT 1470
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0944@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0944@); primaire bronverificatie volgt.

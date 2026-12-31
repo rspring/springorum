@@ -1,0 +1,16 @@
+id: evt_marriage_august_friedrich_georg_disselhoff_1861
+event_type: marriage
+person_ids:
+- august_friedrich_georg_disselhoff_1829
+- paulina_antonia_henriette_springorum_1837
+date:
+  value: '1861-10-08'
+  precision: exact
+  date_end: null
+  raw_text: 8 OCT 1861
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0152@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0152@); primaire bronverificatie volgt.

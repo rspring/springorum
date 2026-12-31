@@ -1,0 +1,15 @@
+id: evt_birth_august_springorum_1849
+event_type: birth
+person_ids:
+- august_springorum_1849
+date:
+  value: '1849-03-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 MAR 1849
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0365@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0365@); primaire bronverificatie volgt.

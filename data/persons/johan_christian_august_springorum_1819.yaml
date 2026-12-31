@@ -1,0 +1,36 @@
+id: johan_christian_august_springorum_1819
+names:
+  given: Johan Christian August
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1819-12-10'
+  last_mention: '1819-12-17'
+vital_events:
+  birth: evt_birth_johan_christian_august_springorum_1819
+  baptism: evt_baptism_johan_christian_august_springorum_1819
+  death: null
+  burial: null
+parents:
+- person_id: johann_friedrich_springorum_1778
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0331@ / FAMC @F0190@
+- person_id: anna_wilhelmina_christina_sophia_preller
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0331@ / FAMC @F0190@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0331@
+notes: Overgenomen uit GEDCOM (@I0331@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,42 @@
+id: johann_bernhard_springorum_1696
+names:
+  given: Johann Bernhard
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 3
+estimated_generation: null
+active_period:
+  first_mention: '1696-05-19'
+  last_mention: '1778-09-13'
+vital_events:
+  birth: evt_birth_johann_bernhard_springorum_1696
+  baptism: null
+  death: evt_death_johann_bernhard_springorum_1696_1778
+  burial: null
+parents:
+- person_id: caspar_reinhard_springorum_1660
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0183@ / FAMC @F0122@
+- person_id: anna_margaretha_mayland_1659
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0183@ / FAMC @F0122@
+spouses:
+- name: Gertrud Elisabeth Brenschede
+  person_id: gertrud_elisabeth_brenschede_1694
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0120@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0183@
+notes: Overgenomen uit GEDCOM (@I0183@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

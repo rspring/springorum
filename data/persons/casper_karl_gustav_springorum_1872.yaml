@@ -1,0 +1,36 @@
+id: casper_karl_gustav_springorum_1872
+names:
+  given: Casper Karl Gustav
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 9
+estimated_generation: null
+active_period:
+  first_mention: '1872-01-10'
+  last_mention: '1872-01-28'
+vital_events:
+  birth: evt_birth_casper_karl_gustav_springorum_1872
+  baptism: evt_baptism_casper_karl_gustav_springorum_1872
+  death: null
+  burial: null
+parents:
+- person_id: carl_august_springorum_1837
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0568@ / FAMC @F0213@
+- person_id: caroline_alwine_cappel_1838
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0568@ / FAMC @F0213@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0568@
+notes: Overgenomen uit GEDCOM (@I0568@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

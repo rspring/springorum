@@ -1,0 +1,16 @@
+id: evt_marriage_oskar_wilhelm_walter_springorum_18_1924
+event_type: marriage
+person_ids:
+- oskar_wilhelm_walter_springorum_1892
+- stefanie_lutterbeck
+date:
+  value: '1924-01-07'
+  precision: exact
+  date_end: null
+  raw_text: 7 JAN 1924
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0178@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0178@); primaire bronverificatie volgt.

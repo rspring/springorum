@@ -1,0 +1,15 @@
+id: evt_death_caroline_hopstensach_1809_1880
+event_type: death
+person_ids:
+- caroline_hopstensach_1809
+date:
+  value: '1880-12-12'
+  precision: exact
+  date_end: null
+  raw_text: 12 DEC 1880
+place: Dortmund, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0443@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0443@); primaire bronverificatie volgt.

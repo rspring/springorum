@@ -1,0 +1,54 @@
+id: carl_wilhelm_georg_springorum_1852
+names:
+  given: Carl Wilhelm Georg
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1852-03-19'
+  last_mention: '1889-09-21'
+vital_events:
+  birth: evt_birth_carl_wilhelm_georg_springorum_1852
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: carl_hermann_wilhelm_springorum_1824
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0478@ / FAMC @F0156@, @F0158@
+- person_id: amalie_philippine_schuberg_1826
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0478@ / FAMC @F0156@, @F0158@
+- person_id: wilhelm_august_hermann_hermann_springorum_1830
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0478@ / FAMC @F0156@, @F0158@
+- person_id: amalie_friedrike_schuberknecht_1824
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0478@ / FAMC @F0156@, @F0158@
+spouses:
+- name: Sabine Luise Marianne Schartow
+  person_id: sabine_luise_marianne_schartow_1856
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0249@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0478@
+notes: Overgenomen uit GEDCOM (@I0478@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

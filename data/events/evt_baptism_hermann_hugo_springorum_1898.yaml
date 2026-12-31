@@ -1,0 +1,15 @@
+id: evt_baptism_hermann_hugo_springorum_1898
+event_type: baptism
+person_ids:
+- hermann_hugo_springorum_1898
+date:
+  value: '1898-04-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 APR 1898
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0311@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0311@); primaire bronverificatie volgt.

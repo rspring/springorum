@@ -1,0 +1,15 @@
+id: evt_baptism_friederike_wilhelmine_christine_sp_1807
+event_type: baptism
+person_ids:
+- friederike_wilhelmine_christine_springorum_1807
+date:
+  value: '1807-07-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 JUL 1807
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0214@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0214@); primaire bronverificatie volgt.

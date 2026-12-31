@@ -1,0 +1,15 @@
+id: evt_birth_johann_bernhard_springorum_1696
+event_type: birth
+person_ids:
+- johann_bernhard_springorum_1696
+date:
+  value: '1696-05-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 MAY 1696
+place: Wickede, Westphalen, Prussia
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0183@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0183@); primaire bronverificatie volgt.

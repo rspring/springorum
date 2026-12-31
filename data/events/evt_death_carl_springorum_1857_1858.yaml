@@ -1,0 +1,15 @@
+id: evt_death_carl_springorum_1857_1858
+event_type: death
+person_ids:
+- carl_springorum_1857
+date:
+  value: '1858-06-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 JUN 1858
+place: Deutz, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0866@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0866@); primaire bronverificatie volgt.

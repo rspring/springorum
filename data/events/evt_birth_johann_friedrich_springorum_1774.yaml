@@ -1,0 +1,15 @@
+id: evt_birth_johann_friedrich_springorum_1774
+event_type: birth
+person_ids:
+- johann_friedrich_springorum_1774
+date:
+  value: '1774-04-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 APR 1774
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0373@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0373@); primaire bronverificatie volgt.

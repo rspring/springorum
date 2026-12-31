@@ -1,0 +1,48 @@
+id: johann_friedrich_springorum_1778
+names:
+  given: Johann Friedrich
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: 1778-12
+  last_mention: '1823-06-04'
+vital_events:
+  birth: evt_birth_johann_friedrich_springorum_1778
+  baptism: evt_baptism_johann_friedrich_springorum_1778
+  death: evt_death_johann_friedrich_springorum_1778_1823
+  burial: null
+parents:
+- person_id: bernhard_diedrich_springorum_1747
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0321@ / FAMC @F0188@
+- person_id: anna_clara_katharina_bothe_1751
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0321@ / FAMC @F0188@
+spouses:
+- name: Johanna Maria Catharin Lappa
+  person_id: johanna_maria_catharin_lappa_1777
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0189@
+- name: Anna Wilhelmina Christina Sophia Preller
+  person_id: anna_wilhelmina_christina_sophia_preller
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0190@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0321@
+notes: Overgenomen uit GEDCOM (@I0321@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

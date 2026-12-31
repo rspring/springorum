@@ -1,0 +1,42 @@
+id: carl_august_springorum_1837
+names:
+  given: Carl August
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1837-05-12'
+  last_mention: '1905-08-27'
+vital_events:
+  birth: evt_birth_carl_august_springorum_1837
+  baptism: evt_baptism_carl_august_springorum_1837
+  death: evt_death_carl_august_springorum_1837_1905
+  burial: null
+parents:
+- person_id: johannes_caspar_springorum_1812
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0368@ / FAMC @F0180@
+- person_id: karoline_drese_1816
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0368@ / FAMC @F0180@
+spouses:
+- name: Caroline Alwine Cappel
+  person_id: caroline_alwine_cappel_1838
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0213@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0368@
+notes: Overgenomen uit GEDCOM (@I0368@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

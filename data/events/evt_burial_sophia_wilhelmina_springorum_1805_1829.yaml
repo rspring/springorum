@@ -1,0 +1,15 @@
+id: evt_burial_sophia_wilhelmina_springorum_1805_1829
+event_type: burial
+person_ids:
+- sophia_wilhelmina_springorum_1805
+date:
+  value: '1829-10-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 OCT 1829
+place: Breckerfeld, Arnsberg, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0197@ (BURI)
+notes: Overgenomen uit GEDCOM (INDI @I0197@); primaire bronverificatie volgt.

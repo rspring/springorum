@@ -1,0 +1,16 @@
+id: evt_marriage_carl_anton_valsechi_1840_1872
+event_type: marriage
+person_ids:
+- carl_anton_valsechi_1840
+- anna_gertrud_springorum_1842
+date:
+  value: '1872-05-08'
+  precision: exact
+  date_end: null
+  raw_text: 8 MAY 1872
+place: Kirchhoerde, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0161@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0161@); primaire bronverificatie volgt.

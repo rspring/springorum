@@ -1,0 +1,15 @@
+id: evt_death_amalia_catharina_henriette_springo_1915
+event_type: death
+person_ids:
+- amalia_catharina_henriette_springorum_1841
+date:
+  value: '1915-10-06'
+  precision: exact
+  date_end: null
+  raw_text: 6 OCT 1915
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0687@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0687@); primaire bronverificatie volgt.

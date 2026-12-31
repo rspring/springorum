@@ -1,0 +1,16 @@
+id: evt_marriage_peter_caspar_theodor_emmanuel_goeb_1799
+event_type: marriage
+person_ids:
+- peter_caspar_theodor_emmanuel_goebel_1771
+- adolphina_theodora_henrietta_springorum_1775
+date:
+  value: '1799-10-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 OCT 1799
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0142@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0142@); primaire bronverificatie volgt.

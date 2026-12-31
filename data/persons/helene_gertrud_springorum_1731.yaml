@@ -1,0 +1,36 @@
+id: helene_gertrud_springorum_1731
+names:
+  given: Helene Gertrud
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: '1731-09-30'
+  last_mention: '1731-09-30'
+vital_events:
+  birth: evt_birth_helene_gertrud_springorum_1731
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: heinrich_johann_springorum_1698
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0953@ / FAMC @F0395@
+- person_id: anna_buhren
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0953@ / FAMC @F0395@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0953@
+notes: Overgenomen uit GEDCOM (@I0953@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

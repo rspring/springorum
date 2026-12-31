@@ -1,0 +1,15 @@
+id: evt_birth_august_eduard_springorum_1835
+event_type: birth
+person_ids:
+- august_eduard_springorum_1835
+date:
+  value: '1835-01-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 JAN 1835
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0228@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0228@); primaire bronverificatie volgt.

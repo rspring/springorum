@@ -1,0 +1,15 @@
+id: evt_birth_friedrich_wilhelm_springorum_1782
+event_type: birth
+person_ids:
+- friedrich_wilhelm_springorum_1782
+date:
+  value: '1782-01-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 JAN 1782
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0207@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0207@); primaire bronverificatie volgt.

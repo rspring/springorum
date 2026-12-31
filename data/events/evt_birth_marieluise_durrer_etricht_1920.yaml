@@ -1,0 +1,15 @@
+id: evt_birth_marieluise_durrer_etricht_1920
+event_type: birth
+person_ids:
+- marieluise_durrer_etricht_1920
+date:
+  value: '1920'
+  precision: year
+  date_end: null
+  raw_text: '1920'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0529@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0529@); primaire bronverificatie volgt.

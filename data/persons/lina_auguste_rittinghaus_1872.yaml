@@ -1,0 +1,34 @@
+id: lina_auguste_rittinghaus_1872
+names:
+  given: Lina Auguste
+  surname: Rittinghaus
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 9
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van August Springorum (generatie 9 t.o.v. Reinhard = 0); geen bloedverwant van Reinhard.
+active_period:
+  first_mention: '1872-11-09'
+  last_mention: '1934-01-29'
+vital_events:
+  birth: evt_birth_lina_auguste_rittinghaus_1872
+  baptism: evt_baptism_lina_auguste_rittinghaus_1872
+  death: evt_death_lina_auguste_rittinghaus_1872_1934
+  burial: null
+parents: []
+spouses:
+- name: August Springorum
+  person_id: august_springorum_1869
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0182@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0305@
+notes: Overgenomen uit GEDCOM (@I0305@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

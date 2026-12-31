@@ -1,0 +1,42 @@
+id: paul_werner_springorum_1910
+names:
+  given: Paul Werner
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1910-04-01'
+  last_mention: '1980'
+vital_events:
+  birth: evt_birth_paul_werner_springorum_1910
+  baptism: null
+  death: evt_death_paul_werner_springorum_1910_1980
+  burial: null
+parents:
+- person_id: paul_moritz_springorum_1867
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0727@ / FAMC @F0245@
+- person_id: lucie_margarethe_theodora_barthold_1884
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0727@ / FAMC @F0245@
+spouses:
+- name: Ingrid Holm-Petersen
+  person_id: ingrid_holm_petersen_1919
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0339@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0727@
+notes: Overgenomen uit GEDCOM (@I0727@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_birth_heinrich_albert_springorum_1853
+event_type: birth
+person_ids:
+- heinrich_albert_springorum_1853
+date:
+  value: '1853-11-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 NOV 1853
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0738@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0738@); primaire bronverificatie volgt.

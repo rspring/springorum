@@ -1,0 +1,35 @@
+id: emma_schmoll_1898
+names:
+  given: Emma
+  surname: Schmoll
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 10
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Walter Gustav Springorum (generatie 10 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1898-03-10'
+  last_mention: '1961-01-14'
+vital_events:
+  birth: evt_birth_emma_schmoll_1898
+  baptism: null
+  death: evt_death_emma_schmoll_1898_1961
+  burial: null
+parents: []
+spouses:
+- name: Walter Gustav Springorum
+  person_id: walter_gustav_springorum_1893
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0185@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0813@
+notes: Overgenomen uit GEDCOM (@I0813@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

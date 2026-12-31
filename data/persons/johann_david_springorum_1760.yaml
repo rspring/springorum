@@ -1,0 +1,36 @@
+id: johann_david_springorum_1760
+names:
+  given: Johann David
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 5
+estimated_generation: null
+active_period:
+  first_mention: '1760'
+  last_mention: '1779-05-29'
+vital_events:
+  birth: evt_birth_johann_david_springorum_1760
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: bernhard_gottfried_springorum_1740
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0271@ / FAMC @F0173@
+spouses:
+- name: Maria Catharina Wuesterfeld
+  person_id: maria_catharina_wuesterfeld
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0174@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0271@
+notes: Overgenomen uit GEDCOM (@I0271@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,16 @@
+id: evt_marriage_johann_abraham_eickelkamp_1720_1744
+event_type: marriage
+person_ids:
+- johann_abraham_eickelkamp_1720
+- anna_helena_gertrud_springorum_1724
+date:
+  value: '1744-06-14'
+  precision: exact
+  date_end: null
+  raw_text: 14 JUN 1744
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0141@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0141@); primaire bronverificatie volgt.

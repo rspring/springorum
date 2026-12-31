@@ -1,0 +1,16 @@
+id: evt_marriage_moritz_cardel_wilhelm_springorum_s_1815
+event_type: marriage
+person_ids:
+- moritz_cardel_wilhelm_springorum_springorum_1775
+- johanna_wilhelmina_mummenhoff_1791
+date:
+  value: '1815-02-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 FEB 1815
+place: Bochum, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0171@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0171@); primaire bronverificatie volgt.

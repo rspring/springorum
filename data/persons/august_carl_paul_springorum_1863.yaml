@@ -1,0 +1,42 @@
+id: august_carl_paul_springorum_1863
+names:
+  given: August Carl Paul
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 7
+estimated_generation: null
+active_period:
+  first_mention: '1863-06-09'
+  last_mention: '1890-06-26'
+vital_events:
+  birth: evt_birth_august_carl_paul_springorum_1863
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1822
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0447@ / FAMC @F0155@
+- person_id: ottilie_rosalie_wilhelmine_striegnitz_1831
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0447@ / FAMC @F0155@
+spouses:
+- name: Lina Martin
+  person_id: lina_martin_1864
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0242@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0447@
+notes: Overgenomen uit GEDCOM (@I0447@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

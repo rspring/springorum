@@ -1,0 +1,15 @@
+id: evt_baptism_johan_christian_august_springorum_1819
+event_type: baptism
+person_ids:
+- johan_christian_august_springorum_1819
+date:
+  value: '1819-12-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 DEC 1819
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0331@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0331@); primaire bronverificatie volgt.

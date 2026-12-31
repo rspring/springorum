@@ -1,0 +1,15 @@
+id: evt_birth_johanna_elisabeth_philippina_sprin_1771
+event_type: birth
+person_ids:
+- johanna_elisabeth_philippina_springorum_1771
+date:
+  value: '1771-02-22'
+  precision: exact
+  date_end: null
+  raw_text: 22 FEB 1771
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0201@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0201@); primaire bronverificatie volgt.

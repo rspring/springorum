@@ -1,0 +1,15 @@
+id: evt_birth_august_friedrich_georg_disselhoff_1829
+event_type: birth
+person_ids:
+- august_friedrich_georg_disselhoff_1829
+date:
+  value: '1829-11-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 NOV 1829
+place: Soest, Arnsberg, Nordrhein Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0520@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0520@); primaire bronverificatie volgt.

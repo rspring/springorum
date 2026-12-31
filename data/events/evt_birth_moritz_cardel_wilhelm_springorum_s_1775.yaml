@@ -1,0 +1,15 @@
+id: evt_birth_moritz_cardel_wilhelm_springorum_s_1775
+event_type: birth
+person_ids:
+- moritz_cardel_wilhelm_springorum_springorum_1775
+date:
+  value: '1775-05-05'
+  precision: exact
+  date_end: null
+  raw_text: 5 MAY 1775
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0266@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0266@); primaire bronverificatie volgt.

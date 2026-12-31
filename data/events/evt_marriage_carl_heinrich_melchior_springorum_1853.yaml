@@ -1,0 +1,16 @@
+id: evt_marriage_carl_heinrich_melchior_springorum_1853
+event_type: marriage
+person_ids:
+- carl_heinrich_melchior_springorum_1821
+- emma_henriette_zapp_1831
+date:
+  value: '1853-05-12'
+  precision: exact
+  date_end: null
+  raw_text: 12 MAY 1853
+place: Coblenz
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0172@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0172@); primaire bronverificatie volgt.

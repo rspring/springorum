@@ -1,0 +1,42 @@
+id: august_springorum_1869
+names:
+  given: August
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 9
+estimated_generation: null
+active_period:
+  first_mention: '1869-10-10'
+  last_mention: '1933-08-13'
+vital_events:
+  birth: evt_birth_august_springorum_1869
+  baptism: evt_baptism_august_springorum_1869
+  death: evt_death_august_springorum_1869_1933
+  burial: null
+parents:
+- person_id: heinrich_springorum_1839
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0302@ / FAMC @F0181@
+- person_id: luise_kruger
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0302@ / FAMC @F0181@
+spouses:
+- name: Lina Auguste Rittinghaus
+  person_id: lina_auguste_rittinghaus_1872
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0182@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0302@
+notes: Overgenomen uit GEDCOM (@I0302@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

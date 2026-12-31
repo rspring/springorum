@@ -1,0 +1,15 @@
+id: evt_birth_anna_katharina_springorum_1688
+event_type: birth
+person_ids:
+- anna_katharina_springorum_1688
+date:
+  value: '1688'
+  precision: year
+  date_end: null
+  raw_text: '1688'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0959@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0959@); primaire bronverificatie volgt.

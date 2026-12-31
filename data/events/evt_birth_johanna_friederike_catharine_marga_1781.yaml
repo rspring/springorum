@@ -1,0 +1,15 @@
+id: evt_birth_johanna_friederike_catharine_marga_1781
+event_type: birth
+person_ids:
+- johanna_friederike_catharine_margarete_overberg_1781
+date:
+  value: '1781-03-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 MAR 1781
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0213@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0213@); primaire bronverificatie volgt.

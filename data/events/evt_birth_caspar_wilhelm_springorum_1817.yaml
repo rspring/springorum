@@ -1,0 +1,15 @@
+id: evt_birth_caspar_wilhelm_springorum_1817
+event_type: birth
+person_ids:
+- caspar_wilhelm_springorum_1817
+date:
+  value: '1817-03-05'
+  precision: exact
+  date_end: null
+  raw_text: 5 MAR 1817
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0283@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0283@); primaire bronverificatie volgt.

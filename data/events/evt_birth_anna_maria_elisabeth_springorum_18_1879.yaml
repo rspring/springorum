@@ -1,0 +1,15 @@
+id: evt_birth_anna_maria_elisabeth_springorum_18_1879
+event_type: birth
+person_ids:
+- anna_maria_elisabeth_springorum_1879
+date:
+  value: '1879-01-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 JAN 1879
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0514@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0514@); primaire bronverificatie volgt.

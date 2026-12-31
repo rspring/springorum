@@ -1,0 +1,16 @@
+id: evt_marriage_caspar_wilhelm_springorum_1817_1845
+event_type: marriage
+person_ids:
+- caspar_wilhelm_springorum_1817
+- louise_dickhaus
+date:
+  value: '1845-10-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 OCT 1845
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0176@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0176@); primaire bronverificatie volgt.

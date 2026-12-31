@@ -1,0 +1,15 @@
+id: evt_baptism_karoline_drese_1816
+event_type: baptism
+person_ids:
+- karoline_drese_1816
+date:
+  value: '1816-04-12'
+  precision: exact
+  date_end: null
+  raw_text: 12 APR 1816
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0301@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0301@); primaire bronverificatie volgt.

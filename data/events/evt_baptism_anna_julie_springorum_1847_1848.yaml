@@ -1,0 +1,15 @@
+id: evt_baptism_anna_julie_springorum_1847_1848
+event_type: baptism
+person_ids:
+- anna_julie_springorum_1847
+date:
+  value: '1848-02-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 FEB 1848
+place: Crefeld, Düsseldorf, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0441@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0441@); primaire bronverificatie volgt.

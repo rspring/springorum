@@ -1,0 +1,15 @@
+id: evt_birth_pauline_kukiolczinski_1901
+event_type: birth
+person_ids:
+- pauline_kukiolczinski_1901
+date:
+  value: '1901-01-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 JAN 1901
+place: Essen (Kray)
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0306@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0306@); primaire bronverificatie volgt.

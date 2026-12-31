@@ -1,0 +1,15 @@
+id: evt_baptism_johann_bernhard_springorum_1857
+event_type: baptism
+person_ids:
+- johann_bernhard_springorum_1857
+date:
+  value: '1857-10-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 OCT 1857
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0445@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0445@); primaire bronverificatie volgt.

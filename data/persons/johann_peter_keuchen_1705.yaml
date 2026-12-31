@@ -1,0 +1,35 @@
+id: johann_peter_keuchen_1705
+names:
+  given: Johann Peter
+  surname: Keuchen
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Anna Helena Gertrud Springorum (generatie 4 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1705'
+  last_mention: '1786'
+vital_events:
+  birth: evt_birth_johann_peter_keuchen_1705
+  baptism: null
+  death: evt_death_johann_peter_keuchen_1705_1786
+  burial: null
+parents: []
+spouses:
+- name: Anna Helena Gertrud Springorum
+  person_id: anna_helena_gertrud_springorum_1724
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0140@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0777@
+notes: Overgenomen uit GEDCOM (@I0777@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

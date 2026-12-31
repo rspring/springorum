@@ -23,29 +23,32 @@ parents:
   claim_id: null
   sources:
   - source_id: hoefken_1932_vol1
-    location: "PDF 49 / gedrukt p. 36"
+    location: PDF 49 / gedrukt p. 36
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 13 / gedrukt p. 7"
+    location: PDF 13 / gedrukt p. 7
 spouses:
-- name: "Onbekend (1e echtgenote)"
+- name: Onbekend (1e echtgenote)
   person_id: null
   status: secondary_only
   sources:
   - source_id: hoefken_1932_vol1
-    location: "PDF 49 / gedrukt p. 36"
+    location: PDF 49 / gedrukt p. 36
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 13 / gedrukt p. 7"
-- name: "Anna Josina Guda/Juda Vaerst (geb. 1693, begr. 2 jan. 1763; huw. 23/25 feb. 1710)"
-  person_id: null
+    location: PDF 13 / gedrukt p. 7
+- name: Anna Josina Guda/Juda Vaerst (geb. 1693, begr. 2 jan. 1763; huw. 23/25 feb. 1710)
+  person_id: anna_josine_guda_vaerst_1693
   status: secondary_only
   sources:
   - source_id: hoefken_1932_vol1
-    location: "PDF 49 / gedrukt p. 36 (25 feb. 1710)"
+    location: PDF 49 / gedrukt p. 36 (25 feb. 1710)
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 13 / gedrukt p. 7 (23 feb. 1710)"
+    location: PDF 13 / gedrukt p. 7 (23 feb. 1710)
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0195@
 sources:
 - source_id: hoefken_1932_vol1
-  location: "PDF 49 / gedrukt p. 36"
+  location: PDF 49 / gedrukt p. 36
 - source_id: hoefken_vol2_1700_1800
-  location: "PDF 13 / gedrukt p. 7"
-notes: "Zoon van Pastor Johannes; 'Meister' (wolweefmeester) in Ende. 10 jan. 1717 is strikt de begrafenisdatum. Let op klein datumverschil voor 2e huwelijk: 25 feb. 1710 (Höfken I p. 36) vs. 23 feb. 1710 (Höfken II p. 7)."
+  location: PDF 13 / gedrukt p. 7
+notes: 'Zoon van Pastor Johannes; ''Meister'' (wolweefmeester) in Ende. 10 jan. 1717 is strikt de begrafenisdatum.
+  Let op klein datumverschil voor 2e huwelijk: 25 feb. 1710 (Höfken I p. 36) vs. 23 feb. 1710 (Höfken II p. 7).'

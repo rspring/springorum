@@ -1,0 +1,36 @@
+id: geraldine_marie_springorum_1891
+names:
+  given: Geraldine Marie
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1891-04-04'
+  last_mention: '1926-07-02'
+vital_events:
+  birth: evt_birth_geraldine_marie_springorum_1891
+  baptism: null
+  death: evt_death_geraldine_marie_springorum_1891_1926
+  burial: null
+parents:
+- person_id: carl_hermann_wilhelm_springorum_1857
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0489@ / FAMC @F0248@
+- person_id: maria_anna_de_gier_1859
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0489@ / FAMC @F0248@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0489@
+notes: Overgenomen uit GEDCOM (@I0489@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

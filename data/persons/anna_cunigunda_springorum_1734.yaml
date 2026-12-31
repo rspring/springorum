@@ -1,0 +1,42 @@
+id: anna_cunigunda_springorum_1734
+names:
+  given: Anna Cunigunda
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: '1734-04-10'
+  last_mention: '1786-04-03'
+vital_events:
+  birth: evt_birth_anna_cunigunda_springorum_1734
+  baptism: evt_baptism_anna_cunigunda_springorum_1734
+  death: evt_death_anna_cunigunda_springorum_1734_1786
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1696
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0251@ / FAMC @F0120@
+- person_id: gertrud_elisabeth_brenschede_1694
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0251@ / FAMC @F0120@
+spouses:
+- name: Johann Caspar Hundeicker Rese
+  person_id: johann_caspar_hundeicker_rese_1727
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0162@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0251@
+notes: Overgenomen uit GEDCOM (@I0251@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_birth_helene_gertrud_springorum_1731
+event_type: birth
+person_ids:
+- helene_gertrud_springorum_1731
+date:
+  value: '1731-09-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 SEP 1731
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0953@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0953@); primaire bronverificatie volgt.

@@ -1,0 +1,15 @@
+id: evt_baptism_wilhelm_thomas_heinrich_springorum_1826
+event_type: baptism
+person_ids:
+- wilhelm_thomas_heinrich_springorum_1826
+date:
+  value: '1826-12-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 DEC 1826
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0679@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0679@); primaire bronverificatie volgt.

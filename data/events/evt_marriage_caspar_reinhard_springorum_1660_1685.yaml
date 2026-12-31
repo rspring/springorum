@@ -1,0 +1,16 @@
+id: evt_marriage_caspar_reinhard_springorum_1660_1685
+event_type: marriage
+person_ids:
+- caspar_reinhard_springorum_1660
+- anna_margaretha_mayland_1659
+date:
+  value: '1685'
+  precision: year
+  date_end: null
+  raw_text: '1685'
+place: Of,Wfl,Prs
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0122@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0122@); primaire bronverificatie volgt.

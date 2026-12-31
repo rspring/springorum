@@ -1,0 +1,35 @@
+id: julius_beyer_1822
+names:
+  given: Julius
+  surname: Beyer
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Emilie Sophie Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1822-08-13'
+  last_mention: '1909-01-17'
+vital_events:
+  birth: evt_birth_julius_beyer_1822
+  baptism: null
+  death: evt_death_julius_beyer_1822_1909
+  burial: null
+parents: []
+spouses:
+- name: Emilie Sophie Springorum
+  person_id: emilie_sophie_springorum_1831
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0150@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0409@
+notes: Overgenomen uit GEDCOM (@I0409@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

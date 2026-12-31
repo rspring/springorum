@@ -1,0 +1,35 @@
+id: margarete_bolte
+names:
+  given: Margarete
+  surname: Bolte
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 2
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Bernhard Jacob Springorum (generatie 2 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1705'
+  last_mention: '1705'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Bernhard Jacob Springorum
+  person_id: bernhard_jacob_springorum_langendreer
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0196@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0524@
+notes: Overgenomen uit GEDCOM (@I0524@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

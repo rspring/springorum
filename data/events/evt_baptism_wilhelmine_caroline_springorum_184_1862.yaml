@@ -1,0 +1,16 @@
+id: evt_baptism_wilhelmine_caroline_springorum_184_1862
+event_type: other
+person_ids:
+- wilhelmine_caroline_springorum_1846
+date:
+  value: '1862-06-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 JUN 1862
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0737@ (CHR)
+notes: In GEDCOM (INDI @I0737@) als CHR 1 JUN 1862 te Schwelm genoteerd op 16-jarige leeftijd (geb. 23-01-1846);
+  betreft vrijwel zeker een Konfirmation en geen kinderdoop. Primaire verificatie vereist.

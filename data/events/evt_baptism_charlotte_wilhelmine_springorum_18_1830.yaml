@@ -1,0 +1,15 @@
+id: evt_baptism_charlotte_wilhelmine_springorum_18_1830
+event_type: baptism
+person_ids:
+- charlotte_wilhelmine_springorum_1830
+date:
+  value: '1830-08-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 AUG 1830
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0681@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0681@); primaire bronverificatie volgt.

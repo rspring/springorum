@@ -1,0 +1,15 @@
+id: evt_birth_johann_bernhard_springorum_1822
+event_type: birth
+person_ids:
+- johann_bernhard_springorum_1822
+date:
+  value: '1822-08-31'
+  precision: exact
+  date_end: null
+  raw_text: 31 AUG 1822
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0233@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0233@); primaire bronverificatie volgt.

@@ -1,0 +1,43 @@
+id: oskar_wilhelm_walter_springorum_1892
+names:
+  given: Oskar Wilhelm Walter
+  surname: Springorum
+  call: Walter
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1892-10-17'
+  last_mention: '1973-02-03'
+vital_events:
+  birth: evt_birth_oskar_wilhelm_walter_springorum_18_1892
+  baptism: null
+  death: evt_death_oskar_wilhelm_walter_springorum_18_1973
+  burial: null
+parents:
+- person_id: friedrich_johannes_springorum_1858
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0290@ / FAMC @F0177@
+- person_id: louise_friederike_henriette_wenker_1858
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0290@ / FAMC @F0177@
+spouses:
+- name: Stefanie Lutterbeck
+  person_id: stefanie_lutterbeck
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0178@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0290@
+notes: Overgenomen uit GEDCOM (@I0290@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

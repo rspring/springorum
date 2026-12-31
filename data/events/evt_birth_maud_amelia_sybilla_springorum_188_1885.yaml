@@ -1,0 +1,15 @@
+id: evt_birth_maud_amelia_sybilla_springorum_188_1885
+event_type: birth
+person_ids:
+- maud_amelia_sybilla_springorum_1885
+date:
+  value: '1885-02-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 FEB 1885
+place: Pretoria, Transvaal, South Africa
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0485@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0485@); primaire bronverificatie volgt.

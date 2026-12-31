@@ -1,0 +1,15 @@
+id: evt_birth_johann_fridrich_carl_springorum_18_1806
+event_type: birth
+person_ids:
+- johann_fridrich_carl_springorum_1806
+date:
+  value: '1806-11-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 NOV 1806
+place: Luttringhausen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0279@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0279@); primaire bronverificatie volgt.

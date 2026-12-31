@@ -1,0 +1,35 @@
+id: amalie_friedrike_schuberknecht_1824
+names:
+  given: Amalie Friedrike
+  surname: Schuberknecht
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Wilhelm August Hermann "Hermann" Springorum (generatie 6 t.o.v. Reinhard = 0);
+    geen bloedverwant van Reinhard.
+active_period:
+  first_mention: '1824-07-21'
+  last_mention: '1851'
+vital_events:
+  birth: evt_birth_amalie_friedrike_schuberknecht_182_1824
+  baptism: evt_baptism_amalie_friedrike_schuberknecht_182_1824
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Wilhelm August Hermann "Hermann" Springorum
+  person_id: wilhelm_august_hermann_hermann_springorum_1830
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0158@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0242@
+notes: Overgenomen uit GEDCOM (@I0242@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

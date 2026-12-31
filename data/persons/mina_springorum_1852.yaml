@@ -1,0 +1,36 @@
+id: mina_springorum_1852
+names:
+  given: Mina
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1852-04-29'
+  last_mention: '1853-02-09'
+vital_events:
+  birth: evt_birth_mina_springorum_1852
+  baptism: evt_baptism_mina_springorum_1852
+  death: evt_death_mina_springorum_1852_1853
+  burial: null
+parents:
+- person_id: johannes_caspar_springorum_1812
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0366@ / FAMC @F0180@
+- person_id: karoline_drese_1816
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0366@ / FAMC @F0180@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0366@
+notes: Overgenomen uit GEDCOM (@I0366@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_baptism_theodora_heilenbeck_1791
+event_type: baptism
+person_ids:
+- theodora_heilenbeck_1791
+date:
+  value: '1791-03-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 MAR 1791
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0216@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0216@); primaire bronverificatie volgt.

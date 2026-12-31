@@ -1,0 +1,15 @@
+id: evt_baptism_carl_theodor_springorum_1811
+event_type: baptism
+person_ids:
+- carl_theodor_springorum_1811
+date:
+  value: '1811-12-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 DEC 1811
+place: Hartum, Minden, Westfalen, Preußen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0281@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0281@); primaire bronverificatie volgt.

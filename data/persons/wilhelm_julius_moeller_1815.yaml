@@ -1,0 +1,35 @@
+id: wilhelm_julius_moeller_1815
+names:
+  given: Wilhelm Julius
+  surname: Moeller
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Mathilde Emilie Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1815-05-09'
+  last_mention: '1883-03-29'
+vital_events:
+  birth: evt_birth_wilhelm_julius_moeller_1815
+  baptism: null
+  death: evt_death_wilhelm_julius_moeller_1815_1883
+  burial: null
+parents: []
+spouses:
+- name: Mathilde Emilie Springorum
+  person_id: mathilde_emilie_springorum_1821
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0146@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0501@
+notes: Overgenomen uit GEDCOM (@I0501@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

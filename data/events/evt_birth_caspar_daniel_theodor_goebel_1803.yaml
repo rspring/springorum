@@ -1,0 +1,15 @@
+id: evt_birth_caspar_daniel_theodor_goebel_1803
+event_type: birth
+person_ids:
+- caspar_daniel_theodor_goebel_1803
+date:
+  value: '1803-03-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 MAR 1803
+place: Breckerfeld, Arnsberg, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0454@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0454@); primaire bronverificatie volgt.

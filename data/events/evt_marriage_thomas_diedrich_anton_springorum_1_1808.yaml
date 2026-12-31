@@ -1,0 +1,16 @@
+id: evt_marriage_thomas_diedrich_anton_springorum_1_1808
+event_type: marriage
+person_ids:
+- thomas_diedrich_anton_springorum_1784
+- friederike_theodore_sassenhoff
+date:
+  value: '1808-03-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 MAR 1808
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0215@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0215@); primaire bronverificatie volgt.

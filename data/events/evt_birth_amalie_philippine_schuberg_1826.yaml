@@ -1,0 +1,15 @@
+id: evt_birth_amalie_philippine_schuberg_1826
+event_type: birth
+person_ids:
+- amalie_philippine_schuberg_1826
+date:
+  value: '1826-03-07'
+  precision: exact
+  date_end: null
+  raw_text: 7 MAR 1826
+place: Karlsruhe
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0476@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0476@); primaire bronverificatie volgt.

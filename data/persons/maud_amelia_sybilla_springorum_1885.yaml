@@ -1,0 +1,42 @@
+id: maud_amelia_sybilla_springorum_1885
+names:
+  given: Maud Amelia Sybilla
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1885-02-26'
+  last_mention: '1956-04-22'
+vital_events:
+  birth: evt_birth_maud_amelia_sybilla_springorum_188_1885
+  baptism: null
+  death: evt_death_maud_amelia_sybilla_springorum_188_1956
+  burial: null
+parents:
+- person_id: carl_hermann_wilhelm_springorum_1857
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0485@ / FAMC @F0248@
+- person_id: maria_anna_de_gier_1859
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0485@ / FAMC @F0248@
+spouses:
+- name: John Henry Burn
+  person_id: john_henry_burn_1860
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0251@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0485@
+notes: Overgenomen uit GEDCOM (@I0485@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

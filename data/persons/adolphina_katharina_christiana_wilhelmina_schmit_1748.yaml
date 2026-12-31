@@ -1,0 +1,35 @@
+id: adolphina_katharina_christiana_wilhelmina_schmit_1748
+names:
+  given: Adolphina Katharina Christiana Wilhelmina
+  surname: Schmitz
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johann Bernhard Springorum (generatie 4 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1748-01-14'
+  last_mention: '1819-05-15'
+vital_events:
+  birth: evt_birth_adolphina_katharina_christiana_wil_1748
+  baptism: evt_baptism_adolphina_katharina_christiana_wil_1748
+  death: evt_death_adolphina_katharina_christiana_wil_1819
+  burial: null
+parents: []
+spouses:
+- name: Johann Bernhard Springorum
+  person_id: johann_bernhard_springorum_1726
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0121@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0202@
+notes: Overgenomen uit GEDCOM (@I0202@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

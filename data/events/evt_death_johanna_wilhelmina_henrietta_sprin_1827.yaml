@@ -1,0 +1,15 @@
+id: evt_death_johanna_wilhelmina_henrietta_sprin_1827
+event_type: death
+person_ids:
+- johanna_wilhelmina_henrietta_springorum_1768
+date:
+  value: '1827-02-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 FEB 1827
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0200@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0200@); primaire bronverificatie volgt.

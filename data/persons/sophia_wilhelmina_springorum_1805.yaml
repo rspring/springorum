@@ -1,0 +1,43 @@
+id: sophia_wilhelmina_springorum_1805
+names:
+  given: Sophia Wilhelmina
+  surname: Springorum
+  call: Sophie
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1805-02-19'
+  last_mention: '1829-10-01'
+vital_events:
+  birth: evt_birth_sophia_wilhelmina_springorum_1805
+  baptism: evt_baptism_sophia_wilhelmina_springorum_1805
+  death: evt_death_sophia_wilhelmina_springorum_1805_1829
+  burial: evt_burial_sophia_wilhelmina_springorum_1805_1829
+parents:
+- person_id: johann_bernhard_springorum_1763
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0197@ / FAMC @F0115@
+- person_id: clara_christine_johanna_catharina_natrop_1782
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0197@ / FAMC @F0115@
+spouses:
+- name: Caspar Daniel Theodor Goebel
+  person_id: caspar_daniel_theodor_goebel_1803
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0128@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0197@
+notes: Overgenomen uit GEDCOM (@I0197@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

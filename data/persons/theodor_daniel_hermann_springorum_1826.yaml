@@ -1,0 +1,36 @@
+id: theodor_daniel_hermann_springorum_1826
+names:
+  given: Theodor Daniel Hermann
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1826-09-06'
+  last_mention: '1827-06-07'
+vital_events:
+  birth: evt_birth_theodor_daniel_hermann_springorum_1826
+  baptism: evt_baptism_theodor_daniel_hermann_springorum_1826
+  death: evt_death_theodor_daniel_hermann_springorum_1827
+  burial: null
+parents:
+- person_id: hermann_heinrich_wilhelm_springorum_1790
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0235@ / FAMC @F0134@
+- person_id: rosalia_schnabel_1802
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0235@ / FAMC @F0134@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0235@
+notes: Overgenomen uit GEDCOM (@I0235@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

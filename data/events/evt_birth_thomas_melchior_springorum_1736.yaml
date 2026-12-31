@@ -1,0 +1,15 @@
+id: evt_birth_thomas_melchior_springorum_1736
+event_type: birth
+person_ids:
+- thomas_melchior_springorum_1736
+date:
+  value: '1736-09-27'
+  precision: before
+  date_end: null
+  raw_text: BEF 27 SEP 1736
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0264@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0264@); primaire bronverificatie volgt.

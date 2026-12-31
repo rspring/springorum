@@ -1,0 +1,15 @@
+id: evt_birth_wilhelmina_springorum_1803
+event_type: birth
+person_ids:
+- wilhelmina_springorum_1803
+date:
+  value: '1803-05-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 MAY 1803
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0295@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0295@); primaire bronverificatie volgt.

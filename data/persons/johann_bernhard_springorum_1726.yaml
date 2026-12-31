@@ -1,0 +1,48 @@
+id: johann_bernhard_springorum_1726
+names:
+  given: Johann Bernhard
+  surname: Springorum
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 4
+estimated_generation: null
+active_period:
+  first_mention: '1726-10-19'
+  last_mention: '1790-11-02'
+vital_events:
+  birth: evt_birth_johann_bernhard_springorum_1726
+  baptism: evt_baptism_johann_bernhard_springorum_1726
+  death: evt_death_johann_bernhard_springorum_1726_1790
+  burial: null
+parents:
+- person_id: johann_bernhard_springorum_1696
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0182@ / FAMC @F0120@
+- person_id: gertrud_elisabeth_brenschede_1694
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0182@ / FAMC @F0120@
+spouses:
+- name: Anna Eva Catharina Gertrud Steinhaus
+  person_id: anna_eva_catharina_gertrud_steinhaus_1739
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0114@
+- name: Adolphina Katharina Christiana Wilhelmina Schmitz
+  person_id: adolphina_katharina_christiana_wilhelmina_schmit_1748
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0121@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0182@
+notes: Overgenomen uit GEDCOM (@I0182@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

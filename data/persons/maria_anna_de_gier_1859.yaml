@@ -1,0 +1,35 @@
+id: maria_anna_de_gier_1859
+names:
+  given: Maria Anna
+  surname: de Gier
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Carl Hermann Wilhelm Springorum (generatie 7 t.o.v. Reinhard = 0); geen bloedverwant
+    van Reinhard.
+active_period:
+  first_mention: '1859-08-22'
+  last_mention: '1929-08-22'
+vital_events:
+  birth: evt_birth_maria_anna_de_gier_1859
+  baptism: evt_baptism_maria_anna_de_gier_1859
+  death: evt_death_maria_anna_de_gier_1859_1929
+  burial: null
+parents: []
+spouses:
+- name: Carl Hermann Wilhelm Springorum
+  person_id: carl_hermann_wilhelm_springorum_1857
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0248@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0484@
+notes: Overgenomen uit GEDCOM (@I0484@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

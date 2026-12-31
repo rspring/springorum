@@ -1,0 +1,15 @@
+id: evt_birth_ludwig_eduard_springorum_1857
+event_type: birth
+person_ids:
+- ludwig_eduard_springorum_1857
+date:
+  value: '1857-04-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 APR 1857
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0676@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0676@); primaire bronverificatie volgt.

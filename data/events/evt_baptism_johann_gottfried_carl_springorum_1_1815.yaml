@@ -1,0 +1,15 @@
+id: evt_baptism_johann_gottfried_carl_springorum_1_1815
+event_type: baptism
+person_ids:
+- johann_gottfried_carl_springorum_1815
+date:
+  value: '1815-01-18'
+  precision: exact
+  date_end: null
+  raw_text: 18 JAN 1815
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0329@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0329@); primaire bronverificatie volgt.

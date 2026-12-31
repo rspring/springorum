@@ -1,0 +1,15 @@
+id: evt_birth_ida_kickuth_1868
+event_type: birth
+person_ids:
+- ida_kickuth_1868
+date:
+  value: '1868-04-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 APR 1868
+place: Silschede Kreis Hagen
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0746@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0746@); primaire bronverificatie volgt.

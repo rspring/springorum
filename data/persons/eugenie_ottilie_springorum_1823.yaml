@@ -1,0 +1,42 @@
+id: eugenie_ottilie_springorum_1823
+names:
+  given: Eugenie Ottilie
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1823-06-24'
+  last_mention: '1844-07-31'
+vital_events:
+  birth: evt_birth_eugenie_ottilie_springorum_1823
+  baptism: evt_baptism_eugenie_ottilie_springorum_1823
+  death: null
+  burial: null
+parents:
+- person_id: friedrich_wilhelm_springorum_1782
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0222@ / FAMC @F0138@
+- person_id: augusta_henriette_sternenberg_1797
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0222@ / FAMC @F0138@
+spouses:
+- name: Gustav Büsche
+  person_id: gustav_busche_1807
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0147@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0222@
+notes: Overgenomen uit GEDCOM (@I0222@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

@@ -1,0 +1,15 @@
+id: evt_death_friedrich_carl_springorum_1827_1890
+event_type: death
+person_ids:
+- friedrich_carl_springorum_1827
+date:
+  value: '1890'
+  precision: year
+  date_end: null
+  raw_text: '1890'
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0286@ (DEAT)
+notes: Overgenomen uit GEDCOM (INDI @I0286@); primaire bronverificatie volgt.

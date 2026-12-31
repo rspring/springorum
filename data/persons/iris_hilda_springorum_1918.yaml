@@ -1,0 +1,36 @@
+id: iris_hilda_springorum_1918
+names:
+  given: Iris Hilda
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 9
+estimated_generation: null
+active_period:
+  first_mention: '1918-12-20'
+  last_mention: '1918-12-20'
+vital_events:
+  birth: evt_birth_iris_hilda_springorum_1918
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: august_frederik_wilhelm_springorum_1890
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0002@ / FAMC @F0279@
+- person_id: maria_frederica_wilhelmina_hilda_1895
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0002@ / FAMC @F0279@
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0002@
+notes: Overgenomen uit GEDCOM (@I0002@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

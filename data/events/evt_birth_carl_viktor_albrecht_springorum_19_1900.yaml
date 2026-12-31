@@ -1,0 +1,15 @@
+id: evt_birth_carl_viktor_albrecht_springorum_19_1900
+event_type: birth
+person_ids:
+- carl_viktor_albrecht_springorum_1900
+date:
+  value: '1900-04-22'
+  precision: exact
+  date_end: null
+  raw_text: 22 APR 1900
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0507@ (BIRT)
+notes: Overgenomen uit GEDCOM (INDI @I0507@); primaire bronverificatie volgt.

@@ -1,0 +1,16 @@
+id: evt_marriage_friedrich_wilhelm_ewald_springorum_1896
+event_type: marriage
+person_ids:
+- friedrich_wilhelm_ewald_springorum_1868
+- ida_kickuth_1868
+date:
+  value: '1896-08-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 AUG 1896
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0340@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0340@); primaire bronverificatie volgt.

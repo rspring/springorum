@@ -1,0 +1,42 @@
+id: caspar_daniel_theodor_goebel_1803
+names:
+  given: Caspar Daniel Theodor
+  surname: Goebel
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 6
+estimated_generation: null
+active_period:
+  first_mention: '1803-03-19'
+  last_mention: '1869-08-31'
+vital_events:
+  birth: evt_birth_caspar_daniel_theodor_goebel_1803
+  baptism: evt_baptism_caspar_daniel_theodor_goebel_1803
+  death: evt_death_caspar_daniel_theodor_goebel_1803_1869
+  burial: evt_burial_caspar_daniel_theodor_goebel_1803_1869
+parents:
+- person_id: peter_caspar_theodor_emmanuel_goebel_1771
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0454@ / FAMC @F0142@
+- person_id: adolphina_theodora_henrietta_springorum_1775
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0454@ / FAMC @F0142@
+spouses:
+- name: Sophia Wilhelmina (Sophie) Springorum
+  person_id: sophia_wilhelmina_springorum_1805
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0128@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0454@
+notes: Overgenomen uit GEDCOM (@I0454@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.

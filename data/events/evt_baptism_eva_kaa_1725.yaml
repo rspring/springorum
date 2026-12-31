@@ -1,0 +1,15 @@
+id: evt_baptism_eva_kaa_1725
+event_type: baptism
+person_ids:
+- eva_kaa_1725
+date:
+  value: '1725-03-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 MAR 1725
+place: Maarssen, Utrecht, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0709@ (CHR)
+notes: Overgenomen uit GEDCOM (INDI @I0709@); primaire bronverificatie volgt.

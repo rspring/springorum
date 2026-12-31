@@ -1,0 +1,17 @@
+id: evt_death_johannes_peter_caspar_springorum_1_1820
+event_type: other
+person_ids:
+- johannes_peter_caspar_springorum_1784
+date:
+  value: '1820-03-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 MAR 1820
+place: Dahlhausen, Schwelm, Nordrhein-Westfalen, Deutschland
+status: conflict
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0277@ (DEAT)
+notes: 'GEDCOM-conflict (INDI @I0277@): vermeldt overlijden 23 mrt. 1820 te Dahlhausen (Schwelm), wat chronologisch
+  strijdig is met kinderen in FAM @F0175@ uit 1822 en 1827 (typefout jaartal of andere vader). Primaire verificatie
+  in kerkboek Schwelm vereist.'

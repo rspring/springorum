@@ -1,0 +1,16 @@
+id: evt_marriage_wilhelm_springorum_1803_1826
+event_type: marriage
+person_ids:
+- wilhelm_springorum_1803
+- maria_gertraud_drieskamp_1806
+date:
+  value: '1826-05-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 MAY 1826
+place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0224@ (MARR)
+notes: Overgenomen uit GEDCOM (FAM @F0224@); primaire bronverificatie volgt.

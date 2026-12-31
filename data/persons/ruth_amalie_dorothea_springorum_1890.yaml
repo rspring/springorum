@@ -1,0 +1,42 @@
+id: ruth_amalie_dorothea_springorum_1890
+names:
+  given: Ruth Amalie Dorothea
+  surname: Springorum
+  variants: []
+sex: female
+branch: dortmund_kirchende
+generation: 8
+estimated_generation: null
+active_period:
+  first_mention: '1890-07-14'
+  last_mention: '1911-05-10'
+vital_events:
+  birth: evt_birth_ruth_amalie_dorothea_springorum_18_1890
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: carl_wilhelm_georg_springorum_1852
+  role: father
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0480@ / FAMC @F0249@
+- person_id: sabine_luise_marianne_schartow_1856
+  role: mother
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0480@ / FAMC @F0249@
+spouses:
+- name: Nicolas Haase
+  person_id: nicolas_haase
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0250@
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0480@
+notes: Overgenomen uit GEDCOM (@I0480@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist.
