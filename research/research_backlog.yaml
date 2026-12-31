@@ -12,9 +12,10 @@ meta:
 items:
   - id: RB-001
     priority: P1
-    status: open
+    status: in_progress
     category: lineage_conflict
     title: "Sibertus–Reinhard relatie (vader vs. broer) & verwarring Hermann (1637) vs. Philipp Hermann"
+    local_research_report: "research/notes/RB-001_sibertus_reinhard.md"
     related_persons:
       - sibertus_springorum_bochum
       - reinhard_springorum_1593
@@ -26,35 +27,41 @@ items:
       - clm_hermann_vs_philipp_hermann
       - clm_sibertus_parent_johann_ii
     summary: >
-      De website springorum.nl presenteert stadssecretaris Sibertus Springorum (†1636) in het
-      familieblok als vader van Reinhard Springorum (Stallmeister Dortmund, begr. 1666) en voegt
-      bovendien Reinhards zuigeling Hermann (ged. apr., begr. sept. 1637) samen met de Bochumse
-      notaris Philipp Hermann (burger 1650). NAP 1965 spreekt dit rechtstreeks tegen: daar wordt
-      Reinhard expliciet een BROER van Sibert genoemd ('einen Bruder des Sibert') en Philipp
-      Hermann een ZOON van Sibert.
+      Lokaal brononderzoek (31 dec. 2026) heeft deelvraag 2 (Hermann 1637 vs. Philipp Hermann)
+      PRIMAIR BESLECHT: op de lokale begraafscan St. Nicolai Dortmund Anno 1637 (p. 290) staat
+      'Septēb: 2. Herman, des Stalmeisters Jüngstes Kind', terwijl Darpe II-B (p. 295) 'Philips
+      Springorumb' in 1650 als Neubürger van Bochum vermeldt. Deelvraag 1 (Sibertus–Reinhard:
+      vader op website vs. broer in NAP 1965 PDF 23/p. 18 vs. onbewezen in Höfken I/II) blijft
+      een OPEN BRONCONFLICT dat alleen via externe archieven kan worden opgelost.
     conflicts_or_gaps:
-      - "Website familieblok (Sibertus -> Reinhard) botst rechtstreeks met NAP 1965 PDF 23/p. 18 (Reinhard = broer van Sibert)."
-      - "Website voegt Sibert I (1568), secretaris Sibert II (†1636) en Sibertus Iserlohn (1615) zonder bewijs samen."
-      - "Reinhards geboortejaar 1593 is niet primair of door Höfken bewezen; op de Sibertus-pagina staat bovendien foutief 1593–1660 i.p.v. 1666."
-      - "Reinhards zoon Hermann († sept. 1637) is ten onrechte samengevoegd met notaris Philipp Hermann (Bochum, burger 1650)."
+      - "BESLECHT (primair): Hermann (ged. 6 apr., begr. 2 sept. 1637) ≠ notaris Philipp Hermann (Neubürger Bochum 1650)."
+      - "OPEN CONFLICT: Website familieblok (Sibertus -> Reinhard) botst met NAP 1965 PDF 23/p. 18 ('einen Bruder des Sibert'), maar ook NAP 1965 geeft bij die tussenzin geen primaire filiatie-akte (fn. 32–33 verwijzen naar Archiv Brünninghausen en Mallinkrodt II nrs. 685 [vgl. 658 in Höfken II], 976 en 1124)."
+      - "OPEN (secundair): Johann II -> Sibertus steunt op Brinkmann 1936 p. 39 fn. 174 ('Stadtrechnung von 1620'), maar Brinkmann citeert op dezelfde pagina ook Höfken I; de rekening zelf ontbreekt lokaal."
+      - "OPEN (secundair): Sibertus -> Philipp Hermann staat uitsluitend in NAP 1965 p. 16 (PDF 20–21, dubbele scan) zonder eigen voetnoot."
+      - "Reinhards begraafakte 1666 (St. Nicolai p. 312) noemt geen ouders en geen leeftijd/geboortejaar 1593."
     local_sources_checked:
-      - "hoefken_1932_vol1 (PDF 32–34, 40–45 / pp. 19–21, 27–32)"
-      - "nap_1965_hoefken (PDF 20, 23 / getypte pp. 16, 18)"
-      - "brinkmann_1936_bochum (PDF 48 / p. 39 — noemt Sibert zoon van Johann op basis van stadsrekening 1620, citeert elders Höfken)"
-      - "scan_doop_hermann_1637 & scan_begraven_reinhard_1666"
+      - "scan_doop_hermann_1637 (St. Nicolai fol. 98 / p. 161)"
+      - "scan_begraven_kinderen_reinhard_1637 (St. Nicolai Anno 1637, p. 290 — nieuwe primaire verificatie!)"
+      - "scan_begraven_reinhard_1666 (St. Nicolai p. 312)"
+      - "nap_1965_hoefken (PDF 20–21 / p. 16, PDF 22 / p. 17, PDF 23 / p. 18 — visueel op scan incl. handcorrecties)"
+      - "hoefken_1932_vol1 (PDF 32–34, 36, 40–45 / pp. 19–21, 23, 27–32)"
+      - "hoefken_vol2_1700_1800 (PDF 8–11 / pp. 3–5a)"
+      - "brinkmann_1936_bochum (PDF 7, 48–49 / pp. VI, 39–40)"
+      - "darpe_2b_bochum (PDF 9, 69, 74, 78 / pp. 230, 290, 295, 299) & darpe_3b_urkunden (Nr. 235, PDF 57–58)"
     external_sources_needed:
-      - "Mallinkrodt, Urkundenbuch Bd. 2, nrs. 685, 976 en 1124 (geciteerd in NAP 1965 PDF 23)"
-      - "Archiv Brünninghausen (Landesarchiv NRW / StA Münster)"
-      - "Bochumse stadsrekening van 1620 (geciteerd door Brinkmann p. 39)"
-      - "Begräbnisregister St. Nicolai Dortmund, 2 september 1637 (bevestiging begrafenis baby Hermann)"
-      - "Bochumer Bürgerbuch 1650 (burgerrecht Philipp Hermann)"
+      - "Stadtarchiv Bochum — Stadtrechnung 1620 (geciteerd door Brinkmann 1936, p. 39 fn. 174) voor primaire verificatie Johann II -> Sibertus"
+      - "Stadtarchiv Bochum — Bürgerbuch 1650 (Neubürger 'Philips Springorumb') en Fol. 25 & Fol. 455 (Sibert) voor vader-/herkomstvermelding"
+      - "Gustav von Mallinckrodt, Urkundenbuch der Familie von Mallinckrodt, Bd. 2 (Köln 1911), nrs. 658, 685, 976 en 1124 (verhelderen cijferomdraaiing 658/685 en inhoud nr. 976)"
+      - "Archiv Brünninghausen / Bladenhorst (LWL-Archivamt für Westfalen / LAV NRW Abt. Westfalen, Münster): brief aug. 1620 en mogelijke bron voor Höfkens 1965-opmerking 'Bruder des Sibert'"
+      - "Ev. Gemeindearchiv Bochum (V A 10, 5. Fol. 103 & V B 8, 3): pestregister 1636 en evangelische burgerlijst ca. 1630"
     next_actions:
-      - "Raadpleeg Mallinkrodt Bd. 2 nrs. 685, 976, 1124 en Archiv Brünninghausen om te toetsen waarop Höfken in NAP 1965 de broerrelatie baseerde."
-      - "Verifieer de Bochumse stadsrekening van 1620 voor de koppeling Johann II -> Sibertus."
-      - "Houd Hermann (1637) en Philipp Hermann strikt gescheiden in zowel data/ als de website."
+      - "Vraag reproducties/regesten op van Mallinckrodt Bd. 2 nrs. 658, 685, 976 en 1124 via ULB Münster of interbibliothecair leenverkeer."
+      - "Dien archiefaanvraag in bij Stadtarchiv Bochum voor Stadtrechnung 1620 en Bürgerbuch 1650 (Philips Springorumb)."
+      - "Raadpleeg het inventaris van Archiv Brünninghausen (LWL-Archivamt / LAV NRW) op Springorum-vermeldingen 1600–1660."
     acceptance_criteria: >
-      Primaire akte die ondubbelzinnig vaststelt of Reinhard een zoon of broer van Sibertus (of
-      geen van beide) was, plus primaire verificatie van begrafenis Hermann (1637).
+      Primaire archiefakte uit Mallinckrodt/Brünninghausen of Stadtarchiv Bochum die de relatie
+      Sibertus–Reinhard (broer vs. vader vs. verwant) én de filiaties Johann II -> Sibertus ->
+      Philipp Hermann rechtstreeks vastlegt.
 
   - id: RB-002
     priority: P1

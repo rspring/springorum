@@ -5,6 +5,7 @@ names:
   variants:
   - Reinert Springhorum
   - Reinolt Springorum
+  - Reinhart Springorum
 sex: male
 branch: dortmund_kirchende
 generation: 0
@@ -24,24 +25,33 @@ parents:
   claim_id: clm_sibertus_reinhard_relation
   sources:
   - source_id: springorum_nl_website
-    location: /people/reinhard_springorum_1593/
+    location: /people/reinhard_springorum_1593/ (familieblok; zonder primaire bron)
   - source_id: nap_1965_hoefken
-    location: 'PDF 23 / p. 18 (spreekt dit tegen: noemt hem broer)'
+    location: "PDF 23 / getypte p. 18 (spreekt dit tegen: noemt hem 'einen Bruder des Sibert')"
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 9–10 / gedrukt pp. 4–5 (erkent dat precieze stamboomkoppeling nog niet op te stellen is)
 spouses:
 - name: Katharina Vasolt
   person_id: null
   status: secondary_only
   sources:
   - source_id: hoefken_1932_vol1
-    location: PDF 43–44 / pp. 30–31
+    location: PDF 43–44 / gedrukt pp. 30–31
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 10 / gedrukt p. 5 (brief Jacob Vasolt 2 sept. 1652)
   - source_id: scan_doop_johannes_1625
-    location: Noemt moeder 'Catrinen' (lezing achternaam te controleren)
+    location: Noemt moeder 'Catrinen' (lezing achternaam te controleren in RB-006)
 sources:
 - source_id: scan_begraven_reinhard_1666
-  location: Begräbnisregister St. Nicolai Dortmund 1666
+  location: Begräbnisregister St. Nicolai Dortmund 1666, p. 312 ('der alter Reinhard Springorum, Stalmeister begraben')
+- source_id: scan_doop_hermann_1637
+  location: Taufregister St. Nicolai Dortmund 1637, fol. 98 / p. 161
+- source_id: scan_begraven_kinderen_reinhard_1637
+  location: Begräbnisregister St. Nicolai Dortmund Anno 1637, p. 290
 - source_id: hoefken_1932_vol1
-  location: PDF 40–45 / pp. 27–32
+  location: PDF 40–45 / gedrukt pp. 27–32
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 8–10 / gedrukt pp. 3–5 (handtekening 'Reinert Springhorum' 8 mrt. 1629; getuige 12 apr. 1640)
 - source_id: nap_1965_hoefken
-  location: PDF 23 / p. 18
-notes: Referentie-anker (generatie 0). Geboortejaar 1593 is niet primair of door Höfken bewezen. 27 sept.
-  1666 is begrafenisdatum.
+  location: PDF 23 / getypte p. 18 (fn. 32–33)
+notes: "Referentie-anker (generatie 0). Geboortejaar 1593 is niet primair (ook niet in begraafakte 1666) of door Höfken bewezen. 27 sept. 1666 is strikt de begrafenisdatum. Strikt gescheiden van Bochumse notaris Philipp Hermann (zie RB-001)."

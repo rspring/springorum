@@ -2,25 +2,28 @@ id: clm_hermann_vs_philipp_hermann
 claim_type: identity
 subject_id: hermann_springorum_1637
 related_id: philipp_hermann_springorum_bochum
-statement: Verwisseling op springorum.nl van Reinhards zuigeling Hermann (ged. 6 apr., begr. 2 sept. 1637)
-  met de Bochumse notaris Philipp Hermann Springorum (burger 1650, verm. 1650–1666).
-status: conflict
+statement: "Onderscheid tussen Reinhards zoon Hermann (ged. 6 apr. 1637, begr. 2 sept. 1637) en de Bochumse notaris Philipp Hermann Springorum (Neubürger Bochum 1650, verm. 1650–1666): website-samenvoeging primair weerlegd."
+status: proven_primary
 backlog_ref: RB-001
 positions:
-- label: Website springorum.nl
-  assertion: Combineert beide tot één zoon 'Philippus Hermann Springorum (1637–1673), notary in Bochum'
-    onder Reinhard.
+- label: Primaire kerkregisters St. Nicolai Dortmund + Darpe II-B + Höfken I/II (BEWEZEN)
+  assertion: "Twee strikt gescheiden personen: Reinhards zoon Hermann stierf als baby van 5 maanden ('Septēb: 2. Herman, des Stalmeisters Jüngstes Kind', p. 290). Notaris Philipp Hermann werd al in 1650 als volwassen Neubürger ('Philips Springorumb') in Bochum opgenomen en was in 1655–1666 actief als notaris en Gemeinheitsvertreter."
   evidence:
-  - source_id: springorum_nl_website
-    location: /people/reinhard_springorum_1593/
-- label: Höfken I & NAP 1965
-  assertion: 'Twee verschillende personen: Reinhards zoon Hermann stierf na 5 maanden (begr. 2 sept. 1637);
-    notaris Philipp Hermann was volgens NAP een zoon van stadssecretaris Sibert en werd al in 1650 burger
-    van Bochum.'
-  evidence:
+  - source_id: scan_doop_hermann_1637
+    location: Taufregister St. Nicolai Dortmund 1637, fol. 98 / p. 161 (6 apr. 1637)
+  - source_id: scan_begraven_kinderen_reinhard_1637
+    location: Begräbnisregister St. Nicolai Dortmund Anno 1637, p. 290 (2 sept. 1637)
+  - source_id: darpe_2b_bochum
+    location: PDF 69 / p. 290 (1663/1666) en PDF 74 / p. 295 (Neubürger 1650)
   - source_id: hoefken_1932_vol1
     location: PDF 34 / p. 21 en PDF 45 / p. 32
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 9 / p. 4 en PDF 11 / p. 5a
   - source_id: nap_1965_hoefken
-    location: PDF 20 / p. 16
-resolution_criteria: Primaire controle begraafregister St. Nicolai Dortmund (2 sept. 1637) en Bochumer
-  Bürgerbuch (1650) om de splitsing definitief primair te verankeren.
+    location: PDF 20–21 / getypte p. 16
+- label: Website springorum.nl (WEERLEGD)
+  assertion: "Voegde beide foutief samen tot één zoon 'Philippus Hermann Springorum (1637–1673), notary in Bochum' onder Reinhard."
+  evidence:
+  - source_id: springorum_nl_website
+    location: /people/reinhard_springorum_1593/ & /nl/springorum/
+resolution_criteria: "Primair beslecht op basis van St. Nicolai Dortmund 1637 (doop 6 apr. & begrafenis 2 sept. 1637) en Darpe II-B (burgerrecht 1650). Alleen de ouderschapsclaim Sibertus -> Philipp Hermann uit NAP 1965 blijft nog secundair."

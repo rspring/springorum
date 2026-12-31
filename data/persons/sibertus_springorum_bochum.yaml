@@ -2,9 +2,11 @@ id: sibertus_springorum_bochum
 names:
   given: Sibertus
   surname: Springorum
-  call: Sibert (Bochum)
+  call: Sibert (stadssecretaris Bochum)
   variants:
   - Sibert Springorum
+  - Sybert Springorumb
+  - Silbertus Springorum
   - Sibertus
 sex: male
 branch: bochum_17c
@@ -13,10 +15,9 @@ estimated_generation:
   value: -1
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Stadssecretaris/notaris Bochum 1626–1636 (†1636). Volgens NAP 1965 broer van Reinhard (gen. 0),
-    volgens website vader van Reinhard (-1).
+  basis: "Stadssecretaris/notaris Bochum 1626–1636, gerichtsschrijver 1631, overleden 1636 aan de pest (Brinkmann p. 40). Volgens NAP 1965 broer van Reinhard (0), volgens website vader (-1); zie RB-001."
 active_period:
-  first_mention: '1626'
+  first_mention: '1621'
   last_mention: '1636'
 vital_events:
   birth: null
@@ -29,17 +30,20 @@ parents:
   status: secondary_only
   claim_id: clm_sibertus_parent_johann_ii
   sources:
-  - source_id: nap_1965_hoefken
-    location: PDF 20 / p. 16 en PDF 23 / p. 18
   - source_id: brinkmann_1936_bochum
-    location: PDF 48 / p. 39
+    location: "PDF 48 / gedrukt p. 39 (fn. 174: Stadtrechnung von 1620)"
+  - source_id: nap_1965_hoefken
+    location: PDF 20–21 / getypte p. 16 (fn. 28) en PDF 23 / p. 18
 spouses: []
 sources:
 - source_id: hoefken_1932_vol1
-  location: PDF 32–33 / pp. 19–20
-- source_id: nap_1965_hoefken
-  location: PDF 20, 23
+  location: PDF 32–33 / gedrukt pp. 19–20
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 8–9 / gedrukt pp. 3–4 (oorkonde 12 apr. 1629 & Bladenhorst 1621)
+- source_id: darpe_2b_bochum
+  location: PDF 9 / p. 230 (voogd Ebbinghaus jan. 1628) en PDF 78 / p. 299 (B.-B. Fol. 25)
 - source_id: brinkmann_1936_bochum
-  location: PDF 48 / p. 39
-notes: Niet zonder bewijs samenvoegen met Sibert I (minderjarig 1568) of Sibertus burger van Iserlohn
-  (1615). Zie clm_sibertus_reinhard_relation.
+  location: PDF 48–49 / gedrukt pp. 39–40 (pest 1636, fn. 180)
+- source_id: nap_1965_hoefken
+  location: PDF 20–23 / getypte pp. 16–18
+notes: "Strikt te onderscheiden van Sibert I (minderjarige broer van Johann II in 1568) en Sibertus burger van Iserlohn (1615). Relatie tot Reinhard (vader vs. broer) is open bronconflict (clm_sibertus_reinhard_relation; zie research/notes/RB-001_sibertus_reinhard.md)."

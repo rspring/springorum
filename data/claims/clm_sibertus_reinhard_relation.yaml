@@ -2,27 +2,25 @@ id: clm_sibertus_reinhard_relation
 claim_type: parent_child
 subject_id: reinhard_springorum_1593
 related_id: sibertus_springorum_bochum
-statement: 'Relatie tussen Sibertus Springorum (stadssecretaris Bochum, †1636) en Reinhard Springorum
-  (Stallmeister Dortmund, begr. 1666): vader vs. broer.'
+statement: "Relatie tussen Sibertus Springorum (stadssecretaris Bochum, †1636) en Reinhard Springorum (Stallmeister Dortmund, begr. 1666): vader (website) vs. broer (NAP 1965) vs. onbewezen (Höfken I/II)."
 status: conflict
 backlog_ref: RB-001
 positions:
 - label: Website springorum.nl (familieblok)
-  assertion: Sibertus is de vader van Reinhard (in de lopende tekst op de Sibertus-pagina wel een hypothese
-    genoemd).
+  assertion: "Sibertus is de vader van Reinhard (in de lopende tekst op /people/sibertus_springorum_c1565/ wel als hypothese benoemd, maar in het familieblok als feit gepresenteerd; geen primaire bron)."
   evidence:
   - source_id: springorum_nl_website
     location: /people/sibertus_springorum_c1565/ & /people/reinhard_springorum_1593/
-- label: Höfken NAP 1965
-  assertion: Reinhard ('Reinert') is een broer van Sibertus ('einen Bruder des Sibert'), niet zijn zoon;
-    Sibertus' zoon is notaris Philipp Hermann.
+- label: Höfken NAP 1965 (getypt manuscript met handcorrecties)
+  assertion: "Reinhard ('Reinert') is een broer van Sibertus ('einen Bruder des Sibert'), niet zijn zoon; Sibertus' zoon is notaris Philipp Hermann. Let op: bij '(einen Bruder des Sibert)' ontbreekt een expliciete primaire filiatie-akte; fn. 32/33 verwijzen naar Archiv Brünninghausen en Mallinkrodt Bd. 2 nrs. 685 [vgl. 658 in II], 976 en 1124."
   evidence:
   - source_id: nap_1965_hoefken
-    location: PDF 20 / p. 16 en PDF 23 / p. 18
-- label: Höfken Deel I (1932)
-  assertion: Vader van Reinhard onbekend; afkomst uit Bochum waarschijnlijk maar onbewezen.
+    location: PDF 20–21 / getypte p. 16 en PDF 23 / getypte p. 18 (fn. 32–33)
+- label: Höfken Deel I (1932) & Deel II (Nachtrag)
+  assertion: "Vader van Reinhard niet vastgesteld; gedeeld netwerk rond Bladenhorst/Brünninghausen en Vasolt maakt Bochumse afkomst waarschijnlijk, maar 'eine genaue genealogische Stammfolge' laat zich wegens bronnenschaarste nog niet opstellen."
   evidence:
   - source_id: hoefken_1932_vol1
-    location: PDF 40–43 / pp. 27–30
-resolution_criteria: Primaire akte (o.a. Mallinkrodt Urkundenbuch Bd. 2 nrs. 685/976/1124, Archiv Brünninghausen
-  in StA Münster of Bochumse stadsrekening 1620) die de ouder- of broerrelatie rechtstreeks bevestigt.
+    location: PDF 32–33, 43–45 / gedrukt pp. 19–20, 30–32
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 8–10 / gedrukt pp. 3–5
+resolution_criteria: "Extern archiefonderzoek in Mallinkrodt Urkundenbuch Bd. 2 (nrs. 658, 685, 976, 1124), Archiv Brünninghausen (LWL-Archivamt / StA Münster) en Bochumse stadsrekening 1620 (zie research/notes/RB-001_sibertus_reinhard.md)."

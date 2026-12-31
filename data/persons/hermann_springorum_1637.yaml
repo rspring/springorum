@@ -3,7 +3,8 @@ names:
   given: Hermann
   surname: Springorum
   variants:
-  - Hermann Springorum
+  - Hermannus Springorum
+  - Herman Springorum
 sex: male
 branch: dortmund_kirchende
 generation: 1
@@ -23,14 +24,17 @@ parents:
   claim_id: null
   sources:
   - source_id: scan_doop_hermann_1637
-    location: Taufregister St. Nicolai 6 apr. 1637
+    location: Taufregister St. Nicolai Dortmund 1637, fol. 98 / p. 161 (6 apr. 1637)
+  - source_id: scan_begraven_kinderen_reinhard_1637
+    location: "Begräbnisregister St. Nicolai Dortmund Anno 1637, p. 290 ('Septēb: 2. Herman, des Stalmeisters Jüngstes Kind.')"
   - source_id: hoefken_1932_vol1
-    location: PDF 45 / p. 32
+    location: PDF 44–45 / gedrukt pp. 31–32
 spouses: []
 sources:
 - source_id: scan_doop_hermann_1637
-  location: Taufregister St. Nicolai 1637
+  location: Taufregister St. Nicolai 1637, fol. 98 / p. 161
+- source_id: scan_begraven_kinderen_reinhard_1637
+  location: Begräbnisregister St. Nicolai Anno 1637, p. 290
 - source_id: hoefken_1932_vol1
-  location: PDF 45 / p. 32
-notes: Stierf als baby van 5 maanden (begr. 2 sept. 1637). Niet te verwarren met notaris Philipp Hermann
-  in Bochum.
+  location: PDF 44–45 / gedrukt pp. 31–32
+notes: "Primair bewezen overleden/begraven als baby van 5 maanden op 2 sept. 1637 ('Herman, des Stalmeisters Jüngstes Kind'). Samenvoeging op springorum.nl met Bochumse notaris Philipp Hermann is primair weerlegd (clm_hermann_vs_philipp_hermann)."

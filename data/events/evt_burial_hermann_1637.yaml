@@ -6,11 +6,12 @@ date:
   value: '1637-09-02'
   precision: exact
   date_end: null
-  raw_text: 2. September 1637
+  raw_text: 'Septēb: 2. Herman, des Stalmeisters Jüngstes Kind.'
 place: Dortmund (St. Nicolai)
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_begraven_kinderen_reinhard_1637
+  location: Begräbnisregister St. Nicolai Anno 1637, p. 290
 - source_id: hoefken_1932_vol1
-  location: PDF 45 / p. 32
-notes: Begraven op 2 september 1637 (5 maanden oud). Sluit identificatie met Bochumse notaris Philipp
-  Hermann uit.
+  location: PDF 45 / gedrukt p. 32
+notes: Primair bevestigd op de gedeelde lokale begraafscan van 1637 (direct onder Christoff 18 aug. en Lißbeth 26 aug.). Sluit identificatie met Bochumse notaris Philipp Hermann definitief uit.

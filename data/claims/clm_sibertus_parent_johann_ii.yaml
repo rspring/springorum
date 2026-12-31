@@ -2,23 +2,22 @@ id: clm_sibertus_parent_johann_ii
 claim_type: parent_child
 subject_id: sibertus_springorum_bochum
 related_id: johann_springorum_ii_1569
-statement: 'Afstamming van stadssecretaris Sibertus Springorum (†1636): zoon van stadsschrijver Johann
-  II (NAP 1965 & Brinkmann) vs. broer of zoon opengelaten (Höfken I).'
+statement: "Afstamming van stadssecretaris Sibertus Springorum (†1636): zoon van stadsschrijver Johann II (Brinkmann 1936 op basis van Stadtrechnung 1620, overgenomen in NAP 1965) vs. broer of zoon opengelaten in Höfken I (1932)."
 status: secondary_only
 backlog_ref: RB-001
 positions:
-- label: NAP 1965 & Brinkmann 1936
-  assertion: Stadssecretaris Sibert is de zoon van stadsschrijver Johann (Brinkmann verwijst naar stadsrekening
-    1620).
+- label: Brinkmann 1936 & NAP 1965
+  assertion: "Stadssecretaris Sibert is de zoon van stadsschrijver Johann II; Brinkmann p. 39 fn. 174 verwijst hiervoor naar de 'Stadtrechnung von 1620' (NB: citeert op dezelfde pagina ook Höfken I in fn. 170/173). NAP 1965 p. 16 neemt dit met verwijzing naar Brinkmann (fn. 28) over."
   evidence:
-  - source_id: nap_1965_hoefken
-    location: PDF 20 / p. 16 en PDF 23 / p. 18
   - source_id: brinkmann_1936_bochum
-    location: PDF 48 / p. 39
-- label: Höfken Deel I (1932)
-  assertion: Laat open of de latere secretaris Sibert een broer of zoon van Johann II was.
+    location: PDF 48–49 / gedrukt pp. 39–40 (fn. 170, 173, 174, 180)
+  - source_id: nap_1965_hoefken
+    location: PDF 20–21 / getypte p. 16 (fn. 28) en PDF 23 / getypte p. 18
+- label: Höfken Deel I (1932) & Darpe II-B
+  assertion: "Höfken I laat in 1932 uitdrukkelijk open of secretaris Sibert een broer of zoon van Johann II was; Darpe II-B vermeldt enkel zijn ambten (1628 voogd Ebbinghaus, Gerichtsschreiber/Secretarius tot 1636) zonder vadervermelding."
   evidence:
   - source_id: hoefken_1932_vol1
-    location: PDF 32–33 / pp. 19–20
-resolution_criteria: Primaire inzage in de Bochumse stadsrekening van 1620 (geciteerd door Brinkmann p.
-  39) en scheiding van Sibertus Iserlohn (1615).
+    location: PDF 32–33 / gedrukt pp. 19–20
+  - source_id: darpe_2b_bochum
+    location: PDF 9 / p. 230 en PDF 78 / p. 299
+resolution_criteria: "Primaire inzage in de Bochumse Stadtrechnung van 1620 (Stadtarchiv Bochum, geciteerd door Brinkmann p. 39 fn. 174) en scheiding van Sibertus Iserlohn (1615)."

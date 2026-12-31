@@ -4,6 +4,8 @@ names:
   surname: Springorum
   variants:
   - Philipp Hermann Springorum
+  - Philips Springorumb
+  - Ph. H. Springorumb
 sex: male
 branch: bochum_17c
 generation: null
@@ -11,11 +13,10 @@ estimated_generation:
   value: 1
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Keizerlijk notaris en advocaat in Bochum, burger 1650, vermeld 1650–1666. Volgens NAP 1965 zoon
-    van Sibert.
+  basis: "Keizerlijk notaris, procurator en advocaat in Bochum; Neubürger 1650 (Darpe II-B p. 295), Gemeinheitsvertreter 1663/1666 (Darpe II-B p. 290), akten 1655–1666. Volgens NAP 1965 (p. 16, zonder voetnoot) zoon van Sibert."
 active_period:
   first_mention: '1650'
-  last_mention: '1666'
+  last_mention: '1666-12-17'
 vital_events:
   birth: null
   baptism: null
@@ -28,11 +29,15 @@ parents:
   claim_id: null
   sources:
   - source_id: nap_1965_hoefken
-    location: PDF 20 / getypte p. 16
+    location: PDF 20–21 / getypte p. 16 (NB zonder primaire filiatievoetnoot) en PDF 22 / p. 17
 spouses: []
 sources:
+- source_id: darpe_2b_bochum
+  location: PDF 69 / p. 290 (Gemeinheits-Vertreter 1663/1666) en PDF 74 / p. 295 (Neubürger 1650 'Philips Springorumb')
 - source_id: hoefken_1932_vol1
-  location: PDF 34 / p. 21
+  location: PDF 34 / gedrukt p. 21 (Kaminsteuerliste 1664, akten 1664 & 1666)
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 9 / gedrukt p. 4 (akten 31 dec. 1655 & 29 nov. 1656) en PDF 11 / p. 5a
 - source_id: nap_1965_hoefken
-  location: PDF 20 / p. 16
-notes: Strikt gescheiden van Reinhards zuigeling Hermann (ged. apr. 1637, begr. sept. 1637). Zie clm_hermann_vs_philipp_hermann.
+  location: PDF 20–22 / getypte pp. 16–17
+notes: "Strikt gescheiden van Reinhards zuigeling Hermann (ged. 6 apr., begr. 2 sept. 1637 — primair bewezen in clm_hermann_vs_philipp_hermann). Ouderschap Sibertus -> Philipp Hermann steunt vooralsnog uitsluitend op NAP 1965 p. 16 zonder primaire voetnoot."

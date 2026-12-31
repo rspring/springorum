@@ -287,13 +287,18 @@ def build_payload(project_root: Path) -> dict[str, Any]:
                 "cross_island": enriched_persons[par_id]["island"] != enriched_persons[pid]["island"],
             })
 
-    # Add identity / sibling / spouse conflict edges between two persons from claims
+    # Add open identity / sibling / spouse conflict or hypothesis edges between two persons from claims
     for cid, cl in claims.items():
         if cid in seen_claim_edges:
             continue
         subj = cl.get("subject_id")
         rel = cl.get("related_id")
-        if subj in persons and rel in persons and cl.get("claim_type") in ("identity", "sibling", "spouse", "branch_link"):
+        if (
+            subj in persons
+            and rel in persons
+            and cl.get("claim_type") in ("identity", "sibling", "spouse", "branch_link")
+            and cl.get("status") in ("conflict", "hypothesis")
+        ):
             edges.append({
                 "id": f"edge_clm_{cid}",
                 "edge_type": cl.get("claim_type"),
