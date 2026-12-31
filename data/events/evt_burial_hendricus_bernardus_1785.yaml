@@ -1,0 +1,15 @@
+id: evt_burial_hendricus_bernardus_1785
+event_type: burial
+person_ids:
+- hendricus_bernardus_springorum_1784
+date:
+  value: '1785-12-19'
+  precision: exact
+  date_end: null
+  raw_text: "Den 11 December 1785 ... 19 / Barend — Hendricus Bern.s Springorum — brouwerstr."
+place: "Amsterdam (Karthuizer Kerkhof)"
+status: proven_primary
+sources:
+- source_id: scan_begraven_hendricus_bernardus_1785
+  location: "DTB Begraven Karthuizer Kerkhof Amsterdam, fol. 77v (19 dec. 1785)"
+notes: "Strikt geregistreerd als begrafenisdatum (burial) — corrigeert de GEDCOM-aanduiding als overlijdensdatum (DEAT). Exacte sterfdatum niet vermeld."

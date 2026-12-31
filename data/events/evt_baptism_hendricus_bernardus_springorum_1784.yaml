@@ -6,13 +6,10 @@ date:
   value: '1784-11-10'
   precision: exact
   date_end: null
-  raw_text: 10 NOV 1784
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: "1784 / 10 Novemb / Hendricus Bernardus — Barend Springorum / Wilhelmina Altmans"
+place: "Amsterdam (RK Kerk De Posthoorn)"
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0042@ (BAPTISM)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0042@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_hendricus_bernardus_1784
+  location: "DTB Dopen RK De Posthoorn Amsterdam, p. 324 (10 nov. 1784)"
+notes: "Strikt geregistreerd als doopdatum (baptism). Peters: Hendrik Foke en Wilhelmina Dietericus."

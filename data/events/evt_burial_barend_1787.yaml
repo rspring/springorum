@@ -6,10 +6,10 @@ date:
   value: '1787-01-05'
   precision: exact
   date_end: null
-  raw_text: 5 januari 1787
-place: Amsterdam
+  raw_text: "1787. [Januarij] 5. Barend Springorum — Brouwerstraat"
+place: "Amsterdam (Karthuizer Kerkhof)"
 status: proven_primary
 sources:
 - source_id: scan_begraven_barend_1787
-  location: DTB Begraven Amsterdam, 5 jan. 1787
-notes: Strikt geregistreerd als begrafenisdatum (burial), niet als exacte sterfdatum.
+  location: "DTB Begraven Karthuizer Kerkhof Amsterdam, p. 102 (5 jan. 1787)"
+notes: "Strikt geregistreerd als begrafenisdatum (burial), niet als exacte sterfdatum (overleden tussen testament 27 dec. 1786 en begrafenis 5 jan. 1787)."

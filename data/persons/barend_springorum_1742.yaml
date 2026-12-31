@@ -5,6 +5,8 @@ names:
   call: Barend
   variants:
   - Barent Springhoorn
+  - Barnt Springorum
+  - Barend Sprinkgoren
   - Barend Springorum
 sex: male
 branch: henrichenburg_nl
@@ -13,8 +15,7 @@ estimated_generation:
   value: 4
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Gedoopt 8 aug. 1742 als zoon van Joseph Springorum; exacte generatie t.o.v. Reinhard pas zeker
-    na oplossing RB-002.
+  basis: "Gedoopt 8 aug. 1742 als zoon van Joseph Springorum; exacte generatie t.o.v. Reinhard pas zeker na oplossing RB-002."
 active_period:
   first_mention: '1742-08-08'
   last_mention: '1787-01-05'
@@ -29,27 +30,39 @@ parents:
   status: proven_primary
   claim_id: null
   sources:
-  - &id001
-    source_id: scan_doop_barend_1742
-    location: KB001b_2, 8 aug. 1742
+  - source_id: scan_doop_barend_1742
+    location: "St. Lambertus Henrichenburg KB001b_2, p. 25/26 (8 aug. 1742)"
+  - source_id: scan_testament_barend_1786
+    location: "Notaris Nicolaas Brahe, Amsterdam, 27 dec. 1786 ('zyne ouders Joseph Springorum en Maria Straatman te Hendrichenbor in Recklinghausen')"
 - person_id: anna_maria_strotmans_1717
   role: mother
   status: proven_primary
   claim_id: null
   sources:
-  - *id001
+  - source_id: scan_doop_barend_1742
+    location: "St. Lambertus Henrichenburg KB001b_2, p. 25/26 (8 aug. 1742)"
+  - source_id: scan_testament_barend_1786
+    location: "Notaris Nicolaas Brahe, Amsterdam, 27 dec. 1786 ('Maria Straatman')"
 spouses:
 - name: Wilhelmina Altmans
   person_id: wilhelmina_altmans
-  status: secondary_only
+  status: proven_primary
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0034@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_ondertrouw_barend_1779
+    location: "DTB Ondertrouw Amsterdam, p. 164 (19 aug. 1779; getuige broer Willem Springorum)"
+  - source_id: scan_boetes_trouwen_barend_1779
+    location: "Cassa Debet sept. 1779, fol. 67 ('Bruijten Trouwen', ƒ 6)"
+  - source_id: scan_testament_barend_1786
+    location: "Notaris Nicolaas Brahe, Amsterdam, 27 dec. 1786"
 sources:
 - source_id: scan_doop_barend_1742
-  location: 8 aug. 1742
+  location: "St. Lambertus Henrichenburg KB001b_2, p. 25/26 (8 aug. 1742)"
+- source_id: scan_ondertrouw_barend_1779
+  location: "DTB Ondertrouw Amsterdam, p. 164 (19 aug. 1779)"
+- source_id: scan_boetes_trouwen_barend_1779
+  location: "Cassa Debet sept. 1779, fol. 67"
+- source_id: scan_testament_barend_1786
+  location: "Notaris Nicolaas Brahe, Amsterdam, 27 dec. 1786"
 - source_id: scan_begraven_barend_1787
-  location: 5 jan. 1787
-notes: 8 aug. 1742 is strikt de doopdatum; 5 jan. 1787 is strikt de begrafenisdatum.
+  location: "DTB Begraven Karthuizer Kerkhof Amsterdam, p. 102 (5 jan. 1787)"
+notes: "8 aug. 1742 is strikt de doopdatum; 5 jan. 1787 is strikt de begrafenisdatum (overleden tussen testament 27 dec. 1786 en begrafenis 5 jan. 1787). Het testament van 27 dec. 1786 bevestigt primair dat zijn ouders Joseph Springorum en Anna Maria Stratmanns te Henrichenburg in Vest Recklinghausen (Kurköln) woonden. Ondertrouw op 19 aug. 1779 vond plaats te Amsterdam (niet Buiksloot), geassisteerd door broer Willem Springorum. Zie research/notes/RB-016_familie_barend_springorum.md."

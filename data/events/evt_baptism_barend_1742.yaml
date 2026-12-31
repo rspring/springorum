@@ -6,12 +6,12 @@ date:
   value: '1742-08-08'
   precision: exact
   date_end: null
-  raw_text: 8 aug. 1742
-place: Henrichenburg (St. Lambertus)
+  raw_text: "Anno 1742 d 8t august ist getauft Josephus bernhardus henricus"
+place: "Henrichenburg (St. Lambertus)"
 status: proven_primary
 sources:
 - source_id: scan_doop_barend_1742
-  location: KB001b_2, 8 aug. 1742
+  location: "St. Lambertus Henrichenburg KB001b_2, p. 25/26 (8 aug. 1742)"
 - source_id: matricula_henrichenburg_kb001b2
-  location: '1742-08-08'
-notes: Strikt geregistreerd als doopdatum (baptism); geboortedatum staat niet in de akte.
+  location: "1742-08-08"
+notes: "Strikt geregistreerd als doopdatum (baptism); geboortedatum staat niet in de akte. Ouders: Johannes Josephus Springorum & Anna Maria Stratmans. Peters: pastoor Johannes Bernardus Wissing en grootouders Johan Henrich Springorum & Helena Herdinck."

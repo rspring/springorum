@@ -6,13 +6,10 @@ date:
   value: '1783-04-02'
   precision: exact
   date_end: null
-  raw_text: 2 APR 1783
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: "1783 / 2 April / Joanna — Barend Springorum / Willemina Altmans"
+place: "Amsterdam (RK Kerk De Posthoorn)"
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0339@ (BAPTISM)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0339@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_joanna_1783
+  location: "DTB Dopen RK De Posthoorn Amsterdam, p. 311 / fol. 156 (2 april 1783)"
+notes: "Strikt geregistreerd als doopdatum (baptism). Peters: Willem Springorum en Petronella Weijers (oom en tante). Paleografische noot: de scan leest ondubbelzinnig '2 April 1783' (scan-bestandsnaam '2-2-1783' was een tikfout) en noemt als doopnaam uitsluitend 'Joanna' (herkomst van 'Clara Christina Johanna' in GEDCOM nog te verifiëren in RB-016)."

@@ -1,0 +1,16 @@
+id: evt_will_barend_altmans_1786
+event_type: will
+person_ids:
+- barend_springorum_1742
+- wilhelmina_altmans
+date:
+  value: '1786-12-27'
+  precision: exact
+  date_end: null
+  raw_text: "den 27 Decembr Ao. 1786: Testament Barend Springorum en Willemina Altmans, Echtelieden in de Binnen Brouwersstraat"
+place: "Amsterdam (Binnen Brouwersstraat)"
+status: proven_primary
+sources:
+- source_id: scan_testament_barend_1786
+  location: "Notaris Nicolaas Brahe, Amsterdam, 27 dec. 1786, fol. 48r e.v."
+notes: "Gezamenlijk testament opgemaakt 9 dagen vóór Barends begrafenis. Bewijst primair Barends ouders en herkomst: 'zyne ouders Joseph Springorum en Maria Straatman te Hendrichenbor in Recklinghausen in het keulsche'. Getuigen: Benedictus Holtzapffel en Dirk Adrian."

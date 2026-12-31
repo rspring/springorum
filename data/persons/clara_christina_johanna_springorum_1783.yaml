@@ -3,7 +3,8 @@ names:
   given: Clara Christina Johanna
   surname: Springorum
   call: Joanna
-  variants: []
+  variants:
+  - Joanna Springorum
 sex: female
 branch: henrichenburg_nl
 generation: null
@@ -11,8 +12,7 @@ estimated_generation:
   value: 5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: "Gedoopt 2 apr. 1783 als dochter van Barend Springorum en Willemina Altmans (generatie ~5 ±1 in tak henrichenburg_nl); aansluiting op Reinhard (0) hangt af van RB-002."
 active_period:
   first_mention: '1783-04-02'
   last_mention: '1783-04-02'
@@ -24,27 +24,22 @@ vital_events:
 parents:
 - person_id: barend_springorum_1742
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0034@ / INDI @I0339@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_joanna_1783
+    location: "DTB Dopen RK De Posthoorn Amsterdam, p. 311 / fol. 156 (2 april 1783)"
 - person_id: wilhelmina_altmans
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0034@ / INDI @I0339@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_joanna_1783
+    location: "DTB Dopen RK De Posthoorn Amsterdam, p. 311 / fol. 156 (2 april 1783)"
 spouses: []
 sources:
+- source_id: scan_doop_joanna_1783
+  location: "DTB Dopen RK De Posthoorn Amsterdam, p. 311 / fol. 156 (2 april 1783)"
 - source_id: gedcom_springorum_2026
-  location: INDI @I0339@
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0339@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+  location: "INDI @I0339@"
+notes: "Primair bewezen gedoopt op 2 april 1783 in RK Kerk De Posthoorn te Amsterdam (scan-bestandsnaam '2-2-1783' was een tikfout). Peters: oom Willem Springorum en tante Petronella Weijers. Let op: in de doopakte staat uitsluitend de naam 'Joanna'; de herkomst van de uitgebreide voornamen 'Clara Christina Johanna' (GEDCOM) en haar verdere levensloop/overlijden moeten nog extern worden onderzocht (RB-016)."

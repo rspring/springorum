@@ -2,7 +2,8 @@ id: hendricus_bernardus_springorum_1784
 names:
   given: Hendricus Bernardus
   surname: Springorum
-  variants: []
+  variants:
+  - Henricus Bernardus Springorum
 sex: male
 branch: henrichenburg_nl
 generation: null
@@ -10,40 +11,36 @@ estimated_generation:
   value: 5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: "Gedoopt 10 nov. 1784 als zoon van Barend Springorum en Wilhelmina Altmans (generatie ~5 ±1 in tak henrichenburg_nl); aansluiting op Reinhard (0) hangt af van RB-002."
 active_period:
   first_mention: '1784-11-10'
   last_mention: '1785-12-19'
 vital_events:
   birth: null
   baptism: evt_baptism_hendricus_bernardus_springorum_1784
-  death: evt_death_hendricus_bernardus_springorum_1784
-  burial: null
+  death: null
+  burial: evt_burial_hendricus_bernardus_1785
 parents:
 - person_id: barend_springorum_1742
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0034@ / INDI @I0042@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_hendricus_bernardus_1784
+    location: "DTB Dopen RK De Posthoorn Amsterdam, p. 324 (10 nov. 1784)"
+  - source_id: scan_begraven_hendricus_bernardus_1785
+    location: "DTB Begraven Karthuizer Kerkhof Amsterdam, fol. 77v (19 dec. 1785: 'Barend — Hendricus Bern.s Springorum — brouwerstr.')"
 - person_id: wilhelmina_altmans
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0034@ / INDI @I0042@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_hendricus_bernardus_1784
+    location: "DTB Dopen RK De Posthoorn Amsterdam, p. 324 (10 nov. 1784)"
 spouses: []
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0042@
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0042@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_hendricus_bernardus_1784
+  location: "DTB Dopen RK De Posthoorn Amsterdam, p. 324 (10 nov. 1784)"
+- source_id: scan_begraven_hendricus_bernardus_1785
+  location: "DTB Begraven Karthuizer Kerkhof Amsterdam, fol. 77v (19 dec. 1785)"
+notes: "Primair bewezen gedoopt op 10 nov. 1784 in RK Kerk De Posthoorn (peters: Hendrik Foke & Wilhelmina Dietericus) en op 1-jarige leeftijd begraven op 19 dec. 1785 op het Karthuizer Kerkhof (strikt begrafenisdatum, corrigeert GEDCOM DEAT). Zie research/notes/RB-016_familie_barend_springorum.md."

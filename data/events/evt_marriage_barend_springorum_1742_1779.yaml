@@ -7,13 +7,12 @@ date:
   value: '1779-08-19'
   precision: exact
   date_end: null
-  raw_text: 19 AUG 1779
-place: Buiksloot, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: "Den 19 Aug.s 1779: Barent Springorum van Rekelinghuijsen (geasst met zyn Broeder Willem Springorum) & Willemina Altmans van Bevergen, wed. Dirk Tinneman"
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: FAM @F0034@ (MARRIAGE)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0034@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_ondertrouw_barend_1779
+  location: "DTB Ondertrouw Amsterdam, p. 164 (19 aug. 1779)"
+- source_id: scan_boetes_trouwen_barend_1779
+  location: "Cassa Debet sept. 1779, fol. 67 ('Bruijten Trouwen', ƒ 6)"
+notes: "Primair bewezen ondertrouw op 19 aug. 1779 te Amsterdam (en betaling trouwboete ƒ 6 in sept. 1779). Corrigeert GEDCOM-plaatsfout 'Buiksloot' (die bij de bovenste inschrijving op p. 164 hoort). De eigenlijke RK-trouwdatum (ca. sept. 1779) moet nog uit Stadsarchief Amsterdam worden opgehaald (RB-016)."

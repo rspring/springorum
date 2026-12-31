@@ -523,13 +523,18 @@ items:
 
   - id: RB-016
     priority: P2
-    status: open
+    status: in_progress
     category: primary_verification
     title: "Primaire verificatie tak henrichenburg_nl via OpenArchieven, Stadsarchief Amsterdam & Matricula"
+    local_research_report: "research/notes/RB-016_familie_barend_springorum.md"
     related_persons:
       - johann_heinrich_springorum_henrichenburg
       - johann_joseph_springorum_1711
       - barend_springorum_1742
+      - wilhelmina_altmans
+      - clara_christina_johanna_springorum_1783
+      - hendricus_bernardus_springorum_1784
+      - maria_springorum_d1785
       - joan_wilhelm_springorum_1744
     related_claims:
       - clm_two_johann_heinrichs_identity
@@ -537,26 +542,32 @@ items:
       De volledige historische nakomelingenlijn (gen. ~2 t/m ~10, overleden personen en partners;
       145 nieuwe personen en 296 gebeurtenissen) vanaf Johann Heinrich Springorum (koster
       Henrichenburg) is overgenomen uit gedcom_springorum_2026 en springorum.nl met status
-      'secondary_only'. Alle onderliggende doop-, geboorte-, huwelijks-, overlijdens- en
-      begraafakten (evenals archiefkaarten en bevolkingsregisters) moeten nog één voor één
-      primair worden geverifieerd en gekoppeld aan bronbestanden.
+      'secondary_only'. Deel 1 (gezin Barend Springorum 1742–1787 & Willemina Altmans) is op
+      31 dec. 2026 grotendeels primair geverifieerd via 10 lokale scans (ondertrouw 1779 Amsterdam
+      [niet Buiksloot], trouwboete sept. 1779, testament 27 dec. 1786, dopen Joanna 2 apr. 1783 &
+      Hendricus Bernardus 10 nov. 1784, begrafenissen Maria 28 nov. 1785, Hendricus Bernardus
+      19 dec. 1785 & Barend 5 jan. 1787, plus hertrouw-ondertrouw Willemina 23 nov. 1787).
     conflicts_or_gaps:
-      - "145 nieuw geïmporteerde personen en 296 gebeurtenissen staan bewust op 'secondary_only' totdat de primaire aktes zijn gekoppeld."
-      - "Diverse 18e- en 19e-eeuwse scans (DTB Amsterdam, Burgerlijke Stand, archiefkaarten en Matricula Henrichenburg) zijn al deels lokaal aanwezig in resources/primary/, maar nog niet als eigen source-YAML gekoppeld."
+      - "AFGEROND (gezin Barend, lokaal primair): ondertrouw 1779 (Amsterdam, gecorrigeerd t.o.v. Buiksloot), trouwboete sept. 1779, testament 1786, dopen 1783 (2 apr., op scan 'Joanna') & 1784, begrafenissen 1785 (Maria & Hendricus Bernardus, omgezet van death naar burial) & 1787, en 3e ondertrouw Willemina 1787."
+      - "OPEN (gezin Barend): RK-trouwakte sept. 1779, doopakte Maria (< 28 nov. 1785, moeder Willemina nog secondary_only), verdere levensloop & voornamen 'Clara Christina Johanna' (1783), en doop Bevergern + overlijden (> 1791) van Willemina Altmans."
+      - "OPEN (overige gezinnen henrichenburg_nl): resterende ~140 personen en ~290 gebeurtenissen (o.a. Willem 1744, Gerrit I/II/III, 19e–20e-eeuwse Amsterdamse gezinnen) wachten op koppeling van lokale scans en OpenArchieven/Stadsarchief-aktes."
       - "Levende personen (gen. ~10 levend, gen. ~11 en ~12, plus levende partners) zijn uit privacyoverwegingen buiten het publieke YAML-model en de stamboomviewer gehouden."
     local_sources_checked:
       - "gedcom_springorum_2026 (data/gedcom/springorum_latest_2026-03-25.ged)"
       - "springorum_nl_website (/people/johann_heinrich_springorum/)"
-      - "resources/primary/archiefkaarten/, dopen_en_getuigen/, huwelijken_en_ondertrouw/, overlijden_en_begraven/, bevolkingsregister_en_registraties/ (deels aanwezig, nog te koppelen)"
+      - "Gezin Barend (primair geverifieerd): scan_doop_barend_1742, scan_ondertrouw_barend_1779, scan_boetes_trouwen_barend_1779, scan_testament_barend_1786, scan_begraven_barend_1787, scan_ondertrouw_hamkolk_altmans_1787, scan_doop_joanna_1783, scan_doop_hendricus_bernardus_1784, scan_begraven_hendricus_bernardus_1785, scan_begraven_maria_1785"
+      - "Overige lokale mappen in resources/primary/ (archiefkaarten, DTB/BS Willem e.v.): nog per gezin te verwerken"
     external_sources_needed:
-      - "Stadsarchief Amsterdam (DTB dopen/ondertrouw/begraven 1775–1811, Burgerlijke Stand 1811–1945, Bevolkingsregisters, Persoons- en Archiefkaarten)"
+      - "Stadsarchief Amsterdam — RK-trouwakte Barend × Willemina Altmans (ca. sept. 1779), doopakte Maria Springorum (1780–1785), verdere akten Joanna (geb. 1783) en 1e huwelijk (Dirk Tinneman) + overlijden (>1791) Willemina Altmans"
+      - "Bistumsarchiv Münster / Matricula — Doop Wilhelmina Altmans in St. Marien Bevergern (Münsterland, ca. 1740–1758)"
+      - "Stadsarchief Amsterdam (DTB dopen/ondertrouw/begraven 1775–1811, Burgerlijke Stand 1811–1945, Bevolkingsregisters, Persoons- en Archiefkaarten) voor de overige generaties"
       - "OpenArchieven / WieWasWie (Noord-Hollands Archief, Nationaal Archief, overige Nederlandse gemeenten voor 19e–20e-eeuwse huwelijks- en overlijdensakten)"
       - "Matricula Online / St. Lambertus Henrichenburg (KB001a, KB001b_1–3 voor de overige 18e-eeuwse Henrichenburgse kinderen van Joseph, Franz Anton en Johann Henrich jr.)"
       - "Standesamt / kerkboeken Barmen/Gemarke voor de Duitse zijtak Hermannus (ca. 1743) en Theodorus Henricus (1793–1849) (vgl. RB-009)"
     next_actions:
-      - "Koppel eerst alle reeds lokaal aanwezige scans in resources/primary/ (archiefkaarten, Amsterdamse DTB/BS-scans en Henrichenburgse dopen 1746–1797) als primary source-YAML's en promoveer de betreffende events naar proven_primary."
-      - "Vraag ontbrekende Nederlandse BS-akten (1811–1975) op via OpenArchieven en Stadsarchief Amsterdam en controleer daarbij exacte geboorte- vs. doopdata en overlijdens- vs. begraafdata."
-      - "Verifieer de Barmen/Gemarke-zijtak (Hermannus & Theodorus Henricus) tegen Höfken II p. 61 (RB-009)."
+      - "Haal voor gezin Barend de ontbrekende Amsterdamse DTB-akten (doop Maria, RK-huwelijk 1779, levensloop Joanna 1783, overlijden Willemina) en Bevergern-doop op."
+      - "Verwerk als volgende gezin de lokale primaire scans van broer Joan Wilhelm (Willem, 1744) & Petronella Weijers en hun Amsterdamse kinderen."
+      - "Koppel vervolgens stapsgewijs per gezin alle overige lokale scans (archiefkaarten, DTB/BS) en OpenArchieven-aktes."
     acceptance_criteria: >
       Elke historische persoon en levensgebeurtenis in de tak henrichenburg_nl (gen. ~2 t/m ~10)
       heeft een primaire archiefverwijzing (Stadsarchief Amsterdam, OpenArchieven of Matricula)

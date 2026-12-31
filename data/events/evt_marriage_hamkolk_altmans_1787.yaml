@@ -1,0 +1,15 @@
+id: evt_marriage_hamkolk_altmans_1787
+event_type: marriage
+person_ids:
+- wilhelmina_altmans
+date:
+  value: '1787-11-23'
+  precision: exact
+  date_end: null
+  raw_text: "Den 23 November 1787: Jan Hamkolk van Ligten[voorde] bij Zutphen & Willemina Altmans van Bevernen in Munsterland, laast wed. van Barend Sprinkgoren"
+place: Amsterdam
+status: proven_primary
+sources:
+- source_id: scan_ondertrouw_hamkolk_altmans_1787
+  location: "DTB Ondertrouw Amsterdam, p. 460 (23 nov. 1787)"
+notes: "Primair bewezen ondertrouw van Willemina Altmans (als weduwe van Barend Sprinkgoren) met Jan Hamkolk. Bevestigt haar herkomst uit Bevergern in Münsterland."
