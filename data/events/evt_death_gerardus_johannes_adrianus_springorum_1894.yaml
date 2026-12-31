@@ -6,13 +6,15 @@ date:
   value: '1966-07-30'
   precision: exact
   date_end: null
-  raw_text: 30 JUL 1966
+  raw_text: overl. 30 juli 1966 Blaricum (Akte 223)
 place: Blaricum, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_gerardus_johannes_adrianus_1894
+  location: Archiefkaart 9-80v (G.J.A. Springorum 1894)
 - source_id: gedcom_springorum_2026
   location: INDI @I0359@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0359@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0359@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

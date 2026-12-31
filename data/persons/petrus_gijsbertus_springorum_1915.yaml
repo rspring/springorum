@@ -11,8 +11,8 @@ estimated_generation:
   value: 9
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~9) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~9) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1915-02-19'
   last_mention: '1978-09-22'
@@ -27,6 +27,10 @@ parents:
   status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_huwelijk_petrus_oldenboom_1934
+    location: BS Huwelijken Amsterdam 1934, No. 599, fol. 46 (3 okt. 1934)
+  - source_id: scan_archiefkaart_arnoldus_1887
+    location: Archiefkaart acc BS 12-86 (A.B.A. Springorum)
   - source_id: scan_geboorte_petrus_gijsbertus_1915
     location: BS Geboorten Amsterdam 1915, No. 1974, fol. 66 (19 feb. 1915)
 - person_id: maria_wilhelmina_antoinette_kattenbelt_1888
@@ -34,13 +38,19 @@ parents:
   status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_huwelijk_petrus_oldenboom_1934
+    location: BS Huwelijken Amsterdam 1934, No. 599, fol. 46 (3 okt. 1934)
+  - source_id: scan_archiefkaart_arnoldus_1887
+    location: Archiefkaart acc BS 12-86 (A.B.A. Springorum)
   - source_id: scan_geboorte_petrus_gijsbertus_1915
     location: BS Geboorten Amsterdam 1915, No. 1974, fol. 66 (19 feb. 1915)
 spouses:
 - name: Johanna Susanna Oldenboom
   person_id: johanna_susanna_oldenboom_1910
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_petrus_oldenboom_1934
+    location: BS Huwelijken Amsterdam 1934, No. 599, fol. 46 (3 okt. 1934)
   - source_id: gedcom_springorum_2026
     location: FAM @F0002@
   - source_id: springorum_nl_website
@@ -54,6 +64,10 @@ spouses:
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_huwelijk_petrus_oldenboom_1934
+  location: BS Huwelijken Amsterdam 1934, No. 599, fol. 46 (3 okt. 1934)
+- source_id: scan_archiefkaart_arnoldus_1887
+  location: Archiefkaart acc BS 12-86 (A.B.A. Springorum)
 - source_id: scan_geboorte_petrus_gijsbertus_1915
   location: BS Geboorten Amsterdam 1915, No. 1974, fol. 66 (19 feb. 1915)
 - source_id: gedcom_springorum_2026

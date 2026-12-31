@@ -10,6 +10,8 @@ date:
 place: Amsterdam
 status: proven_primary
 sources:
+- source_id: scan_archiefkaart_collet_1861
+  location: Archiefkaart accBS 2-9 (M.C.E. Collet)
 - source_id: scan_overlijden_maria_collet_1943
   location: BS Overlijden Amsterdam 1943, No. 179, fol. 31 (23 mei 1943)
 notes: Primair bewezen overlijdensakte (aangifte 25 mei 1943).

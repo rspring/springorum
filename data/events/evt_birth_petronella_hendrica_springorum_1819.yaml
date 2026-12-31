@@ -8,11 +8,13 @@ date:
   date_end: null
   raw_text: 17 APR 1819
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_geboorte_petronella_hendrica_1819
+  location: BS Geboorten Amsterdam 1819 (17 apr. 1819)
 - source_id: gedcom_springorum_2026
   location: INDI @I0055@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0055@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0055@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

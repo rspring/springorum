@@ -10,6 +10,8 @@ date:
 place: Amsterdam
 status: proven_primary
 sources:
+- source_id: scan_archiefkaart_collet_1861
+  location: Archiefkaart accBS 2-9 (M.C.E. Collet)
 - source_id: scan_geboorte_maria_collet_1861
   location: BS Geboorten Amsterdam 1861, fol. 9 (16 feb. 1861)
 notes: Primair bewezen geboorteakte (aangifte 19 feb. 1861).

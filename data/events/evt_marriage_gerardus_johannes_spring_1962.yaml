@@ -9,11 +9,13 @@ date:
   date_end: null
   raw_text: 2 JUL 1962
 place: Diemen, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_gerardus_johannes_1937
+  location: Archiefkaart 13-94 (G.J. Springorum 1937)
 - source_id: gedcom_springorum_2026
   location: FAM @F0051@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0051@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (FAM @F0051@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

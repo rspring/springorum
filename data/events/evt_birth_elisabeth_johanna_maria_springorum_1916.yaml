@@ -8,11 +8,15 @@ date:
   date_end: null
   raw_text: 23 SEP 1916
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_geboorte_elisabeth_johanna_1916
+  location: BS Geboorten Amsterdam 1916, No. 11095 (23 sept. 1916)
+- source_id: scan_archiefkaart_elisabeth_johanna_1916
+  location: Archiefkaart 19-30v (E.J.M. Springorum)
 - source_id: gedcom_springorum_2026
   location: INDI @I0169@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0169@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0169@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

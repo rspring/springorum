@@ -10,6 +10,8 @@ date:
 place: Amsterdam
 status: proven_primary
 sources:
+- source_id: scan_begraven_gerhardus_hendricus_1811
+  location: DTB Begraafregister Amsterdam 1811, fol. 242 ('overl. 24 Julij')
 - source_id: scan_overlijden_gerhardus_hendricus_1811
   location: BS Overlijden Amsterdam 1811, fol. 35v (24 juli 1811)
 notes: Primair bewezen overlijdensakte (aangifte 25 juli 1811).

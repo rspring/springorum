@@ -10,11 +10,11 @@ estimated_generation:
   value: 6
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~6) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~6) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1809-12-23'
-  last_mention: '1811-07-27'
+  last_mention: '1811-07-28'
 vital_events:
   birth: evt_birth_gerhardus_hendricus_springorum_1809
   baptism: evt_baptism_gerhardus_hendricus_springorum_1809
@@ -37,6 +37,8 @@ parents:
     location: DTB Dopen Amsterdam (24 dec. 1809)
 spouses: []
 sources:
+- source_id: scan_begraven_gerhardus_hendricus_1811
+  location: DTB Begraafregister Amsterdam 1811, fol. 242
 - source_id: scan_overlijden_gerhardus_hendricus_1811
   location: BS Overlijden Amsterdam 1811, fol. 35v (24 juli 1811)
 - source_id: scan_doop_gerardus_henricus_1809

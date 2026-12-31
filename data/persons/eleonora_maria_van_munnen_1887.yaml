@@ -10,8 +10,8 @@ estimated_generation:
   value: 8
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Petrus Gijsbertus Springorum (generatie ~8 ±1 in tak henrichenburg_nl);
-    geen bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Petrus Gijsbertus Springorum (generatie ~8 ±1 in tak henrichenburg_nl); geen
+    bloedverwant van Reinhard (0).
 active_period:
   first_mention: '1887-05-15'
   last_mention: '1913-04-17'
@@ -24,16 +24,30 @@ parents: []
 spouses:
 - name: Petrus Gijsbertus Springorum
   person_id: petrus_gijsbertus_springorum_1885
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_petrus_munnen_1913
+    location: BS Huwelijken Amsterdam 1913, No. 246 (17 apr. 1913)
+  - source_id: scan_archiefkaart_van_munnen_1887
+    location: Archiefkaart 5-63v (E.M. van Munnen)
   - source_id: gedcom_springorum_2026
     location: FAM @F0024@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_huwelijk_johannes_van_der_torren_1929
+  location: BS Huwelijken Amsterdam 1929, No. 322 (19 juni 1929)
+- source_id: scan_huwelijk_petrus_munnen_1913
+  location: BS Huwelijken Amsterdam 1913, No. 246 (17 apr. 1913)
+- source_id: scan_archiefkaart_petrus_gijsbertus_1885
+  location: Archiefkaart 4-194 (P.G. Springorum 1885)
+- source_id: scan_archiefkaart_adrianus_johannes_1917
+  location: Archiefkaart BS 5-49 (A.J. Springorum 1917)
+- source_id: scan_archiefkaart_van_munnen_1887
+  location: Archiefkaart 5-63v (E.M. van Munnen)
 - source_id: gedcom_springorum_2026
   location: INDI @I0077@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0077@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0077@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

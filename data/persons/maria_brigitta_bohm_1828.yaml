@@ -10,8 +10,8 @@ estimated_generation:
   value: 7
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Johannes Springorum (generatie ~7 ±1 in tak henrichenburg_nl); geen
-    bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Johannes Springorum (generatie ~7 ±1 in tak henrichenburg_nl); geen bloedverwant
+    van Reinhard (0).
 active_period:
   first_mention: '1828-11-15'
   last_mention: '1893-02-16'
@@ -24,16 +24,32 @@ parents: []
 spouses:
 - name: Johannes Springorum
   person_id: johannes_springorum_1850
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_overlijden_johannes_1913
+    location: BS Overlijden Baarn 1913, No. 103 (7 dec. 1913, aangifte 8 dec.)
+  - source_id: scan_overlijden_maria_brigitta_bohm_1893
+    location: BS Overlijden Baarn 1893, No. 28 (16 feb. 1893)
+  - source_id: scan_huwelijk_johannes_bohm_1873
+    location: BS Huwelijken Amsterdam 1873 (15 mei 1873)
   - source_id: gedcom_springorum_2026
     location: FAM @F0029@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_overlijden_johannes_1913
+  location: BS Overlijden Baarn 1913, No. 103 (7 dec. 1913, aangifte 8 dec.)
+- source_id: scan_overlijden_maria_brigitta_bohm_1893
+  location: BS Overlijden Baarn 1893, No. 28 (16 feb. 1893)
+- source_id: scan_huwelijk_johannes_bohm_1893
+  location: BS Huwelijken Baarn 1893, No. 27 (16 juni 1893)
+- source_id: scan_huwelijk_johannes_bohm_1873
+  location: BS Huwelijken Amsterdam 1873 (15 mei 1873)
+- source_id: scan_geboorte_maria_brigitta_bohm_1828
+  location: BS Geboorten Amsterdam 1828 (15 nov. 1828)
 - source_id: gedcom_springorum_2026
   location: INDI @I0171@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0171@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0171@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

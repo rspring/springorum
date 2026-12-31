@@ -8,11 +8,15 @@ date:
   date_end: null
   raw_text: 23 JAN 1892
 place: Hückeswagen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_elisabeth_1892
+  location: Archiefkaart 1-80v (E.G.H. Springorum)
+- source_id: scan_archiefkaart_collet_1861
+  location: Archiefkaart accBS 2-9 (M.C.E. Collet)
 - source_id: gedcom_springorum_2026
   location: INDI @I0028@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0028@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0028@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

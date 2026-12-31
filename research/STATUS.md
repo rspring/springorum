@@ -1,6 +1,6 @@
 # Project Springorum — Actueel Status- en Onderzoeksoverzicht
 
-- **Peildatum snapshot:** gebaseerd op live bestanden in `data/`, `research/`, `resources/` en Git `HEAD` (`32e0774`, 26 commits op `main`)
+- **Peildatum snapshot:** gebaseerd op live bestanden in `data/`, `research/`, `resources/` na RB-016 Batch 1 (`archiefkaarten/` + overige 19e/20e-eeuwse Amsterdamse & Baarnse BS-akten)
 - **Single Source of Truth:** `data/` (`persons/`, `events/`, `sources/`, `claims/`)
 - **Referentie-anker:** `reinhard_springorum_1593` (`generation: 0`)
 - **Kernprincipes:** zie `AGENTS.md` en `data/SCHEMA.md`
@@ -14,17 +14,17 @@
 |---|---:|---|
 | **Personen** (`data/persons/`) | **539** | 536 historisch/overleden · **3** gemarkeerd met `living: true` |
 | — *Generatie-ankering* | **539** | **248** met vaste `generation` t.o.v. Reinhard (0) · **291** met `estimated_generation` (± marge) |
-| **Gebeurtenissen** (`data/events/`) | **1.175** | **78** `proven_primary` · **1.095** `secondary_only` · **2** `conflict` |
-| — *Per event-type* | **1.175** | `birth`: 451 · `death`: 313 · `baptism`: 211 · `marriage`: 150 · `burial`: 36 · `mention`: 7 · `property`: 3 · `other`: 2 · `office`: 1 · `will`: 1 |
-| **Bronnen** (`data/sources/`) | **84** | **68** `primary` · **13** `secondary` · **1** `manuscript` (NAP 1965) · **1** `online_database` (springorum.nl) · **1** `dna` (MyHeritage DNA 2025) |
+| **Gebeurtenissen** (`data/events/`) | **1.175** | **184** `proven_primary` · **989** `secondary_only` · **2** `conflict` |
+| — *Per event-type* | **1.175** | `birth`: 450 · `death`: 313 · `baptism`: 212 · `marriage`: 150 · `burial`: 36 · `mention`: 7 · `property`: 3 · `other`: 2 · `office`: 1 · `will`: 1 |
+| **Bronnen** (`data/sources/`) | **148** | **131** `primary` · **14** `secondary` · **1** `manuscript` (NAP 1965) · **1** `online_database` (springorum.nl) · **1** `dna` (MyHeritage DNA 2025) |
 | **Claims** (`data/claims/`) | **7** | **1** `proven_primary` · **1** `secondary_only` · **3** `hypothesis` · **2** `conflict` |
 
 ### Relaties per bewijsniveau (`data/persons/`)
 | Relatietype | `proven_primary` | `secondary_only` | `hypothesis` | `conflict` | Totaal |
 |---|---:|---:|---:|---:|---:|
-| **Ouder-kindrelaties** (`parents`) | **64** | **618** | **5** | **1** | **688** |
-| **Unieke huwelijks-/partnerrelaties** (`spouses`) | **10** | **182** | **0** | **0** | **192** |
-| *(Ruwe `spouses`-vermeldingen aan beide zijden)* | *(19)* | *(358)* | *(0)* | *(0)* | *(377)* |
+| **Ouder-kindrelaties** (`parents`) | **134** | **548** | **5** | **1** | **688** |
+| **Unieke huwelijks-/partnerrelaties** (`spouses`) | **42** | **150** | **0** | **0** | **192** |
+| *(Ruwe `spouses`-vermeldingen aan beide zijden)* | *(79)* | *(298)* | *(0)* | *(0)* | *(377)* |
 
 ### De drie eilanden in de stamboomviewer (`site/stamboom_viewer.html`)
 | Eiland | Branches in `data/` | Aantal personen | Koppeling met Reinhard (0) |
@@ -50,7 +50,8 @@
 | **3. Uitbreiding `henrichenburg_nl` & RB-016** | `eecc1cc` – `5d1c9be` | Toevoeging van de volledige historische tak vanaf koster Johann Heinrich (+86 nakomelingen, +59 partners, +296 events als `secondary_only`, met RB-016 als verificatie-backlog) en primair brononderzoek gezin **Barend Springorum (1742–1787)** (10 scans). |
 | **4. Source-first primaire koppeling** | `14a4a46` | Volledige inventarisatie van alle **502 bestanden** in `resources/primary/` (`research/notes/primary_sources_audit.md`) en visuele paleografische verificatie + koppeling van **42 nieuwe kernscans** (Henrichenburg St. Lambertus + Amsterdam DTB/BS, directe lijn 1717–1971): primaire bronrecords 26 → **68**, `proven_primary` events 28 → **78**, `proven_primary` ouder-kindrelaties 22 → **64**. |
 | **5. Viewer-UX voor grote takken** | `6d4ed33` – `0545438` | Vaste validatie-/viewer-workflow in `AGENTS.md`; nieuwe **🎯 Focus-weergave** (2 gen. omhoog/omlaag + breadcrumb/terug-knop), **📋 Lijst-tab**, **90° orthogonale gezinsbuslijnen**, eiland-sprongknoppen (`Bochum`, `Kirchende`, `Henrichenburg/NL`), **semantic zoom (< 45%)**, neutrale leigrijze eilandkleur voor `henrichenburg_nl`, doorgetrokken lavendelrand op partnerkaarten, klikbare kind-/ouder-hints (`▾ N kinderen`) en tweeregelige datumweergave zonder afkappen. |
-| **6. GEDCOM-audit, privacy & RB-006** | `96b6e13` – `32e0774` | Audit van beide GEDCOM's (`research/notes/gedcom_diff_audit.md`) en schone import van alle **355** historische Categorie-1 personen (+819 events, `secondary_only`) over Bochum/Kirchende/Herdecke/Unna; invoering `living: true` privacymodi; toevoeging directe relaties **Dick Springorum (1941)** (3 `living: true` personen + krantenbericht 1941); afhandeling **RB-006** (*Clara Reinermann* herleid tot MyHeritage Smart Match). |
+| **6. GEDCOM-audit, privacy & RB-006** | `96b6e13` – `5fd1d4a` | Audit van beide GEDCOM's (`research/notes/gedcom_diff_audit.md`) en schone import van alle **355** historische Categorie-1 personen (+819 events, `secondary_only`) over Bochum/Kirchende/Herdecke/Unna; invoering `living: true` privacymodi; toevoeging directe relaties **Dick Springorum (1941)** (3 `living: true` personen + krantenbericht 1941); afhandeling **RB-006** (*Clara Reinermann* herleid tot MyHeritage Smart Match); aanmaak `research/STATUS.md`. |
+| **7. RB-016 Batch 1 — Archiefkaarten & BS-akten** | *(huidige slag)* | Visuele verificatie en structurele koppeling van alle **29 archiefkaarten** (28 gekoppeld, 1 uitgesloten) en alle overige 19e/20e-eeuwse Amsterdamse & Baarnse BS-akten: **+64** bronrecords (63 `primary`, 1 `secondary`), `proven_primary` events 78 → **184**, `proven_primary` ouder-kindrelaties 64 → **134**, `proven_primary` unieke partnerrelaties 10 → **42**. |
 
 ---
 
@@ -65,7 +66,8 @@
    - Latijnse maandcorrectie: **Henricus Josephus** `15 8br` = **`15 okt. 1751`** / ged. **`18 okt. 1751`** (niet augustus); begraven `29 juli 1800` als *custos* (48 jr.).
    - Exacte data gecorrigeerd: **Anna Maria Catharina** geb. `9 apr.`, ged. `13 apr. 1756` (niet 8/9 apr.); huwelijk **Gerrit (1816) × Gezina Pronk** op **`29 mei 1844`** (BS No. 130, corrigeert GEDCOM `4 nov. 1844`).
    - Bestandsnaamfouten hersteld: begrafenis **Doortje I** is **`6 mrt. 1784`** (niet `1789`); geboorte **Arnoldus** is **`28 dec. 1887`** (niet `28-2-1887`); geboorte **Petrus Gijsbertus** is **`19 feb. 1915`** (`20-2-1915` is aangiftedatum).
-   - **Strikte scheiding `death` vs. `burial`:** o.a. *Anna Maria Strotmans* (`1793-06-22`), *Henrig Springorum* (`1800-07-29`), *Cornelis* (`1787-07-14`), *Christina* (`1788-03-31`) en *Pietronella Weijers* (`1801-11-18`) zijn omgezet naar `burial`.
+   - **Strikte scheiding `death` vs. `burial` en `birth` vs. `baptism`:** o.a. *Anna Maria Strotmans* (`1793-06-22`), *Henrig Springorum* (`1800-07-29`), *Cornelis* (`1787-07-14`), *Christina* (`1788-03-31`) en *Pietronella Weijers* (`1801-11-18`) zijn omgezet naar `burial`; **Abram Kappelhoff** (`1808-10-30`, Westerkerk) is op basis van BS Huwelijk 1834 omgezet van `birth` naar **`baptism`**.
+   - **RB-016 Batch 1 BS- & archiefkaartcorrecties:** **Gezina (Geesje) Pronk** geb. **`1820-01-10`** (fol. 29: *tienden dezer*, corrigeert `1820-01-08`); **Gerhardus Hendricus** begr. **`1811-07-28`** (zondag fol. 242, corrigeert `1811-07-27`); huwelijk **Johannes Cornelis Petrus × Johanna Annetta Roos** op **`1922-06-22`** (BS No. 444, corrigeert GEDCOM `EST 1926-08-07`); overlijden **Johannes Springorum** **`1913-12-07`** (Baarn No. 103; bestandsnaam bevatte geboortedatum `07-01-1850`); huwelijk **Arnolda × G.J.G. Arts** exact **`1960-09-08`**; krantenbericht Baarn `13 jan. 1894` (onder `geboorten/`) correct vastgelegd als secundair overlijdensbericht. Open aandachtspunt: huwelijk *J.H.J.M. Springorum × E.A.P. Fritz* (`20 nov. 1940` op eigen 2e ex. kaart vs. `20 mrt. 1940` op vaders kaart).
 3. **Ontmaskerde spookpersonen & naamgenoten (buiten `data/persons/` gehouden):**
    - ***"Benedictus Springorum" (1742):*** spookpersoon door mislezing van de Latijnse zegenwens *"J. Springorum; Benedicat Deus"*.
    - ***Huwelijk Hasemkamp (1738):*** betreft *Jan Dierich Singer*, geen Springorum.
@@ -93,10 +95,10 @@ Volledige inventarisatie staat in `research/notes/primary_sources_audit.md` (**5
 
 | Auditstatus | Aantal bestanden | Aandeel | Toelichting |
 |---|---:|---:|---|
-| **`geheel gekoppeld`** | **67** *(66 in audit + 1 krant 1941)* | 13,3% | 68 `source_type: primary` records + 1 krantenknipsel (`krant_geboorte_dick_springorum_1941`), volledig gekoppeld aan personen en events |
-| **`deels gekoppeld`** | **11** | 2,2% | Volledige register-PDF's (`KB001a`, `KB001b_2`), afschrift 1731 en vervolgpagina's/detailuitsneden (o.a. testament Barend b–d) |
-| **`nog niet gekoppeld`** | **363** *(364 in audit − 1 krant 1941)* | 72,3% | Nog te verwerken lokale bronnen (zie vervolgbatches in sectie 5) |
-| **`uitgesloten/geen Springorum`** | **61** | 12,2% | Spookpersonen (*Benedictus*, *Hasemkamp*), andere familienamen (*Springmüller*, *Sprinkhoven*, *Springerom*) en aangetrouwde zijlijnen |
+| **`geheel gekoppeld`** | **131** | 26,1% | 131 `source_type: primary` records + 2 krantenknipsels (`1941`, `1894`), volledig gekoppeld aan personen en events (w.o. 28 archiefkaarten + alle 19e/20e-eeuwse Amsterdamse/Baarnse BS-akten) |
+| **`deels gekoppeld`** | **14** | 2,8% | Volledige register-PDF's (`KB001a`, `KB001b_2`), afschrift 1731 en vervolgpagina's/zwart-wit duplicaatscans (o.a. testament Barend b–d, Baarn 1893 p. 2, Pronk 1820, Gerrit 1816, Arnoldus 1945) |
+| **`nog niet gekoppeld`** | **295** | 58,8% | Nog te verwerken lokale bronnen (zie vervolgbatches in sectie 5) |
+| **`uitgesloten/geen Springorum`** | **62** | 12,4% | Spookpersonen (*Benedictus*, *Hasemkamp*), andere familienamen (*Springmüller*, *Sprinkhoven*, *Springerom*) en aangetrouwde zijlijnen (incl. *P.H.M. Morssink 1902*) |
 | **Totaal** | **502** | **100%** | — |
 
 ---
@@ -119,10 +121,10 @@ Volledige inventarisatie staat in `research/notes/primary_sources_audit.md` (**5
 | **RB-013 – RB-015** | P4 | `open` | Redactionele website-omissies, aanvullen losse 15e–17e-eeuwse naamdragers (o.a. GEDCOM Cat. 3 `@I0938@`–`@I0941@`), Hollandse adresboekinitialen. |
 
 ### B. Hoogste rendement uit nog ongelezen lokale bestanden (`resources/primary/`)
-1. **19e-/20e-eeuwse Amsterdamse BS-akten & 29 archiefkaarten** (`geboorten/` 21, `huwelijken_en_ondertrouw/` 20, `overlijden_en_begraven/` 19, `archiefkaarten/` 29): directe promotie van tientallen `secondary_only` personen in `henrichenburg_nl` naar `proven_primary`.
-2. **Henrichenburg-zijtak *Joannes Henricus Josephus (1753)* & peters/getuigen** (`dopen_en_getuigen/` 1780–1812, `huwelijken_en_ondertrouw/` 1779–1834, plus het onduidelijke doopregister `5-2-1739` en `Doop - Springorum, Henricus (16-2-1800).jpeg`).
-3. **Maritieme & VOC-dossiers** (`barend_springorum/` 27 overige stukken, `didrig_springorum/` 11 stukken voor *Joan Diederich "Didrig" 1732–1810* in Amsterdam, `voc/` 6 bestanden).
-4. **Duitse archief- en grafsteendossiers** (`lav_nrw/` 61 scans, `grafstenen_herdecke/` 25, `grafstenen_kirchende_herdecke/` 5 overig, `kerkboeken_henrichenburg/` KB001b_1 & KB001b_3, `archiefregister_1766/` 7 PDF's, plus de lokale doopscan `Anna Elisabeth 13-6-1741` voor tak *Heinrich Johann 1698*).
+1. **Henrichenburg-zijtak *Joannes Henricus Josephus (1753)* & peters/getuigen** (`dopen_en_getuigen/` 1780–1812, `huwelijken_en_ondertrouw/` 1779–1791, `overlijden_en_begraven/` 1755–1814, plus het onduidelijke doopregister `5-2-1739` en `Doop - Springorum, Henricus (16-2-1800).jpeg`).
+2. **Maritieme & VOC-dossiers** (`barend_springorum/` 27 overige stukken, `didrig_springorum/` 11 stukken voor *Joan Diederich "Didrig" 1732–1810* in Amsterdam, `voc/` 6 bestanden).
+3. **Duitse archief- en grafsteendossiers** (`lav_nrw/` 61 scans, `grafstenen_herdecke/` 25, `grafstenen_kirchende_herdecke/` 5 overig, `kerkboeken_henrichenburg/` KB001b_1 & KB001b_3, `archiefregister_1766/` 7 PDF's, plus de lokale doopscan `Anna Elisabeth 13-6-1741` voor tak *Heinrich Johann 1698*).
+4. **Krantenknipsels, bevolkingsregisters, overige akten en tienjarentafels** (`kranten/` 47 overig, `bevolkingsregister_en_registraties/` 25 overig, `overige_akten/` 8, `verjaardagskalender/` 12, plus 9 Amsterdamse tienjarentafels in `geboorten/` & `overlijden_en_begraven/`).
 
 ### C. Openstaande UI-, privacy- & workflow-aandachtspunten
 - **Publieke vs. lokale viewer-build (`scripts/build_viewer.py`):** De huidige `site/stamboom_viewer.html` is lokaal gebouwd met `--include-living` (bevat 3 `living: true` personen). Zodra de repository of `site/` ooit publiek gedeeld wordt, moet (1) `site/stamboom_viewer.html` standaard zonder `--include-living` worden gegenereerd en (2) overwogen worden om `living: true` YAML-bestanden te verplaatsen naar het door `.gitignore` uitgesloten `data/private/`.
@@ -136,7 +138,7 @@ Volledige inventarisatie staat in `research/notes/primary_sources_audit.md` (**5
 ```text
 === SPRINGORUM DATAVALIDATIE ===
 Projectroot: /home/rudolf/Syncbox/Springorum
-Geladen:     539 personen, 1175 gebeurtenissen, 84 bronnen, 7 claims
+Geladen:     539 personen, 1175 gebeurtenissen, 148 bronnen, 7 claims
 Resultaat:   0 fouten | 0 waarschuwingen | 4 open bronconflicten
 
 --- CONFLICT (4) ---

@@ -29,6 +29,14 @@ spouses:
   - source_id: scan_ondertrouw_gerrit_bugge_1807
     location: DTB Ondertrouw Amsterdam, p. 541 (31 juli 1807)
 sources:
+- source_id: scan_overlijden_gerrit_1813
+  location: BS Overlijden Amsterdam 1813, fol. 62 (14 juli 1813, aangifte 15 juli)
+- source_id: scan_huwelijk_kappelhoff_springorum_1834
+  location: BS Huwelijken Amsterdam 1834 (7 mei 1834)
+- source_id: scan_geboorte_petronella_hendrica_1819
+  location: BS Geboorten Amsterdam 1819 (17 apr. 1819)
+- source_id: scan_geboorte_maria_johanna_hendrika_1814
+  location: BS Geboorten Amsterdam 1814, fol. 106 (13 juli 1814)
 - source_id: scan_overlijden_elisabeth_bugge_1859
   location: BS Overlijden Amsterdam 1859, blz. 27 (overl. 6 jan. 1859)
 - source_id: scan_ondertrouw_gerrit_bugge_1807

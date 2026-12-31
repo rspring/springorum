@@ -9,11 +9,17 @@ date:
   date_end: null
   raw_text: 17 APR 1913
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_huwelijk_petrus_munnen_1913
+  location: BS Huwelijken Amsterdam 1913, No. 246 (17 apr. 1913)
+- source_id: scan_archiefkaart_petrus_gijsbertus_1885
+  location: Archiefkaart 4-194 (P.G. Springorum 1885)
+- source_id: scan_archiefkaart_van_munnen_1887
+  location: Archiefkaart 5-63v (E.M. van Munnen)
 - source_id: gedcom_springorum_2026
   location: FAM @F0024@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0024@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (FAM @F0024@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

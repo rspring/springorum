@@ -10,8 +10,8 @@ estimated_generation:
   value: 7
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Hendrica Gesina Springorum (generatie ~7 ±1 in tak henrichenburg_nl);
-    geen bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Hendrica Gesina Springorum (generatie ~7 ±1 in tak henrichenburg_nl); geen bloedverwant
+    van Reinhard (0).
 active_period:
   first_mention: '1874-11-12'
   last_mention: '1874-11-12'
@@ -24,16 +24,20 @@ parents: []
 spouses:
 - name: Hendrica Gesina Springorum
   person_id: hendrica_gesina_springorum_1848
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_van_veen_springorum_1874
+    location: BS Huwelijken Amsterdam 1874 (12 nov. 1874)
   - source_id: gedcom_springorum_2026
     location: FAM @F0028@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_huwelijk_van_veen_springorum_1874
+  location: BS Huwelijken Amsterdam 1874 (12 nov. 1874)
 - source_id: gedcom_springorum_2026
   location: INDI @I0573@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0573@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0573@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

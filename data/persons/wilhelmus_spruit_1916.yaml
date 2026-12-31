@@ -10,8 +10,8 @@ estimated_generation:
   value: 9
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Gesina Maria Antonia Springorum (generatie ~9 ±1 in tak henrichenburg_nl);
-    geen bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Gesina Maria Antonia Springorum (generatie ~9 ±1 in tak henrichenburg_nl); geen
+    bloedverwant van Reinhard (0).
 active_period:
   first_mention: '1916-05-01'
   last_mention: '1945-04-18'
@@ -24,16 +24,20 @@ parents: []
 spouses:
 - name: Gesina Maria Antonia Springorum
   person_id: gesina_maria_antonia_springorum_1917
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_archiefkaart_gerardus_cornelis_1884
+    location: Archiefkaart BS 3-156v (G.C.H. Springorum)
   - source_id: gedcom_springorum_2026
     location: FAM @F0203@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_archiefkaart_gerardus_cornelis_1884
+  location: Archiefkaart BS 3-156v (G.C.H. Springorum)
 - source_id: gedcom_springorum_2026
   location: INDI @I0387@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0387@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0387@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

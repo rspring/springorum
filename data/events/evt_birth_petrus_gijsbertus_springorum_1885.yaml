@@ -8,11 +8,15 @@ date:
   date_end: null
   raw_text: 13 MAY 1885
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_petrus_gijsbertus_1885
+  location: Archiefkaart 4-194 (P.G. Springorum 1885)
+- source_id: scan_archiefkaart_collet_1861
+  location: Archiefkaart accBS 2-9 (M.C.E. Collet)
 - source_id: gedcom_springorum_2026
   location: INDI @I0029@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0029@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0029@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

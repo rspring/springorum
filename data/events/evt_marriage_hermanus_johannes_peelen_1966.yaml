@@ -9,11 +9,13 @@ date:
   date_end: null
   raw_text: 12 AUG 1966
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_johanna_maria_aletta_1945
+  location: Archiefkaart 4-366 (J.M.A. Springorum 1945)
 - source_id: gedcom_springorum_2026
   location: FAM @F0323@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0323@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (FAM @F0323@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

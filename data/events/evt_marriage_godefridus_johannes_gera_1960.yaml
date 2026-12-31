@@ -4,16 +4,19 @@ person_ids:
 - godefridus_johannes_gerardus_arts_1932
 - arnolda_springorum_1923
 date:
-  value: '1960'
-  precision: year
+  value: '1960-09-08'
+  precision: exact
   date_end: null
-  raw_text: '1960'
+  raw_text: H 8 sept. 1960 G.J.G. Arts
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_kattenbelt_1888
+  location: Archiefkaart 7-7v (M.W.A. Kattenbelt)
 - source_id: gedcom_springorum_2026
   location: FAM @F0112@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0112@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (FAM @F0112@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016). Exacte huwelijksdatum (8 sept. 1960) aangevuld uit archiefkaart moeder M.W.A.
+  Kattenbelt.

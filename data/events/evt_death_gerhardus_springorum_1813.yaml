@@ -7,12 +7,14 @@ date:
   precision: exact
   date_end: null
   raw_text: 14 JUL 1813
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+place: Amsterdam
+status: proven_primary
 sources:
+- source_id: scan_overlijden_gerrit_1813
+  location: BS Overlijden Amsterdam 1813, fol. 62 (14 juli 1813, aangifte 15 juli)
 - source_id: gedcom_springorum_2026
   location: INDI @I0923@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0923@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0923@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

@@ -6,13 +6,15 @@ date:
   value: '1927-12-02'
   precision: exact
   date_end: null
-  raw_text: 2 DEC 1927
+  raw_text: overl. 2 dec. 1927 Amsterdam
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_arnoldus_1887
+  location: Archiefkaart acc BS 12-86 (A.B.A. Springorum)
 - source_id: gedcom_springorum_2026
   location: INDI @I0655@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0655@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0655@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

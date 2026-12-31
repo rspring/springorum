@@ -11,8 +11,8 @@ estimated_generation:
   value: 7
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~7) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~7) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1845-10-08'
   last_mention: '1928-06-14'
@@ -24,18 +24,26 @@ vital_events:
 parents:
 - person_id: gerardus_hendricus_springorum_1816
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_huwelijk_gerardus_borghols_1880
+    location: BS Huwelijken Amsterdam 1880, No. 2310 (18 nov. 1880)
+  - source_id: scan_geboorte_gerardus_johannes_1845
+    location: BS Geboorten Amsterdam 1845, blz. 27 (8 okt. 1845)
   - source_id: gedcom_springorum_2026
     location: FAM @F0010@ / INDI @I0172@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 - person_id: gezina_pronk_1820
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_huwelijk_gerardus_borghols_1880
+    location: BS Huwelijken Amsterdam 1880, No. 2310 (18 nov. 1880)
+  - source_id: scan_geboorte_gerardus_johannes_1845
+    location: BS Geboorten Amsterdam 1845, blz. 27 (8 okt. 1845)
   - source_id: gedcom_springorum_2026
     location: FAM @F0010@ / INDI @I0172@
   - source_id: springorum_nl_website
@@ -43,13 +51,27 @@ parents:
 spouses:
 - name: Maria Elisabeth Borghols
   person_id: maria_elisabeth_borghols_1857
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_gerardus_borghols_1880
+    location: BS Huwelijken Amsterdam 1880, No. 2310 (18 nov. 1880)
   - source_id: gedcom_springorum_2026
     location: FAM @F0113@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_huwelijk_van_veen_springorum_1874
+  location: BS Huwelijken Amsterdam 1874 (12 nov. 1874)
+- source_id: scan_huwelijk_johannes_bohm_1873
+  location: BS Huwelijken Amsterdam 1873 (15 mei 1873)
+- source_id: scan_huwelijk_gerardus_borghols_1880
+  location: BS Huwelijken Amsterdam 1880, No. 2310 (18 nov. 1880)
+- source_id: scan_geboorte_gerardus_johannes_1845
+  location: BS Geboorten Amsterdam 1845, blz. 27 (8 okt. 1845)
+- source_id: scan_archiefkaart_gerardus_cornelis_1884
+  location: Archiefkaart BS 3-156v (G.C.H. Springorum)
+- source_id: scan_huwelijk_johannes_roos_1922
+  location: BS Huwelijken Amsterdam 1922, No. 444 (22 juni 1922)
 - source_id: scan_huwelijk_adrianus_collet_1882
   location: BS Huwelijken Amsterdam 1882, No. 1611 (getuige bij broer Adrianus Johannes)
 - source_id: gedcom_springorum_2026

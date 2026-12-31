@@ -10,30 +10,38 @@ estimated_generation:
   value: 6
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Helena Wilhelmina Springorum (generatie ~6 ±1 in tak henrichenburg_nl);
-    geen bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Helena Wilhelmina Springorum (generatie ~6 ±1 in tak henrichenburg_nl); geen
+    bloedverwant van Reinhard (0).
 active_period:
   first_mention: '1808-10-30'
   last_mention: '1834-05-07'
 vital_events:
-  birth: evt_birth_abram_kappelhoff_1808
-  baptism: null
+  birth: null
+  baptism: evt_baptism_abram_kappelhoff_1808
   death: null
   burial: null
 parents: []
 spouses:
 - name: Helena Wilhelmina Springorum
   person_id: helena_wilhelmina_springorum_1808
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_overlijden_helena_wilhelmina_1854
+    location: BS Overlijden Amsterdam 1854 (29 sept. 1854, aangifte 30 sept.)
+  - source_id: scan_huwelijk_kappelhoff_springorum_1834
+    location: BS Huwelijken Amsterdam 1834 (7 mei 1834)
   - source_id: gedcom_springorum_2026
     location: FAM @F0040@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_overlijden_helena_wilhelmina_1854
+  location: BS Overlijden Amsterdam 1854 (29 sept. 1854, aangifte 30 sept.)
+- source_id: scan_huwelijk_kappelhoff_springorum_1834
+  location: BS Huwelijken Amsterdam 1834 (7 mei 1834)
 - source_id: gedcom_springorum_2026
   location: INDI @I0106@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0106@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0106@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

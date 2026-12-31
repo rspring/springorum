@@ -10,8 +10,8 @@ estimated_generation:
   value: 7
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~7) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~7) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1850-01-07'
   last_mention: '1913-12-07'
@@ -23,18 +23,30 @@ vital_events:
 parents:
 - person_id: gerardus_hendricus_springorum_1816
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_overlijden_johannes_1913
+    location: BS Overlijden Baarn 1913, No. 103 (7 dec. 1913, aangifte 8 dec.)
+  - source_id: scan_huwelijk_johannes_bohm_1893
+    location: BS Huwelijken Baarn 1893, No. 27 (16 juni 1893)
+  - source_id: scan_huwelijk_johannes_bohm_1873
+    location: BS Huwelijken Amsterdam 1873 (15 mei 1873)
   - source_id: gedcom_springorum_2026
     location: FAM @F0010@ / INDI @I0036@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 - person_id: gezina_pronk_1820
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_overlijden_johannes_1913
+    location: BS Overlijden Baarn 1913, No. 103 (7 dec. 1913, aangifte 8 dec.)
+  - source_id: scan_huwelijk_johannes_bohm_1893
+    location: BS Huwelijken Baarn 1893, No. 27 (16 juni 1893)
+  - source_id: scan_huwelijk_johannes_bohm_1873
+    location: BS Huwelijken Amsterdam 1873 (15 mei 1873)
   - source_id: gedcom_springorum_2026
     location: FAM @F0010@ / INDI @I0036@
   - source_id: springorum_nl_website
@@ -42,21 +54,45 @@ parents:
 spouses:
 - name: Maria Brigitta Böhm
   person_id: maria_brigitta_bohm_1828
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_overlijden_johannes_1913
+    location: BS Overlijden Baarn 1913, No. 103 (7 dec. 1913, aangifte 8 dec.)
+  - source_id: scan_overlijden_maria_brigitta_bohm_1893
+    location: BS Overlijden Baarn 1893, No. 28 (16 feb. 1893)
+  - source_id: scan_huwelijk_johannes_bohm_1873
+    location: BS Huwelijken Amsterdam 1873 (15 mei 1873)
   - source_id: gedcom_springorum_2026
     location: FAM @F0029@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 - name: Maria Theresia Lucia Böhm
   person_id: maria_theresia_lucia_bohm_1857
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_overlijden_johannes_1913
+    location: BS Overlijden Baarn 1913, No. 103 (7 dec. 1913, aangifte 8 dec.)
+  - source_id: scan_huwelijk_johannes_bohm_1893
+    location: BS Huwelijken Baarn 1893, No. 27 (16 juni 1893)
   - source_id: gedcom_springorum_2026
     location: FAM @F0030@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_overlijden_johannes_1913
+  location: BS Overlijden Baarn 1913, No. 103 (7 dec. 1913, aangifte 8 dec.)
+- source_id: scan_overlijden_maria_brigitta_bohm_1893
+  location: BS Overlijden Baarn 1893, No. 28 (16 feb. 1893)
+- source_id: scan_huwelijk_van_veen_springorum_1874
+  location: BS Huwelijken Amsterdam 1874 (12 nov. 1874)
+- source_id: scan_huwelijk_johannes_bohm_1893
+  location: BS Huwelijken Baarn 1893, No. 27 (16 juni 1893)
+- source_id: scan_huwelijk_johannes_bohm_1873
+  location: BS Huwelijken Amsterdam 1873 (15 mei 1873)
+- source_id: scan_huwelijk_gerardus_borghols_1880
+  location: BS Huwelijken Amsterdam 1880, No. 2310 (18 nov. 1880)
+- source_id: scan_geboorte_johannes_franciscus_1895
+  location: BS Geboorten Baarn 1895, No. 18 (27 jan. 1895)
 - source_id: scan_huwelijk_adrianus_collet_1882
   location: BS Huwelijken Amsterdam 1882, No. 1611 (getuige bij broer Adrianus Johannes)
 - source_id: gedcom_springorum_2026

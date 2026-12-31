@@ -6,13 +6,15 @@ date:
   value: '1974-02-15'
   precision: exact
   date_end: null
-  raw_text: 15 FEB 1974
+  raw_text: A 15 feb 74 (overl. 15 feb. 1974)
 place: null
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_johannes_henricus_1915
+  location: Archiefkaart 6-71 (2e ex., J.H.J.M. Springorum 1915)
 - source_id: gedcom_springorum_2026
   location: INDI @I0703@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0703@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0703@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

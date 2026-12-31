@@ -11,8 +11,8 @@ estimated_generation:
   value: 6
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~6) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~6) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1813-01-30'
   last_mention: '1813-07-14'
@@ -27,6 +27,8 @@ parents:
   status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_overlijden_gerrit_1813
+    location: BS Overlijden Amsterdam 1813, fol. 62 (14 juli 1813, aangifte 15 juli)
   - source_id: scan_geboorte_gerhardus_1813
     location: BS Geboorten Amsterdam 1813, fol. 77v (30 jan. 1813)
 - person_id: elisabeth_bugge_1778
@@ -34,10 +36,14 @@ parents:
   status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_overlijden_gerrit_1813
+    location: BS Overlijden Amsterdam 1813, fol. 62 (14 juli 1813, aangifte 15 juli)
   - source_id: scan_geboorte_gerhardus_1813
     location: BS Geboorten Amsterdam 1813, fol. 77v (30 jan. 1813)
 spouses: []
 sources:
+- source_id: scan_overlijden_gerrit_1813
+  location: BS Overlijden Amsterdam 1813, fol. 62 (14 juli 1813, aangifte 15 juli)
 - source_id: scan_geboorte_gerhardus_1813
   location: BS Geboorten Amsterdam 1813, fol. 77v (30 jan. 1813)
 - source_id: gedcom_springorum_2026

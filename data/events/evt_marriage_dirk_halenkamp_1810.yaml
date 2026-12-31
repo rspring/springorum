@@ -9,11 +9,14 @@ date:
   date_end: null
   raw_text: 20 JUL 1810
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_ondertrouw_halenkamp_springorum_1810
+  location: DTB Ondertrouw Amsterdam, p. 440 (20 juli 1810)
 - source_id: gedcom_springorum_2026
   location: FAM @F0039@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0039@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: 'Overgenomen uit GEDCOM (FAM @F0039@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016). Ondertrouw op ''den 20: van Hooimaand [juli] 1810'', geassisteerd door haar vader
+  Willem Springorum, wedn. van Petronella Weijers.'

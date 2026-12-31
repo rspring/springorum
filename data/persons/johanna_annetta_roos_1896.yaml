@@ -26,16 +26,20 @@ parents: []
 spouses:
 - name: Johannes Cornelis Petrus Springorum
   person_id: johannes_cornelis_petrus_springorum_1892
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_johannes_roos_1922
+    location: BS Huwelijken Amsterdam 1922, No. 444
   - source_id: gedcom_springorum_2026
     location: FAM @F0119@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_huwelijk_johannes_roos_1922
+  location: BS Huwelijken Amsterdam 1922, No. 444 (22 juni 1922)
 - source_id: gedcom_springorum_2026
   location: INDI @I0181@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0181@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0181@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

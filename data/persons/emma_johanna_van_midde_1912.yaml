@@ -10,8 +10,8 @@ estimated_generation:
   value: 9
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Petrus Gijsbertus Springorum (generatie ~9 ±1 in tak henrichenburg_nl);
-    geen bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Petrus Gijsbertus Springorum (generatie ~9 ±1 in tak henrichenburg_nl); geen
+    bloedverwant van Reinhard (0).
 active_period:
   first_mention: '1912-12-09'
   last_mention: '1998-10-12'
@@ -31,9 +31,11 @@ spouses:
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_geboorte_emma_johanna_van_midde_1912
+  location: BS Geboorten 's-Gravenhage 1912, No. 6612 (9 dec. 1912)
 - source_id: gedcom_springorum_2026
   location: INDI @I0166@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0166@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0166@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

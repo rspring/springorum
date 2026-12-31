@@ -3,16 +3,19 @@ event_type: birth
 person_ids:
 - gezina_pronk_1820
 date:
-  value: '1820-01-08'
+  value: '1820-01-10'
   precision: exact
   date_end: null
-  raw_text: 8 JAN 1820
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: Geesje Pronk, geboren den tienden dezer [10 januari 1820]
+place: Amsterdam
+status: proven_primary
 sources:
+- source_id: scan_geboorte_geesje_pronk_1820
+  location: BS Geboorten Amsterdam 1820, fol. 29 (aangifte 11 jan. 1820)
 - source_id: gedcom_springorum_2026
   location: INDI @I0018@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0018@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0018@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016). Gecorrigeerd van 8 jan. 1820 (GEDCOM/bestandsnaam) naar 10 jan. 1820 op basis
+  van primaire geboorteakte fol. 29 ('den tienden dezer', aangifte 11 jan.).

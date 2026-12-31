@@ -8,11 +8,15 @@ date:
   date_end: null
   raw_text: 22 AUG 1911
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_geboorte_catharina_1911
+  location: BS Geboorten Amsterdam 1911, No. 8988 (22 aug. 1911)
+- source_id: scan_archiefkaart_catharina_1911
+  location: Archiefkaart 16-49v (C.A.J. Springorum)
 - source_id: gedcom_springorum_2026
   location: INDI @I0668@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0668@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0668@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

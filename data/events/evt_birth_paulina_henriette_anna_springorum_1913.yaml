@@ -8,11 +8,13 @@ date:
   date_end: null
   raw_text: 3 JAN 1913
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_geboorte_paulina_1913
+  location: BS Geboorten Amsterdam 1913, No. 98 (3 jan. 1913)
 - source_id: gedcom_springorum_2026
   location: INDI @I0168@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0168@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0168@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

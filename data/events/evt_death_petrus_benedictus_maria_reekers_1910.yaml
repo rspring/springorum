@@ -6,13 +6,15 @@ date:
   value: '1992-02-11'
   precision: exact
   date_end: null
-  raw_text: 11 FEB 1992
+  raw_text: overl. 11 feb. 1992 Amsterdam (Akte 2AA1036)
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_reekers_1910
+  location: Archiefkaart 17-26 (P.B.M. Reekers)
 - source_id: gedcom_springorum_2026
   location: INDI @I0669@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0669@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0669@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

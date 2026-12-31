@@ -24,16 +24,22 @@ parents: []
 spouses:
 - name: Elisabeth Johanna Maria Springorum
   person_id: elisabeth_johanna_maria_springorum_1916
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_archiefkaart_morssink_1914
+    location: Archiefkaart 7-20v (H.P.M. Morssink)
   - source_id: gedcom_springorum_2026
     location: FAM @F0111@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_archiefkaart_elisabeth_johanna_1916
+  location: Archiefkaart 19-30v (E.J.M. Springorum)
+- source_id: scan_archiefkaart_morssink_1914
+  location: Archiefkaart 7-20v (H.P.M. Morssink)
 - source_id: gedcom_springorum_2026
   location: INDI @I0690@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0690@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0690@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

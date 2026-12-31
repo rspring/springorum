@@ -9,11 +9,19 @@ date:
   date_end: null
   raw_text: 19 JUN 1929
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_huwelijk_johannes_van_der_torren_1929
+  location: BS Huwelijken Amsterdam 1929, No. 322 (19 juni 1929)
+- source_id: scan_archiefkaart_van_der_torren_1905
+  location: Archiefkaart 10-4 (J.W. van der Torren)
+- source_id: scan_archiefkaart_johannes_gerardus_1904
+  location: Archiefkaart 14-26 (J.G.M. Springorum 1904)
+- source_id: scan_archiefkaart_collet_1861
+  location: Archiefkaart accBS 2-9 (M.C.E. Collet)
 - source_id: gedcom_springorum_2026
   location: FAM @F0049@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0049@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (FAM @F0049@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

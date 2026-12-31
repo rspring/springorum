@@ -8,11 +8,13 @@ date:
   date_end: null
   raw_text: 15 NOV 1828
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_geboorte_maria_brigitta_bohm_1828
+  location: BS Geboorten Amsterdam 1828 (15 nov. 1828)
 - source_id: gedcom_springorum_2026
   location: INDI @I0171@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0171@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0171@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

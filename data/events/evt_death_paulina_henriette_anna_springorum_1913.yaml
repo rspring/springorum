@@ -7,12 +7,14 @@ date:
   precision: exact
   date_end: null
   raw_text: 30 AUG 1934
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+place: Amsterdam
+status: proven_primary
 sources:
+- source_id: scan_overlijden_paulina_1934
+  location: BS Overlijden Amsterdam 1934, No. 4549, fol. 82 (30 aug. 1934)
 - source_id: gedcom_springorum_2026
   location: INDI @I0168@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0168@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0168@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

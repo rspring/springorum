@@ -48,6 +48,8 @@ spouses:
   - source_id: scan_boetes_trouwen_willem_1776
     location: Cassa Debet 1 mei 1776, fol. 67 (Buijksloot, ƒ 6)
 sources:
+- source_id: scan_ondertrouw_halenkamp_springorum_1810
+  location: DTB Ondertrouw Amsterdam, p. 440 (20 juli 1810)
 - source_id: scan_begraven_pietronella_weijers_1801
   location: DTB Begraven Amsterdam, p. 71/72 (echtgenoot van Pietronella Weijer)
 - source_id: scan_boetes_trouwen_willem_1776

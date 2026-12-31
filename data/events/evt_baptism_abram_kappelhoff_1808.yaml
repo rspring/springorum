@@ -1,0 +1,18 @@
+id: evt_baptism_abram_kappelhoff_1808
+event_type: baptism
+person_ids:
+- abram_kappelhoff_1808
+date:
+  value: '1808-10-30'
+  precision: exact
+  date_end: null
+  raw_text: ged[oopt] Westerkerk 30 October 1808
+place: Amsterdam (Westerkerk)
+status: proven_primary
+sources:
+- source_id: scan_huwelijk_kappelhoff_springorum_1834
+  location: BS Huwelijken Amsterdam 1834 (7 mei 1834)
+- source_id: gedcom_springorum_2026
+  location: INDI @I0106@
+notes: Gecorrigeerd van 'birth' naar 'baptism' op basis van BS Huwelijksakte 7 mei 1834 ('ged. Westerkerk 30 October
+  1808').

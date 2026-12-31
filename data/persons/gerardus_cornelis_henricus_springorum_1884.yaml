@@ -10,8 +10,8 @@ estimated_generation:
   value: 8
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~8) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~8) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1884-04-12'
   last_mention: '1962-06-28'
@@ -26,6 +26,8 @@ parents:
   status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_archiefkaart_gerardus_cornelis_1884
+    location: Archiefkaart BS 3-156v (G.C.H. Springorum)
   - source_id: scan_huwelijk_gerardus_vloothuis_1910
     location: BS Huwelijken Amsterdam 1910, No. 321 (19 mei 1910)
 - person_id: maria_elisabeth_borghols_1857
@@ -33,6 +35,8 @@ parents:
   status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_archiefkaart_gerardus_cornelis_1884
+    location: Archiefkaart BS 3-156v (G.C.H. Springorum)
   - source_id: scan_huwelijk_gerardus_vloothuis_1910
     location: BS Huwelijken Amsterdam 1910, No. 321 (19 mei 1910)
 spouses:
@@ -43,6 +47,22 @@ spouses:
   - source_id: scan_huwelijk_gerardus_vloothuis_1910
     location: BS Huwelijken Amsterdam 1910, No. 321 (19 mei 1910)
 sources:
+- source_id: scan_archiefkaart_vloothuis_1888
+  location: Archiefkaart BS 8.181v (J.M.H. Vloothuis)
+- source_id: scan_archiefkaart_simon_willem_1926
+  location: Archiefkaart BS 3-81v (S.W.J.M. Springorum 1926)
+- source_id: scan_archiefkaart_johannes_henricus_1915
+  location: Archiefkaart 6-71 (2e ex., J.H.J.M. Springorum 1915)
+- source_id: scan_archiefkaart_henricus_1912
+  location: Archiefkaart 9-82 (H.G.M. Springorum 1912)
+- source_id: scan_archiefkaart_henrica_1918
+  location: Archiefkaart 19-35v (H.G.M. Springorum)
+- source_id: scan_archiefkaart_gerardus_cornelis_1884
+  location: Archiefkaart BS 3-156v (G.C.H. Springorum)
+- source_id: scan_archiefkaart_elisabeth_henrica_1920
+  location: Archiefkaart 19-54v (E.H.M. Springorum)
+- source_id: scan_huwelijk_johannes_roos_1922
+  location: BS Huwelijken Amsterdam 1922, No. 444 (22 juni 1922)
 - source_id: scan_huwelijk_gerardus_vloothuis_1910
   location: BS Huwelijken Amsterdam 1910, No. 321 (19 mei 1910)
 - source_id: gedcom_springorum_2026

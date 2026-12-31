@@ -8,11 +8,13 @@ date:
   date_end: null
   raw_text: 21 FEB 1927
 place: null
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_adrianus_johannes_1917_verwijzing
+  location: Verwijzingskaart BZ 113 / 3274-81
 - source_id: gedcom_springorum_2026
   location: INDI @I0400@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0400@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0400@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

@@ -11,8 +11,8 @@ estimated_generation:
   value: 7
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Gerardus Johannes Springorum (generatie ~7 ±1 in tak henrichenburg_nl);
-    geen bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Gerardus Johannes Springorum (generatie ~7 ±1 in tak henrichenburg_nl); geen
+    bloedverwant van Reinhard (0).
 active_period:
   first_mention: '1857-10-25'
   last_mention: '1880-11-18'
@@ -25,16 +25,24 @@ parents: []
 spouses:
 - name: Gerardus Johannes Springorum
   person_id: gerardus_johannes_springorum_1845
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_gerardus_borghols_1880
+    location: BS Huwelijken Amsterdam 1880, No. 2310 (18 nov. 1880)
   - source_id: gedcom_springorum_2026
     location: FAM @F0113@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_huwelijk_gerardus_borghols_1880
+  location: BS Huwelijken Amsterdam 1880, No. 2310 (18 nov. 1880)
+- source_id: scan_archiefkaart_gerardus_cornelis_1884
+  location: Archiefkaart BS 3-156v (G.C.H. Springorum)
+- source_id: scan_huwelijk_johannes_roos_1922
+  location: BS Huwelijken Amsterdam 1922, No. 444 (22 juni 1922)
 - source_id: gedcom_springorum_2026
   location: INDI @I0177@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0177@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0177@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

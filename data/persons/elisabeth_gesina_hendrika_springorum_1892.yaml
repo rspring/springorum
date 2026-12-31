@@ -11,8 +11,8 @@ estimated_generation:
   value: 8
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~8) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~8) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1892-01-23'
   last_mention: '1975-06-29'
@@ -24,18 +24,26 @@ vital_events:
 parents:
 - person_id: adrianus_johannes_springorum_1854
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_huwelijk_wallis_springorum_1920
+    location: BS Huwelijken Amsterdam 1920, No. 1030 (18 nov. 1920)
+  - source_id: scan_archiefkaart_collet_1861
+    location: Archiefkaart accBS 2-9 (M.C.E. Collet)
   - source_id: gedcom_springorum_2026
     location: FAM @F0008@ / INDI @I0028@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 - person_id: maria_catharina_eva_collet_1861
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_huwelijk_wallis_springorum_1920
+    location: BS Huwelijken Amsterdam 1920, No. 1030 (18 nov. 1920)
+  - source_id: scan_archiefkaart_collet_1861
+    location: Archiefkaart accBS 2-9 (M.C.E. Collet)
   - source_id: gedcom_springorum_2026
     location: FAM @F0008@ / INDI @I0028@
   - source_id: springorum_nl_website
@@ -43,16 +51,28 @@ parents:
 spouses:
 - name: Jan Wallis
   person_id: jan_wallis_1889
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_wallis_springorum_1920
+    location: BS Huwelijken Amsterdam 1920, No. 1030 (18 nov. 1920)
+  - source_id: scan_archiefkaart_elisabeth_1892
+    location: Archiefkaart 1-80v (E.G.H. Springorum)
   - source_id: gedcom_springorum_2026
     location: FAM @F0023@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_huwelijk_wallis_springorum_1920
+  location: BS Huwelijken Amsterdam 1920, No. 1030 (18 nov. 1920)
+- source_id: scan_archiefkaart_elisabeth_1892
+  location: Archiefkaart 1-80v (E.G.H. Springorum)
+- source_id: scan_gezinskaart_adrianus_johannes_1854
+  location: Gezinskaart 1893–1939, Deel 2263/33 (Westerstraat 231)
+- source_id: scan_archiefkaart_collet_1861
+  location: Archiefkaart accBS 2-9 (M.C.E. Collet)
 - source_id: gedcom_springorum_2026
   location: INDI @I0028@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0028@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0028@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

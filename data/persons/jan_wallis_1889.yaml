@@ -24,16 +24,24 @@ parents: []
 spouses:
 - name: Elisabeth Gesina Hendrika Springorum
   person_id: elisabeth_gesina_hendrika_springorum_1892
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_wallis_springorum_1920
+    location: BS Huwelijken Amsterdam 1920, No. 1030 (18 nov. 1920)
+  - source_id: scan_archiefkaart_elisabeth_1892
+    location: Archiefkaart 1-80v (E.G.H. Springorum)
   - source_id: gedcom_springorum_2026
     location: FAM @F0023@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_huwelijk_wallis_springorum_1920
+  location: BS Huwelijken Amsterdam 1920, No. 1030 (18 nov. 1920)
+- source_id: scan_archiefkaart_elisabeth_1892
+  location: Archiefkaart 1-80v (E.G.H. Springorum)
 - source_id: gedcom_springorum_2026
   location: INDI @I0089@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0089@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0089@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

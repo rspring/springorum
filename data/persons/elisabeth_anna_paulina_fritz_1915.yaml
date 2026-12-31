@@ -24,16 +24,24 @@ parents: []
 spouses:
 - name: Johannes Henricus Joseph Maria Springorum
   person_id: johannes_henricus_joseph_maria_springorum_1915
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_archiefkaart_gerardus_cornelis_1884
+    location: Archiefkaart BS 3-156v (G.C.H. Springorum)
   - source_id: gedcom_springorum_2026
     location: FAM @F0201@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_archiefkaart_johannes_henricus_1915
+  location: Archiefkaart 6-71 (2e ex., J.H.J.M. Springorum 1915)
+- source_id: scan_archiefkaart_johanna_maria_aletta_1945
+  location: Archiefkaart 4-366 (J.M.A. Springorum 1945)
+- source_id: scan_archiefkaart_gerardus_cornelis_1884
+  location: Archiefkaart BS 3-156v (G.C.H. Springorum)
 - source_id: gedcom_springorum_2026
   location: INDI @I0345@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0345@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0345@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

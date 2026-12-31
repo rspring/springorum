@@ -10,6 +10,8 @@ date:
 place: Amsterdam
 status: proven_primary
 sources:
+- source_id: scan_archiefkaart_kattenbelt_1888
+  location: Archiefkaart 7-7v (M.W.A. Kattenbelt)
 - source_id: scan_overlijden_maria_kattenbelt_1971
   location: BS Overlijden Amsterdam 1971, p. 46, No. 268
 - source_id: gedcom_springorum_2026

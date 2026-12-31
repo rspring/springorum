@@ -30,6 +30,36 @@ spouses:
   - source_id: scan_overlijden_arnoldus_1945
     location: BS Overlijden Amsterdam 1945, No. 168 (echtgenoot van M.W.A. Kattenbelt)
 sources:
+- source_id: scan_overlijden_paulina_1934
+  location: BS Overlijden Amsterdam 1934, No. 4549, fol. 82 (30 aug. 1934)
+- source_id: scan_huwelijk_petrus_oldenboom_1934
+  location: BS Huwelijken Amsterdam 1934, No. 599, fol. 46 (3 okt. 1934)
+- source_id: scan_geboorte_paulina_1913
+  location: BS Geboorten Amsterdam 1913, No. 98 (3 jan. 1913)
+- source_id: scan_geboorte_johan_franciscus_1919
+  location: BS Geboorten Amsterdam 1919, No. 12248 (14 dec. 1919)
+- source_id: scan_geboorte_elisabeth_johanna_1916
+  location: BS Geboorten Amsterdam 1916, No. 11095 (23 sept. 1916)
+- source_id: scan_geboorte_catharina_1911
+  location: BS Geboorten Amsterdam 1911, No. 8988 (22 aug. 1911)
+- source_id: scan_geboorte_martha_gerarda_1921
+  location: BS Geboorten Zandvoort 1921, No. 65 (30 apr. 1921)
+- source_id: scan_geboorte_arnolda_1923
+  location: BS Geboorten Amsterdam 1923, No. 1764 (13 feb. 1923)
+- source_id: scan_bevolkingsregister_kattenbelt_1888
+  location: Bevolkingsregister Amsterdam 1874–1893, Deel 64 Blad 47
+- source_id: scan_archiefkaart_martha_1921
+  location: Archiefkaart No. 65 (M.G. Springorum 1921)
+- source_id: scan_archiefkaart_johan_franciscus_1919
+  location: Archiefkaart 22-27 (J.F.N. Springorum)
+- source_id: scan_archiefkaart_elisabeth_johanna_1916
+  location: Archiefkaart 19-30v (E.J.M. Springorum)
+- source_id: scan_archiefkaart_catharina_1911
+  location: Archiefkaart 16-49v (C.A.J. Springorum)
+- source_id: scan_archiefkaart_arnoldus_1887
+  location: Archiefkaart acc BS 12-86 (A.B.A. Springorum)
+- source_id: scan_archiefkaart_kattenbelt_1888
+  location: Archiefkaart 7-7v (M.W.A. Kattenbelt)
 - source_id: scan_overlijden_maria_kattenbelt_1971
   location: BS Overlijden Amsterdam 1971, p. 46, No. 268 (overl. 4 juni 1971)
 - source_id: scan_overlijden_arnoldus_1945

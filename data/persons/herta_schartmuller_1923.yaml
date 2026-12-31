@@ -25,16 +25,22 @@ parents: []
 spouses:
 - name: Simon Willem Joseph Maria Springorum
   person_id: simon_willem_joseph_maria_springorum_1926
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_archiefkaart_gerardus_cornelis_1884
+    location: Archiefkaart BS 3-156v (G.C.H. Springorum)
   - source_id: gedcom_springorum_2026
     location: FAM @F0206@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_archiefkaart_simon_willem_1926
+  location: Archiefkaart BS 3-81v (S.W.J.M. Springorum 1926)
+- source_id: scan_archiefkaart_gerardus_cornelis_1884
+  location: Archiefkaart BS 3-156v (G.C.H. Springorum)
 - source_id: gedcom_springorum_2026
   location: INDI @I0661@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0661@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0661@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

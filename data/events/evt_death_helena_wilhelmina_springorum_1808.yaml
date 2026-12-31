@@ -7,12 +7,14 @@ date:
   precision: exact
   date_end: null
   raw_text: 29 SEP 1854
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+place: Amsterdam
+status: proven_primary
 sources:
+- source_id: scan_overlijden_helena_wilhelmina_1854
+  location: BS Overlijden Amsterdam 1854 (29 sept. 1854, aangifte 30 sept.)
 - source_id: gedcom_springorum_2026
   location: INDI @I0053@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0053@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0053@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

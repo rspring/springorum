@@ -7,12 +7,14 @@ date:
   precision: exact
   date_end: null
   raw_text: 7 DEC 1913
-place: Baarn, Utrecht, Nederland
-status: secondary_only
+place: Baarn
+status: proven_primary
 sources:
+- source_id: scan_overlijden_johannes_1913
+  location: BS Overlijden Baarn 1913, No. 103 (7 dec. 1913, aangifte 8 dec.)
 - source_id: gedcom_springorum_2026
   location: INDI @I0036@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0036@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0036@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

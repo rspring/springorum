@@ -44,6 +44,20 @@ spouses:
   - source_id: scan_huwelijk_gerrit_pronk_1844
     location: BS Huwelijken Amsterdam 1844, No. 130 (29 mei 1844)
 sources:
+- source_id: scan_overlijden_johannes_1913
+  location: BS Overlijden Baarn 1913, No. 103 (7 dec. 1913, aangifte 8 dec.)
+- source_id: scan_overlijden_gerardus_fransiscus_1859
+  location: BS Overlijden Amsterdam 1859 (15 feb. 1859, aangifte 16 feb.)
+- source_id: scan_huwelijk_van_veen_springorum_1874
+  location: BS Huwelijken Amsterdam 1874 (12 nov. 1874)
+- source_id: scan_huwelijk_johannes_bohm_1893
+  location: BS Huwelijken Baarn 1893, No. 27 (16 juni 1893)
+- source_id: scan_huwelijk_johannes_bohm_1873
+  location: BS Huwelijken Amsterdam 1873 (15 mei 1873)
+- source_id: scan_huwelijk_gerardus_borghols_1880
+  location: BS Huwelijken Amsterdam 1880, No. 2310 (18 nov. 1880)
+- source_id: scan_geboorte_gerardus_johannes_1845
+  location: BS Geboorten Amsterdam 1845, blz. 27 (8 okt. 1845)
 - source_id: scan_overlijden_geesje_pronk_1865
   location: BS Overlijden Amsterdam 1865, blz. 62 (echtgenoot/aangever, 48 jr.)
 - source_id: scan_overlijden_elisabeth_bugge_1859

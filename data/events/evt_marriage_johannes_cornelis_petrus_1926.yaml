@@ -4,16 +4,19 @@ person_ids:
 - johannes_cornelis_petrus_springorum_1892
 - johanna_annetta_roos_1896
 date:
-  value: '1926-08-07'
-  precision: circa
+  value: '1922-06-22'
+  precision: exact
   date_end: null
-  raw_text: EST 7 AUG 1926
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: 22 juni 1922 — Johannes Cornelis Petrus Springorum (29 jr.) × Johanna Annetta Roos (26 jr.)
+place: Amsterdam
+status: proven_primary
 sources:
+- source_id: scan_huwelijk_johannes_roos_1922
+  location: BS Huwelijken Amsterdam 1922, No. 444 (22 juni 1922)
 - source_id: gedcom_springorum_2026
   location: FAM @F0119@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0119@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (FAM @F0119@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016). Gecorrigeerd van 'EST 7 AUG 1926' (GEDCOM) naar 22 juni 1922 op basis van BS Huwelijksakte
+  Amsterdam 1922 No. 444.

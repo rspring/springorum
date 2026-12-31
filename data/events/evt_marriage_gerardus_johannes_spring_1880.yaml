@@ -9,11 +9,13 @@ date:
   date_end: null
   raw_text: 18 NOV 1880
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_huwelijk_gerardus_borghols_1880
+  location: BS Huwelijken Amsterdam 1880, No. 2310 (18 nov. 1880)
 - source_id: gedcom_springorum_2026
   location: FAM @F0113@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0113@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (FAM @F0113@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

@@ -9,11 +9,14 @@ date:
   date_end: null
   raw_text: 20 NOV 1940
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_johannes_henricus_1915
+  location: Archiefkaart 6-71 (2e ex., J.H.J.M. Springorum 1915)
 - source_id: gedcom_springorum_2026
   location: FAM @F0201@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0201@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (FAM @F0201@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016). Op dit 2e ex. archiefkaart staat huwelijk 20 nov. 1940 (conform GEDCOM); op vaders
+  archiefkaart BS 3-156v staat daarentegen '20 Mrt 40' (te verifiëren via BS-huwelijksakte 1940).

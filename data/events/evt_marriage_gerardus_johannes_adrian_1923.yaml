@@ -9,11 +9,17 @@ date:
   date_end: null
   raw_text: 31 MAY 1923
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_huwelijk_gerardus_de_vries_1923
+  location: BS Huwelijken Amsterdam 1923, No. 368 (31 mei 1923)
+- source_id: scan_archiefkaart_gerardus_johannes_adrianus_1894
+  location: Archiefkaart 9-80v (G.J.A. Springorum 1894)
+- source_id: scan_archiefkaart_collet_1861
+  location: Archiefkaart accBS 2-9 (M.C.E. Collet)
 - source_id: gedcom_springorum_2026
   location: FAM @F0212@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0212@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (FAM @F0212@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

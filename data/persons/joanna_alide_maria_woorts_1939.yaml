@@ -5,6 +5,7 @@ names:
   call: Hanny
   variants:
   - Joanna Alide Maria Springorum
+  - Joanna Alida Maria Woorts
 sex: female
 branch: henrichenburg_nl
 generation: null
@@ -12,8 +13,8 @@ estimated_generation:
   value: 9
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Gerardus Johannes Springorum (generatie ~9 ±1 in tak henrichenburg_nl);
-    geen bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Gerardus Johannes Springorum (generatie ~9 ±1 in tak henrichenburg_nl); geen
+    bloedverwant van Reinhard (0).
 active_period:
   first_mention: '1939-09-30'
   last_mention: '2005-12-15'
@@ -26,16 +27,20 @@ parents: []
 spouses:
 - name: Gerardus Johannes Springorum
   person_id: gerardus_johannes_springorum_1937
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_archiefkaart_gerardus_johannes_1937
+    location: Archiefkaart 13-94 (G.J. Springorum 1937)
   - source_id: gedcom_springorum_2026
     location: FAM @F0051@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_archiefkaart_gerardus_johannes_1937
+  location: Archiefkaart 13-94 (G.J. Springorum 1937)
 - source_id: gedcom_springorum_2026
   location: INDI @I0075@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0075@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0075@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

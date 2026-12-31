@@ -24,16 +24,22 @@ parents: []
 spouses:
 - name: Henricus Gerardus Maria Springorum
   person_id: henricus_gerardus_maria_springorum_1912
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_archiefkaart_gerardus_cornelis_1884
+    location: Archiefkaart BS 3-156v (G.C.H. Springorum)
   - source_id: gedcom_springorum_2026
     location: FAM @F0200@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_archiefkaart_henricus_1912
+  location: Archiefkaart 9-82 (H.G.M. Springorum 1912)
+- source_id: scan_archiefkaart_gerardus_cornelis_1884
+  location: Archiefkaart BS 3-156v (G.C.H. Springorum)
 - source_id: gedcom_springorum_2026
   location: INDI @I0343@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0343@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0343@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

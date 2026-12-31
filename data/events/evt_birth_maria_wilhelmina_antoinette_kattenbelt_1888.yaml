@@ -8,11 +8,15 @@ date:
   date_end: null
   raw_text: 27 JUN 1888
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_bevolkingsregister_kattenbelt_1888
+  location: Bevolkingsregister Amsterdam 1874–1893, Deel 64 Blad 47
+- source_id: scan_archiefkaart_kattenbelt_1888
+  location: Archiefkaart 7-7v (M.W.A. Kattenbelt)
 - source_id: gedcom_springorum_2026
   location: INDI @I0014@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0014@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0014@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

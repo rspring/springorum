@@ -11,8 +11,8 @@ estimated_generation:
   value: 9
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Petrus Gijsbertus Springorum (generatie ~9 ±1 in tak henrichenburg_nl);
-    geen bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Petrus Gijsbertus Springorum (generatie ~9 ±1 in tak henrichenburg_nl); geen
+    bloedverwant van Reinhard (0).
 active_period:
   first_mention: '1910-09-10'
   last_mention: '1989-02-24'
@@ -25,16 +25,22 @@ parents: []
 spouses:
 - name: Petrus Gijsbertus Springorum
   person_id: petrus_gijsbertus_springorum_1915
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_petrus_oldenboom_1934
+    location: BS Huwelijken Amsterdam 1934, No. 599, fol. 46 (3 okt. 1934)
   - source_id: gedcom_springorum_2026
     location: FAM @F0002@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_huwelijk_petrus_oldenboom_1934
+  location: BS Huwelijken Amsterdam 1934, No. 599, fol. 46 (3 okt. 1934)
+- source_id: scan_geboorte_johanna_susanna_oldenboom_1910
+  location: BS Geboorten Amsterdam 1910, No. 9048 (10 sept. 1910)
 - source_id: gedcom_springorum_2026
   location: INDI @I0011@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0011@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0011@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

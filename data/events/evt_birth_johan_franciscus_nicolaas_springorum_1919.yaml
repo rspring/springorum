@@ -8,11 +8,15 @@ date:
   date_end: null
   raw_text: 14 DEC 1919
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_geboorte_johan_franciscus_1919
+  location: BS Geboorten Amsterdam 1919, No. 12248 (14 dec. 1919)
+- source_id: scan_archiefkaart_johan_franciscus_1919
+  location: Archiefkaart 22-27 (J.F.N. Springorum)
 - source_id: gedcom_springorum_2026
   location: INDI @I0625@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0625@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0625@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

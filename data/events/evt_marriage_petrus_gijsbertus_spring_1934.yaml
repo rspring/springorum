@@ -9,11 +9,14 @@ date:
   date_end: null
   raw_text: 3 OCT 1934
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_huwelijk_petrus_oldenboom_1934
+  location: BS Huwelijken Amsterdam 1934, No. 599, fol. 46 (3 okt. 1934)
 - source_id: gedcom_springorum_2026
   location: FAM @F0002@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0002@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: 'Overgenomen uit GEDCOM (FAM @F0002@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016). Kantmelding op huwelijksakte: huwelijk ontbonden bij vonnis Arrondissementsrechtbank
+  Arnhem 14 juni 1956, ingeschreven te Amsterdam 23 juni 1956.'

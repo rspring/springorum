@@ -3,16 +3,19 @@ event_type: burial
 person_ids:
 - gerhardus_hendricus_springorum_1809
 date:
-  value: '1811-07-27'
+  value: '1811-07-28'
   precision: exact
   date_end: null
-  raw_text: 27 JUL 1811
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: 28 Julij 1811 — Gerhardus Hendricus Springhoorn, N° 529, overl. 24 Julij, oud 1½ jaar
+place: Amsterdam
+status: proven_primary
 sources:
+- source_id: scan_begraven_gerhardus_hendricus_1811
+  location: DTB Begraafregister Amsterdam 1811, fol. 242 (zondag 28 juli 1811)
 - source_id: gedcom_springorum_2026
   location: INDI @I0924@ (BURIAL)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0924@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0924@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016). Gecorrigeerd van 27 juli 1811 (GEDCOM) naar 28 juli 1811 (zondag) op basis van
+  DTB Begraafregister fol. 242.

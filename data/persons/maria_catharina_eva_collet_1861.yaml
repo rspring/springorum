@@ -29,6 +29,28 @@ spouses:
   - source_id: scan_huwelijk_adrianus_collet_1882
     location: BS Huwelijken Amsterdam 1882, No. 1611 (3 aug. 1882)
 sources:
+- source_id: scan_huwelijk_johannes_van_der_torren_1929
+  location: BS Huwelijken Amsterdam 1929, No. 322 (19 juni 1929)
+- source_id: scan_huwelijk_gerardus_de_vries_1923
+  location: BS Huwelijken Amsterdam 1923, No. 368 (31 mei 1923)
+- source_id: scan_huwelijk_wallis_springorum_1920
+  location: BS Huwelijken Amsterdam 1920, No. 1030 (18 nov. 1920)
+- source_id: scan_huwelijk_petrus_munnen_1913
+  location: BS Huwelijken Amsterdam 1913, No. 246 (17 apr. 1913)
+- source_id: scan_archiefkaart_petrus_gijsbertus_1885
+  location: Archiefkaart 4-194 (P.G. Springorum 1885)
+- source_id: scan_archiefkaart_johannes_gerardus_1904
+  location: Archiefkaart 14-26 (J.G.M. Springorum 1904)
+- source_id: scan_archiefkaart_gerardus_johannes_adrianus_1894
+  location: Archiefkaart 9-80v (G.J.A. Springorum 1894)
+- source_id: scan_archiefkaart_elisabeth_1892
+  location: Archiefkaart 1-80v (E.G.H. Springorum)
+- source_id: scan_archiefkaart_arnoldus_1887
+  location: Archiefkaart acc BS 12-86 (A.B.A. Springorum)
+- source_id: scan_gezinskaart_adrianus_johannes_1854
+  location: Gezinskaart 1893–1939, Deel 2263/33 (Westerstraat 231)
+- source_id: scan_archiefkaart_collet_1861
+  location: Archiefkaart accBS 2-9 (M.C.E. Collet)
 - source_id: scan_huwelijk_adrianus_collet_1882
   location: BS Huwelijken Amsterdam 1882, No. 1611 (3 aug. 1882)
 - source_id: scan_overlijden_maria_collet_1943

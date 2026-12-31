@@ -6,13 +6,17 @@ date:
   value: '1965-06-27'
   precision: exact
   date_end: null
-  raw_text: 27 JUN 1965
+  raw_text: overl. 27 juni 1965 Amsterdam (Akte 6-222)
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_archiefkaart_van_der_torren_1905
+  location: Archiefkaart 10-4 (J.W. van der Torren)
+- source_id: scan_archiefkaart_johannes_gerardus_1904
+  location: Archiefkaart 14-26 (J.G.M. Springorum 1904)
 - source_id: gedcom_springorum_2026
   location: INDI @I0066@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0066@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0066@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

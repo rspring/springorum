@@ -8,11 +8,13 @@ date:
   date_end: null
   raw_text: 10 SEP 1910
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_geboorte_johanna_susanna_oldenboom_1910
+  location: BS Geboorten Amsterdam 1910, No. 9048 (10 sept. 1910)
 - source_id: gedcom_springorum_2026
   location: INDI @I0011@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0011@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0011@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).

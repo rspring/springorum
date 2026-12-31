@@ -8,11 +8,13 @@ date:
   date_end: null
   raw_text: 19 AUG 1857
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_geboorte_maria_theresia_lucia_bohm_1857
+  location: BS Geboorten Amsterdam 1857, blz. 91 (19 aug. 1857)
 - source_id: gedcom_springorum_2026
   location: INDI @I0068@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0068@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (INDI @I0068@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016).
