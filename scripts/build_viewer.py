@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -91,6 +92,42 @@ def extract_year(date_str: str | None) -> str | None:
         return None
     s = str(date_str).strip()
     return s[:4] if len(s) >= 4 and s[:4].isdigit() else None
+
+
+def build_display_name(names: dict[str, Any]) -> str:
+    """Build full display name including surname even when a short call name is set."""
+    call = str(names.get("call") or "").strip()
+    given = str(names.get("given") or "").strip()
+    surname = str(names.get("surname") or "").strip()
+
+    # Ignore placeholder surnames such as 'onbekend (conflict: ...)' in card titles
+    usable_surname = surname if (surname and not surname.lower().startswith("onbekend")) else ""
+
+    if not call:
+        return f"{given} {usable_surname}".strip() if usable_surname else given
+
+    if not usable_surname:
+        return call
+
+    # Already contains the surname (e.g. 'Sibylla Vasolt', 'Katharina Vasolt')
+    if usable_surname.lower() in call.lower():
+        return call
+
+    # If call ends with a contextual qualifier like '(koster Henrichenburg)', '(Kirchende)', '(1728)',
+    # place the surname before the qualifier; keep nickname parens like '(Lisbeth)' / '(Elske)' with given name.
+    m = re.match(r"^(.*?)\s+(\([^)]+\))$", call)
+    if m:
+        base, paren = m.group(1).strip(), m.group(2).strip()
+        if paren.lower() in ("(lisbeth)", "(elske)", "(agnes)"):
+            return f"{call} {usable_surname}"
+        return f"{base} {usable_surname} {paren}"
+
+    # Roman numerals or epithets like 'Johann I', 'Johann II', 'Johann der Ältere'
+    m_ep = re.match(r"^(\S+)\s+(I|II|III|der Ältere|der Jüngere)$", call)
+    if m_ep:
+        return f"{m_ep.group(1)} {usable_surname} {m_ep.group(2)}"
+
+    return f"{call} {usable_surname}"
 
 
 def normalize_iso_date(date_str: str | None) -> str | None:
@@ -265,7 +302,7 @@ def build_payload(project_root: Path) -> dict[str, Any]:
             if y:
                 years.add(y)
 
-        display_name = names.get("call") or f"{names.get('given', '')} {names.get('surname', '')}".strip()
+        display_name = build_display_name(names)
         full_name = f"{names.get('given', '')} {names.get('surname', '')}".strip()
         search_parts = [
             pid,
@@ -768,9 +805,14 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
 
   .node-name {
-    font-size: 12.5px;
+    font-size: 12.2px;
     font-weight: 700;
     fill: #0f172a;
+  }
+  .node-name-sub {
+    font-size: 11px;
+    font-weight: 600;
+    fill: #334155;
   }
   .node-dates {
     font-size: 10.5px;
@@ -1366,11 +1408,11 @@ function getHiddenPersons() {
 }
 
 // Layout geometry constants
-const CARD_W = 224;
-const CARD_H = 78;
-const COL_GAP = 64;
+const CARD_W = 244;
+const CARD_H = 86;
+const COL_GAP = 60;
 const SPOUSE_GAP = 44;
-const ROW_H = 152;
+const ROW_H = 160;
 const ISLAND_PAD_X = 36;
 const ISLAND_PAD_TOP = 64;
 const ISLAND_PAD_BOT = 36;
@@ -1548,6 +1590,22 @@ function svgEl(tag, attrs = {}, text = null) {
 
 function truncate(str, max) {
   return str && str.length > max ? str.slice(0, max - 1) + "…" : (str || "");
+}
+
+function wrapCardName(str, maxLine = 27) {
+  const s = (str || "").trim();
+  if (s.length <= maxLine) return [s];
+  // Prefer splitting cleanly before a trailing contextual parenthetical like '(koster Henrichenburg)'
+  const parenIdx = s.indexOf(" (");
+  if (parenIdx > 0 && parenIdx <= maxLine) {
+    return [s.slice(0, parenIdx), truncate(s.slice(parenIdx + 1), maxLine + 3)];
+  }
+  // Otherwise break at last space within maxLine
+  const cut = s.lastIndexOf(" ", maxLine);
+  if (cut > 0) {
+    return [s.slice(0, cut), truncate(s.slice(cut + 1), maxLine + 2)];
+  }
+  return [truncate(s, maxLine)];
 }
 
 function renderLegend() {
@@ -1956,26 +2014,47 @@ function renderGraph() {
       fill: isSpouse ? "#c084fc" : (islandAccentMap[p.island] || "#64748b"),
     }));
 
-    // Name
-    g.appendChild(svgEl("text", {
-      class: "node-name",
-      x: 15,
-      y: 24,
-    }, truncate(p.display_name, 25)));
-
-    // Dates (strictly labeled)
-    g.appendChild(svgEl("text", {
-      class: "node-dates",
-      x: 15,
-      y: 43,
-    }, truncate(p.date_summary, 31)));
-
-    // Generation label
-    g.appendChild(svgEl("text", {
-      class: "node-gen",
-      x: 15,
-      y: 62,
-    }, p.gen_label));
+    // Name (1 or 2 clean lines so surname 'Springorum' is never cut off)
+    const nameLines = wrapCardName(p.display_name, 27);
+    if (nameLines.length === 1) {
+      g.appendChild(svgEl("text", {
+        class: "node-name",
+        x: 15,
+        y: 25,
+      }, nameLines[0]));
+      g.appendChild(svgEl("text", {
+        class: "node-dates",
+        x: 15,
+        y: 47,
+      }, truncate(p.date_summary, 33)));
+      g.appendChild(svgEl("text", {
+        class: "node-gen",
+        x: 15,
+        y: 69,
+      }, p.gen_label));
+    } else {
+      g.appendChild(svgEl("text", {
+        class: "node-name",
+        x: 15,
+        y: 21,
+      }, nameLines[0]));
+      const secondIsParen = nameLines[1].startsWith("(");
+      g.appendChild(svgEl("text", {
+        class: secondIsParen ? "node-name-sub" : "node-name",
+        x: 15,
+        y: 36,
+      }, nameLines[1]));
+      g.appendChild(svgEl("text", {
+        class: "node-dates",
+        x: 15,
+        y: 55,
+      }, truncate(p.date_summary, 33)));
+      g.appendChild(svgEl("text", {
+        class: "node-gen",
+        x: 15,
+        y: 73,
+      }, p.gen_label));
+    }
 
     // Distinct Partner / Echtgenote badge at bottom-right of spouse cards
     if (isSpouse) {
