@@ -885,7 +885,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     fill: #faf5ff;
     stroke: #c084fc;
     stroke-width: 1.5;
-    stroke-dasharray: 4 3;
   }
   .node-group.spouse-node:hover .node-card {
     stroke: #9333ea;
@@ -1166,7 +1165,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     font-weight: 600;
     color: #6b21a8;
     background: #faf5ff;
-    border: 1px dashed #d8b4fe;
+    border: 1px solid #d8b4fe;
     padding: 1px 7px;
     border-radius: 999px;
     cursor: pointer;
@@ -1275,7 +1274,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     gap: 6px;
     padding: 5px 10px;
     border-radius: 999px;
-    border: 1px dashed #d8b4fe;
+    border: 1px solid #d8b4fe;
     background: #faf5ff;
     font-size: 12px;
     font-weight: 500;
