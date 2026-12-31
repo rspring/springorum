@@ -1,0 +1,50 @@
+id: johannes_springorum_1625
+names:
+  given: Johannes
+  surname: Springorum
+  call: Pastor Johannes
+  variants:
+  - Johann Springorum
+  - Johannis Springorum
+sex: male
+branch: dortmund_kirchende
+generation: 1
+estimated_generation: null
+active_period:
+  first_mention: '1625-07-15'
+  last_mention: '1694-02-11'
+vital_events:
+  birth: null
+  baptism: evt_baptism_johannes_1625
+  death: evt_death_johannes_1694
+  burial: null
+parents:
+- person_id: reinhard_springorum_1593
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_johannes_1625
+    location: Taufregister St. Nicolai 15 juli 1625
+  - source_id: hoefken_1932_vol1
+    location: PDF 44 / p. 31
+spouses:
+- name: Onbekend (website noemt Clara Reinermann — onbevestigd conflict)
+  person_id: null
+  status: conflict
+  claim_id: clm_johannes_spouse_clara_reinermann
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: PDF 48–50 / pp. 35–37
+  - source_id: springorum_nl_website
+    location: /people/johannes_springorum_1625/
+sources:
+- source_id: scan_doop_johannes_1625
+  location: 15 juli 1625
+- source_id: scan_grabplatte_johannes_1694
+  location: 11 feb. 1694
+- source_id: hoefken_1932_vol1
+  location: PDF 46–50 / pp. 33–37
+- source_id: bauks_1980_pfarrer
+  location: PDF 511 / p. 483, nr. 5988
+notes: Luthers pastoor in Kirchende (1660/1661–1694). 15 juli 1625 is doopdatum, geen geboortedatum.

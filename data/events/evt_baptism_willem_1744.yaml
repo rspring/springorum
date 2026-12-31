@@ -1,0 +1,18 @@
+id: evt_baptism_willem_1744
+event_type: baptism
+person_ids:
+- joan_wilhelm_springorum_1744
+date:
+  value: '1744-11-23'
+  precision: exact
+  date_end: null
+  raw_text: gedoopt 23 november 1744
+place: Henrichenburg (St. Lambertus)
+status: proven_primary
+sources:
+- source_id: scan_doop_willem_1744
+  location: KB001b_2, 23 nov. 1744
+- source_id: matricula_henrichenburg_kb001b2
+  location: '1744-11-23'
+notes: 'Doopdatum twee dagen na geboorte (21 nov. 1744). Let op: Engelse tekst op website bevat foutief
+  het transcript van Barend (1742).'

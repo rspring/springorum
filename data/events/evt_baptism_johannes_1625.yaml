@@ -1,0 +1,17 @@
+id: evt_baptism_johannes_1625
+event_type: baptism
+person_ids:
+- johannes_springorum_1625
+date:
+  value: '1625-07-15'
+  precision: exact
+  date_end: null
+  raw_text: Den 15. Julii [1625] getauft Johannis
+place: Dortmund (St. Nicolai)
+status: proven_primary
+sources:
+- source_id: scan_doop_johannes_1625
+  location: Taufregister St. Nicolai 1625
+- source_id: hoefken_1932_vol1
+  location: PDF 44 / p. 31
+notes: Strikt geregistreerd als doopdatum (baptism); geboortedatum is niet overgeleverd.

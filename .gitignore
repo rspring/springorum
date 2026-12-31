@@ -1,0 +1,30 @@
+# Grote binaire archiefbronnen, publicaties en transcripties
+resources/
+
+# Python caches & virtuele omgevingen
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Tijdelijke bestanden, back-ups & lockfiles
+*.tmp
+*.temp
+*.bak
+*.ori
+*.old
+*.swp
+*.swo
+*~
+.~lock.*
+
+# Besturingssysteem & editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

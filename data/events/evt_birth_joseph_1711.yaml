@@ -1,0 +1,16 @@
+id: evt_birth_joseph_1711
+event_type: birth
+person_ids:
+- johann_joseph_springorum_1711
+date:
+  value: '1711'
+  precision: year
+  date_end: null
+  raw_text: '1711'
+place: Henrichenburg
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26
+notes: Geboortejaar 1711 volgens Höfken I; nog primair te verifiëren indien ouder kerkboek beschikbaar
+  is.

@@ -1,0 +1,39 @@
+id: johann_heinrich_springorum_henrichenburg
+names:
+  given: Johann Heinrich
+  surname: Springorum
+  call: Johann Heinrich (koster Henrichenburg)
+  variants:
+  - Johan Henrich Springorum
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 2
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Katholiek koster in Henrichenburg (vermeld 1725), vader van Johann Joseph (geb. 1711). Gelijkstelling
+    met zoon van Pastor Johannes is onbewezen (conflict).
+active_period:
+  first_mention: '1711'
+  last_mention: '1742-08-08'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Helena Herdinck
+  person_id: null
+  status: proven_primary
+  sources:
+  - source_id: scan_doop_barend_1742
+    location: Grootouders vermeld in doopakte 8 aug. 1742
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26
+- source_id: scan_doop_barend_1742
+  location: KB001b_2, 8 aug. 1742
+notes: Strikt gescheiden van johann_heinrich_springorum_kirchende zolang een primaire akte hun identiteit
+  niet bewijst.

@@ -1,0 +1,45 @@
+id: johann_schriver_dictus_springorum_1518
+names:
+  given: Johannes
+  surname: Schryver dictus Springhorum
+  variants:
+  - Johann Schriver genannt Springorum
+  - Joh. Schryver
+sex: male
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Burgemeester Bochum 1510, 1515, 1516; Werdener leenregister 1513/1518.
+active_period:
+  first_mention: '1510'
+  last_mention: '1518'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: nese_springorum_kaland
+  role: mother
+  status: hypothesis
+  claim_id: clm_nese_schriver_descent
+  sources:
+  - source_id: nap_1965_hoefken
+    location: PDF 9 / getypte p. 6
+spouses:
+- name: Anna von Eickel
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: nap_1965_hoefken
+    location: PDF 8 en PDF 10 / getypte p. 7
+sources:
+- source_id: nap_1965_hoefken
+  location: PDF 8–10
+- source_id: darpe_1_bochum
+  location: PDF 79 / p. 74
+notes: Naam en vrouw Anna von Eickel secundair ondersteund door NAP 1965; datering 1513 vs. 1518 en volledige
+  ouder-/kindkoppeling vragen primaire verificatie.

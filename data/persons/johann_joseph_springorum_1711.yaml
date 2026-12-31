@@ -1,0 +1,52 @@
+id: johann_joseph_springorum_1711
+names:
+  given: Johannes Josephus
+  surname: Springorum
+  call: Joseph
+  variants:
+  - Johann Josef Springorum
+  - Jan Joseph Springorum
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Geboren 1711, zoon van de Henrichenburgse koster Johann Heinrich; aansluiting op Reinhard hangt
+    af van clm_two_johann_heinrichs_identity.
+active_period:
+  first_mention: '1711'
+  last_mention: '1795-09-23'
+vital_events:
+  birth: evt_birth_joseph_1711
+  baptism: null
+  death: null
+  burial: evt_burial_joseph_1795
+parents:
+- person_id: johann_heinrich_springorum_henrichenburg
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_barend_1742
+    location: KB001b_2, 8 aug. 1742
+  - source_id: hoefken_1932_vol1
+    location: PDF 39 / p. 26
+spouses:
+- name: Anna Maria Stratmanns
+  person_id: null
+  status: proven_primary
+  sources:
+  - source_id: scan_doop_barend_1742
+    location: KB001b_2, 8 aug. 1742
+sources:
+- source_id: scan_begraven_joseph_1795
+  location: 23 sept. 1795
+- source_id: scan_doop_barend_1742
+  location: 8 aug. 1742
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 67 / p. 61
+notes: Koster en onderwijzer in Henrichenburg (opvolger van zijn vader). 23 september 1795 is begrafenisdatum.

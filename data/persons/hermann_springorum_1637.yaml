@@ -1,0 +1,36 @@
+id: hermann_springorum_1637
+names:
+  given: Hermann
+  surname: Springorum
+  variants:
+  - Hermann Springorum
+sex: male
+branch: dortmund_kirchende
+generation: 1
+estimated_generation: null
+active_period:
+  first_mention: '1637-04-06'
+  last_mention: '1637-09-02'
+vital_events:
+  birth: null
+  baptism: evt_baptism_hermann_1637
+  death: null
+  burial: evt_burial_hermann_1637
+parents:
+- person_id: reinhard_springorum_1593
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_hermann_1637
+    location: Taufregister St. Nicolai 6 apr. 1637
+  - source_id: hoefken_1932_vol1
+    location: PDF 45 / p. 32
+spouses: []
+sources:
+- source_id: scan_doop_hermann_1637
+  location: Taufregister St. Nicolai 1637
+- source_id: hoefken_1932_vol1
+  location: PDF 45 / p. 32
+notes: Stierf als baby van 5 maanden (begr. 2 sept. 1637). Niet te verwarren met notaris Philipp Hermann
+  in Bochum.

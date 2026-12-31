@@ -1,0 +1,47 @@
+id: johann_springorum_i_1534
+names:
+  given: Johann
+  surname: Springorum
+  call: Johann I
+  variants:
+  - Johan Springorum
+  - Johan Sprenger (1543)
+sex: male
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -2
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Burger van Bochum 1534, overleden kort vóór 20 maart 1565. Ouders niet bewezen in Höfken I.
+active_period:
+  first_mention: '1534'
+  last_mention: '1565-03-20'
+vital_events:
+  birth: null
+  baptism: null
+  death: evt_death_johann_i_before_1565
+  burial: null
+parents:
+- person_id: johann_schriver_dictus_springorum_1518
+  role: father
+  status: hypothesis
+  claim_id: clm_nese_schriver_descent
+  sources:
+  - source_id: nap_1965_hoefken
+    location: PDF 8–10
+spouses:
+- name: Margarete (Eluden / von der Hembecke)
+  person_id: margarete_wife_of_johann_i
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: PDF 21–24 / pp. 8–11
+  - source_id: nap_1965_hoefken
+    location: PDF 13 / p. 10
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 21–23 / pp. 8–10
+- source_id: symann_1925_wanne
+  location: Nr. 49 (PDF 34) & Nr. 85 (PDF 52)
+notes: 'Vader van zes kinderen: Anna, Johann II, Gerhard/Gert, Agnes, Sibertus en Dietrich.'

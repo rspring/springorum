@@ -1,0 +1,17 @@
+id: evt_burial_reinhard_1666
+event_type: burial
+person_ids:
+- reinhard_springorum_1593
+date:
+  value: '1666-09-27'
+  precision: exact
+  date_end: null
+  raw_text: 27. September 1666 (begraven)
+place: Dortmund (St. Nicolai)
+status: proven_primary
+sources:
+- source_id: scan_begraven_reinhard_1666
+  location: Begräbnisregister St. Nicolai 1666
+- source_id: hoefken_1932_vol1
+  location: PDF 43 / p. 30
+notes: Strikt geregistreerd als begrafenisdatum (burial), niet als exacte sterfdatum (death).

@@ -1,0 +1,491 @@
+meta:
+  project: "Springorum Genealogie"
+  version: "1.0"
+  created: "2026-12-31"
+  basis_report: "research/reports/Springorum_vergelijking_PDF_website.md"
+  priority_scale:
+    P1: "Kritiek — kernkoppelingen, identiteitsconflicten en hoogste onderzoeksrisico's"
+    P2: "Hoog — ernstige persoonsverwisselingen op website, bronconflicten en datumtypefouten"
+    P3: "Middel — takcorrecties, ontbrekende oorkonden en interne drukfouten in Höfken I/II"
+    P4: "Laag — redactionele omissies en aanvullende zijtakken"
+
+items:
+  - id: RB-001
+    priority: P1
+    status: open
+    category: lineage_conflict
+    title: "Sibertus–Reinhard relatie (vader vs. broer) & verwarring Hermann (1637) vs. Philipp Hermann"
+    related_persons:
+      - sibertus_springorum_bochum
+      - reinhard_springorum_1593
+      - hermann_springorum_1637
+      - philipp_hermann_springorum_bochum
+      - johann_springorum_ii_1569
+    related_claims:
+      - clm_sibertus_reinhard_relation
+      - clm_hermann_vs_philipp_hermann
+      - clm_sibertus_parent_johann_ii
+    summary: >
+      De website springorum.nl presenteert stadssecretaris Sibertus Springorum (†1636) in het
+      familieblok als vader van Reinhard Springorum (Stallmeister Dortmund, begr. 1666) en voegt
+      bovendien Reinhards zuigeling Hermann (ged. apr., begr. sept. 1637) samen met de Bochumse
+      notaris Philipp Hermann (burger 1650). NAP 1965 spreekt dit rechtstreeks tegen: daar wordt
+      Reinhard expliciet een BROER van Sibert genoemd ('einen Bruder des Sibert') en Philipp
+      Hermann een ZOON van Sibert.
+    conflicts_or_gaps:
+      - "Website familieblok (Sibertus -> Reinhard) botst rechtstreeks met NAP 1965 PDF 23/p. 18 (Reinhard = broer van Sibert)."
+      - "Website voegt Sibert I (1568), secretaris Sibert II (†1636) en Sibertus Iserlohn (1615) zonder bewijs samen."
+      - "Reinhards geboortejaar 1593 is niet primair of door Höfken bewezen; op de Sibertus-pagina staat bovendien foutief 1593–1660 i.p.v. 1666."
+      - "Reinhards zoon Hermann († sept. 1637) is ten onrechte samengevoegd met notaris Philipp Hermann (Bochum, burger 1650)."
+    local_sources_checked:
+      - "hoefken_1932_vol1 (PDF 32–34, 40–45 / pp. 19–21, 27–32)"
+      - "nap_1965_hoefken (PDF 20, 23 / getypte pp. 16, 18)"
+      - "brinkmann_1936_bochum (PDF 48 / p. 39 — noemt Sibert zoon van Johann op basis van stadsrekening 1620, citeert elders Höfken)"
+      - "scan_doop_hermann_1637 & scan_begraven_reinhard_1666"
+    external_sources_needed:
+      - "Mallinkrodt, Urkundenbuch Bd. 2, nrs. 685, 976 en 1124 (geciteerd in NAP 1965 PDF 23)"
+      - "Archiv Brünninghausen (Landesarchiv NRW / StA Münster)"
+      - "Bochumse stadsrekening van 1620 (geciteerd door Brinkmann p. 39)"
+      - "Begräbnisregister St. Nicolai Dortmund, 2 september 1637 (bevestiging begrafenis baby Hermann)"
+      - "Bochumer Bürgerbuch 1650 (burgerrecht Philipp Hermann)"
+    next_actions:
+      - "Raadpleeg Mallinkrodt Bd. 2 nrs. 685, 976, 1124 en Archiv Brünninghausen om te toetsen waarop Höfken in NAP 1965 de broerrelatie baseerde."
+      - "Verifieer de Bochumse stadsrekening van 1620 voor de koppeling Johann II -> Sibertus."
+      - "Houd Hermann (1637) en Philipp Hermann strikt gescheiden in zowel data/ als de website."
+    acceptance_criteria: >
+      Primaire akte die ondubbelzinnig vaststelt of Reinhard een zoon of broer van Sibertus (of
+      geen van beide) was, plus primaire verificatie van begrafenis Hermann (1637).
+
+  - id: RB-002
+    priority: P1
+    status: open
+    category: identity_conflict
+    title: "Splitsing en verificatie van de twee Johann Heinrichs (Kirchende vs. koster Henrichenburg)"
+    related_persons:
+      - johannes_springorum_1625
+      - johann_heinrich_springorum_kirchende
+      - johann_heinrich_springorum_henrichenburg
+      - johann_joseph_springorum_1711
+      - barend_springorum_1742
+      - joan_wilhelm_springorum_1744
+    related_claims:
+      - clm_two_johann_heinrichs_identity
+    summary: >
+      De website stelt zonder primair bewijs de lutherse zoon van Pastor Johannes (Johann Heinrich,
+      ∞ Sibilla Vasolt; geboorte, beroep en sterfdatum onbekend in Höfken II) gelijk aan de
+      katholieke koster Johann Heinrich in Henrichenburg (∞ Helena Herdinck, vader van Johann
+      Joseph 1711 -> Nederlandse tak). Deze koppeling draagt de volledige claim 'twaalf generaties
+      in ononderbroken lijn'.
+    conflicts_or_gaps:
+      - "Höfken II (pp. 7–8) meldt expliciet dat geboortejaar, beroep en sterfdatum van Pastor Johannes' zoon onbekend zijn; geen doop 1665 en geen tweede huwelijk."
+      - "Confessieverschil: lutherse predikantenzoon in Kirchende vs. katholieke koster/onderwijzer in Henrichenburg."
+      - "Höfken I (p. 26 n. 4) koppelt de Henrichenburgse koster eerder tentatively aan Johann Springorum in Herbern (1680)."
+      - "De doopakte van Barend (8 aug. 1742) bewijst Joseph -> Johann Heinrich & Helena Herdinck, maar NIET dat die Johann Heinrich de zoon van Pastor Johannes was."
+      - "MyHeritage DNA-match ondersteunt familieband maar bewijst niet deze specifieke persoonsgelijkstelling."
+    local_sources_checked:
+      - "hoefken_1932_vol1 (PDF 39, 49 / pp. 26, 36)"
+      - "hoefken_vol2_1700_1800 (PDF 13–14, 67–68 / pp. 7–8, 61–62)"
+      - "scan_doop_barend_1742 & matricula_henrichenburg_kb001b2"
+      - "myheritage_dna_2025"
+    external_sources_needed:
+      - "Kerkregisters Kirchende (Archion): zoeken naar doop Johann Heinrich (ca. 1665–1675) en eventueel overlijden/vertrek na Sibilla Vasolts dood (11 dec. 1704)"
+      - "Kerkregisters Henrichenburg / Castrop / Waltrop / Herbern (Matricula / Bistumsarchiv Münster): huwelijksakte Johann Heinrich × Helena Herdinck, doopakte Johann Joseph (ca. 1711) en overlijden koster Johann Heinrich"
+      - "Cl. Märk. Landesarchiv 209.2, Bl. 111 (enige archiefvoetnoot op Höfken II PDF 67)"
+    next_actions:
+      - "Houd beide Johann Heinrichs strikt als twee afzonderlijke records in data/persons/."
+      - "Zoek primair naar het huwelijk Johann Heinrich × Helena Herdinck en eventuele bekering/herkomstvermelding in Henrichenburg of Herbern."
+      - "Onderzoek aanvullende Y-DNA of triangulatie-matches tussen Nederlandse tak en bewezen nakomelingen van Caspar Reinhard / Bernhard Friedrich."
+    acceptance_criteria: >
+      Primaire akte (huwelijk, doop 1711, overlijden of archiefvermelding) die de herkomst van de
+      Henrichenburgse koster Johann Heinrich óf het verdere leven van Pastor Johannes' zoon vastlegt.
+
+  - id: RB-003
+    priority: P1
+    status: open
+    category: early_lineage_hypothesis
+    title: "Nese Springorum & vroege Schriver-lijn (1476–1534; Kaland & Werdener Lehnsregister 1513/1518)"
+    related_persons:
+      - johann_springorum_der_aeltere_1476
+      - nese_springorum_kaland
+      - johann_schriver_dictus_springorum_1518
+      - johann_springorum_i_1534
+    related_claims:
+      - clm_nese_schriver_descent
+    summary: >
+      De website vult het door Höfken I gesignaleerde bronnenhiaat tussen burgemeester Johann der
+      Ältere (1476) en Johann I (burger 1534) in met Nese Springorum × Johann Schriver II ->
+      Johann Schriver genannt Springorum × Anna von Eickel en noemt Nese ten onrechte 'proven /
+      securely identified'. NAP 1965 biedt wel latere secundaire steun voor Nese en Johannes
+      Schryver dictus Springhorum, maar acht de koppeling aan Johann der Ältere slechts 'waarschijnlijk'.
+    conflicts_or_gaps:
+      - "Wattenscheider Kaland (geciteerd in NAP 1965 PDF 9) is niet lokaal aanwezig; naam kind 'Perptua' heeft onzekere handcorrecties."
+      - "Werdener leenregister voor Johannes Schryver dictus Springhorum & Anna von Eickel: NAP PDF 8 geeft 1518, PDF 10 corrigeert 1518 handschriftelijk naar 1513."
+      - "Ouderkoppeling Johann Schriver dictus Springorum -> Johann I (1534) is niet primair bewezen."
+      - "Burgemeesterschap Schriver in Darpe I p. 74 (1510) en NAP PDF 9 (1510, 1515, 1516) bewijst geen aaneengesloten periode 1510–1517."
+    local_sources_checked:
+      - "hoefken_1932_vol1 (PDF 20–21 / pp. 7–8)"
+      - "nap_1965_hoefken (PDF 8–10 / getypte pp. 5–7)"
+      - "darpe_1_bochum (PDF 79 / p. 74)"
+    external_sources_needed:
+      - "Wattenscheider Kaland (origineel of gedrukte editie) en publicatie over Wattenscheider Broederschappen (1935, p. 145)"
+      - "Origineel Werdener Lehnsregister (1513 / 1518) — Landesarchiv NRW Abt. Rheinland (Abtei Werden)"
+      - "Oorkonden 1494 (Norderhof) en 1565 (op website gemarkeerd als 'Missing source'; Symann nr. 85 is wel lokaal aanwezig)"
+    next_actions:
+      - "Verifieer de exacte tekst van de Wattenscheider Kaland (Nese en kinderen) en de publicatie uit 1935."
+      - "Controleer het originele Werdener leenregister op het jaartal (1513 vs. 1518) en eventuele filiatie naar Johann I (1534)."
+    acceptance_criteria: >
+      Primaire transcriptie/scan van de Wattenscheider Kaland en het Werdener Lehnsregister, met
+      duidelijke statusscheiding tussen bewezen akten en hypothetische filiaties.
+
+  - id: RB-004
+    priority: P1
+    status: open
+    category: name_conflict
+    title: "Margarete (vrouw Johann I): naamconflict 'Eluden' / 'Bluden' vs. 'von der Hembecke'"
+    related_persons:
+      - margarete_wife_of_johann_i
+      - johann_springorum_i_1534
+      - johann_springorum_ii_1569
+    related_claims:
+      - clm_margarete_maiden_name
+    summary: >
+      De website is intern tegenstrijdig over de vrouw van Johann Springorum I: in de tekst en het
+      contract van 1568 staat 'Margaretha Bluden' (een leesfout voor 'Eluden' = echtelieden in
+      Höfken I p. 11), terwijl het familieblok 'Margarete von der Hembecke' geeft. NAP 1965 PDF 13
+      ondersteunt 'von der Hembecke' (vader Mattheis, broer Wessel) als latere secundaire lezing,
+      maar het originele Bochumer Bürgerbuch van 1568 is niet lokaal aanwezig.
+    conflicts_or_gaps:
+      - "Höfken I p. 11: 'wilner Johans Springorum und Margrete, Eluden' (geïnterpreteerd als echtelieden)."
+      - "Website tekst/gebeurtenis 1568: 'Margaretha Bluden' (OCR-/leesfout)."
+      - "NAP 1965 PDF 13: 'Margarete von der Hembecke', dochter van Mattheis v.d. Hembecke."
+      - "Website familieblok Johann II noemt foutief 'Anna von Eickel' i.p.v. Margarete als moeder."
+    local_sources_checked:
+      - "hoefken_1932_vol1 (PDF 21–25 / pp. 8–12)"
+      - "nap_1965_hoefken (PDF 13 / getypte p. 10)"
+      - "darpe_3b_urkunden (Nr. 235, PDF 57–58 — testament Agnes noemt geen ouders)"
+    external_sources_needed:
+      - "Bochumer Bürgerbuch 1568, pp. 277–278 (Stadtarchiv Bochum)"
+      - "Brackelse verkoopakte van 9 juni 1542 (Duitse Orde / schoonfamilie von der Hembecke)"
+    next_actions:
+      - "Vraag scan/transcriptie op van Bochumer Bürgerbuch pp. 277–278 om 'Eluden' definitief te bevestigen en 'Bluden' te schrappen."
+      - "Verifieer de akte van 9 juni 1542 (Brackel) ter primaire bevestiging van 'von der Hembecke'."
+      - "Corrigeer de foutieve moedervermelding (Anna von Eickel -> Margarete) bij Johann II op de website."
+    acceptance_criteria: >
+      Primaire bevestiging van de tekst 'Eluden' in het Bürgerbuch (1568) en primaire bron voor
+      de familienaam 'von der Hembecke'.
+
+  - id: RB-005
+    priority: P2
+    status: open
+    category: branch_error
+    title: "Zuid-Afrika-tak: Carl/Karl (1857–1911) ouders/naam & onjuiste Unna/Schwelm-keten"
+    related_persons:
+      - johannes_springorum_1625
+      - johann_heinrich_springorum_kirchende
+    related_claims: []
+    summary: >
+      Twee ernstige stamboomfouten op de Zuid-Afrika-pagina's van springorum.nl tegenover Höfken II:
+      (1) Karl Christian Wilhelm (1857–1911) wordt daar Carl Hermann Wilhelm genoemd en gekoppeld
+      aan zijn oom Wilhelm August Hermann (1830–1909) i.p.v. vader Karl Hermann Wilhelm (1824–1895)
+      & Amalie Philippine Schuberg; (2) de Unna/Schwelm-tak loopt foutief via de ongehuwde Johann
+      Georg (1664–1706) en Bernhard Gottfried (1740) i.p.v. Johann Heinrich -> Bernhard Friedrich
+      (1693) -> David Heinrich (1757) -> Johann Abraham / Johann Peter Kaspar.
+    conflicts_or_gaps:
+      - "Naam & ouders Carl (1857–1911) botsen met Höfken II PDF 57–59 / pp. 51–53."
+      - "Migratiejaar 1875 (Höfken II) vs. passagierslijst Gascon 6 okt. 1893 (gezinsoverkomst)."
+      - "Johann Georg (1664–1706) bleef ongehuwd (Höfken II p. 6) en kan niet de vader van Bernhard Friedrich zijn."
+      - "David Heinrich (1757–1806) wordt op de website overgeslagen en vervangen door 'Johann David (1760)'."
+    local_sources_checked:
+      - "hoefken_vol2_1700_1800 (PDF 12–14, 57–64 / pp. 6–8, 51–58)"
+    external_sources_needed:
+      - "Geboorteakte Düsseldorf 16 maart 1857 (Karl Christian Wilhelm Springorum)"
+      - "Kerkregisters Unna/Schwelm (1757–1853) en Zuid-Afrikaanse immigratie-/huwelijksakten"
+    next_actions:
+      - "Voeg de Herdecke- en Unna/Schwelm-personen toe aan data/persons/ volgens Höfken II met status secondary_only."
+      - "Verifieer de geboorteakte van 16 maart 1857 (Düsseldorf) om de correctie primair te staven."
+    acceptance_criteria: >
+      Gecorrigeerde Herdecke- en Unna/Schwelm-ketens in data/ en primaire bevestiging van de
+      ouders van Karl Christian Wilhelm (1857).
+
+  - id: RB-006
+    priority: P2
+    status: open
+    category: spouse_and_paleography
+    title: "Echtgenote Pastor Johannes ('Clara Reinermann') & doopakte 1625 ('Catrinen Sonlein' vs. Vasolt)"
+    related_persons:
+      - johannes_springorum_1625
+      - reinhard_springorum_1593
+    related_claims:
+      - clm_johannes_spouse_clara_reinermann
+    summary: >
+      De website noemt 'Clara Reinermann (1632–?)' zonder bron als vrouw van Pastor Johannes,
+      terwijl Höfken I expliciet meldt dat haar naam niet is overgeleverd. Daarnaast geeft het
+      website-transcript van Johannes' doop (15 juli 1625) bij de moeder 'Catrinen Sonlein'
+      (waarschijnlijk leesfout voor 'Catrinen Sönlein' = zoontje!), terwijl Höfken Katharina Vasolt noemt.
+    conflicts_or_gaps:
+      - "Geen enkele primaire of secundaire bron voor de naam 'Clara Reinermann' gevonden."
+      - "Doopscan 15 juli 1625: 'Catrinen Sonlein' betekent hoogstwaarschijnlijk 'zoontje van Reinhard en Catrinen', niet achternaam 'Sonlein'."
+    local_sources_checked:
+      - "hoefken_1932_vol1 (PDF 43–44, 48–50 / pp. 30–31, 35–37)"
+      - "scan_doop_johannes_1625"
+    external_sources_needed:
+      - "Kerkregisters Wetter (1654–1660) en Kirchende (1660–1715) op Archion voor huwelijk/begrafenis van de vrouw van Pastor Johannes"
+      - "Paleografische controle van scan_doop_johannes_1625 op de exacte formulering 'Catrinen Sonlein'"
+    next_actions:
+      - "Controleer de lokale scan Doop - Springorum, Johannes (15-7-1625).png om 'Sonlein' (= Söhnlein) definitief te verduidelijken."
+      - "Zoek op Archion naar de herkomst van de naam 'Clara Reinermann' (of verwijder haar als onbevestigd)."
+    acceptance_criteria: >
+      Opheldering van zowel de herkomst van 'Clara Reinermann' als de paleografische lezing van de
+      doopakte van 15 juli 1625.
+
+  - id: RB-007
+    priority: P2
+    status: open
+    category: source_conflict
+    title: "Primissarius Johann (1635–1668) vs. Mersche-akten LAV NRW D 114u nrs. 73–75 (1667, 1671, 1682)"
+    related_persons: []
+    related_claims: []
+    summary: >
+      Höfken I (pp. 20–22) en Darpe II-B (p. 275) geven een primissarius-chronologie van Johann
+      Springorum (1635–1668) gevolgd door Jodocus (1671–1678). De website citeert daarentegen
+      oorkonden uit LAV NRW (Kloster Marienborn, D 114u nrs. 73–75) waarin Johann Primissarius nog
+      in 1671 optreedt en in 1682 als overleden wordt vermeld.
+    conflicts_or_gaps:
+      - "D 114u ontbreekt in lokale PDF-verzameling (het lokale LAV_NRW D002/00181 betreft Kirchspiel Boele 1619–1668, een ander dossier)."
+      - "Darpe II-B is secundair en beslecht het conflict met de primaire Marienborn-oorkonden niet."
+    local_sources_checked:
+      - "hoefken_1932_vol1 (PDF 33–35 / pp. 20–22)"
+      - "darpe_2b_bochum (PDF 54 / p. 275)"
+      - "resources/primary/johannes_springorum/W_Kloster_Marienborn_Urk_075_3599x2291.jpg (te controleren of dit Urk. 75 uit D 114u betreft!)"
+    external_sources_needed:
+      - "LAV NRW Abt. Westfalen, D 114u (Kloster Marienborn), Urkunden nrs. 73 (1667), 74 (1671) en 75 (1682)"
+    next_actions:
+      - "Inspecteer de lokale bestanden in resources/primary/johannes_springorum/ (o.a. W_Kloster_Marienborn_Urk_075 en akte 1670) op overlap met D 114u nrs. 73–75."
+      - "Transcribeer nrs. 73–75 en toets of Johann Primissarius ook na 1668 in leven was naast Jodocus."
+    acceptance_criteria: >
+      Primaire transcripties van D 114u nrs. 73–75 vergeleken met Höfken I/Darpe II-B.
+
+  - id: RB-008
+    priority: P2
+    status: open
+    category: data_hygiene
+    title: "Strikte scheiding geboorte/doop en overlijden/begrafenis + vertaalfout Willem (1744)"
+    related_persons:
+      - reinhard_springorum_1593
+      - johannes_springorum_1625
+      - johann_joseph_springorum_1711
+      - barend_springorum_1742
+      - joan_wilhelm_springorum_1744
+    related_claims: []
+    summary: >
+      Op springorum.nl worden doop- en begrafenisdata uit goede primaire bronnen herhaaldelijk als
+      exacte geboorte- en sterfdata gepresenteerd (Reinhard 27 sept. 1666, Johannes 15 juli 1625,
+      Joseph 23 sept. 1795, Barend 8 aug. 1742 en 5 jan. 1787). Daarnaast staat bij de Engelse
+      vertaling van Willems doop (1744) per abuis de tekst van Barends doop (1742).
+    conflicts_or_gaps:
+      - "In data/ is de scheiding nu strikt afgedwongen via validate_tree.py; op de website en in gedcom moeten de datumtypes nog worden bijgewerkt."
+    local_sources_checked:
+      - "scan_doop_johannes_1625, scan_begraven_reinhard_1666, scan_begraven_joseph_1795, scan_doop_barend_1742, scan_begraven_barend_1787, scan_doop_willem_1744"
+    external_sources_needed: []
+    next_actions:
+      - "Genereer toekomstige websitepagina's rechtstreeks uit data/persons/ + data/events/ zodat doop/geboorte en overlijden/begrafenis nooit meer worden verwisseld."
+      - "Herstel de Engelse vertaling op de pagina van Joan Wilhelm (1744)."
+    acceptance_criteria: >
+      Alle vital_events op de website sluiten 1-op-1 aan bij het gevalideerde YAML-model zonder
+      datumtypeverwisseling.
+
+  - id: RB-009
+    priority: P3
+    status: open
+    category: branch_correction
+    title: "Henrichenburg/Barmen-correctie volgens Höfken II (Theodor Heinrich 1793–1849; Herborn -> Herbern)"
+    related_persons:
+      - johann_joseph_springorum_1711
+    related_claims: []
+    summary: >
+      Höfken II (PDF 67 / p. 61) corrigeert de oude Henrichenburg/Barmen-reconstructie uit deel I:
+      Theodor Heinrich (1793–1849) was een neef van Hermann (∞ Anna Maria Regina Kebbe) en eerdere
+      veronderstellingen over Wuppertalse afstammelingen waren 'irrig'. De website volgt deels nog
+      de oude lezing en spelt Herbern als 'Herborn'.
+    conflicts_or_gaps:
+      - "Spelfout 'Herborn' i.p.v. 'Herbern' op de Joseph-pagina."
+      - "Oude koppeling via Heinrich (1779) / Angela Springmühle op website vs. correctie in Höfken II p. 61."
+    local_sources_checked:
+      - "hoefken_1932_vol1 (PDF 39 / p. 26)"
+      - "hoefken_vol2_1700_1800 (PDF 67 / p. 61)"
+    external_sources_needed:
+      - "Kerkregisters Henrichenburg / Gemarke / Barmen (1775–1850) ter primaire verificatie van Theodor Heinrich (1793–1849)"
+    next_actions:
+      - "Verbeter 'Herborn' -> 'Herbern' en neem de gecorrigeerde lijn uit Höfken II p. 61 over in data/."
+    acceptance_criteria: >
+      Henrichenburg/Barmen-tak in data/ conform Höfken II, met openstaande primaire bronnen
+      gemarkeerd als secondary_only.
+
+  - id: RB-010
+    priority: P3
+    status: open
+    category: primary_verification
+    title: "Vroege Bochumse oorkonden: Darpe nr. 59 (1441 rasuur Urk. 13), nr. 235 (Urk. 34) & Telse 1423"
+    related_persons:
+      - telse_springorum_1423
+      - dietrich_springorum_1441
+      - johann_springorum_der_aeltere_1476
+    related_claims: []
+    summary: >
+      Verschillende vroege Bochumse sleuteloorkonden zijn lokaal alleen via Darpe of Höfken
+      beschikbaar en bevatten tekstuele onzekerheden: rasuur in het jaartal van Urk. 13 (1441),
+      StA Düsseldorf Suppl. nr. 1288 vs. 1268 bij Telse (1423, helft van het Brüggengut), en het
+      ontbreken van ouders in Agnes' testament (Urk. 34, 1568).
+    conflicts_or_gaps:
+      - "Darpe III-A nr. 59 meldt 'Rasur vor L (unleserlich)' in origineel Stadtarchiv Bochum Urk. 13."
+      - "Telse (1423): website spreekt in hoofdtekst over 'geheel goed', maar I, NAP 1965 en eigen archiefsamenvatting zeggen 'de helft'; NAP-scan leest nr. 1288, OCR las 1268."
+    local_sources_checked:
+      - "darpe_3a_urkunden (Nr. 59, PDF 53 / p. 48*)"
+      - "darpe_3b_urkunden (Nr. 235, PDF 57–58 / pp. 154*–155*)"
+      - "nap_1965_hoefken (PDF 5 / getypte p. 2)"
+    external_sources_needed:
+      - "Stadtarchiv Bochum Urk. 13 (1441) en Urk. 34 (1568)"
+      - "LAV NRW / Staatsarchiv Düsseldorf, Kleve-Mark Urkunden Supplement Nr. 1288 (of 1268)"
+    next_actions:
+      - "Controleer het archiefnummer bij StA Düsseldorf (1288 vs. 1268) en corrigeer 'heel goed' -> 'helft van het Brüggengut' op de website."
+      - "Laat de datum van nr. 59 (1441) gemarkeerd met precision: circa zolang Urk. 13 niet paleografisch is onderzocht."
+    acceptance_criteria: >
+      Primaire kopieën of inventarisbevestigingen van Urk. 13, Urk. 34 en StA Düsseldorf Suppl. nr. 1288.
+
+  - id: RB-011
+    priority: P3
+    status: open
+    category: missing_local_volumes
+    title: "Ontbrekende Symann-oorkonden (nrs. 156, 158, 289, 359) & scancontrole Darpe II-A"
+    related_persons: []
+    related_claims: []
+    summary: >
+      De lokale Symann-PDF bevat enkel Band II, Heft 1 (1361–1600, Wanne 1925); latere door Höfken
+      geciteerde nummers (156, 158, 289, 359) ontbreken. Daarnaast heeft Darpe II-A een matige
+      OCR-laag waardoor citaten uit II-A nog niet op paginaniveau zijn geverifieerd.
+    conflicts_or_gaps:
+      - "Symann Band II vervolgheften (1925–1929) ontbreken lokaal."
+      - "Darpe II-A citaten niet volledig doorzoekbaar via huidige OCR."
+    local_sources_checked:
+      - "symann_1925_wanne"
+      - "resources/secondary/darpe/Geschichte der Stadt Bochum II-A 1517-1618 - Franz Darpe.pdf"
+    external_sources_needed:
+      - "Ernst Symann, Veröffentlichungen des Archivs Wanne (vervolgdelen met nrs. 156, 158, 289, 359)"
+      - "Betere Fraktur-OCR run of handmatige scancontrole van Darpe II-A"
+    next_actions:
+      - "Verzamel het ontbrekende Symann-deel (ULB Münster / Stadtarchiv Herne)."
+      - "Voer een gerichte Fraktur-OCR (deu_frak) uit op de Springorum-pagina's van Darpe II-A."
+    acceptance_criteria: >
+      Alle door Höfken geciteerde Symann- en Darpe II-A-passages lokaal geverifieerd.
+
+  - id: RB-012
+    priority: P3
+    status: open
+    category: pdf_errata_and_chronology
+    title: "Interne drukfouten en chronologische conflicten in Höfken I/II zelf"
+    related_persons:
+      - reinhard_springorum_1593
+    related_claims: []
+    summary: >
+      Höfken I en II bevatten zelf aantoonbare drukfouten en interne tegenstrijdigheden die niet
+      stilzwijgend mogen worden overgenomen: Christophs doopjaar (1628 vs. 1629), Anna Amalie
+      Renkhoff (geb. '1865' terwijl huwelijk 1841), Rosa Müller (gest. '18.4.32'), Anna Katharina
+      Elisabeth (1777 vs. 1778), Caspar Reinhards vrouw (Anna Margarete vs. Anna Catharina Mayland),
+      en het onbekende drukjaar van deel II (1932 vs. 1935).
+    conflicts_or_gaps:
+      - "Christoph (zoon Reinhard): Septuagesima 1629 (I p. 31) vs. 1628 (II p. 5)."
+      - "Anna Amalie Renkhoff: '27.12.1865' chronologisch onmogelijk (huw. 1841; verm. 1815)."
+      - "Rosa Müller: geb. 1843, 'gest. 18.4.32' (verm. 1932)."
+      - "Caspar Reinhard: echtgenote 'Anna Margarete Mailand' (I p. 37) vs. 'Anna Catharina Mayland' (II p. 9 via Familienbuch Zahn 1850)."
+      - "Drukjaar Höfken II niet zichtbaar in scan."
+    local_sources_checked:
+      - "hoefken_1932_vol1 & hoefken_vol2_1700_1800"
+      - "resources/primary/dopen_en_getuigen/Doop - Springorum, Christopher (22-1-1628).jpg (lokaal aanwezig — controleer direct!)"
+    external_sources_needed:
+      - "Kerkregisters/Standesamt voor Anna Amalie Renkhoff en Rosa Müller"
+      - "Familienbuch pastoor Zahn (1850) / Wickede-bron voor Anna Catharina vs. Margarete Mayland"
+      - "Bibliotheekcatalogus (DNB/KVK) voor exact drukjaar Höfken deel II"
+    next_actions:
+      - "Verifieer Christophs doopjaar direct op de lokale scan Doop - Springorum, Christopher (22-1-1628).jpg."
+      - "Leg de overige errata vast als expliciete claims voordat deze personen in data/ komen."
+    acceptance_criteria: >
+      Elke bekende PDF-drukfout is primair geverifieerd of expliciet als bronconflict vastgelegd.
+
+  - id: RB-013
+    priority: P4
+    status: open
+    category: editorial_fixes
+    title: "Redactionele website-omissies en kleine feitelijke correcties"
+    related_persons:
+      - dietrich_springorum_1441
+      - johann_springorum_ii_1569
+      - johannes_springorum_1625
+    related_claims: []
+    summary: >
+      Diverse kleinere feitelijke en redactionele fouten op springorum.nl die rechtstreeks uit
+      lokale bronnen kunnen worden opgelost.
+    conflicts_or_gaps:
+      - "Generatie 12 (S. Springorum, 1999) ontbreekt in het Amsterdam-overzicht; Jan (1919) ontbreekt in het generatieschema."
+      - "Bate (1441) staat als man ('♂ Baten') i.p.v. meisjesnaam (Beata/Beatrix)."
+      - "Klara Christine Elisabeth staat met †1706 (sterfjaar broer Johann Georg) i.p.v. begr. 8 feb. 1728."
+      - "Verhaalpagina /stories/pfarrer/ noemt 'six children' i.p.v. 8 kinderen voor Pastor Johannes."
+      - "Duitse tekst en kapotte HTML ('\" class=\"ai\">') op /nl/springorum/origins/."
+    local_sources_checked:
+      - "hoefken_1932_vol1 (PDF 19, 48 / pp. 6, 35)"
+      - "research/reports/Springorum - Overzicht 1400-1700 (Höfken vs springorum.nl).md"
+    external_sources_needed: []
+    next_actions:
+      - "Verwerk alle 5 correcties bij de volgende website-update (of direct in de datagedreven site-templates)."
+    acceptance_criteria: >
+      Alle genoemde redactionele fouten gecorrigeerd in zowel data/ als de website.
+
+  - id: RB-014
+    priority: P4
+    status: open
+    category: coverage_expansion
+    title: "Aanvullen ontbrekende 15e–17e-eeuwse naamdragers en zijtakken uit Höfken"
+    related_persons: []
+    related_claims: []
+    summary: >
+      Meerdere door Höfken I/II gedocumenteerde zijtakken en losse naamdragers ontbreken nog in het
+      YAML-model en op de website: pastoor Henricus (Kirchende 1492), Anton/Thönis (1555–1561),
+      Gerhard sr. & jr., katholieke tak Steele/Essen (Thomas, Heinrich sr./jr., Sebastian Philipp),
+      Iserlohn (Sibertus 1615 + Wassergänge), Herbern (Johann × Katharina Melckes 1680) en de
+      late Bochumse tak (Witwe Springorum, Sibilla Löhr, Johann Jürgen †1721).
+    conflicts_or_gaps:
+      - "Verwantschap tussen deze zijtakken en Reinhard (gen. 0) is onbewezen -> allen opnemen met estimated_generation (± marge)."
+    local_sources_checked:
+      - "hoefken_1932_vol1 (pp. 7–26)"
+      - "hoefken_vol2_1700_1800 (pp. 1–9)"
+    external_sources_needed:
+      - "Eventuele kerkboeken Steele/Essen, Iserlohn en Herbern voor primaire verificatie"
+    next_actions:
+      - "Voeg deze naamdragers stapsgewijs toe aan data/persons/ met status secondary_only en estimated_generation."
+    acceptance_criteria: >
+      Alle 15e–17e-eeuwse naamdragers uit Höfken I opgenomen in data/persons/ en gevalideerd door validate_tree.py.
+
+  - id: RB-015
+    priority: P4
+    status: open
+    category: dutch_branch_context
+    title: "Koppeling Hollandse adresboekinitialen (Höfken II p. 62) & vroege Amsterdamse vermeldingen"
+    related_persons: []
+    related_claims: []
+    summary: >
+      Höfken II p. 62 noemt vijf Amsterdamse initialen (N.A., wed. A.J., G.C.H., G.J., P.G.) uit
+      een ongedateerd adresboek; daarnaast bevat het lokale archief vroege Nederlandse vermeldingen
+      (Didrich/J.D. Springorum 1755–1761, Jacob Jansz Sprinckhooren 1655, VOC-akten) waarvan de
+      koppeling aan Duitse takken nog openstaat.
+    conflicts_or_gaps:
+      - "Initialen in Höfken II p. 62 mogen niet zonder adres-/archiefkaartmatch aan specifieke personen worden gekoppeld."
+      - "Didrich in vroeg-Amsterdam vs. Johann Diedrich (ged. 7 mei 1732, Herdecke) is enkel een hypothese."
+    local_sources_checked:
+      - "hoefken_vol2_1700_1800 (PDF 68 / p. 62)"
+      - "resources/primary/archiefkaarten/ & resources/primary/didrig_springorum/"
+    external_sources_needed:
+      - "Amsterdamse adresboeken (ca. 1925–1935) en DTB-akten voor Didrich (1755–1761)"
+    next_actions:
+      - "Vergelijk de adressen op p. 62 (Jozef Israëls kade 41, Borgerstraat 254, Marnixstraat 55, Van Brakelstraat 29, Nassaukade 322) met de lokale archiefkaarten in resources/primary/archiefkaarten/."
+    acceptance_criteria: >
+      Elke geverifieerde adresmatch vastgelegd als primaire bronverwijzing; onbewezen koppelingen
+      blijven gemarkeerd als hypothesis.

@@ -1,0 +1,25 @@
+id: clm_nese_schriver_descent
+claim_type: parent_child
+subject_id: johann_springorum_i_1534
+related_id: johann_schriver_dictus_springorum_1518
+statement: Verbinding tussen de vroege Bochumse tak (Johann der Ältere 1476) en de latere reeks (Johann
+  I 1534) via Nese Springorum × Johann Schriver II → Johann Schriver genannt Springorum × Anna von Eickel.
+status: hypothesis
+backlog_ref: RB-003
+positions:
+- label: Höfken NAP 1965 (latere secundaire steun voor deelstappen)
+  assertion: Wattenscheider Kaland noemt Johann Schriver en vrouw Nese (Agnes); huwelijk met een dochter
+    van Johann Springorum der Ältere wordt 'waarschijnlijk' geacht. Werdener leenregister (1518/1513)
+    noemt Johannes Schryver dictus Springhorum & Anna von Eickel.
+  evidence:
+  - source_id: nap_1965_hoefken
+    location: PDF 8–10 / getypte pp. 5–7
+- label: Höfken Deel I (1932)
+  assertion: Signaleert een bronnenhiaat van bijna twee generaties na 1478; koppelt Johann I (burger 1534)
+    niet aan Schriver.
+  evidence:
+  - source_id: hoefken_1932_vol1
+    location: PDF 20–21 / pp. 7–8
+resolution_criteria: Primaire controle van de Wattenscheider Kaland (en literatuur 1935 p. 145), het originele
+  Werdener leenregister (1513/1518) en een akte die Johann I (1534) als zoon van Johann Schriver dictus
+  Springorum aanwijst.

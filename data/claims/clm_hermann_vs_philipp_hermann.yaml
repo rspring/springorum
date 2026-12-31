@@ -1,0 +1,26 @@
+id: clm_hermann_vs_philipp_hermann
+claim_type: identity
+subject_id: hermann_springorum_1637
+related_id: philipp_hermann_springorum_bochum
+statement: Verwisseling op springorum.nl van Reinhards zuigeling Hermann (ged. 6 apr., begr. 2 sept. 1637)
+  met de Bochumse notaris Philipp Hermann Springorum (burger 1650, verm. 1650–1666).
+status: conflict
+backlog_ref: RB-001
+positions:
+- label: Website springorum.nl
+  assertion: Combineert beide tot één zoon 'Philippus Hermann Springorum (1637–1673), notary in Bochum'
+    onder Reinhard.
+  evidence:
+  - source_id: springorum_nl_website
+    location: /people/reinhard_springorum_1593/
+- label: Höfken I & NAP 1965
+  assertion: 'Twee verschillende personen: Reinhards zoon Hermann stierf na 5 maanden (begr. 2 sept. 1637);
+    notaris Philipp Hermann was volgens NAP een zoon van stadssecretaris Sibert en werd al in 1650 burger
+    van Bochum.'
+  evidence:
+  - source_id: hoefken_1932_vol1
+    location: PDF 34 / p. 21 en PDF 45 / p. 32
+  - source_id: nap_1965_hoefken
+    location: PDF 20 / p. 16
+resolution_criteria: Primaire controle begraafregister St. Nicolai Dortmund (2 sept. 1637) en Bochumer
+  Bürgerbuch (1650) om de splitsing definitief primair te verankeren.

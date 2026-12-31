@@ -1,0 +1,44 @@
+id: nese_springorum_kaland
+names:
+  given: Nese (Agnes)
+  surname: Springorum
+  variants:
+  - Nese
+  - Agnes
+sex: female
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Genoemd in Wattenscheider Kaland (via NAP 1965) als vrouw van Johann Schriver; waarschijnlijke
+    maar onbewezen dochter van Johann der Ältere.
+active_period:
+  first_mention: null
+  last_mention: null
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_springorum_der_aeltere_1476
+  role: father
+  status: hypothesis
+  claim_id: clm_nese_schriver_descent
+  sources:
+  - source_id: nap_1965_hoefken
+    location: PDF 9 / getypte p. 6
+spouses:
+- name: Johann Schriver
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: nap_1965_hoefken
+    location: PDF 9 / getypte p. 6
+sources:
+- source_id: nap_1965_hoefken
+  location: PDF 9 / getypte p. 6
+notes: Komt niet voor in Höfken I/II; wel in NAP 1965 op basis van Wattenscheider Kaland. Afstamming als
+  dochter van Johann der Ältere is door Höfken alleen als waarschijnlijk geformuleerd.

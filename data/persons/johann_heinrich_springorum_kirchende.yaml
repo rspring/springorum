@@ -1,0 +1,43 @@
+id: johann_heinrich_springorum_kirchende
+names:
+  given: Johann Heinrich
+  surname: Springorum
+  call: Johann Heinrich (Kirchende)
+  variants:
+  - Johann Heinrich Springorum
+sex: male
+branch: dortmund_kirchende
+generation: 2
+estimated_generation: null
+active_period:
+  first_mention: '1693'
+  last_mention: '1704'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johannes_springorum_1625
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: PDF 49 / p. 36
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 13–14 / pp. 7–8
+spouses:
+- name: Sibilla Vasolt
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 13–14 / pp. 7–8
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 49 / p. 36
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 13–14 / pp. 7–8
+notes: Zoon van Pastor Johannes. Geboortejaar, beroep en sterfdatum onbekend volgens Höfken II. Strikt
+  gescheiden van de katholieke koster in Henrichenburg (zie clm_two_johann_heinrichs_identity).

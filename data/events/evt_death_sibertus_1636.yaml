@@ -1,0 +1,17 @@
+id: evt_death_sibertus_1636
+event_type: death
+person_ids:
+- sibertus_springorum_bochum
+date:
+  value: '1636'
+  precision: year
+  date_end: null
+  raw_text: '1636'
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 33 / p. 20
+- source_id: nap_1965_hoefken
+  location: PDF 20 / p. 16
+notes: Overleden in 1636 volgens Höfken I (stadssecretaris en notaris van Bochum).

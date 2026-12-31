@@ -1,0 +1,38 @@
+id: joan_wilhelm_springorum_1744
+names:
+  given: Joan Wilhelm
+  surname: Springorum
+  call: Willem
+  variants:
+  - Joan Wilm Springorum
+  - Willem Springorum
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Geboren 21 nov. 1744 als zoon van Joseph Springorum; stamvater Amsterdamse tak. Exacte generatie
+    t.o.v. Reinhard afhankelijk van RB-002.
+active_period:
+  first_mention: '1744-11-21'
+  last_mention: '1788'
+vital_events:
+  birth: evt_birth_willem_1744
+  baptism: evt_baptism_willem_1744
+  death: null
+  burial: null
+parents:
+- person_id: johann_joseph_springorum_1711
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_willem_1744
+    location: KB001b_2, 23 nov. 1744
+spouses: []
+sources:
+- source_id: scan_doop_willem_1744
+  location: 21/23 nov. 1744
+notes: Voorbeeld van strikte scheiding geboorte (21 nov. 1744) en doop (23 nov. 1744).

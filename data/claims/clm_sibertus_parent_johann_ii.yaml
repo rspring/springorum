@@ -1,0 +1,24 @@
+id: clm_sibertus_parent_johann_ii
+claim_type: parent_child
+subject_id: sibertus_springorum_bochum
+related_id: johann_springorum_ii_1569
+statement: 'Afstamming van stadssecretaris Sibertus Springorum (†1636): zoon van stadsschrijver Johann
+  II (NAP 1965 & Brinkmann) vs. broer of zoon opengelaten (Höfken I).'
+status: secondary_only
+backlog_ref: RB-001
+positions:
+- label: NAP 1965 & Brinkmann 1936
+  assertion: Stadssecretaris Sibert is de zoon van stadsschrijver Johann (Brinkmann verwijst naar stadsrekening
+    1620).
+  evidence:
+  - source_id: nap_1965_hoefken
+    location: PDF 20 / p. 16 en PDF 23 / p. 18
+  - source_id: brinkmann_1936_bochum
+    location: PDF 48 / p. 39
+- label: Höfken Deel I (1932)
+  assertion: Laat open of de latere secretaris Sibert een broer of zoon van Johann II was.
+  evidence:
+  - source_id: hoefken_1932_vol1
+    location: PDF 32–33 / pp. 19–20
+resolution_criteria: Primaire inzage in de Bochumse stadsrekening van 1620 (geciteerd door Brinkmann p.
+  39) en scheiding van Sibertus Iserlohn (1615).

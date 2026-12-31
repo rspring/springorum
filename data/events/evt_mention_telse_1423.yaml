@@ -1,0 +1,18 @@
+id: evt_mention_telse_1423
+event_type: property
+person_ids:
+- telse_springorum_1423
+date:
+  value: '1423-12-21'
+  precision: exact
+  date_end: null
+  raw_text: 21. Dezember 1423
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 18 / p. 5
+- source_id: nap_1965_hoefken
+  location: PDF 5 / getypte p. 2
+notes: Telse Springorum koopt de helft van het Brüggengut aan de Brückpforte. Origineel (StA Düsseldorf
+  Kleve-Mark Urk. Suppl. nr. 1288/1268) niet lokaal aanwezig.

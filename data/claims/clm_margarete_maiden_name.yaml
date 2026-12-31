@@ -1,0 +1,26 @@
+id: clm_margarete_maiden_name
+claim_type: name
+subject_id: margarete_wife_of_johann_i
+related_id: johann_springorum_i_1534
+statement: 'Achternaam van Margarete, echtgenote van Johann Springorum I: ''Margrete, Eluden'' (Eheleute)
+  / ''Margaretha Bluden'' vs. ''Margarete von der Hembecke''.'
+status: conflict
+backlog_ref: RB-004
+positions:
+- label: Höfken Deel I (contractweergave 14 jan. 1568)
+  assertion: Leest 'wilner Johans Springorum und Margrete, Eluden, dey Godt gnade' ('Eluden' = echtelieden;
+    door website foutief als achternaam 'Bluden' gelezen).
+  evidence:
+  - source_id: hoefken_1932_vol1
+    location: PDF 24 / p. 11
+- label: Höfken NAP 1965 & website familieblok
+  assertion: Identificeert haar als 'Margarete von der Hembecke', dochter van Mattheis v.d. Hembecke en
+    zuster van voogd Wessel von der Hembecke.
+  evidence:
+  - source_id: nap_1965_hoefken
+    location: PDF 13 / getypte p. 10
+  - source_id: springorum_nl_website
+    location: /people/johann_springorum_1505/
+resolution_criteria: Primaire inzage in het Bochumer Bürgerbuch (1568, pp. 277–278) en de Brackelse verkoopakte
+  van 9 juni 1542 om zowel 'Eluden' als de familierelatie tot Mattheis/Wessel von der Hembecke definitief
+  vast te stellen.

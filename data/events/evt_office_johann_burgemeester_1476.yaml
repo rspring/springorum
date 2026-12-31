@@ -1,0 +1,20 @@
+id: evt_office_johann_burgemeester_1476
+event_type: office
+person_ids:
+- johann_springorum_der_aeltere_1476
+date:
+  value: '1476'
+  precision: year
+  date_end: null
+  raw_text: '1476'
+place: Bochum
+status: secondary_only
+sources:
+- source_id: darpe_1_bochum
+  location: PDF 79 / p. 74
+- source_id: darpe_3a_urkunden
+  location: Nr. 114, PDF 84-85 / pp. 79*-80*
+- source_id: hoefken_1932_vol1
+  location: PDF 20 / p. 7
+notes: 'Vermeld als eerste burgemeester van Bochum in 1476 (niet als bewezen aaneengesloten periode 1476–1482).
+  Let op: drukfout ''1576'' in Höfken II p. 1.'

@@ -1,0 +1,38 @@
+id: philipp_hermann_springorum_bochum
+names:
+  given: Philipp Hermann
+  surname: Springorum
+  variants:
+  - Philipp Hermann Springorum
+sex: male
+branch: bochum_17c
+generation: null
+estimated_generation:
+  value: 1
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Keizerlijk notaris en advocaat in Bochum, burger 1650, vermeld 1650–1666. Volgens NAP 1965 zoon
+    van Sibert.
+active_period:
+  first_mention: '1650'
+  last_mention: '1666'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: sibertus_springorum_bochum
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: nap_1965_hoefken
+    location: PDF 20 / getypte p. 16
+spouses: []
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 34 / p. 21
+- source_id: nap_1965_hoefken
+  location: PDF 20 / p. 16
+notes: Strikt gescheiden van Reinhards zuigeling Hermann (ged. apr. 1637, begr. sept. 1637). Zie clm_hermann_vs_philipp_hermann.

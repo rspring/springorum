@@ -1,0 +1,32 @@
+id: telse_springorum_1423
+names:
+  given: Telse
+  surname: Springorum
+  variants:
+  - Telse Springorum
+sex: female
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Oudst bekende akte 21 dec. 1423 (vermoedelijk weduwe); ca. 6 generaties (±1) vóór Reinhard (begr.
+    1666).
+active_period:
+  first_mention: '1423-12-21'
+  last_mention: '1423-12-21'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses: []
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 18 / p. 5
+- source_id: nap_1965_hoefken
+  location: PDF 5 / getypte p. 2
+notes: Koopt de helft van het Brüggengut (niet een geheel goed). Verwantschap met Dietrich (1441) is niet
+  bewezen.

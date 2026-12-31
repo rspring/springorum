@@ -1,0 +1,16 @@
+id: evt_mention_schriver_springorum_1518
+event_type: property
+person_ids:
+- johann_schriver_dictus_springorum_1518
+date:
+  value: '1513'
+  precision: between
+  date_end: '1518'
+  raw_text: 1518 (handschriftelijk gecorrigeerd naar 1513 op NAP PDF 10)
+place: Werden / Bochum
+status: conflict
+sources:
+- source_id: nap_1965_hoefken
+  location: PDF 8 en PDF 10 / getypte p. 7
+notes: Werdener leenregister noemt 'Johannes Schryver dictus Springhorum' en 'Anna von Eickel, syn husfrawe'.
+  Datering 1513 vs. 1518 onzeker door handcorrectie in NAP.

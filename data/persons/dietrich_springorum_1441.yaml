@@ -1,0 +1,39 @@
+id: dietrich_springorum_1441
+names:
+  given: Dietrich
+  surname: Springorum
+  variants:
+  - Diedrich Spryngorum
+  - Dirick Springorum
+  - Diderick Springorum
+sex: male
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Actief in Bochum 1441–1461; vader van burgemeester Johann (1476). Geen bewezen ouders.
+active_period:
+  first_mention: '1441-02-14'
+  last_mention: '1461'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Karde (Karden van Beckum)
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: darpe_3a_urkunden
+    location: Nr. 59, PDF 53 / p. 48*
+sources:
+- source_id: darpe_3a_urkunden
+  location: Nrs. 59, 90, 94
+- source_id: hoefken_1932_vol1
+  location: PDF 19–20 / pp. 6–7
+notes: 'Geboortejaar c. 1395 op website is een schatting zonder bron. Kinderen: Bate (meisjesnaam) en
+  Johann.'

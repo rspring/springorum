@@ -1,0 +1,17 @@
+id: evt_baptism_barend_1742
+event_type: baptism
+person_ids:
+- barend_springorum_1742
+date:
+  value: '1742-08-08'
+  precision: exact
+  date_end: null
+  raw_text: 8 aug. 1742
+place: Henrichenburg (St. Lambertus)
+status: proven_primary
+sources:
+- source_id: scan_doop_barend_1742
+  location: KB001b_2, 8 aug. 1742
+- source_id: matricula_henrichenburg_kb001b2
+  location: '1742-08-08'
+notes: Strikt geregistreerd als doopdatum (baptism); geboortedatum staat niet in de akte.

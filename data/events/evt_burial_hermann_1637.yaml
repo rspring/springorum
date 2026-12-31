@@ -1,0 +1,16 @@
+id: evt_burial_hermann_1637
+event_type: burial
+person_ids:
+- hermann_springorum_1637
+date:
+  value: '1637-09-02'
+  precision: exact
+  date_end: null
+  raw_text: 2. September 1637
+place: Dortmund (St. Nicolai)
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 45 / p. 32
+notes: Begraven op 2 september 1637 (5 maanden oud). Sluit identificatie met Bochumse notaris Philipp
+  Hermann uit.

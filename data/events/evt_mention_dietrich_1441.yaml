@@ -1,0 +1,19 @@
+id: evt_mention_dietrich_1441
+event_type: property
+person_ids:
+- dietrich_springorum_1441
+- johann_springorum_der_aeltere_1476
+date:
+  value: '1441-02-14'
+  precision: circa
+  date_end: null
+  raw_text: M°CCCC°[X]L primo in die S. Valentini martyris (Rasur vor L)
+place: Bochum
+status: secondary_only
+sources:
+- source_id: darpe_3a_urkunden
+  location: Nr. 59, PDF 53 / p. 48*
+- source_id: hoefken_1932_vol1
+  location: PDF 19 / p. 6
+notes: Dietrich Springorum en vrouw Karde verkopen erfrente met toestemming van hun kinderen Bate en Johann.
+  Darpe meldt rasuur vóór L in het jaartal van origineel Stadtarchiv Bochum Urk. 13.

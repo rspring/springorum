@@ -1,0 +1,39 @@
+id: margarete_wife_of_johann_i
+names:
+  given: Margarete
+  surname: 'onbekend (conflict: von der Hembecke / Eluden)'
+  variants:
+  - Margrete, Eluden
+  - Margarete von der Hembecke
+  - Margaretha Bluden (leesfout)
+sex: female
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -2
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Echtgenote van Johann Springorum I (burger 1534, † vóór mrt. 1565).
+active_period:
+  first_mention: '1542-06-09'
+  last_mention: '1568-01-14'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Johann Springorum I
+  person_id: johann_springorum_i_1534
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: PDF 21–24 / pp. 8–11
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 21–24 / pp. 8–11
+- source_id: nap_1965_hoefken
+  location: PDF 13 / getypte p. 10
+notes: 'Zie clm_margarete_maiden_name: ''Bluden'' op de website is een leesfout voor ''Eluden'' (= echtelieden);
+  NAP 1965 identificeert haar als Margarete von der Hembecke.'

@@ -1,0 +1,66 @@
+# Datamodel — Project Springorum (Fase 1)
+
+Dit document beschrijft de YAML-structuur in `data/` voor een bronkritische, datagedreven genealogie.
+
+## Mappenstructuur
+
+```text
+data/
+├── SCHEMA.md          # Deze specificatie
+├── persons/           # Eén YAML-bestand per unieke historische persoon (<person_id>.yaml)
+├── events/            # Eén YAML-bestand per gedateerde gebeurtenis (<event_id>.yaml)
+├── sources/           # Eén YAML-bestand per primaire/secundaire bron (<source_id>.yaml)
+├── claims/            # Eén YAML-bestand per expliciete hypothese, afstamming of bronconflict (<claim_id>.yaml)
+├── gedcom/            # Gemigreerde historische GEDCOM-bestanden (referentie)
+├── spreadsheets/      # Gemigreerde CSV/ODS/XLSX-werkbladen (referentie)
+└── yaml_prototypes/   # Vroege prototypes (gerard.md, jan.md)
+```
+
+## Kernregels (afgedwongen door `scripts/validate_tree.py`)
+
+### 1. Strikte scheiding van levensgebeurtenissen
+Geboorte (`birth`), doop (`baptism`), overlijden (`death`) en begrafenis (`burial`) worden **nooit** gelijkgesteld of door elkaar gebruikt:
+- In `persons/<id>.yaml` verwijst `vital_events` uitsluitend naar losse `event_id`'s onder de vier vaste sleutels `birth`, `baptism`, `death` en `burial`.
+- Elk gekoppeld bestand in `events/<event_id>.yaml` moet exact hetzelfde `event_type` hebben (`vital_events.birth` mag uitsluitend naar `event_type: birth` verwijzen, `vital_events.baptism` uitsluitend naar `baptism`, enz.).
+- Een doopdatum wordt dus **nooit** als `birth` ingevoerd en een begrafenisdatum **nooit** als `death`.
+
+### 2. Expliciete zekerheidsstatus per claim, gebeurtenis en relatie
+Elke claim, gebeurtenis en ouder-/partnerrelatie heeft een verplichte `status` uit exact vier waarden:
+
+| Status | Betekenis | Vereiste onderbouwing |
+|---|---|---|
+| `proven_primary` | Rechtstreeks bewezen door minstens één primaire bron (originele akte, kerkboek, oorkonde) | Minstens één bron met `source_type: primary` verplicht |
+| `secondary_only` | Ondersteund door secundaire literatuur of manuscripten (bijv. Höfken I/II, NAP 1965, Darpe, Symann, Bauks), nog niet primair geverifieerd | Minstens één bron verplicht |
+| `hypothesis` | Werkhypothese of onbewezen schatting (bijv. op basis van DNA, naamsovereenkomst of indirecte aanwijzingen) | Toelichting/bronvermelding gewenst; mag nooit als bewezen worden gepresenteerd |
+| `conflict` | Bronnen spreken elkaar rechtstreeks tegen (bijv. Sibertus vader vs. broer van Reinhard) | Verwijzing naar een claim in `data/claims/` met minstens 2 concurrerende posities (`positions`) |
+
+### 3. Generatie-ankering t.o.v. Reinhard Springorum (`0`)
+- **Reinhard Springorum** (`reinhard_springorum_1593`) is het vaste referentiepunt met `generation: 0`.
+- Personen met een ononderbroken bewezen/gedocumenteerde ouder-kindketen naar Reinhard krijgen een exact geheel getal `generation` (bijv. Johannes `1`, Johann Heinrich [Kirchende] `2`).
+- **Losse naamdragers zonder bewezen ouders** (of zonder bewezen keten naar Reinhard, zoals Telse, Dietrich, Johann I, Sibertus, de Henrichenburgse koster Johann Heinrich) krijgen géén ongefundeerde vaste `generation`, maar een expliciet blok `estimated_generation`:
+
+```yaml
+estimated_generation:
+  value: -1                         # geschatte generatie t.o.v. Reinhard (0)
+  margin: 1                         # ± marge (hier dus -2 t/m 0)
+  reference: reinhard_springorum_1593
+  basis: "Korte chronologische onderbouwing van de schatting."
+```
+
+## Datumformaat (`events/*.yaml`)
+
+```yaml
+date:
+  value: "1625-07-15"   # ISO: YYYY, YYYY-MM of YYYY-MM-DD (of null bij onbekend)
+  precision: exact      # exact | month | year | circa | before | after | between | unknown
+  date_end: null        # optioneel eindpunt bij precision: between
+  raw_text: "Den 15. Julii 1625..."
+```
+
+## Validatie uitvoeren
+
+```bash
+python3 scripts/validate_tree.py
+python3 scripts/validate_tree.py --strict
+python3 scripts/validate_tree.py --fail-on-conflicts
+```

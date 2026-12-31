@@ -1,0 +1,40 @@
+id: barend_springorum_1742
+names:
+  given: Josephus Bernhardus Henricus
+  surname: Springorum
+  call: Barend
+  variants:
+  - Barent Springhoorn
+  - Barend Springorum
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Gedoopt 8 aug. 1742 als zoon van Joseph Springorum; exacte generatie t.o.v. Reinhard pas zeker
+    na oplossing RB-002.
+active_period:
+  first_mention: '1742-08-08'
+  last_mention: '1787-01-05'
+vital_events:
+  birth: null
+  baptism: evt_baptism_barend_1742
+  death: null
+  burial: evt_burial_barend_1787
+parents:
+- person_id: johann_joseph_springorum_1711
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_barend_1742
+    location: KB001b_2, 8 aug. 1742
+spouses: []
+sources:
+- source_id: scan_doop_barend_1742
+  location: 8 aug. 1742
+- source_id: scan_begraven_barend_1787
+  location: 5 jan. 1787
+notes: 8 aug. 1742 is strikt de doopdatum; 5 jan. 1787 is strikt de begrafenisdatum.

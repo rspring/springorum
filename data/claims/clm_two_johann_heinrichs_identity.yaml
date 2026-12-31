@@ -1,0 +1,28 @@
+id: clm_two_johann_heinrichs_identity
+claim_type: identity
+subject_id: johann_heinrich_springorum_kirchende
+related_id: johann_heinrich_springorum_henrichenburg
+statement: Identiteit van Johann Heinrich Springorum (lutherse zoon van Pastor Johannes, ∞ Sibilla Vasolt)
+  versus Johann Heinrich Springorum (katholieke koster te Henrichenburg, ∞ Helena Herdinck).
+status: conflict
+backlog_ref: RB-002
+positions:
+- label: Website springorum.nl
+  assertion: 'Eén en dezelfde persoon: na het overlijden van Sibilla Vasolt (1704) zou hij hertrouwd zijn
+    met Helena Herdinck en koster in Henrichenburg zijn geworden.'
+  evidence:
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/ & /research/dna/
+  - source_id: myheritage_dna_2025
+    location: DNA-match ondersteunt algemene verwantschap, geen sluitend papieren spoor
+- label: Höfken Deel I & II
+  assertion: Twee afzonderlijk behandelde personen uit verschillende takken/confessies; van de zoon van
+    Pastor Johannes zijn geboorte, beroep en sterfdatum onbekend, en de koster wordt eerder aan Herbern
+    (1680) gekoppeld.
+  evidence:
+  - source_id: hoefken_1932_vol1
+    location: PDF 39 / p. 26 en PDF 49 / p. 36
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 13–14 / pp. 7–8 en PDF 67–68 / pp. 61–62
+resolution_criteria: Primaire huwelijksakte met Helena Herdinck, doopakte van Johann Joseph (1711) of
+  een andere primaire akte uit Kirchende/Henrichenburg die de identiteit ondubbelzinnig bewijst of weerlegt.

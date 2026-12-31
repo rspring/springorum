@@ -1,0 +1,17 @@
+id: evt_burial_joseph_1795
+event_type: burial
+person_ids:
+- johann_joseph_springorum_1711
+date:
+  value: '1795-09-23'
+  precision: exact
+  date_end: null
+  raw_text: 23. September 1795
+place: Henrichenburg (St. Lambertus)
+status: proven_primary
+sources:
+- source_id: scan_begraven_joseph_1795
+  location: Sterberegister St. Lambertus 1795
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26
+notes: Strikt geregistreerd als begrafenisdatum (burial).

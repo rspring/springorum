@@ -1,0 +1,45 @@
+id: sibertus_springorum_bochum
+names:
+  given: Sibertus
+  surname: Springorum
+  call: Sibert (Bochum)
+  variants:
+  - Sibert Springorum
+  - Sibertus
+sex: male
+branch: bochum_17c
+generation: null
+estimated_generation:
+  value: -1
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Stadssecretaris/notaris Bochum 1626–1636 (†1636). Volgens NAP 1965 broer van Reinhard (gen. 0),
+    volgens website vader van Reinhard (-1).
+active_period:
+  first_mention: '1626'
+  last_mention: '1636'
+vital_events:
+  birth: null
+  baptism: null
+  death: evt_death_sibertus_1636
+  burial: null
+parents:
+- person_id: johann_springorum_ii_1569
+  role: father
+  status: secondary_only
+  claim_id: clm_sibertus_parent_johann_ii
+  sources:
+  - source_id: nap_1965_hoefken
+    location: PDF 20 / p. 16 en PDF 23 / p. 18
+  - source_id: brinkmann_1936_bochum
+    location: PDF 48 / p. 39
+spouses: []
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 32–33 / pp. 19–20
+- source_id: nap_1965_hoefken
+  location: PDF 20, 23
+- source_id: brinkmann_1936_bochum
+  location: PDF 48 / p. 39
+notes: Niet zonder bewijs samenvoegen met Sibert I (minderjarig 1568) of Sibertus burger van Iserlohn
+  (1615). Zie clm_sibertus_reinhard_relation.
