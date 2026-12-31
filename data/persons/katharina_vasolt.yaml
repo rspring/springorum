@@ -1,0 +1,49 @@
+id: katharina_vasolt
+names:
+  given: Katharina
+  surname: Vasolt
+  call: Katharina Vasolt
+  variants:
+  - Catrinen (St. Nicolai 1625)
+  - Catharina Vasolt
+  - Wittibe Stalmesters (1668)
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 0
+  margin: 0
+  reference: reinhard_springorum_1593
+  basis: "Enig bekende echtgenote van referentie-anker Reinhard Springorum (generatie 0); aangetrouwd (geen bloedverwant van Reinhard)."
+active_period:
+  first_mention: '1625-07-15'
+  last_mention: '1668-05-30'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Reinhard Springorum
+  person_id: reinhard_springorum_1593
+  status: secondary_only
+  sources:
+  - source_id: scan_doop_johannes_1625
+    location: "Taufregister St. Nicolai Dortmund 1625, p. 138 (noemt voornaam 'Catrinen')"
+  - source_id: hoefken_1932_vol1
+    location: "PDF 43–44 / gedrukt pp. 30–31"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 10 / gedrukt p. 5 (brief broer Jacob Vasolt, 2 sept. 1652)"
+  - source_id: nap_1965_hoefken
+    location: "PDF 23 / getypte p. 18, fn. 32 (Archiv Brünninghausen)"
+sources:
+- source_id: scan_doop_johannes_1625
+  location: "Taufregister St. Nicolai Dortmund 1625, p. 138 ('und Catrinen, Sönlein')"
+- source_id: hoefken_1932_vol1
+  location: "PDF 43–45 / gedrukt pp. 30–32"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 10 / gedrukt p. 5 (brief Jacob Vasolt 2 sept. 1652)"
+- source_id: nap_1965_hoefken
+  location: "PDF 23 / getypte p. 18, fn. 32"
+notes: "Enig overgeleverde echtgenote van Reinhard Springorum. Haar voornaam 'Catrinen' is primair bewezen in de doopakte van zoon Johannes (15 juli 1625, St. Nicolai p. 138; het woord 'Sönlein' betekent 'zoontje' en is géén achternaam 'Sonlein'). Haar meisjesnaam 'Vasolt' en familieverband (zus van Rentmeister Jacob Vasolt auf Haus Langendreer en Hans Hermann Vasolt, beiden doopgetuigen bij Christoph 1628 resp. Hermann 1637; dochter van Rentmeister Gottfried Vasolt) zijn secundair onderbouwd via Höfken I (p. 31), Höfken II (p. 5, brief Jacob Vasolt 2 sept. 1652) en NAP 1965 (p. 18 fn. 32). Op 30 mei 1668 leefde zij nog als 'Wittiben Stalmesters' (Höfken I p. 30). Geboorte-, huwelijks- en sterfdatum ontbreken in alle primaire en Höfken-bronnen (GEDCOM noemt zonder bron '1597' en huwelijk '1624' — niet als vital_events opgenomen)."

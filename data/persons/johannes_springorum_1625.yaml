@@ -25,9 +25,20 @@ parents:
   claim_id: null
   sources:
   - source_id: scan_doop_johannes_1625
-    location: Taufregister St. Nicolai 15 juli 1625
+    location: "Taufregister St. Nicolai Dortmund 1625, p. 138 (15 juli 1625)"
   - source_id: hoefken_1932_vol1
-    location: PDF 44 / p. 31
+    location: "PDF 44 / gedrukt p. 31"
+- person_id: katharina_vasolt
+  role: mother
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_johannes_1625
+    location: "Taufregister St. Nicolai Dortmund 1625, p. 138 ('und Catrinen, Sönlein' — voornaam primair, meisjesnaam Vasolt secundair)"
+  - source_id: hoefken_1932_vol1
+    location: "PDF 43–44 / gedrukt pp. 30–31 (Rentkammer 30 mei 1668: 'seiner Mutter, Wittiben Stalmesters')"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 10 / gedrukt p. 5 (brief Jacob Vasolt 2 sept. 1652)"
 spouses:
 - name: Onbekend (website noemt Clara Reinermann — onbevestigd conflict)
   person_id: null

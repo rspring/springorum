@@ -1,0 +1,15 @@
+id: evt_mention_katharina_vasolt_1625
+event_type: mention
+person_ids:
+- katharina_vasolt
+date:
+  value: '1625-07-15'
+  precision: exact
+  date_end: null
+  raw_text: "Den 15. Julii [1625] getaufft Johannes, Reinhard Springorums, [Stal]meisters, und Catrinen, Sönlein"
+place: "Dortmund (St. Nicolai)"
+status: proven_primary
+sources:
+- source_id: scan_doop_johannes_1625
+  location: "Taufregister St. Nicolai Dortmund 1625, p. 138 (15 juli 1625)"
+notes: "Eerste en enige lokale primaire vermelding bij voornaam ('Catrinen'). Paleografische opheldering (RB-006): het volgende woord 'Sönlein' betekent 'zoontje' (Söhnlein) en is géén familienaam 'Sonlein'. Haar meisjesnaam Vasolt staat niet in deze doopakte."

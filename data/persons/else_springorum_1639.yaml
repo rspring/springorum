@@ -30,6 +30,13 @@ parents:
     location: "Begräbnisregister St. Nicolai Dortmund Anno 1644, p. 294 ('Novemb. 27. Elske Springor[um] od[er] Stalmeisters.')"
   - source_id: hoefken_1932_vol1
     location: "PDF 44–45 / gedrukt pp. 31–32"
+- person_id: katharina_vasolt
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 44–45 / gedrukt pp. 31–32 (enige bekende echtgenote van Reinhard; moeder niet bij naam in doop-/begraafakte)"
 spouses: []
 sources:
 - source_id: scan_doop_else_1639

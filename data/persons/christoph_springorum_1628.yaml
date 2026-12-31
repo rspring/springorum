@@ -33,6 +33,15 @@ parents:
     location: "PDF 10 / gedrukt p. 5"
   - source_id: hoefken_1932_vol1
     location: "PDF 44–45 / gedrukt pp. 31–32"
+- person_id: katharina_vasolt
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 44 / gedrukt p. 31 (broer Jacob Fasolt treedt op als peetoom; moeder niet bij naam in doopakte)"
+  - source_id: scan_doop_christoph_1628
+    location: "Taufregister St. Nicolai Dortmund 1628, fol. 88 / p. 145 (indirect: peetoom Jacob Fasolt)"
 spouses: []
 sources:
 - source_id: scan_doop_christoph_1628

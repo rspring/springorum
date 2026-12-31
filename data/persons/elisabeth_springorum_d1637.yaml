@@ -27,6 +27,13 @@ parents:
     location: "Begräbnisregister St. Nicolai Dortmund Anno 1637, p. 290 ('[August:] 26. Lisbeth, des Stalmeisters Kind.')"
   - source_id: hoefken_1932_vol1
     location: "PDF 44–45 / gedrukt pp. 31–32"
+- person_id: katharina_vasolt
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 44–45 / gedrukt pp. 31–32 (enige bekende echtgenote van Reinhard; moeder niet genoemd in begraafakte 1637)"
 spouses: []
 sources:
 - source_id: scan_begraven_kinderen_reinhard_1637

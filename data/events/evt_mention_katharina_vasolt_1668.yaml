@@ -1,0 +1,15 @@
+id: evt_mention_katharina_vasolt_1668
+event_type: mention
+person_ids:
+- katharina_vasolt
+date:
+  value: '1668-05-30'
+  precision: exact
+  date_end: null
+  raw_text: "1668, den 30: Maj dieses mit dem Herrn Pastor zu Ende im Nahmen seiner Mutter, Wittiben Stalmesters uff der Rentkammer also liquidiert und berechnet"
+place: Dortmund
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 43 / gedrukt p. 30 (St.A. Dortmund Akten B VI. 11 Bl. 287)"
+notes: "Laatst bekende vermelding: als weduwe van stalmeester Reinhard Springorum ('Wittiben Stalmesters') en moeder van Pastor Johannes te Ende bij de eindafrekening van zijn achterstallig salaris op de Dortmundse Rentkammer."

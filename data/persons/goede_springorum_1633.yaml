@@ -28,6 +28,13 @@ parents:
     location: "Taufregister St. Nicolai Dortmund 1633, p. 154 ('Dnica 24. [post Trinitatis] = 6 nov. 1633')"
   - source_id: hoefken_1932_vol1
     location: "PDF 44–45 / gedrukt pp. 31–32"
+- person_id: katharina_vasolt
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 44–45 / gedrukt pp. 31–32 (noemt Rentmeister Jacob Vasolt haar oom in Langendreer; moeder niet bij naam in doopakte 1633)"
 spouses:
 - name: Georg Brockhaus (Pastor te Langendreer; 1e afkondiging 23e zondag na Trinitatis 1655)
   person_id: null

@@ -32,15 +32,17 @@ parents:
     location: PDF 9–10 / gedrukt pp. 4–5 (erkent dat precieze stamboomkoppeling nog niet op te stellen is)
 spouses:
 - name: Katharina Vasolt
-  person_id: null
+  person_id: katharina_vasolt
   status: secondary_only
   sources:
-  - source_id: hoefken_1932_vol1
-    location: PDF 43–44 / gedrukt pp. 30–31
-  - source_id: hoefken_vol2_1700_1800
-    location: PDF 10 / gedrukt p. 5 (brief Jacob Vasolt 2 sept. 1652)
   - source_id: scan_doop_johannes_1625
-    location: Noemt moeder 'Catrinen' (lezing achternaam te controleren in RB-006)
+    location: "Taufregister St. Nicolai Dortmund 1625, p. 138 (noemt voornaam 'Catrinen'; 'Sönlein' = zoontje, géén achternaam)"
+  - source_id: hoefken_1932_vol1
+    location: "PDF 43–44 / gedrukt pp. 30–31"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 10 / gedrukt p. 5 (brief Jacob Vasolt 2 sept. 1652)"
+  - source_id: nap_1965_hoefken
+    location: "PDF 23 / getypte p. 18, fn. 32 (Archiv Brünninghausen)"
 sources:
 - source_id: scan_begraven_reinhard_1666
   location: Begräbnisregister St. Nicolai Dortmund 1666, p. 312 ('der alter Reinhard Springorum, Stalmeister begraben')

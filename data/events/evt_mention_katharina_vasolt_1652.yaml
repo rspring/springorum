@@ -1,0 +1,15 @@
+id: evt_mention_katharina_vasolt_1652
+event_type: mention
+person_ids:
+- katharina_vasolt
+date:
+  value: '1652-09-02'
+  precision: exact
+  date_end: null
+  raw_text: "Schreiben vom 2. September 1652: 'seine Schwester ist gestern mit meiner Schwester, des Stallmeisters Frau nach Dortmund gegangen'"
+place: "Langendreer / Dortmund"
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 10 / gedrukt p. 5 (citaat brief Rentmeister Jacob Vasolt auf Haus Langendreer)"
+notes: "Brief van Rentmeister Jacob Vasolt aan Philipp von Romberg (Archiv Haus Langendreer / Brünninghausen) waarin hij de vrouw van de Dortmundse stalmeester uitdrukkelijk 'meiner Schwester' noemt — kernonderbouwing voor de meisjesnaam Vasolt."
