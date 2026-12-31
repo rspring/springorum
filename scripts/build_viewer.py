@@ -1994,11 +1994,11 @@ function getHiddenPersons() {
 }
 
 // Layout geometry constants
-const CARD_W = 244;
-const CARD_H = 86;
+const CARD_W = 256;
+const CARD_H = 98;
 const COL_GAP = 60;
 const SPOUSE_GAP = 44;
-const ROW_H = 160;
+const ROW_H = 176;
 const ISLAND_PAD_X = 36;
 const ISLAND_PAD_TOP = 64;
 const ISLAND_PAD_BOT = 36;
@@ -3089,17 +3089,34 @@ function renderSvgLayout(layout) {
 
     // Normal detail content (hidden when zoomed out < 45%)
     const detailG = svgEl("g", { class: "node-detail-group" });
-    const nameLines = wrapCardName(p.display_name, 27);
-    if (nameLines.length === 1) {
-      detailG.appendChild(svgEl("text", { class: "node-name", x: 15, y: 25 }, nameLines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 47 }, truncate(p.date_summary, 33)));
-      detailG.appendChild(svgEl("text", { class: "node-gen", x: 15, y: 69 }, p.gen_label));
-    } else {
+    const nameLines = wrapCardName(p.display_name, 29);
+    const rawDates = p.date_summary || "";
+    const dateLines = (rawDates.includes(" – ") && rawDates.length > 28)
+      ? rawDates.split(" – ")
+      : [rawDates];
+
+    if (nameLines.length === 1 && dateLines.length === 1) {
+      detailG.appendChild(svgEl("text", { class: "node-name", x: 15, y: 26 }, nameLines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 50 }, dateLines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-gen", x: 15, y: 80 }, p.gen_label));
+    } else if (nameLines.length === 1 && dateLines.length > 1) {
+      detailG.appendChild(svgEl("text", { class: "node-name", x: 15, y: 23 }, nameLines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 44 }, dateLines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 59 }, dateLines[1]));
+      detailG.appendChild(svgEl("text", { class: "node-gen", x: 15, y: 83 }, p.gen_label));
+    } else if (nameLines.length > 1 && dateLines.length === 1) {
       detailG.appendChild(svgEl("text", { class: "node-name", x: 15, y: 21 }, nameLines[0]));
       const secondIsParen = nameLines[1].startsWith("(");
       detailG.appendChild(svgEl("text", { class: secondIsParen ? "node-name-sub" : "node-name", x: 15, y: 36 }, nameLines[1]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 55 }, truncate(p.date_summary, 33)));
-      detailG.appendChild(svgEl("text", { class: "node-gen", x: 15, y: 73 }, p.gen_label));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 58 }, dateLines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-gen", x: 15, y: 83 }, p.gen_label));
+    } else {
+      detailG.appendChild(svgEl("text", { class: "node-name", x: 15, y: 19 }, nameLines[0]));
+      const secondIsParen = nameLines[1].startsWith("(");
+      detailG.appendChild(svgEl("text", { class: secondIsParen ? "node-name-sub" : "node-name", x: 15, y: 33 }, nameLines[1]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 51 }, dateLines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 65 }, dateLines[1]));
+      detailG.appendChild(svgEl("text", { class: "node-gen", x: 15, y: 85 }, p.gen_label));
     }
 
     // Small evidence status dot bottom-right (or before spouse pill)
@@ -3131,24 +3148,24 @@ function renderSvgLayout(layout) {
 
     // Semantic zoom overview content: bold readable name only (shown < 45%)
     const overviewG = svgEl("g", { class: "node-overview-group" });
-    const ovLines = wrapCardName(p.display_name, 19);
+    const ovLines = wrapCardName(p.display_name, 20);
     if (ovLines.length === 1) {
       overviewG.appendChild(svgEl("text", {
         class: "node-overview-name",
         x: CARD_W / 2,
-        y: 37,
+        y: 43,
       }, ovLines[0]));
     } else {
       overviewG.appendChild(svgEl("text", {
         class: "node-overview-name",
         x: CARD_W / 2,
-        y: 26,
+        y: 31,
       }, ovLines[0]));
       overviewG.appendChild(svgEl("text", {
         class: "node-overview-name",
         x: CARD_W / 2,
-        y: 48,
-      }, truncate(ovLines[1], 20)));
+        y: 53,
+      }, truncate(ovLines[1], 21)));
     }
     g.appendChild(overviewG);
 
