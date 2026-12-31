@@ -14,8 +14,8 @@ estimated_generation:
   basis: Nakomeling (generatie ~4) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
     aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
-  first_mention: '1756-04-08'
-  last_mention: '1822-05-06'
+  first_mention: '1756-04-09'
+  last_mention: '1822-05-08'
 vital_events:
   birth: evt_birth_anna_maria_catharina_springorum_1756
   baptism: evt_baptism_anna_maria_catharina_springorum_1756
@@ -24,22 +24,18 @@ vital_events:
 parents:
 - person_id: johann_joseph_springorum_1711
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0016@ / INDI @I0047@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_anna_maria_catharina_1756
+    location: KB001b_2, p. 53 (9/13 apr. 1756)
 - person_id: anna_maria_strotmans_1717
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0016@ / INDI @I0047@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_anna_maria_catharina_1756
+    location: KB001b_2, p. 53 (9/13 apr. 1756)
 spouses:
 - name: Gregorius Keienhoester
   person_id: gregorius_keienhoester_1756
@@ -50,9 +46,13 @@ spouses:
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_overlijden_gregorius_1821_anna_maria_catharina_1822
+  location: Sterberegister Anno 1822 No. 15 (5/8 mei 1822)
+- source_id: scan_doop_anna_maria_catharina_1756
+  location: KB001b_2, p. 53 (9/13 apr. 1756)
 - source_id: gedcom_springorum_2026
   location: INDI @I0047@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0047@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0047@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

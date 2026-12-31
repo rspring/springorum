@@ -6,13 +6,11 @@ date:
   value: '1822-05-05'
   precision: exact
   date_end: null
-  raw_text: 5 MAY 1822
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: Maji 5ta Hora 8va vespertina mortua ... Maria Catharina Keienhösters, nata Springorum, ætatis 66
+    annorum
+place: Henrichenburg (St. Lambertus)
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0047@ (DEATH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0047@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_overlijden_gregorius_1821_anna_maria_catharina_1822
+  location: Sterberegister Anno 1822 No. 15 (5 mei 1822)
+notes: Primair bewezen overlijdensdatum (overleden aan Auszehrung, 66 jr.).

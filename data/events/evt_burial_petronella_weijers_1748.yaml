@@ -6,13 +6,15 @@ date:
   value: '1801-11-18'
   precision: exact
   date_end: null
-  raw_text: 18 NOV 1801
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: 18 [November 1801] Pietronella Weijer, huijsvrouw van Willem Springorum
+place: Amsterdam (Leidse Kerkhof)
+status: proven_primary
 sources:
+- source_id: scan_begraven_pietronella_weijers_1801
+  location: DTB Begraven Amsterdam, p. 71/72 (18 nov. 1801)
 - source_id: gedcom_springorum_2026
   location: INDI @I0022@ (BURIAL)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0022@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: 'Primair bewezen begraafdatum: 18 november 1801, huisvrouw van Willem Springorum op de Reguliersgracht bij
+  de Keizersgracht (ƒ 4,--).'

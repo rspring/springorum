@@ -24,16 +24,16 @@ parents: []
 spouses:
 - name: Gerardus Cornelis Henricus Springorum
   person_id: gerardus_cornelis_henricus_springorum_1884
-  status: secondary_only
+  status: proven_primary
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0117@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_huwelijk_gerardus_vloothuis_1910
+    location: BS Huwelijken Amsterdam 1910, No. 321 (19 mei 1910)
 sources:
+- source_id: scan_huwelijk_gerardus_vloothuis_1910
+  location: BS Huwelijken Amsterdam 1910, No. 321 (19 mei 1910)
 - source_id: gedcom_springorum_2026
   location: INDI @I0340@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0340@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0340@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

@@ -6,13 +6,11 @@ date:
   value: '1945-09-12'
   precision: exact
   date_end: null
-  raw_text: 12 SEP 1945
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: Springorum, Arnoldus Bernardus Antonius, overleden 12 september 1945, oud 57 jr., echtgenoot van
+    Maria Wilhelmina Antoinette Kattenbelt
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0013@ (DEATH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0013@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_overlijden_arnoldus_1945
+  location: BS Overlijden Amsterdam 1945, No. 168, fol. 29 (12 sept. 1945)
+notes: Primair bewezen overlijdensakte (aangifte 13 sept. 1945).

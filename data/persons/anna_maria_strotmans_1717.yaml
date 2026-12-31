@@ -10,16 +10,16 @@ estimated_generation:
   value: 3
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Johann Joseph Springorum (generatie ~3 ±1 in tak henrichenburg_nl);
-    geen bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Johann Joseph Springorum (generatie ~3 ±1 in tak henrichenburg_nl); geen
+    bloedverwant van Reinhard (0).
 active_period:
   first_mention: '1742'
   last_mention: '1793-06-22'
 vital_events:
   birth: null
   baptism: null
-  death: evt_death_anna_maria_strotmans_1717
-  burial: null
+  death: null
+  burial: evt_burial_anna_maria_strotmans_1793
 parents: []
 spouses:
 - name: Johann Joseph Springorum
@@ -31,9 +31,11 @@ spouses:
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_begraven_anna_maria_strotmans_1793
+  location: St. Lambertus Sterberegister 1793, pag. 18 (22 juni 1793)
 - source_id: gedcom_springorum_2026
   location: INDI @I0024@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0024@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0024@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

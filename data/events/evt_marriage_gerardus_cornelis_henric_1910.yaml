@@ -7,13 +7,12 @@ date:
   value: '1910-05-19'
   precision: exact
   date_end: null
-  raw_text: 19 MAY 1910
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: '19 Mei 1910: Gerardus Cornelis Hendricus Springorum (26 jr.) × Johanna Maria Helena Vloothuis
+    (21 jr.)'
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: FAM @F0117@ (MARRIAGE)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0117@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_huwelijk_gerardus_vloothuis_1910
+  location: BS Huwelijken Amsterdam 1910, No. 321 (19 mei 1910)
+notes: Primair bewezen huwelijksakte; bevestigt tevens ouders Gerardus Johannes Springorum & Maria Elisabeth
+  Borghols.

@@ -14,12 +14,12 @@ estimated_generation:
     aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1797-04-06'
-  last_mention: '1821-08-26'
+  last_mention: '1821-08-28'
 vital_events:
   birth: evt_birth_joannes_gregorius_springorum_1797
   baptism: evt_baptism_joannes_gregorius_springorum_1797
   death: evt_death_joannes_gregorius_springorum_1797
-  burial: null
+  burial: evt_burial_joannes_gregorius_1821
 parents:
 - person_id: joannes_henricus_josephus_springorum_1753
   role: father
@@ -41,9 +41,11 @@ parents:
     location: /people/johann_heinrich_springorum/
 spouses: []
 sources:
+- source_id: scan_overlijden_gregorius_1821_anna_maria_catharina_1822
+  location: Sterberegister Anno 1821 No. 14 (26/28 aug. 1821)
 - source_id: gedcom_springorum_2026
   location: INDI @I0102@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0102@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0102@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

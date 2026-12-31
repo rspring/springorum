@@ -1,0 +1,16 @@
+id: evt_burial_henricus_josephus_1800
+event_type: burial
+person_ids:
+- henricus_josephus_springorum_1751
+date:
+  value: '1800-07-29'
+  precision: exact
+  date_end: null
+  raw_text: '29na Julii: Sepultus Henrig Springorum custos ... ætatis 48 annorum'
+place: Henrichenburg (St. Lambertus)
+status: proven_primary
+sources:
+- source_id: scan_begraven_henrig_custos_1800
+  location: St. Lambertus Sterberegister 1800, pag. 29 (29 juli 1800)
+notes: Strikt geregistreerd als begrafenisdatum (burial), corrigeert GEDCOM DEAT. Koster (custos), oud 48 jaar
+  (exact passend bij geb. 15 okt. 1751).

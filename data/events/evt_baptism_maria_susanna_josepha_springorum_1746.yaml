@@ -6,13 +6,10 @@ date:
   value: '1746-11-14'
   precision: exact
   date_end: null
-  raw_text: 14 NOV 1746
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: baptizata 14ta [nov. 1746]
+place: Henrichenburg (St. Lambertus)
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0043@ (BAPTISM)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0043@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_maria_susanna_josepha_1746
+  location: KB001b_2, p. 34 (bapt. 14 nov. 1746)
+notes: Primair bewezen doopdatum; peters Franz Anton Springorum en Catharina Susanna Maes.

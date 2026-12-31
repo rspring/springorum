@@ -6,13 +6,10 @@ date:
   value: '1811-07-24'
   precision: exact
   date_end: null
-  raw_text: 24 JUL 1811
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: Gerhardus Hendricus Springhoorn, oud 1,5 jr., overleden 24 juli 1811
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0924@ (DEATH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0924@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_overlijden_gerhardus_hendricus_1811
+  location: BS Overlijden Amsterdam 1811, fol. 35v (24 juli 1811)
+notes: Primair bewezen overlijdensakte (aangifte 25 juli 1811).

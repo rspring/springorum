@@ -6,13 +6,10 @@ date:
   value: '1749-08-07'
   precision: exact
   date_end: null
-  raw_text: 7 AUG 1749
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: natus 7ma Augusti 1749
+place: Henrichenburg (St. Lambertus)
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0044@ (BIRTH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0044@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_joannes_hermanus_josephus_1749
+  location: KB001b_2, p. 37v (natus 7 aug. 1749)
+notes: Primair bewezen geboortedatum; peters Joan Herm. Strathausen en Wilhelmina Stratmans.

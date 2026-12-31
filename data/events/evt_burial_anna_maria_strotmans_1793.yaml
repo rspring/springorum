@@ -1,0 +1,16 @@
+id: evt_burial_anna_maria_strotmans_1793
+event_type: burial
+person_ids:
+- anna_maria_strotmans_1717
+date:
+  value: '1793-06-22'
+  precision: exact
+  date_end: null
+  raw_text: '22da Jun: Sepulta Anna, Maria Strotmans dicta Springorums ... ætatis 76 annorum'
+place: Henrichenburg (St. Lambertus)
+status: proven_primary
+sources:
+- source_id: scan_begraven_anna_maria_strotmans_1793
+  location: St. Lambertus Sterberegister 1793, pag. 18 (22 juni 1793)
+notes: Strikt geregistreerd als begrafenisdatum (burial), corrigeert GEDCOM DEAT. Leeftijd 76 jr. ondersteunt
+  geboortejaar ca. 1717.

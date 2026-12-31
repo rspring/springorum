@@ -23,27 +23,27 @@ vital_events:
 parents:
 - person_id: gerardus_springorum_1783
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0012@ / INDI @I0924@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_gerardus_henricus_1809
+    location: DTB Dopen Amsterdam (24 dec. 1809)
 - person_id: elisabeth_bugge_1778
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0012@ / INDI @I0924@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_gerardus_henricus_1809
+    location: DTB Dopen Amsterdam (24 dec. 1809)
 spouses: []
 sources:
+- source_id: scan_overlijden_gerhardus_hendricus_1811
+  location: BS Overlijden Amsterdam 1811, fol. 35v (24 juli 1811)
+- source_id: scan_doop_gerardus_henricus_1809
+  location: DTB Dopen Amsterdam (24 dec. 1809)
 - source_id: gedcom_springorum_2026
   location: INDI @I0924@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0924@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0924@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

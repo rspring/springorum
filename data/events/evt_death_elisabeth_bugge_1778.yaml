@@ -6,13 +6,15 @@ date:
   value: '1859-01-06'
   precision: exact
   date_end: null
-  raw_text: 6 JAN 1859
-place: null
-status: secondary_only
+  raw_text: '6 januari 1859 (akte 7 jan. 1859): Elisabeth Brugge [Bugge], 81 jr., wed. Gerardus Springorum'
+place: Amsterdam (Anjeliersgracht PP 352)
+status: proven_primary
 sources:
+- source_id: scan_overlijden_elisabeth_bugge_1859
+  location: BS Overlijden Amsterdam 1859, blz. 27 (aangifte 7 jan. 1859)
 - source_id: gedcom_springorum_2026
   location: INDI @I0020@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0020@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: 'Primair bewezen overlijdensakte: overleden 6 januari 1859 om 02:00 op 81-jarige leeftijd, weduwe van Gerardus
+  Springorum; aangifte gedaan door zoon Gerardus [Gerrit] Springorum (42 jr.).'

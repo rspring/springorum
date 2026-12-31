@@ -6,13 +6,10 @@ date:
   value: '1887-12-28'
   precision: exact
   date_end: null
-  raw_text: 28 DEC 1887
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: Arnoldus Bernardus Antonius, geboren 28 december 1887, Sint Olofspoort No. 9
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0013@ (BIRTH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0013@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_geboorte_arnoldus_1887
+  location: BS Geboorten Amsterdam 1887, No. 13024, fol. 26 (28 dec. 1887)
+notes: Primair bewezen geboorteakte (aangifte 30 dec. 1887; bestandsnaam '28-2-1887' had tikfout in maand).

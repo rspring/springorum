@@ -6,13 +6,10 @@ date:
   value: '1778-08-13'
   precision: exact
   date_end: null
-  raw_text: 13 AUG 1778
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: '13 Aug. 1778: Elisabeth (ouders Casper Bugge & Maria Anna Cops)'
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0020@ (BAPTISM)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0020@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_elisabeth_bugge_1778
+  location: DTB Dopen Amsterdam, p. 89 / fol. 45 (13 aug. 1778)
+notes: Primair bewezen doopdatum; peters Antony Scholte en Elisabeth Tickerman.

@@ -6,13 +6,10 @@ date:
   value: '1943-05-23'
   precision: exact
   date_end: null
-  raw_text: 23 MAY 1943
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: Collet, Maria Catharina Eva, overleden 23 mei 1943, oud 82 jr., wed. Adrianus Johannes Springorum
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0016@ (DEATH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0016@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_overlijden_maria_collet_1943
+  location: BS Overlijden Amsterdam 1943, No. 179, fol. 31 (23 mei 1943)
+notes: Primair bewezen overlijdensakte (aangifte 25 mei 1943).

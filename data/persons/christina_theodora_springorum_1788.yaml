@@ -18,32 +18,32 @@ active_period:
 vital_events:
   birth: null
   baptism: evt_baptism_christina_theodora_springorum_1788
-  death: evt_death_christina_theodora_springorum_1788
-  burial: null
+  death: null
+  burial: evt_burial_christina_theodora_1788
 parents:
 - person_id: joan_wilhelm_springorum_1744
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0014@ / INDI @I0051@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_christina_theodora_1788
+    location: DTB Dopen RK De Posthoorn Amsterdam, p. 349 (14 jan. 1788)
 - person_id: petronella_weijers_1748
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0014@ / INDI @I0051@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_christina_theodora_1788
+    location: DTB Dopen RK De Posthoorn Amsterdam, p. 349 (14 jan. 1788)
 spouses: []
 sources:
+- source_id: scan_begraven_christina_1788
+  location: Karthuizer Kerkhof, fol. 106v (31 mrt. 1788)
+- source_id: scan_doop_christina_theodora_1788
+  location: DTB Dopen RK De Posthoorn Amsterdam, p. 349 (14 jan. 1788)
 - source_id: gedcom_springorum_2026
   location: INDI @I0051@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0051@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0051@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

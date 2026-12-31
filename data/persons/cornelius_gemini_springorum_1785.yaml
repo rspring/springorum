@@ -18,32 +18,32 @@ active_period:
 vital_events:
   birth: null
   baptism: evt_baptism_cornelius_gemini_springorum_1785
-  death: evt_death_cornelius_gemini_springorum_1785
-  burial: null
+  death: null
+  burial: evt_burial_cornelius_gemini_1787
 parents:
 - person_id: joan_wilhelm_springorum_1744
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0014@ / INDI @I0622@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_tweeling_willem_1785
+    location: DTB Dopen RK De Posthoorn Amsterdam, p. 328 (7 mei 1785, Gemini)
 - person_id: petronella_weijers_1748
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0014@ / INDI @I0622@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_tweeling_willem_1785
+    location: DTB Dopen RK De Posthoorn Amsterdam, p. 328 (7 mei 1785, Gemini)
 spouses: []
 sources:
+- source_id: scan_begraven_cornelis_1787
+  location: Karthuizer Kerkhof, fol. 95 (14 juli 1787)
+- source_id: scan_doop_tweeling_willem_1785
+  location: DTB Dopen RK De Posthoorn Amsterdam, p. 328 (7 mei 1785, Gemini)
 - source_id: gedcom_springorum_2026
   location: INDI @I0622@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0622@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0622@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

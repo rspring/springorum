@@ -11,8 +11,8 @@ estimated_generation:
   value: 6
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~6) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~6) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1816-10-29'
   last_mention: '1882-11-04'
@@ -24,35 +24,39 @@ vital_events:
 parents:
 - person_id: gerardus_springorum_1783
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0012@ / INDI @I0017@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_geboorte_gerrit_1816
+    location: BS Geboorten Amsterdam 1816, fol. 89 (29 okt. 1816)
 - person_id: elisabeth_bugge_1778
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0012@ / INDI @I0017@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_geboorte_gerrit_1816
+    location: BS Geboorten Amsterdam 1816, fol. 89 (29 okt. 1816)
 spouses:
 - name: Gezina Pronk
   person_id: gezina_pronk_1820
-  status: secondary_only
+  status: proven_primary
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0010@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_huwelijk_gerrit_pronk_1844
+    location: BS Huwelijken Amsterdam 1844, No. 130 (29 mei 1844)
 sources:
+- source_id: scan_overlijden_geesje_pronk_1865
+  location: BS Overlijden Amsterdam 1865, blz. 62 (echtgenoot/aangever, 48 jr.)
+- source_id: scan_overlijden_elisabeth_bugge_1859
+  location: BS Overlijden Amsterdam 1859, blz. 27 (zoon/aangever, 42 jr.)
+- source_id: scan_overlijden_gerrit_1882
+  location: BS Overlijden Amsterdam 1882, No. 7687, fol. 82 (4 nov. 1882)
+- source_id: scan_huwelijk_gerrit_pronk_1844
+  location: BS Huwelijken Amsterdam 1844, No. 130 (29 mei 1844)
+- source_id: scan_geboorte_gerrit_1816
+  location: BS Geboorten Amsterdam 1816, fol. 89 (29 okt. 1816)
 - source_id: gedcom_springorum_2026
   location: INDI @I0017@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0017@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0017@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

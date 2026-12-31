@@ -7,13 +7,14 @@ date:
   value: '1776-04-12'
   precision: exact
   date_end: null
-  raw_text: 12 APR 1776
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: 'Den 12e Aprill 1776: Wilhelm Springorum van Hendrikenborg & Pieternella Weijer van Lienden (trouwboete
+    1 mei 1776 Buijksloot ƒ 6)'
+place: Amsterdam / Buiksloot
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: FAM @F0014@ (MARRIAGE)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0014@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_ondertrouw_willem_1776
+  location: DTB Ondertrouw Amsterdam, p. 46 (12 apr. 1776)
+- source_id: scan_boetes_trouwen_willem_1776
+  location: Cassa Debet 1 mei 1776, fol. 67 (Buijksloot, ƒ 6)
+notes: Primair bewezen ondertrouw op 12 apr. 1776 te Amsterdam (herkomst Hendrikenborg = Henrichenburg, resp.
+  Lienden) en trouwboete ƒ 6 op 1 mei 1776 voor huwelijk te Buiksloot.

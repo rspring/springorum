@@ -25,16 +25,18 @@ parents: []
 spouses:
 - name: Arnoldus Bernardus Antonius Springorum
   person_id: arnoldus_bernardus_antonius_springorum_1887
-  status: secondary_only
+  status: proven_primary
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0006@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_overlijden_arnoldus_1945
+    location: BS Overlijden Amsterdam 1945, No. 168 (echtgenoot van M.W.A. Kattenbelt)
 sources:
+- source_id: scan_overlijden_maria_kattenbelt_1971
+  location: BS Overlijden Amsterdam 1971, p. 46, No. 268 (overl. 4 juni 1971)
+- source_id: scan_overlijden_arnoldus_1945
+  location: BS Overlijden Amsterdam 1945, No. 168 (echtgenoot van M.W.A. Kattenbelt)
 - source_id: gedcom_springorum_2026
   location: INDI @I0014@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0014@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0014@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

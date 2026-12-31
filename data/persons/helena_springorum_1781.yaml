@@ -23,22 +23,18 @@ vital_events:
 parents:
 - person_id: joan_wilhelm_springorum_1744
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0014@ / INDI @I0048@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_helena_1781
+    location: DTB Dopen RK De Posthoorn Amsterdam, p. 298 (29 mrt. 1781)
 - person_id: petronella_weijers_1748
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0014@ / INDI @I0048@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_helena_1781
+    location: DTB Dopen RK De Posthoorn Amsterdam, p. 298 (29 mrt. 1781)
 spouses:
 - name: Dirk Halenkamp
   person_id: dirk_halenkamp
@@ -49,9 +45,11 @@ spouses:
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_doop_helena_1781
+  location: DTB Dopen RK De Posthoorn Amsterdam, p. 298 (29 mrt. 1781)
 - source_id: gedcom_springorum_2026
   location: INDI @I0048@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0048@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0048@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

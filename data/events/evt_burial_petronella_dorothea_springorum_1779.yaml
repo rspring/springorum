@@ -6,13 +6,10 @@ date:
   value: '1784-03-06'
   precision: exact
   date_end: null
-  raw_text: 6 MAR 1784
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: Den 4 Maart 1784 ... 6 / Willem — Doortje Springorum — Lindegr.
+place: Amsterdam (Karthuizer Kerkhof)
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0052@ (BURIAL)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0052@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_begraven_doortje_1784
+  location: Karthuizer Kerkhof, fol. 49 (6 mrt. 1784)
+notes: Primair bewezen begrafenisdatum (6 maart 1784; scan-bestandsnaam '6-3-1789' bevatte jaartaltypfout).

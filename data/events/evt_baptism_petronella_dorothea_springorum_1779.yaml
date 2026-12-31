@@ -6,13 +6,10 @@ date:
   value: '1779-06-16'
   precision: exact
   date_end: null
-  raw_text: 16 JUN 1779
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: '16 Juni 1779: Petronella Dorothea (ouders Willem Springhorum & Petronella Weijers)'
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0052@ (BAPTISM)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0052@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_petronella_dorothea_1779
+  location: DTB Dopen Amsterdam, p. 111 / fol. 56 (16 juni 1779)
+notes: Primair bewezen doopdatum; peters oom Barend Springhorum en Willemina Altmans.

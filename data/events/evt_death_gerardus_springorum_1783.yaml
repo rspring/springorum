@@ -6,13 +6,11 @@ date:
   value: '1823-11-14'
   precision: exact
   date_end: null
-  raw_text: 14 NOV 1823
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: Gerardus Springorum, overleden 14 november 1823, oud 39 jr., Nieuwe Lelijstraat N° 22, gehuwd met
+    Elisabeth Bugge
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0019@ (DEATH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0019@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_overlijden_gerardus_1823
+  location: BS Overlijden Amsterdam 1823, fol. 152v (14 nov. 1823)
+notes: Primair bewezen overlijdensakte (aangifte 17 nov. 1823).

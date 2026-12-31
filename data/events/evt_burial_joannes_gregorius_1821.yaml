@@ -1,0 +1,15 @@
+id: evt_burial_joannes_gregorius_1821
+event_type: burial
+person_ids:
+- joannes_gregorius_springorum_1797
+date:
+  value: '1821-08-28'
+  precision: exact
+  date_end: null
+  raw_text: et 28va [Aug. 1821] Sepultus Gregorius Springorum
+place: Henrichenburg (St. Lambertus)
+status: proven_primary
+sources:
+- source_id: scan_overlijden_gregorius_1821_anna_maria_catharina_1822
+  location: Sterberegister Anno 1821 No. 14 (28 aug. 1821)
+notes: Primair bewezen begrafenisdatum (strikt gescheiden van overlijden op 26 aug. 1821).

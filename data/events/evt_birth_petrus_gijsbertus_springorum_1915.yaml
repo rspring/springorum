@@ -6,13 +6,10 @@ date:
   value: '1915-02-19'
   precision: exact
   date_end: null
-  raw_text: 19 FEB 1915
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: Petrus Gijsbertus, geboren 19 februari 1915, Hugo de Grootkade 68
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0012@ (BIRTH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0012@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_geboorte_petrus_gijsbertus_1915
+  location: BS Geboorten Amsterdam 1915, No. 1974, fol. 66 (19 feb. 1915)
+notes: Primair bewezen geboorteakte (aangifte 20 feb. 1915; bestandsnaam vermeldde aangiftedatum).

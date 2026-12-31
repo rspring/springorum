@@ -11,8 +11,8 @@ estimated_generation:
   value: 4
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Joan Wilhelm Springorum (generatie ~4 ±1 in tak henrichenburg_nl); geen
-    bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Joan Wilhelm Springorum (generatie ~4 ±1 in tak henrichenburg_nl); geen bloedverwant
+    van Reinhard (0).
 active_period:
   first_mention: '1748'
   last_mention: '1801-11-18'
@@ -25,16 +25,22 @@ parents: []
 spouses:
 - name: Joan Wilhelm Springorum
   person_id: joan_wilhelm_springorum_1744
-  status: secondary_only
+  status: proven_primary
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0014@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_ondertrouw_willem_1776
+    location: DTB Ondertrouw Amsterdam, p. 46 (12 apr. 1776)
+  - source_id: scan_boetes_trouwen_willem_1776
+    location: Cassa Debet 1 mei 1776, fol. 67 (Buijksloot, ƒ 6)
 sources:
+- source_id: scan_begraven_pietronella_weijers_1801
+  location: DTB Begraven Amsterdam, p. 71/72 (18 nov. 1801)
+- source_id: scan_boetes_trouwen_willem_1776
+  location: Cassa Debet 1 mei 1776, fol. 67 (Buijksloot, ƒ 6)
+- source_id: scan_ondertrouw_willem_1776
+  location: DTB Ondertrouw Amsterdam, p. 46 (12 apr. 1776)
 - source_id: gedcom_springorum_2026
   location: INDI @I0022@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0022@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0022@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

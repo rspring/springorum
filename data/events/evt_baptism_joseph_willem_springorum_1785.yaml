@@ -6,13 +6,11 @@ date:
   value: '1785-05-07'
   precision: exact
   date_end: null
-  raw_text: 7 MAY 1785
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: 1785 / 7 Maij / Joseph Willem & Cornelius, Gemini
+place: Amsterdam (RK Kerk De Posthoorn)
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0049@ (BAPTISM)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0049@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_tweeling_willem_1785
+  location: DTB Dopen RK De Posthoorn Amsterdam, p. 328 (7 mei 1785, Gemini)
+notes: Primair bewezen doopdatum (tweeling met Cornelius); peters Josephus Springorum, Willemina Altman, Cornelis
+  en Maria de Boer.

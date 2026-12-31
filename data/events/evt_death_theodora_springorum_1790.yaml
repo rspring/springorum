@@ -6,13 +6,11 @@ date:
   value: '1813-04-19'
   precision: exact
   date_end: null
-  raw_text: 19 APR 1813
-place: null
-status: secondary_only
+  raw_text: Doortje Sprinkhoorn, overleden den 19 april 1813, oud 23 jr., dogter van Willem Sprinkhoorn en
+    Petronella Weijers
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0704@ (DEATH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0704@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_overlijden_doortje_1813
+  location: BS Overlijden Amsterdam 1813, fol. 109v (19 apr. 1813)
+notes: Primair bewezen overlijdensakte; bewijst tevens beide ouders.

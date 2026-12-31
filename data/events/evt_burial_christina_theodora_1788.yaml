@@ -1,0 +1,16 @@
+id: evt_burial_christina_theodora_1788
+event_type: burial
+person_ids:
+- christina_theodora_springorum_1788
+date:
+  value: '1788-03-31'
+  precision: exact
+  date_end: null
+  raw_text: 31 [Maart 1788] / Willem — Christiaan [sic voor Christina] Springhoren — Lindegr.
+place: Amsterdam (Karthuizer Kerkhof)
+status: proven_primary
+sources:
+- source_id: scan_begraven_christina_1788
+  location: Karthuizer Kerkhof, fol. 106v (31 mrt. 1788)
+notes: Strikt geregistreerd als begrafenisdatum (burial), corrigeert GEDCOM DEAT. Klerk schreef 'Christiaan'
+  voor baby Christina Theodora (ged. 14 jan. 1788).

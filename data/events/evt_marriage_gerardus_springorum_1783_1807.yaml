@@ -7,13 +7,11 @@ date:
   value: '1807-07-31'
   precision: exact
   date_end: null
-  raw_text: 31 JUL 1807
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: 'Den 31 Julij 1807: Gerrit Springorum (24 jr., geasst met zyn Vader Willem Springorum) & Elisabeth
+    Bugge (28 jr.)'
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: FAM @F0012@ (MARRIAGE)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0012@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_ondertrouw_gerrit_bugge_1807
+  location: DTB Ondertrouw Amsterdam, p. 541 / fol. 272 (31 juli 1807)
+notes: Primair bewezen ondertrouw te Amsterdam; vader Willem Springorum treedt op als getuige.

@@ -3,16 +3,13 @@ event_type: birth
 person_ids:
 - anna_maria_catharina_springorum_1756
 date:
-  value: '1756-04-08'
+  value: '1756-04-09'
   precision: exact
   date_end: null
-  raw_text: 8 APR 1756
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: 'nata 9na April: 1756'
+place: Henrichenburg (St. Lambertus)
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0047@ (BIRTH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0047@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_anna_maria_catharina_1756
+  location: KB001b_2, p. 53 (nata 9 apr. 1756)
+notes: 'Paleografische correctie: scan leest ''9na April:'' (9 april 1756, niet 8 april).'

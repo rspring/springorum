@@ -24,27 +24,25 @@ vital_events:
 parents:
 - person_id: johann_joseph_springorum_1711
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0016@ / INDI @I0043@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_maria_susanna_josepha_1746
+    location: KB001b_2, p. 34 (10/14 nov. 1746)
 - person_id: anna_maria_strotmans_1717
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0016@ / INDI @I0043@
-  - source_id: springorum_nl_website
-    location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_maria_susanna_josepha_1746
+    location: KB001b_2, p. 34 (10/14 nov. 1746)
 spouses: []
 sources:
+- source_id: scan_doop_maria_susanna_josepha_1746
+  location: KB001b_2, p. 34 (10/14 nov. 1746)
 - source_id: gedcom_springorum_2026
   location: INDI @I0043@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0043@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: Overgenomen uit GEDCOM (@I0043@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
+  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

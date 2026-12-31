@@ -6,13 +6,10 @@ date:
   value: '1821-08-26'
   precision: exact
   date_end: null
-  raw_text: 26 AUG 1821
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: 26ta Aug. Hora 5ta vespertina mortuus ... Gregorius Springorum, ætatis 24 annorum
+place: Henrichenburg (St. Lambertus)
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0102@ (DEATH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0102@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_overlijden_gregorius_1821_anna_maria_catharina_1822
+  location: Sterberegister Anno 1821 No. 14 (26 aug. 1821)
+notes: Primair bewezen overlijdensdatum (24 jr., gestorben an der Auszehrung).

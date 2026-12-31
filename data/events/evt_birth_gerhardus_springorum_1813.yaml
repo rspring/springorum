@@ -6,13 +6,10 @@ date:
   value: '1813-01-30'
   precision: exact
   date_end: null
-  raw_text: 30 JAN 1813
-place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+  raw_text: Gerhardus Springhoorn, geboren 30 januari 1813 in het Binnen Gasthuis
+place: Amsterdam
+status: proven_primary
 sources:
-- source_id: gedcom_springorum_2026
-  location: INDI @I0923@ (BIRTH)
-- source_id: springorum_nl_website
-  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0923@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_geboorte_gerhardus_1813
+  location: BS Geboorten Amsterdam 1813, fol. 77v (30 jan. 1813)
+notes: Primair bewezen geboorteakte (aangifte 3 feb. 1813).
