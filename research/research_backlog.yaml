@@ -1,7 +1,8 @@
 meta:
   project: "Springorum Genealogie"
-  version: "1.0"
+  version: "1.1"
   created: "2026-12-31"
+  status_overview: "research/STATUS.md"
   basis_report: "research/reports/Springorum_vergelijking_PDF_website.md"
   priority_scale:
     P1: "Kritiek — kernkoppelingen, identiteitsconflicten en hoogste onderzoeksrisico's"
@@ -243,6 +244,7 @@ items:
     status: waiting_external_archives
     category: spouse_and_paleography
     title: "Echtgenote Pastor Johannes ('Clara Reinermann') & doopakte 1625 ('Catrinen Sonlein' vs. Vasolt)"
+    local_research_report: "research/notes/RB-006_echtgenote_pastor_johannes.md"
     related_persons:
       - johannes_springorum_1625
       - reinhard_springorum_1593
