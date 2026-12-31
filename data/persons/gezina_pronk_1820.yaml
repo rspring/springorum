@@ -1,0 +1,40 @@
+id: gezina_pronk_1820
+names:
+  given: Gezina
+  surname: Pronk
+  call: Geesje
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Gerardus Hendricus Springorum (generatie ~6 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1820-01-08'
+  last_mention: '1865-01-17'
+vital_events:
+  birth: evt_birth_gezina_pronk_1820
+  baptism: null
+  death: evt_death_gezina_pronk_1820
+  burial: null
+parents: []
+spouses:
+- name: Gerardus Hendricus Springorum
+  person_id: gerardus_hendricus_springorum_1816
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0010@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0018@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0018@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

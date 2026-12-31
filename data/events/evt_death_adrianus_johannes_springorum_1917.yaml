@@ -1,0 +1,18 @@
+id: evt_death_adrianus_johannes_springorum_1917
+event_type: death
+person_ids:
+- adrianus_johannes_springorum_1917
+date:
+  value: '1982-06-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 JUN 1982
+place: Rotterdam, Zuid-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0398@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0398@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

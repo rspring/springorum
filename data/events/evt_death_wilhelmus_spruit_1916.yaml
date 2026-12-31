@@ -1,0 +1,18 @@
+id: evt_death_wilhelmus_spruit_1916
+event_type: death
+person_ids:
+- wilhelmus_spruit_1916
+date:
+  value: '1945-04-18'
+  precision: exact
+  date_end: null
+  raw_text: 18 APR 1945
+place: Maartensdijk, Utrecht, Netherlands
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0387@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0387@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

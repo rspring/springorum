@@ -1,0 +1,18 @@
+id: evt_birth_agnes_maria_van_den_broek_1919
+event_type: birth
+person_ids:
+- agnes_maria_van_den_broek_1919
+date:
+  value: '1919-11-05'
+  precision: exact
+  date_end: null
+  raw_text: 5 NOV 1919
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0626@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0626@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

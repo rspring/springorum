@@ -1,0 +1,19 @@
+id: evt_marriage_franciscus_joseph_spring_1812
+event_type: marriage
+person_ids:
+- franciscus_joseph_springorum_1780
+- anna_maria_leuck_1785
+date:
+  value: '1812'
+  precision: before
+  date_end: null
+  raw_text: TO 1812
+place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0059@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0059@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

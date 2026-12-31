@@ -1,0 +1,39 @@
+id: jan_dirk_van_os_1811
+names:
+  given: Jan Dirk
+  surname: Van Os
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Petronella Hendrica Springorum (generatie ~6 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1811-03-28'
+  last_mention: '1852-08-16'
+vital_events:
+  birth: evt_birth_jan_dirk_van_os_1811
+  baptism: evt_baptism_jan_dirk_van_os_1811
+  death: evt_death_jan_dirk_van_os_1811
+  burial: null
+parents: []
+spouses:
+- name: Petronella Hendrica Springorum
+  person_id: petronella_hendrica_springorum_1819
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0042@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0693@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0693@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

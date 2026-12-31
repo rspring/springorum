@@ -1,0 +1,18 @@
+id: evt_death_maria_catharina_eva_collet_1861
+event_type: death
+person_ids:
+- maria_catharina_eva_collet_1861
+date:
+  value: '1943-05-23'
+  precision: exact
+  date_end: null
+  raw_text: 23 MAY 1943
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0016@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0016@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

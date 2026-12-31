@@ -1,0 +1,18 @@
+id: evt_birth_theodorus_petrus_alphonsus_franciscus_spring_1941
+event_type: birth
+person_ids:
+- theodorus_petrus_alphonsus_franciscus_spring_1941
+date:
+  value: '1941-05-05'
+  precision: exact
+  date_end: null
+  raw_text: 5 MAY 1941
+place: Castricum, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0008@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0008@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

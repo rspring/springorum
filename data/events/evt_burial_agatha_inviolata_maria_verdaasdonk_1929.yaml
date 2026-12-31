@@ -1,0 +1,18 @@
+id: evt_burial_agatha_inviolata_maria_verdaasdonk_1929
+event_type: burial
+person_ids:
+- agatha_inviolata_maria_verdaasdonk_1929
+date:
+  value: '2002-06-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 JUN 2002
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0654@ (BURIAL)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0654@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

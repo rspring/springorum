@@ -1,0 +1,19 @@
+id: evt_marriage_simon_willem_joseph_mari_1951
+event_type: marriage
+person_ids:
+- simon_willem_joseph_maria_springorum_1926
+- herta_schartmuller_1923
+date:
+  value: '1951-01-03'
+  precision: exact
+  date_end: null
+  raw_text: 3 JAN 1951
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0206@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0206@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

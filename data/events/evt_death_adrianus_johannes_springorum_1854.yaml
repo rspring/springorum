@@ -1,0 +1,18 @@
+id: evt_death_adrianus_johannes_springorum_1854
+event_type: death
+person_ids:
+- adrianus_johannes_springorum_1854
+date:
+  value: '1916-09-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 SEP 1916
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0015@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0015@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

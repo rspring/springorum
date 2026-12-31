@@ -1,0 +1,19 @@
+id: evt_marriage_gerardus_springorum_1783_1807
+event_type: marriage
+person_ids:
+- gerardus_springorum_1783
+- elisabeth_bugge_1778
+date:
+  value: '1807-07-31'
+  precision: exact
+  date_end: null
+  raw_text: 31 JUL 1807
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0012@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0012@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

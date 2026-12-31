@@ -1,0 +1,18 @@
+id: evt_birth_henricus_josephus_springorum_1751
+event_type: birth
+person_ids:
+- henricus_josephus_springorum_1751
+date:
+  value: '1751-08-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 AUG 1751
+place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0045@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0045@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

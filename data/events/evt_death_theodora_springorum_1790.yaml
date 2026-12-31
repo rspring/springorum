@@ -1,0 +1,18 @@
+id: evt_death_theodora_springorum_1790
+event_type: death
+person_ids:
+- theodora_springorum_1790
+date:
+  value: '1813-04-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 APR 1813
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0704@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0704@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

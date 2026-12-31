@@ -1,0 +1,18 @@
+id: evt_birth_laura_goldenberg_1843
+event_type: birth
+person_ids:
+- laura_goldenberg_1843
+date:
+  value: '1843-06-01'
+  precision: exact
+  date_end: null
+  raw_text: 1 JUN 1843
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0972@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0972@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

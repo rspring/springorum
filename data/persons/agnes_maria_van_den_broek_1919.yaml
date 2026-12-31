@@ -1,0 +1,40 @@
+id: agnes_maria_van_den_broek_1919
+names:
+  given: Agnes Maria
+  surname: Van den Broek
+  variants:
+  - Agnes Maria Springorum
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 9
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johan Franciscus Nicolaas Springorum (generatie ~9 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1919-11-05'
+  last_mention: '1947-02-26'
+vital_events:
+  birth: evt_birth_agnes_maria_van_den_broek_1919
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Johan Franciscus Nicolaas Springorum
+  person_id: johan_franciscus_nicolaas_springorum_1919
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0300@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0626@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0626@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

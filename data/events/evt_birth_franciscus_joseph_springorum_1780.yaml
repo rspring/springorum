@@ -1,0 +1,18 @@
+id: evt_birth_franciscus_joseph_springorum_1780
+event_type: birth
+person_ids:
+- franciscus_joseph_springorum_1780
+date:
+  value: '1780-08-17'
+  precision: exact
+  date_end: null
+  raw_text: 17 AUG 1780
+place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0095@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0095@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

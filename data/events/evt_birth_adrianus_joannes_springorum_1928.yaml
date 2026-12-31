@@ -1,0 +1,18 @@
+id: evt_birth_adrianus_joannes_springorum_1928
+event_type: birth
+person_ids:
+- adrianus_joannes_springorum_1928
+date:
+  value: '1928-11-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 NOV 1928
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0653@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0653@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

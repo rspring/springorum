@@ -1,0 +1,49 @@
+id: joannes_stephanus_henricus_springorum_1785
+names:
+  given: Joannes Stephanus Henricus
+  surname: Springorum
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
+    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+active_period:
+  first_mention: '1785-04-09'
+  last_mention: '1804-03-12'
+vital_events:
+  birth: evt_birth_joannes_stephanus_henricus_springorum_1785
+  baptism: evt_baptism_joannes_stephanus_henricus_springorum_1785
+  death: evt_death_joannes_stephanus_henricus_springorum_1785
+  burial: null
+parents:
+- person_id: joannes_henricus_josephus_springorum_1753
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0036@ / INDI @I0097@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+- person_id: maria_gertrud_postkemper_1754
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0036@ / INDI @I0097@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0097@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0097@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

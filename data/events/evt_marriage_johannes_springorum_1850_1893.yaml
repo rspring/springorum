@@ -1,0 +1,19 @@
+id: evt_marriage_johannes_springorum_1850_1893
+event_type: marriage
+person_ids:
+- johannes_springorum_1850
+- maria_theresia_lucia_bohm_1857
+date:
+  value: '1893-06-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 JUN 1893
+place: Baarn, Utrecht, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0030@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0030@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

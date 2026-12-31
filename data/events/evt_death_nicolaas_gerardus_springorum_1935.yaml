@@ -1,0 +1,18 @@
+id: evt_death_nicolaas_gerardus_springorum_1935
+event_type: death
+person_ids:
+- nicolaas_gerardus_springorum_1935
+date:
+  value: '2022-01-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 JAN 2022
+place: Purmerend, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0071@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0071@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

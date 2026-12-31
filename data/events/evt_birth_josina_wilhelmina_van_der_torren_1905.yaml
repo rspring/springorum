@@ -1,0 +1,18 @@
+id: evt_birth_josina_wilhelmina_van_der_torren_1905
+event_type: birth
+person_ids:
+- josina_wilhelmina_van_der_torren_1905
+date:
+  value: '1905-04-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 APR 1905
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0070@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0070@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

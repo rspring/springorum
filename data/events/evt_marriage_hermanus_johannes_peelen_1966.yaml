@@ -1,0 +1,19 @@
+id: evt_marriage_hermanus_johannes_peelen_1966
+event_type: marriage
+person_ids:
+- hermanus_johannes_peelen_1938
+- johanna_maria_aletta_springorum_1945
+date:
+  value: '1966-08-12'
+  precision: exact
+  date_end: null
+  raw_text: 12 AUG 1966
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0323@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0323@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

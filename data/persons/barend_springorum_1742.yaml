@@ -29,9 +29,24 @@ parents:
   status: proven_primary
   claim_id: null
   sources:
-  - source_id: scan_doop_barend_1742
+  - &id001
+    source_id: scan_doop_barend_1742
     location: KB001b_2, 8 aug. 1742
-spouses: []
+- person_id: anna_maria_strotmans_1717
+  role: mother
+  status: proven_primary
+  claim_id: null
+  sources:
+  - *id001
+spouses:
+- name: Wilhelmina Altmans
+  person_id: wilhelmina_altmans
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0034@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
 sources:
 - source_id: scan_doop_barend_1742
   location: 8 aug. 1742

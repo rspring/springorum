@@ -1,0 +1,18 @@
+id: evt_death_petrus_gijsbertus_springorum_1915
+event_type: death
+person_ids:
+- petrus_gijsbertus_springorum_1915
+date:
+  value: '1978-09-22'
+  precision: exact
+  date_end: null
+  raw_text: 22 SEP 1978
+place: Nijmegen, Gelderland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0012@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0012@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

@@ -1,0 +1,39 @@
+id: elisabeth_bijl_1927
+names:
+  given: Elisabeth
+  surname: Bijl
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 9
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Adrianus Johannes Springorum (generatie ~9 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1927-02-21'
+  last_mention: '1989-09-24'
+vital_events:
+  birth: evt_birth_elisabeth_bijl_1927
+  baptism: null
+  death: evt_death_elisabeth_bijl_1927
+  burial: null
+parents: []
+spouses:
+- name: Adrianus Johannes Springorum
+  person_id: adrianus_johannes_springorum_1917
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0227@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0400@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0400@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

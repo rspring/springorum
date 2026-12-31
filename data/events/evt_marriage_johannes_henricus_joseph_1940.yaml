@@ -1,0 +1,19 @@
+id: evt_marriage_johannes_henricus_joseph_1940
+event_type: marriage
+person_ids:
+- johannes_henricus_joseph_maria_springorum_1915
+- elisabeth_anna_paulina_fritz_1915
+date:
+  value: '1940-11-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 NOV 1940
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0201@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0201@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

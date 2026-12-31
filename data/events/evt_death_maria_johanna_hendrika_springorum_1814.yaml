@@ -1,0 +1,18 @@
+id: evt_death_maria_johanna_hendrika_springorum_1814
+event_type: death
+person_ids:
+- maria_johanna_hendrika_springorum_1814
+date:
+  value: '1894-01-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 JAN 1894
+place: Baarn, Utrecht, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0054@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0054@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

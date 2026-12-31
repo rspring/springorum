@@ -29,9 +29,24 @@ parents:
   status: proven_primary
   claim_id: null
   sources:
-  - source_id: scan_doop_willem_1744
+  - &id001
+    source_id: scan_doop_willem_1744
     location: KB001b_2, 23 nov. 1744
-spouses: []
+- person_id: anna_maria_strotmans_1717
+  role: mother
+  status: proven_primary
+  claim_id: null
+  sources:
+  - *id001
+spouses:
+- name: Petronella Weijers
+  person_id: petronella_weijers_1748
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0014@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
 sources:
 - source_id: scan_doop_willem_1744
   location: 21/23 nov. 1744

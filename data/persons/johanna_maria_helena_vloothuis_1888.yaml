@@ -1,0 +1,39 @@
+id: johanna_maria_helena_vloothuis_1888
+names:
+  given: Johanna Maria Helena
+  surname: Vloothuis
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Gerardus Cornelis Henricus Springorum (generatie ~8 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1888-08-23'
+  last_mention: '1910-05-19'
+vital_events:
+  birth: evt_birth_johanna_maria_helena_vloothuis_1888
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Gerardus Cornelis Henricus Springorum
+  person_id: gerardus_cornelis_henricus_springorum_1884
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0117@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0340@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0340@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

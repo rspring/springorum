@@ -1,0 +1,18 @@
+id: evt_birth_paulina_gerarda_maria_springorum_1935
+event_type: birth
+person_ids:
+- paulina_gerarda_maria_springorum_1935
+date:
+  value: '1935-12-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 DEC 1935
+place: Castricum, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0079@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0079@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

@@ -520,3 +520,44 @@ items:
     acceptance_criteria: >
       Elke geverifieerde adresmatch vastgelegd als primaire bronverwijzing; onbewezen koppelingen
       blijven gemarkeerd als hypothesis.
+
+  - id: RB-016
+    priority: P2
+    status: open
+    category: primary_verification
+    title: "Primaire verificatie tak henrichenburg_nl via OpenArchieven, Stadsarchief Amsterdam & Matricula"
+    related_persons:
+      - johann_heinrich_springorum_henrichenburg
+      - johann_joseph_springorum_1711
+      - barend_springorum_1742
+      - joan_wilhelm_springorum_1744
+    related_claims:
+      - clm_two_johann_heinrichs_identity
+    summary: >
+      De volledige historische nakomelingenlijn (gen. ~2 t/m ~10, overleden personen en partners;
+      145 nieuwe personen en 296 gebeurtenissen) vanaf Johann Heinrich Springorum (koster
+      Henrichenburg) is overgenomen uit gedcom_springorum_2026 en springorum.nl met status
+      'secondary_only'. Alle onderliggende doop-, geboorte-, huwelijks-, overlijdens- en
+      begraafakten (evenals archiefkaarten en bevolkingsregisters) moeten nog één voor één
+      primair worden geverifieerd en gekoppeld aan bronbestanden.
+    conflicts_or_gaps:
+      - "145 nieuw geïmporteerde personen en 296 gebeurtenissen staan bewust op 'secondary_only' totdat de primaire aktes zijn gekoppeld."
+      - "Diverse 18e- en 19e-eeuwse scans (DTB Amsterdam, Burgerlijke Stand, archiefkaarten en Matricula Henrichenburg) zijn al deels lokaal aanwezig in resources/primary/, maar nog niet als eigen source-YAML gekoppeld."
+      - "Levende personen (gen. ~10 levend, gen. ~11 en ~12, plus levende partners) zijn uit privacyoverwegingen buiten het publieke YAML-model en de stamboomviewer gehouden."
+    local_sources_checked:
+      - "gedcom_springorum_2026 (data/gedcom/springorum_latest_2026-03-25.ged)"
+      - "springorum_nl_website (/people/johann_heinrich_springorum/)"
+      - "resources/primary/archiefkaarten/, dopen_en_getuigen/, huwelijken_en_ondertrouw/, overlijden_en_begraven/, bevolkingsregister_en_registraties/ (deels aanwezig, nog te koppelen)"
+    external_sources_needed:
+      - "Stadsarchief Amsterdam (DTB dopen/ondertrouw/begraven 1775–1811, Burgerlijke Stand 1811–1945, Bevolkingsregisters, Persoons- en Archiefkaarten)"
+      - "OpenArchieven / WieWasWie (Noord-Hollands Archief, Nationaal Archief, overige Nederlandse gemeenten voor 19e–20e-eeuwse huwelijks- en overlijdensakten)"
+      - "Matricula Online / St. Lambertus Henrichenburg (KB001a, KB001b_1–3 voor de overige 18e-eeuwse Henrichenburgse kinderen van Joseph, Franz Anton en Johann Henrich jr.)"
+      - "Standesamt / kerkboeken Barmen/Gemarke voor de Duitse zijtak Hermannus (ca. 1743) en Theodorus Henricus (1793–1849) (vgl. RB-009)"
+    next_actions:
+      - "Koppel eerst alle reeds lokaal aanwezige scans in resources/primary/ (archiefkaarten, Amsterdamse DTB/BS-scans en Henrichenburgse dopen 1746–1797) als primary source-YAML's en promoveer de betreffende events naar proven_primary."
+      - "Vraag ontbrekende Nederlandse BS-akten (1811–1975) op via OpenArchieven en Stadsarchief Amsterdam en controleer daarbij exacte geboorte- vs. doopdata en overlijdens- vs. begraafdata."
+      - "Verifieer de Barmen/Gemarke-zijtak (Hermannus & Theodorus Henricus) tegen Höfken II p. 61 (RB-009)."
+    acceptance_criteria: >
+      Elke historische persoon en levensgebeurtenis in de tak henrichenburg_nl (gen. ~2 t/m ~10)
+      heeft een primaire archiefverwijzing (Stadsarchief Amsterdam, OpenArchieven of Matricula)
+      met status proven_primary.

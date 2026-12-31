@@ -1,0 +1,18 @@
+id: evt_birth_emma_johanna_van_midde_1912
+event_type: birth
+person_ids:
+- emma_johanna_van_midde_1912
+date:
+  value: '1912-12-09'
+  precision: exact
+  date_end: null
+  raw_text: 9 DEC 1912
+place: Den Haag, Zuid-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0166@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0166@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

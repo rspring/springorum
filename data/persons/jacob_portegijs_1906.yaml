@@ -1,0 +1,39 @@
+id: jacob_portegijs_1906
+names:
+  given: Jacob
+  surname: Portegijs
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 9
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Martha Gerarda Springorum (generatie ~9 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1906-10-18'
+  last_mention: '1974-12-02'
+vital_events:
+  birth: evt_birth_jacob_portegijs_1906
+  baptism: null
+  death: evt_death_jacob_portegijs_1906
+  burial: null
+parents: []
+spouses:
+- name: Martha Gerarda Springorum
+  person_id: martha_gerarda_springorum_1921
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0110@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0570@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0570@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

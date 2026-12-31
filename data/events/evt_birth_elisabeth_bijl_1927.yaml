@@ -1,0 +1,18 @@
+id: evt_birth_elisabeth_bijl_1927
+event_type: birth
+person_ids:
+- elisabeth_bijl_1927
+date:
+  value: '1927-02-21'
+  precision: exact
+  date_end: null
+  raw_text: 21 FEB 1927
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0400@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0400@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

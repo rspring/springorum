@@ -1,0 +1,18 @@
+id: evt_birth_martha_gerarda_springorum_1921
+event_type: birth
+person_ids:
+- martha_gerarda_springorum_1921
+date:
+  value: '1921-04-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 APR 1921
+place: Zandvoort, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0167@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0167@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

@@ -1,0 +1,39 @@
+id: emma_johanna_van_midde_1912
+names:
+  given: Emma Johanna
+  surname: Van Midde
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 9
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Petrus Gijsbertus Springorum (generatie ~9 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1912-12-09'
+  last_mention: '1998-10-12'
+vital_events:
+  birth: evt_birth_emma_johanna_van_midde_1912
+  baptism: null
+  death: evt_death_emma_johanna_van_midde_1912
+  burial: null
+parents: []
+spouses:
+- name: Petrus Gijsbertus Springorum
+  person_id: petrus_gijsbertus_springorum_1915
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0007@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0166@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0166@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

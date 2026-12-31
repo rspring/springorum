@@ -1,0 +1,18 @@
+id: evt_birth_maria_elisabetha_spie_1745
+event_type: birth
+person_ids:
+- maria_elisabetha_spie_1745
+date:
+  value: '1745-04-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 APR 1745
+place: Lohe, Kredenbach, Siegen, Westfalen, Preußen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0721@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0721@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

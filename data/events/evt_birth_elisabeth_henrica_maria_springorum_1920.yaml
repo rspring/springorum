@@ -1,0 +1,18 @@
+id: evt_birth_elisabeth_henrica_maria_springorum_1920
+event_type: birth
+person_ids:
+- elisabeth_henrica_maria_springorum_1920
+date:
+  value: '1920-09-05'
+  precision: exact
+  date_end: null
+  raw_text: 5 SEP 1920
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0348@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0348@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

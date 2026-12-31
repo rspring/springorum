@@ -1,0 +1,18 @@
+id: evt_baptism_maria_susanna_springorum_1788
+event_type: baptism
+person_ids:
+- maria_susanna_springorum_1788
+date:
+  value: '1788-07-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 JUL 1788
+place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0098@ (BAPTISM)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0098@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

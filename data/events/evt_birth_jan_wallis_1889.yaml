@@ -1,0 +1,18 @@
+id: evt_birth_jan_wallis_1889
+event_type: birth
+person_ids:
+- jan_wallis_1889
+date:
+  value: '1889-08-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 AUG 1889
+place: Deventer, Overijssel, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0089@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0089@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

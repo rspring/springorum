@@ -1,0 +1,40 @@
+id: josina_wilhelmina_van_der_torren_1905
+names:
+  given: Josina Wilhelmina
+  surname: Van der Torren
+  variants:
+  - Josina Wilhelmina Springorum
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johannes Gerardus Maria Springorum (generatie ~8 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1905-04-24'
+  last_mention: '1985-10-03'
+vital_events:
+  birth: evt_birth_josina_wilhelmina_van_der_torren_1905
+  baptism: null
+  death: evt_death_josina_wilhelmina_van_der_torren_1905
+  burial: evt_burial_josina_wilhelmina_van_der_torren_1905
+parents: []
+spouses:
+- name: Johannes Gerardus Maria Springorum
+  person_id: johannes_gerardus_maria_springorum_1904
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0049@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0070@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0070@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

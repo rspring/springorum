@@ -1,0 +1,41 @@
+id: johanna_annetta_roos_1896
+names:
+  given: Johanna Annetta
+  surname: Roos
+  call: Netty
+  variants:
+  - Johanna Annetta Springorum
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johannes Cornelis Petrus Springorum (generatie ~8 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1896-03-27'
+  last_mention: '1987-06-21'
+vital_events:
+  birth: evt_birth_johanna_annetta_roos_1896
+  baptism: null
+  death: evt_death_johanna_annetta_roos_1896
+  burial: null
+parents: []
+spouses:
+- name: Johannes Cornelis Petrus Springorum
+  person_id: johannes_cornelis_petrus_springorum_1892
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0119@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0181@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0181@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

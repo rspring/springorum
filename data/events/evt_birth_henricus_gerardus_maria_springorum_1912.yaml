@@ -1,0 +1,18 @@
+id: evt_birth_henricus_gerardus_maria_springorum_1912
+event_type: birth
+person_ids:
+- henricus_gerardus_maria_springorum_1912
+date:
+  value: '1912-05-29'
+  precision: exact
+  date_end: null
+  raw_text: 29 MAY 1912
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0342@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0342@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

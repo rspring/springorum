@@ -1,0 +1,18 @@
+id: evt_death_maria_brigitta_bohm_1828
+event_type: death
+person_ids:
+- maria_brigitta_bohm_1828
+date:
+  value: '1893-02-16'
+  precision: exact
+  date_end: null
+  raw_text: 16 FEB 1893
+place: Baarn, Utrecht, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0171@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0171@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

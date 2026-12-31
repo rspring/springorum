@@ -1,0 +1,39 @@
+id: anna_maria_leuck_1785
+names:
+  given: Anna Maria
+  surname: Leuck
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Franciscus Joseph Springorum (generatie ~5 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1785'
+  last_mention: '1812'
+vital_events:
+  birth: evt_birth_anna_maria_leuck_1785
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Franciscus Joseph Springorum
+  person_id: franciscus_joseph_springorum_1780
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0059@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0403@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0403@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

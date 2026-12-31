@@ -1,0 +1,18 @@
+id: evt_baptism_theodora_springorum_1790
+event_type: baptism
+person_ids:
+- theodora_springorum_1790
+date:
+  value: '1790-06-12'
+  precision: exact
+  date_end: null
+  raw_text: 12 JUN 1790
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0704@ (BAPTISM)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0704@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

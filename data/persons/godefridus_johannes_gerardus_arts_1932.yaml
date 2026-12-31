@@ -1,0 +1,39 @@
+id: godefridus_johannes_gerardus_arts_1932
+names:
+  given: Godefridus Johannes Gerardus
+  surname: Arts
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 9
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Arnolda Springorum (generatie ~9 ±1 in tak henrichenburg_nl); geen bloedverwant
+    van Reinhard (0).
+active_period:
+  first_mention: '1932-01-13'
+  last_mention: '1960'
+vital_events:
+  birth: evt_birth_godefridus_johannes_gerardus_arts_1932
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Arnolda Springorum
+  person_id: arnolda_springorum_1923
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0112@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0662@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0662@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

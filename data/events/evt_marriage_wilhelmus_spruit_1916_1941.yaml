@@ -1,0 +1,19 @@
+id: evt_marriage_wilhelmus_spruit_1916_1941
+event_type: marriage
+person_ids:
+- wilhelmus_spruit_1916
+- gesina_maria_antonia_springorum_1917
+date:
+  value: '1941-10-08'
+  precision: exact
+  date_end: null
+  raw_text: 8 OCT 1941
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0203@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0203@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

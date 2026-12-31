@@ -1,0 +1,19 @@
+id: evt_marriage_gerardus_johannes_adrian_1923
+event_type: marriage
+person_ids:
+- gerardus_johannes_adrianus_springorum_1894
+- martha_de_vries_1888
+date:
+  value: '1923-05-31'
+  precision: exact
+  date_end: null
+  raw_text: 31 MAY 1923
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0212@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0212@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

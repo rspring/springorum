@@ -1,0 +1,39 @@
+id: johannes_petrus_jacobus_van_der_zwaan_1885
+names:
+  given: Johannes Petrus Jacobus
+  surname: Van der Zwaan
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Hendrika Gesina Joanna Springorum (generatie ~8 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1885-05-23'
+  last_mention: '1943-02-22'
+vital_events:
+  birth: evt_birth_johannes_petrus_jacobus_van_der_zwaan_1885
+  baptism: null
+  death: evt_death_johannes_petrus_jacobus_van_der_zwaan_1885
+  burial: null
+parents: []
+spouses:
+- name: Hendrika Gesina Joanna Springorum
+  person_id: hendrika_gesina_joanna_springorum_1888
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0118@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0180@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0180@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

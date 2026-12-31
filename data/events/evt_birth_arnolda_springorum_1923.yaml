@@ -1,0 +1,18 @@
+id: evt_birth_arnolda_springorum_1923
+event_type: birth
+person_ids:
+- arnolda_springorum_1923
+date:
+  value: '1923-02-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 FEB 1923
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0170@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0170@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

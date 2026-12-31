@@ -1,0 +1,18 @@
+id: evt_birth_johannes_franciscus_springorum_1895
+event_type: birth
+person_ids:
+- johannes_franciscus_springorum_1895
+date:
+  value: '1895-01-27'
+  precision: exact
+  date_end: null
+  raw_text: 27 JAN 1895
+place: Baarn, Utrecht, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0069@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0069@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

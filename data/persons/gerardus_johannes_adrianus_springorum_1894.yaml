@@ -1,0 +1,58 @@
+id: gerardus_johannes_adrianus_springorum_1894
+names:
+  given: Gerardus Johannes Adrianus
+  surname: Springorum
+  call: Hans
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Nakomeling (generatie ~8) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
+    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+active_period:
+  first_mention: '1894-09-20'
+  last_mention: '1966-07-30'
+vital_events:
+  birth: evt_birth_gerardus_johannes_adrianus_springorum_1894
+  baptism: null
+  death: evt_death_gerardus_johannes_adrianus_springorum_1894
+  burial: null
+parents:
+- person_id: adrianus_johannes_springorum_1854
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0008@ / INDI @I0359@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+- person_id: maria_catharina_eva_collet_1861
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0008@ / INDI @I0359@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+spouses:
+- name: Martha de Vries
+  person_id: martha_de_vries_1888
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0212@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0359@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0359@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

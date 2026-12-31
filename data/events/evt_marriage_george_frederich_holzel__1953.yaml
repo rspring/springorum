@@ -1,0 +1,19 @@
+id: evt_marriage_george_frederich_holzel__1953
+event_type: marriage
+person_ids:
+- george_frederich_holzel_1930
+- juriana_catharina_maria_springorum_1930
+date:
+  value: '1953-11-10'
+  precision: exact
+  date_end: null
+  raw_text: 10 NOV 1953
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0052@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0052@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

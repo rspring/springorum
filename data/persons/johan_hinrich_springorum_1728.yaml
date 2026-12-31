@@ -13,7 +13,8 @@ estimated_generation:
   value: 3
   margin: 1
   reference: reinhard_springorum_1593
-  basis: "Gedoopt 20 dec. 1728 als zoon van de Henrichenburgse koster Johann Heinrich en Helena Herdinck; exacte generatie t.o.v. Reinhard hangt af van clm_two_johann_heinrichs_identity (RB-002)."
+  basis: Gedoopt 20 dec. 1728 als zoon van de Henrichenburgse koster Johann Heinrich en Helena Herdinck;
+    exacte generatie t.o.v. Reinhard hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1728-12-20'
   last_mention: '1728-12-20'
@@ -28,14 +29,33 @@ parents:
   status: proven_primary
   claim_id: null
   sources:
-  - source_id: scan_doop_johan_hinrich_1728
-    location: "KB001a, p. 10 (20 xber = 20 dec. 1728)"
-  - source_id: matricula_henrichenburg_kb001a
-    location: "p. 10 (20 dec. 1728)"
-spouses: []
+  - &id001
+    source_id: scan_doop_johan_hinrich_1728
+    location: KB001a, p. 10 (20 xber = 20 dec. 1728)
+  - &id002
+    source_id: matricula_henrichenburg_kb001a
+    location: p. 10 (20 dec. 1728)
+- person_id: helena_herdinck_d1742
+  role: mother
+  status: proven_primary
+  claim_id: null
+  sources:
+  - *id001
+  - *id002
+spouses:
+- name: Anna Elisabeth Rateler
+  person_id: anna_elisabeth_rateler
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0026@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
 sources:
 - source_id: scan_doop_johan_hinrich_1728
-  location: "KB001a, p. 10 (20 xber = 20 dec. 1728)"
+  location: KB001a, p. 10 (20 xber = 20 dec. 1728)
 - source_id: matricula_henrichenburg_kb001a
-  location: "p. 10 (20 dec. 1728)"
-notes: "Katholiek gedoopt in St. Lambertus Henrichenburg op '20 xber' = 20 december 1728 (niet oktober zoals in de bestandsnaam van de scan). Peters: 'Dem Herrn Secretario Monninghaus und Jungfer Catharina Lotte'. 20 dec. 1728 is strikt de doopdatum."
+  location: p. 10 (20 dec. 1728)
+notes: 'Katholiek gedoopt in St. Lambertus Henrichenburg op ''20 xber'' = 20 december 1728 (niet oktober
+  zoals in de bestandsnaam van de scan). Peters: ''Dem Herrn Secretario Monninghaus und Jungfer Catharina
+  Lotte''. 20 dec. 1728 is strikt de doopdatum.'

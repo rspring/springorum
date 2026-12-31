@@ -1,0 +1,19 @@
+id: evt_marriage_jan_dirk_van_os_1811_1840
+event_type: marriage
+person_ids:
+- jan_dirk_van_os_1811
+- petronella_hendrica_springorum_1819
+date:
+  value: '1840-08-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 AUG 1840
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0042@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0042@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

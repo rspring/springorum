@@ -1,0 +1,39 @@
+id: anna_maria_strotmans_1717
+names:
+  given: Anna Maria
+  surname: Strotmans
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johann Joseph Springorum (generatie ~3 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1742'
+  last_mention: '1793-06-22'
+vital_events:
+  birth: null
+  baptism: null
+  death: evt_death_anna_maria_strotmans_1717
+  burial: null
+parents: []
+spouses:
+- name: Johann Joseph Springorum
+  person_id: johann_joseph_springorum_1711
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0016@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0024@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0024@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

@@ -1,0 +1,18 @@
+id: evt_birth_maria_springorum_1947
+event_type: birth
+person_ids:
+- maria_springorum_1947
+date:
+  value: '1947-07-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 JUL 1947
+place: Egmond aan Zee, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0165@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0165@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

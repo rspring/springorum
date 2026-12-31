@@ -1,0 +1,18 @@
+id: evt_birth_nicolaas_anthonius_hendrik_van_den_brakel_1916
+event_type: birth
+person_ids:
+- nicolaas_anthonius_hendrik_van_den_brakel_1916
+date:
+  value: '1916-01-29'
+  precision: exact
+  date_end: null
+  raw_text: 29 JAN 1916
+place: Hilversum, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0386@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0386@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

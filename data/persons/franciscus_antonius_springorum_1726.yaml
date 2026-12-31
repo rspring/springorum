@@ -12,7 +12,8 @@ estimated_generation:
   value: 3
   margin: 1
   reference: reinhard_springorum_1593
-  basis: "Gedoopt 25 feb. 1726 als zoon van de Henrichenburgse koster Johann Heinrich en Helena Herdinck; exacte generatie t.o.v. Reinhard hangt af van clm_two_johann_heinrichs_identity (RB-002)."
+  basis: Gedoopt 25 feb. 1726 als zoon van de Henrichenburgse koster Johann Heinrich en Helena Herdinck;
+    exacte generatie t.o.v. Reinhard hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1726-02-25'
   last_mention: '1726-02-25'
@@ -27,14 +28,32 @@ parents:
   status: proven_primary
   claim_id: null
   sources:
-  - source_id: scan_doop_franciscus_antonius_1726
-    location: "KB001a, p. 1 (25 feb. 1726)"
-  - source_id: matricula_henrichenburg_kb001a
-    location: "p. 1 (25 feb. 1726)"
-spouses: []
+  - &id001
+    source_id: scan_doop_franciscus_antonius_1726
+    location: KB001a, p. 1 (25 feb. 1726)
+  - &id002
+    source_id: matricula_henrichenburg_kb001a
+    location: p. 1 (25 feb. 1726)
+- person_id: helena_herdinck_d1742
+  role: mother
+  status: proven_primary
+  claim_id: null
+  sources:
+  - *id001
+  - *id002
+spouses:
+- name: Catharina Hillmann
+  person_id: catharina_hillmann
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0025@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
 sources:
 - source_id: scan_doop_franciscus_antonius_1726
-  location: "KB001a, p. 1 (25 feb. 1726)"
+  location: KB001a, p. 1 (25 feb. 1726)
 - source_id: matricula_henrichenburg_kb001a
-  location: "p. 1 (25 feb. 1726)"
-notes: "Katholiek gedoopt in St. Lambertus Henrichenburg (25 feb. 1726) met pastoor Johan Berndt Wissing en Maria Henningfelt als doopgetuigen. 25 feb. 1726 is strikt de doopdatum."
+  location: p. 1 (25 feb. 1726)
+notes: Katholiek gedoopt in St. Lambertus Henrichenburg (25 feb. 1726) met pastoor Johan Berndt Wissing
+  en Maria Henningfelt als doopgetuigen. 25 feb. 1726 is strikt de doopdatum.

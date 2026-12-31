@@ -1,0 +1,18 @@
+id: evt_birth_gerardus_johannes_springorum_1937
+event_type: birth
+person_ids:
+- gerardus_johannes_springorum_1937
+date:
+  value: '1937-11-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 NOV 1937
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0072@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0072@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

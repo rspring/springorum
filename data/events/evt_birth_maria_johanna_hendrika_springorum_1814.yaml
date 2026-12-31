@@ -1,0 +1,18 @@
+id: evt_birth_maria_johanna_hendrika_springorum_1814
+event_type: birth
+person_ids:
+- maria_johanna_hendrika_springorum_1814
+date:
+  value: '1814-07-13'
+  precision: exact
+  date_end: null
+  raw_text: 13 JUL 1814
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0054@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0054@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

@@ -14,7 +14,10 @@ estimated_generation:
   value: 2
   margin: 1
   reference: reinhard_springorum_1593
-  basis: "Katholiek koster in Henrichenburg (vermeld 1725, 1726, 1728 en 8 aug. 1742), vader van Johann Joseph (ca. 1711), Franciscus Antonius (ged. 1726) en Johan Hinrich (ged. 1728). Gelijkstelling met de lutherse zoon van Pastor Johannes is onbewezen (conflict RB-002); Höfken I p. 26 fn. 4 noemt Herbern (1680) als alternatieve katholieke kandidaat."
+  basis: Katholiek koster in Henrichenburg (vermeld 1725, 1726, 1728 en 8 aug. 1742), vader van Johann
+    Joseph (ca. 1711), Franciscus Antonius (ged. 1726) en Johan Hinrich (ged. 1728). Gelijkstelling met
+    de lutherse zoon van Pastor Johannes is onbewezen (conflict RB-002); Höfken I p. 26 fn. 4 noemt Herbern
+    (1680) als alternatieve katholieke kandidaat.
 active_period:
   first_mention: '1711'
   last_mention: '1742-08-08'
@@ -26,26 +29,30 @@ vital_events:
 parents: []
 spouses:
 - name: Helena Herdinck
-  person_id: null
+  person_id: helena_herdinck_d1742
   status: proven_primary
   sources:
   - source_id: scan_doop_franciscus_antonius_1726
-    location: "KB001a, p. 1 (25 feb. 1726)"
+    location: KB001a, p. 1 (25 feb. 1726)
   - source_id: scan_doop_johan_hinrich_1728
-    location: "KB001a, p. 10 (20 dec. 1728)"
+    location: KB001a, p. 10 (20 dec. 1728)
   - source_id: scan_doop_barend_1742
-    location: "KB001b_2, p. 25/26 (8 aug. 1742, grootouders)"
+    location: KB001b_2, p. 25/26 (8 aug. 1742, grootouders)
 sources:
 - source_id: scan_doop_franciscus_antonius_1726
-  location: "KB001a, p. 1 (25 feb. 1726)"
+  location: KB001a, p. 1 (25 feb. 1726)
 - source_id: scan_doop_johan_hinrich_1728
-  location: "KB001a, p. 10 (20 xber = 20 dec. 1728)"
+  location: KB001a, p. 10 (20 xber = 20 dec. 1728)
 - source_id: scan_doop_barend_1742
-  location: "KB001b_2, p. 25/26 (8 aug. 1742)"
+  location: KB001b_2, p. 25/26 (8 aug. 1742)
 - source_id: matricula_henrichenburg_kb001a
-  location: "pp. 1 & 10 (1726, 1728)"
+  location: pp. 1 & 10 (1726, 1728)
 - source_id: hoefken_1932_vol1
-  location: "PDF 39 / p. 26 (incl. fn. 4: alternatieve kandidaat Herbern 1680)"
+  location: 'PDF 39 / p. 26 (incl. fn. 4: alternatieve kandidaat Herbern 1680)'
 - source_id: hoefken_vol2_1700_1800
-  location: "PDF 67 / p. 61 (Anhang II)"
-notes: "Katholieke koster (custos) in St. Lambertus Henrichenburg (Kurköln). Primair bewezen als echtgenoot van Helena Herdinck en vader van Franciscus Antonius (ged. 25 feb. 1726), Johan Hinrich (ged. 20 dec. 1728) en Johann Joseph (ca. 1711, via doopakte Barend 8 aug. 1742 waarin Johann Heinrich nog in leven is als grootvader/peter). De begraafscan Herdecke 20 feb. 1742 betreft NIET hem. Strikt gescheiden van johann_heinrich_springorum_kirchende (zie clm_two_johann_heinrichs_identity en research/notes/RB-002_johann_heinrich_splitsing.md)."
+  location: PDF 67 / p. 61 (Anhang II)
+notes: Katholieke koster (custos) in St. Lambertus Henrichenburg (Kurköln). Primair bewezen als echtgenoot
+  van Helena Herdinck en vader van Franciscus Antonius (ged. 25 feb. 1726), Johan Hinrich (ged. 20 dec.
+  1728) en Johann Joseph (ca. 1711, via doopakte Barend 8 aug. 1742 waarin Johann Heinrich nog in leven
+  is als grootvader/peter). De begraafscan Herdecke 20 feb. 1742 betreft NIET hem. Strikt gescheiden van
+  johann_heinrich_springorum_kirchende (zie clm_two_johann_heinrichs_identity en research/notes/RB-002_johann_heinrich_splitsing.md).

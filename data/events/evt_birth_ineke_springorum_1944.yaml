@@ -1,0 +1,18 @@
+id: evt_birth_ineke_springorum_1944
+event_type: birth
+person_ids:
+- ineke_springorum_1944
+date:
+  value: '1944-10-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 OCT 1944
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0081@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0081@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

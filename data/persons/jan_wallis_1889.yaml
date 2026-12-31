@@ -1,0 +1,39 @@
+id: jan_wallis_1889
+names:
+  given: Jan
+  surname: Wallis
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Elisabeth Gesina Hendrika Springorum (generatie ~8 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1889-08-19'
+  last_mention: '1959-04-02'
+vital_events:
+  birth: evt_birth_jan_wallis_1889
+  baptism: null
+  death: evt_death_jan_wallis_1889
+  burial: null
+parents: []
+spouses:
+- name: Elisabeth Gesina Hendrika Springorum
+  person_id: elisabeth_gesina_hendrika_springorum_1892
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0023@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0089@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0089@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

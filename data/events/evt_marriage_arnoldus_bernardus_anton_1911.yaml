@@ -1,0 +1,19 @@
+id: evt_marriage_arnoldus_bernardus_anton_1911
+event_type: marriage
+person_ids:
+- arnoldus_bernardus_antonius_springorum_1887
+- maria_wilhelmina_antoinette_kattenbelt_1888
+date:
+  value: '1911-05-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 MAY 1911
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0006@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0006@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

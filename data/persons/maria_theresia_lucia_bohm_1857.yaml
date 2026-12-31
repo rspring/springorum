@@ -1,0 +1,40 @@
+id: maria_theresia_lucia_bohm_1857
+names:
+  given: Maria Theresia Lucia
+  surname: Böhm
+  variants:
+  - Maria Theresia Lucia Springorum
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johannes Springorum (generatie ~7 ±1 in tak henrichenburg_nl); geen
+    bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1857-08-19'
+  last_mention: '1920-03-08'
+vital_events:
+  birth: evt_birth_maria_theresia_lucia_bohm_1857
+  baptism: null
+  death: evt_death_maria_theresia_lucia_bohm_1857
+  burial: null
+parents: []
+spouses:
+- name: Johannes Springorum
+  person_id: johannes_springorum_1850
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0030@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0068@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0068@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

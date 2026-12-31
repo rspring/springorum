@@ -1,0 +1,18 @@
+id: evt_death_theodorus_petrus_alphonsus_franciscus_spring_1941
+event_type: death
+person_ids:
+- theodorus_petrus_alphonsus_franciscus_spring_1941
+date:
+  value: '2020-03-12'
+  precision: exact
+  date_end: null
+  raw_text: 12 MAR 2020
+place: Wijchen, Gelderland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0008@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0008@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

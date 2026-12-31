@@ -1,0 +1,19 @@
+id: evt_marriage_abram_kappelhoff_1808_1834
+event_type: marriage
+person_ids:
+- abram_kappelhoff_1808
+- helena_wilhelmina_springorum_1808
+date:
+  value: '1834-05-07'
+  precision: exact
+  date_end: null
+  raw_text: 7 MAY 1834
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0040@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0040@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

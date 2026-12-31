@@ -1,0 +1,18 @@
+id: evt_death_johannes_abraham_franssen_1919
+event_type: death
+person_ids:
+- johannes_abraham_franssen_1919
+date:
+  value: '1986-12-21'
+  precision: exact
+  date_end: null
+  raw_text: 21 DEC 1986
+place: Vught, Noord-Brabant, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0663@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0663@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

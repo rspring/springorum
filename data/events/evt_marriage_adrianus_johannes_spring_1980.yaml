@@ -1,0 +1,19 @@
+id: evt_marriage_adrianus_johannes_spring_1980
+event_type: marriage
+person_ids:
+- adrianus_johannes_springorum_1917
+- elisabeth_bijl_1927
+date:
+  value: '1980-08-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 AUG 1980
+place: Rotterdam, Zuid-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0227@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0227@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

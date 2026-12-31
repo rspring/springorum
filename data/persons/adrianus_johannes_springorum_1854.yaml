@@ -1,0 +1,57 @@
+id: adrianus_johannes_springorum_1854
+names:
+  given: Adrianus Johannes
+  surname: Springorum
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Nakomeling (generatie ~7) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
+    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+active_period:
+  first_mention: '1854-12-05'
+  last_mention: '1916-09-25'
+vital_events:
+  birth: evt_birth_adrianus_johannes_springorum_1854
+  baptism: null
+  death: evt_death_adrianus_johannes_springorum_1854
+  burial: null
+parents:
+- person_id: gerardus_hendricus_springorum_1816
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0010@ / INDI @I0015@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+- person_id: gezina_pronk_1820
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0010@ / INDI @I0015@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+spouses:
+- name: Maria Catharina Eva Collet
+  person_id: maria_catharina_eva_collet_1861
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0008@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0015@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0015@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

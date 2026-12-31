@@ -1,0 +1,39 @@
+id: anna_maria_regina_kebbe_1795
+names:
+  given: Anna Maria Regina
+  surname: Kebbe
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Theodorus Henricus Springorum (generatie ~5 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1795-09-26'
+  last_mention: '1856-08-06'
+vital_events:
+  birth: evt_birth_anna_maria_regina_kebbe_1795
+  baptism: null
+  death: evt_death_anna_maria_regina_kebbe_1795
+  burial: null
+parents: []
+spouses:
+- name: Theodorus Henricus Springorum
+  person_id: theodorus_henricus_springorum_1793
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0402@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0970@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0970@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

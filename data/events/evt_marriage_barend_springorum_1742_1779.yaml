@@ -1,0 +1,19 @@
+id: evt_marriage_barend_springorum_1742_1779
+event_type: marriage
+person_ids:
+- barend_springorum_1742
+- wilhelmina_altmans
+date:
+  value: '1779-08-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 AUG 1779
+place: Buiksloot, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0034@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0034@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

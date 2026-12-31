@@ -1,0 +1,39 @@
+id: maria_boudina_cecilia_leers_1917
+names:
+  given: Maria Boudina Cecilia
+  surname: Leers
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 9
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Henricus Gerardus Maria Springorum (generatie ~9 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1917-09-04'
+  last_mention: '1940-10-16'
+vital_events:
+  birth: evt_birth_maria_boudina_cecilia_leers_1917
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Henricus Gerardus Maria Springorum
+  person_id: henricus_gerardus_maria_springorum_1912
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0200@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0343@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0343@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

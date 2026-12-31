@@ -1,0 +1,18 @@
+id: evt_death_elisabeth_bugge_1778
+event_type: death
+person_ids:
+- elisabeth_bugge_1778
+date:
+  value: '1859-01-06'
+  precision: exact
+  date_end: null
+  raw_text: 6 JAN 1859
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0020@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0020@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

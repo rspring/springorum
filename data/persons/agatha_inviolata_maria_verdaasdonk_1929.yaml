@@ -1,0 +1,40 @@
+id: agatha_inviolata_maria_verdaasdonk_1929
+names:
+  given: Agatha Inviolata Maria
+  surname: Verdaasdonk
+  call: Aty
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 9
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Adrianus Joannes Springorum (generatie ~9 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1929-06-03'
+  last_mention: '2002-06-15'
+vital_events:
+  birth: evt_birth_agatha_inviolata_maria_verdaasdonk_1929
+  baptism: null
+  death: evt_death_agatha_inviolata_maria_verdaasdonk_1929
+  burial: evt_burial_agatha_inviolata_maria_verdaasdonk_1929
+parents: []
+spouses:
+- name: Adrianus Joannes Springorum
+  person_id: adrianus_joannes_springorum_1928
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0322@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0654@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0654@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

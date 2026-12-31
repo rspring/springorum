@@ -1,0 +1,49 @@
+id: anna_hendrika_gesina_springorum_1886
+names:
+  given: Anna Hendrika Gesina
+  surname: Springorum
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Nakomeling (generatie ~8) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
+    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+active_period:
+  first_mention: '1886-04-22'
+  last_mention: '1888-01-31'
+vital_events:
+  birth: evt_birth_anna_hendrika_gesina_springorum_1886
+  baptism: null
+  death: evt_death_anna_hendrika_gesina_springorum_1886
+  burial: null
+parents:
+- person_id: gerardus_johannes_springorum_1845
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0113@ / INDI @I0722@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+- person_id: maria_elisabeth_borghols_1857
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0113@ / INDI @I0722@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0722@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0722@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

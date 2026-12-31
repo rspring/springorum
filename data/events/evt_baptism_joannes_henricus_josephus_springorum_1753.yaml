@@ -1,0 +1,18 @@
+id: evt_baptism_joannes_henricus_josephus_springorum_1753
+event_type: baptism
+person_ids:
+- joannes_henricus_josephus_springorum_1753
+date:
+  value: '1753-11-12'
+  precision: exact
+  date_end: null
+  raw_text: 12 NOV 1753
+place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0046@ (BAPTISM)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0046@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

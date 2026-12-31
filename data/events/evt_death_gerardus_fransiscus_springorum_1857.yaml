@@ -1,0 +1,18 @@
+id: evt_death_gerardus_fransiscus_springorum_1857
+event_type: death
+person_ids:
+- gerardus_fransiscus_springorum_1857
+date:
+  value: '1859-02-15'
+  precision: exact
+  date_end: null
+  raw_text: 15 FEB 1859
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0350@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0350@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

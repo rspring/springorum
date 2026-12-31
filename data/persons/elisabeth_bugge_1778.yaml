@@ -1,0 +1,39 @@
+id: elisabeth_bugge_1778
+names:
+  given: Elisabeth
+  surname: Bugge
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Gerardus Springorum (generatie ~5 ±1 in tak henrichenburg_nl); geen
+    bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1778-08-13'
+  last_mention: '1859-01-06'
+vital_events:
+  birth: null
+  baptism: evt_baptism_elisabeth_bugge_1778
+  death: evt_death_elisabeth_bugge_1778
+  burial: null
+parents: []
+spouses:
+- name: Gerardus Springorum
+  person_id: gerardus_springorum_1783
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0012@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0020@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0020@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

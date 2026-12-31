@@ -1,0 +1,39 @@
+id: jan_olij_1948
+names:
+  given: Jan
+  surname: Olij
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 10
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Eleonora Maria Springorum (generatie ~10 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1948-04-18'
+  last_mention: '2000-02-21'
+vital_events:
+  birth: evt_birth_jan_olij_1948
+  baptism: null
+  death: evt_death_jan_olij_1948
+  burial: null
+parents: []
+spouses:
+- name: Eleonora Maria Springorum
+  person_id: eleonora_maria_springorum_1947
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0228@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0402@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0402@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

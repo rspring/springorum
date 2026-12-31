@@ -1,0 +1,18 @@
+id: evt_birth_gerardus_degenkamp_1839
+event_type: birth
+person_ids:
+- gerardus_degenkamp_1839
+date:
+  value: '1839'
+  precision: year
+  date_end: null
+  raw_text: '1839'
+place: Vreeland, Utrecht, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0078@ (BIRTH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0078@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

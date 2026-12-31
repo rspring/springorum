@@ -1,0 +1,19 @@
+id: evt_marriage_hermanus_petrus_maria_mo_1942
+event_type: marriage
+person_ids:
+- hermanus_petrus_maria_morssink_1914
+- elisabeth_johanna_maria_springorum_1916
+date:
+  value: '1942-10-14'
+  precision: exact
+  date_end: null
+  raw_text: 14 OCT 1942
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0111@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0111@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

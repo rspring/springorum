@@ -1,0 +1,39 @@
+id: helena_herdinck_d1742
+names:
+  given: Helena
+  surname: Herdinck
+  variants: []
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 2
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Johann Heinrich Springorum (generatie ~2 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: 1742-08
+  last_mention: 1742-08
+vital_events:
+  birth: null
+  baptism: null
+  death: evt_death_helena_herdinck_d1742
+  burial: null
+parents: []
+spouses:
+- name: Johann Heinrich Springorum
+  person_id: johann_heinrich_springorum_henrichenburg
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0017@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0026@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0026@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

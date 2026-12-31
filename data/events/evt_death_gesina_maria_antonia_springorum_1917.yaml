@@ -1,0 +1,18 @@
+id: evt_death_gesina_maria_antonia_springorum_1917
+event_type: death
+person_ids:
+- gesina_maria_antonia_springorum_1917
+date:
+  value: '2006-09-25'
+  precision: exact
+  date_end: null
+  raw_text: 25 SEP 2006
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0346@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0346@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

@@ -1,0 +1,19 @@
+id: evt_marriage_petrus_gijsbertus_spring_1956
+event_type: marriage
+person_ids:
+- petrus_gijsbertus_springorum_1915
+- emma_johanna_van_midde_1912
+date:
+  value: '1956-08-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 AUG 1956
+place: Voorschoten, Zuid-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0007@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0007@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

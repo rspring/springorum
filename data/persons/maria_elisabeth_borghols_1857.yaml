@@ -1,0 +1,40 @@
+id: maria_elisabeth_borghols_1857
+names:
+  given: Maria Elisabeth
+  surname: Borghols
+  variants:
+  - Maria Elisabeth Springorum
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner van Gerardus Johannes Springorum (generatie ~7 ±1 in tak henrichenburg_nl);
+    geen bloedverwant van Reinhard (0).
+active_period:
+  first_mention: '1857-10-25'
+  last_mention: '1880-11-18'
+vital_events:
+  birth: evt_birth_maria_elisabeth_borghols_1857
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Gerardus Johannes Springorum
+  person_id: gerardus_johannes_springorum_1845
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0113@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0177@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0177@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

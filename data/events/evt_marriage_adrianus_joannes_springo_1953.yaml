@@ -1,0 +1,19 @@
+id: evt_marriage_adrianus_joannes_springo_1953
+event_type: marriage
+person_ids:
+- adrianus_joannes_springorum_1928
+- agatha_inviolata_maria_verdaasdonk_1929
+date:
+  value: '1953-11-18'
+  precision: exact
+  date_end: null
+  raw_text: 18 NOV 1953
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0322@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0322@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

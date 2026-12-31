@@ -1,0 +1,49 @@
+id: bernd_anton_springorum
+names:
+  given: Bernd Anton
+  surname: Springorum
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Nakomeling (generatie ~4) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
+    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+active_period:
+  first_mention: null
+  last_mention: null
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: franciscus_antonius_springorum_1726
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0025@ / INDI @I0435@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+- person_id: catharina_hillmann
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0025@ / INDI @I0435@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0435@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0435@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

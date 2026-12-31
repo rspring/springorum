@@ -1,0 +1,18 @@
+id: evt_death_anna_springorum_1925
+event_type: death
+person_ids:
+- anna_springorum_1925
+date:
+  value: '1927-12-02'
+  precision: exact
+  date_end: null
+  raw_text: 2 DEC 1927
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0655@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0655@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

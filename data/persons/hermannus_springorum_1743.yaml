@@ -1,0 +1,65 @@
+id: hermannus_springorum_1743
+names:
+  given: Hermannus
+  surname: Springorum
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Nakomeling (generatie ~4) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
+    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+active_period:
+  first_mention: '1777-11-16'
+  last_mention: '1777-11-16'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_joseph_springorum_1711
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0016@ / INDI @I0720@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+- person_id: anna_maria_strotmans_1717
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0016@ / INDI @I0720@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+spouses:
+- name: Maria Elisabetha Spieß
+  person_id: maria_elisabetha_spie_1745
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0338@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+- name: Maria Catharina Scherer
+  person_id: maria_catharina_scherer
+  status: secondary_only
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0401@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0720@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0720@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

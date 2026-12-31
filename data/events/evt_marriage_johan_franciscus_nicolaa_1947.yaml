@@ -1,0 +1,19 @@
+id: evt_marriage_johan_franciscus_nicolaa_1947
+event_type: marriage
+person_ids:
+- johan_franciscus_nicolaas_springorum_1919
+- agnes_maria_van_den_broek_1919
+date:
+  value: '1947-02-26'
+  precision: exact
+  date_end: null
+  raw_text: 26 FEB 1947
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0300@ (MARRIAGE)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (FAM @F0300@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

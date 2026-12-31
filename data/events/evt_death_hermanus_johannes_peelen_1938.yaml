@@ -1,0 +1,18 @@
+id: evt_death_hermanus_johannes_peelen_1938
+event_type: death
+person_ids:
+- hermanus_johannes_peelen_1938
+date:
+  value: '2005-02-11'
+  precision: exact
+  date_end: null
+  raw_text: 11 FEB 2005
+place: Amsterdam, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0659@ (DEATH)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0659@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).

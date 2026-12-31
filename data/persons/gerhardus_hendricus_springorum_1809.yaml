@@ -1,0 +1,49 @@
+id: gerhardus_hendricus_springorum_1809
+names:
+  given: Gerhardus Hendricus
+  surname: Springorum
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Nakomeling (generatie ~6) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
+    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+active_period:
+  first_mention: '1809-12-23'
+  last_mention: '1811-07-27'
+vital_events:
+  birth: evt_birth_gerhardus_hendricus_springorum_1809
+  baptism: evt_baptism_gerhardus_hendricus_springorum_1809
+  death: evt_death_gerhardus_hendricus_springorum_1809
+  burial: evt_burial_gerhardus_hendricus_springorum_1809
+parents:
+- person_id: gerardus_springorum_1783
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0012@ / INDI @I0924@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+- person_id: elisabeth_bugge_1778
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: gedcom_springorum_2026
+    location: FAM @F0012@ / INDI @I0924@
+  - source_id: springorum_nl_website
+    location: /people/johann_heinrich_springorum/
+spouses: []
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0924@
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (@I0924@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
+  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

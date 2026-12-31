@@ -1,0 +1,18 @@
+id: evt_burial_gerardus_cornelis_henricus_springorum_1884
+event_type: burial
+person_ids:
+- gerardus_cornelis_henricus_springorum_1884
+date:
+  value: '1962-06-28'
+  precision: exact
+  date_end: null
+  raw_text: 28 JUN 1962
+place: Vinkeveen, Noord-Holland, Nederland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0176@ (BURIAL)
+- source_id: springorum_nl_website
+  location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+notes: Overgenomen uit GEDCOM (INDI @I0176@) / springorum.nl; primaire verificatie via OpenArchieven en/of
+  Stadsarchief Amsterdam volgt (zie RB-016).
