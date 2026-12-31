@@ -1,6 +1,14 @@
 # Grote binaire archiefbronnen, publicaties en transcripties
 resources/
 
+# Grote media-, kaartbron- en boekbestanden (lokaal bewaren buiten Git)
+site/assets/maps/source/full_map.xcf
+site/assets/audio/
+research/book/
+
+# Eenmalig lokaal migratielog
+migration_manifest.json
+
 # Python caches & virtuele omgevingen
 __pycache__/
 *.py[cod]
