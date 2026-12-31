@@ -40,15 +40,15 @@ parents:
   - source_id: hoefken_vol2_1700_1800
     location: "PDF 10 / gedrukt p. 5 (brief Jacob Vasolt 2 sept. 1652)"
 spouses:
-- name: Onbekend (website noemt Clara Reinermann — onbevestigd conflict)
+- name: Onbekend (naam niet overgeleverd; † na 8 dec. 1706)
   person_id: null
-  status: conflict
+  status: secondary_only
   claim_id: clm_johannes_spouse_clara_reinermann
   sources:
   - source_id: hoefken_1932_vol1
-    location: PDF 48–50 / pp. 35–37
-  - source_id: springorum_nl_website
-    location: /people/johannes_springorum_1625/
+    location: "PDF 48 & 50 / gedrukt pp. 35 & 37 ('auch der Name seiner Frau ist urkundlich nicht überliefert'; overleed hoogbejaard na 8 dec. 1706)"
+  - source_id: bauks_1980_pfarrer
+    location: "PDF 511 / gedrukt p. 483, nr. 5988 ('∞ . . .')"
 sources:
 - source_id: scan_doop_johannes_1625
   location: 15 juli 1625
@@ -58,4 +58,6 @@ sources:
   location: PDF 46–50 / pp. 33–37
 - source_id: bauks_1980_pfarrer
   location: PDF 511 / p. 483, nr. 5988
-notes: Luthers pastoor in Kirchende (1660/1661–1694). 15 juli 1625 is doopdatum, geen geboortedatum.
+notes: Luthers pastoor in Kirchende (1660/1661–1694). 15 juli 1625 is doopdatum, geen geboortedatum. De op
+  springorum.nl/GEDCOM genoemde naam 'Clara Reinermann' blijkt uit RB-006 uitsluitend afkomstig uit een
+  ongedocumenteerde MyHeritage Smart Match (Kukuk-Stamer, @S500049@); zie research/notes/RB-006_echtgenote_pastor_johannes.md.

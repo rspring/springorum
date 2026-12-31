@@ -240,34 +240,38 @@ items:
 
   - id: RB-006
     priority: P2
-    status: open
+    status: waiting_external_archives
     category: spouse_and_paleography
     title: "Echtgenote Pastor Johannes ('Clara Reinermann') & doopakte 1625 ('Catrinen Sonlein' vs. Vasolt)"
     related_persons:
       - johannes_springorum_1625
       - reinhard_springorum_1593
+      - katharina_vasolt
     related_claims:
       - clm_johannes_spouse_clara_reinermann
     summary: >
-      De website noemt 'Clara Reinermann (1632–?)' zonder bron als vrouw van Pastor Johannes,
-      terwijl Höfken I expliciet meldt dat haar naam niet is overgeleverd. Daarnaast geeft het
-      website-transcript van Johannes' doop (15 juli 1625) bij de moeder 'Catrinen Sonlein'
-      (waarschijnlijk leesfout voor 'Catrinen Sönlein' = zoontje!), terwijl Höfken Katharina Vasolt noemt.
+      Lokaal volledig uitgezocht (zie research/notes/RB-006_echtgenote_pastor_johannes.md):
+      (1) 'Catrinen, Sönlein' op de doopscan van 15 juli 1625 is paleografisch bevestigd als 'zoontje'
+      (moeder Katharina Vasolt is toegevoegd). (2) De naam 'Clara Reinermann (1632, ∞ 1659)' blijkt
+      uitsluitend afkomstig uit een ongedocumenteerde MyHeritage Smart Match (Kukuk-Stamer, @S500049@);
+      Höfken I (pp. 35 & 37), Bauks (nr. 5988), NAP 1965 en de grafplaten (1684/1694) noemen geen naam.
+      Claim is daarom omgezet van conflict naar hypothesis; partner staat als onbekend († na 8 dec. 1706).
     conflicts_or_gaps:
-      - "Geen enkele primaire of secundaire bron voor de naam 'Clara Reinermann' gevonden."
-      - "Doopscan 15 juli 1625: 'Catrinen Sonlein' betekent hoogstwaarschijnlijk 'zoontje van Reinhard en Catrinen', niet achternaam 'Sonlein'."
+      - "Herkomst 'Clara Reinermann' opgehelderd (MyHeritage Smart Match Kukuk-Stamer, geen primair/wetenschappelijk bewijs)."
+      - "Werkelijke naam en huwelijksdatum van Pastor Johannes' echtgenote blijven onbekend zonder externe kerkregisters."
     local_sources_checked:
       - "hoefken_1932_vol1 (PDF 43–44, 48–50 / pp. 30–31, 35–37)"
-      - "scan_doop_johannes_1625"
+      - "hoefken_vol2_1700_1800 (PDF 12–14, 59 / pp. 6–8, 54)"
+      - "bauks_1980_pfarrer (PDF 511 / p. 483, nr. 5988)"
+      - "nap_1965_hoefken (PDF 23 / p. 18)"
+      - "scan_doop_johannes_1625 & scan_grabplatte_johannes_1694 & Grabplatte Anna Catharina 1684"
+      - "data/gedcom/springorum_original_with_sources.ged (@I500306@ / @S500049@)"
     external_sources_needed:
-      - "Kerkregisters Wetter (1654–1660) en Kirchende (1660–1715) op Archion voor huwelijk/begrafenis van de vrouw van Pastor Johannes"
-      - "Paleografische controle van scan_doop_johannes_1625 op de exacte formulering 'Catrinen Sonlein'"
+      - "Kerkregisters Wetter (Trauungen 1654–1660, Taufen 1660 Caspar Reinhard), Dortmund (1654–1660) en Kirchende (1661–1715) op Archion"
     next_actions:
-      - "Controleer de lokale scan Doop - Springorum, Johannes (15-7-1625).png om 'Sonlein' (= Söhnlein) definitief te verduidelijken."
-      - "Zoek op Archion naar de herkomst van de naam 'Clara Reinermann' (of verwijder haar als onbevestigd)."
+      - "Zoek op Archion in de trouw-/doopregisters van Wetter (1654–1660) en Dortmund naar het huwelijk van Johannes Springorum."
     acceptance_criteria: >
-      Opheldering van zowel de herkomst van 'Clara Reinermann' als de paleografische lezing van de
-      doopakte van 15 juli 1625.
+      Primaire kerkboekvermelding (Wetter/Dortmund/Kirchende) met de werkelijke naam van Pastor Johannes' echtgenote.
 
   - id: RB-007
     priority: P2

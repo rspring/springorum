@@ -2,20 +2,30 @@ id: clm_johannes_spouse_clara_reinermann
 claim_type: spouse
 subject_id: johannes_springorum_1625
 related_id: null
-statement: 'Naam van de echtgenote van Pastor Johannes Springorum (1625–1694): ''Clara Reinermann'' (website)
-  vs. naam niet overgeleverd (Höfken I).'
-status: conflict
+statement: 'Naam van de echtgenote van Pastor Johannes Springorum (1625–1694): naam niet overgeleverd
+  (Höfken I, Bauks, NAP 1965) vs. onbevestigde MyHeritage Smart Match ''Clara Reinermann'' (1632, ∞ 1659).'
+status: hypothesis
 backlog_ref: RB-006
 positions:
-- label: Website springorum.nl
-  assertion: Noemt 'Clara Reinermann (1632–?)' zonder concrete bronvermelding.
+- label: Höfken Deel I (1932) & Bauks (1980) — naam niet overgeleverd (voorkeurspositie)
+  assertion: Alle wetenschappelijke literatuur en lokale bronnen bevestigen dat de naam van Johannes'
+    echtgenote niet is overgeleverd. Zij overleed hoogbejaard in Kirchende na haar zoon Johann Georg
+    († 8 dec. 1706).
+  evidence:
+  - source_id: hoefken_1932_vol1
+    location: PDF 48 & 50 / gedrukt pp. 35 & 37 ('auch der Name seiner Frau ist urkundlich nicht überliefert'; 'Erst nach ihm [8.12.1706] starb hochbetagt seine Mutter')
+  - source_id: bauks_1980_pfarrer
+    location: PDF 511 / gedrukt p. 483, nr. 5988 ('∞ . . .')
+  - source_id: nap_1965_hoefken
+    location: PDF 23 / gedrukt p. 18 (geen echtgenote genoemd)
+- label: MyHeritage Smart Match / website springorum.nl (onbewezen)
+  assertion: Noemt 'Clara Reinermann (geb. 1632, Of,Wfl,Prs; ∞ 1659 Dortmund)'. Blijkt in het 2025-GEDCOM
+    uitsluitend afkomstig uit een ongedocumenteerde MyHeritage Smart Match (gebruikersstamboom 'Kukuk-Stamer',
+    @S500049@) — conform projectregels geen geldig genealogisch bewijs.
   evidence:
   - source_id: springorum_nl_website
     location: /people/johannes_springorum_1625/
-- label: Höfken Deel I (1932)
-  assertion: Stelt uitdrukkelijk dat de naam van Johannes' echtgenote niet is overgeleverd.
-  evidence:
-  - source_id: hoefken_1932_vol1
-    location: PDF 48–50 / pp. 35–37
-resolution_criteria: Primaire huwelijks- of begraafakte (Wetter/Kirchende) of archiefstuk waaruit de naam
-  van de echtgenote van Pastor Johannes blijkt.
+  - source_id: gedcom_springorum_2026
+    location: INDI @I0189@ / FAM @F0019@ (terug te voeren op springorum_original_with_sources.ged @I500306@ / @S500049@ MyHeritage Smart Match Kukuk-Stamer)
+resolution_criteria: Primaire huwelijks-, doop- of begraafakte (Wetter 1654–1660, Dortmund of Kirchende
+  op Archion) waaruit de werkelijke naam van de echtgenote van Pastor Johannes blijkt. Zie research/notes/RB-006_echtgenote_pastor_johannes.md.
