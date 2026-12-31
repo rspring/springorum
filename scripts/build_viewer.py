@@ -93,6 +93,55 @@ def extract_year(date_str: str | None) -> str | None:
     return s[:4] if len(s) >= 4 and s[:4].isdigit() else None
 
 
+def normalize_iso_date(date_str: str | None) -> str | None:
+    """Normalize ISO YYYY, YYYY-MM or YYYY-MM-DD to comparable YYYY-MM-DD string."""
+    if not date_str:
+        return None
+    s = str(date_str).strip()
+    if len(s) >= 10 and s[4] == "-" and s[7] == "-" and s[:4].isdigit():
+        return s[:10]
+    if len(s) >= 7 and s[4] == "-" and s[:4].isdigit():
+        return f"{s[:7]}-00"
+    if len(s) >= 4 and s[:4].isdigit():
+        return f"{s[:4]}-00-00"
+    return None
+
+
+def compute_birth_sort_key(
+    pid: str,
+    p: dict[str, Any],
+    vital_resolved: dict[str, Any],
+    other_events: list[dict[str, Any]],
+) -> list[Any]:
+    """Chronological sort key: birth -> fallback baptism -> earliest known date (at right)."""
+    for vkey in ("birth", "baptism"):
+        ev = vital_resolved.get(vkey)
+        norm = normalize_iso_date(((ev or {}).get("date") or {}).get("value"))
+        if norm:
+            return [0, norm, pid]
+
+    # No birth or baptism: place rightmost, sorted consistently by earliest known date
+    candidates: list[str] = []
+    ap = p.get("active_period") or {}
+    for fld in ("first_mention", "last_mention"):
+        n = normalize_iso_date(ap.get(fld))
+        if n:
+            candidates.append(n)
+    for vkey in ("death", "burial"):
+        ev = vital_resolved.get(vkey)
+        n = normalize_iso_date(((ev or {}).get("date") or {}).get("value"))
+        if n:
+            candidates.append(n)
+    for ev in other_events:
+        n = normalize_iso_date(((ev or {}).get("date") or {}).get("value"))
+        if n:
+            candidates.append(n)
+
+    if candidates:
+        return [1, min(candidates), pid]
+    return [2, "9999-99-99", pid]
+
+
 def build_payload(project_root: Path) -> dict[str, Any]:
     data_dir = project_root / "data"
     persons = load_yaml_dir(data_dir / "persons")
@@ -237,6 +286,8 @@ def build_payload(project_root: Path) -> dict[str, Any]:
             claims[cid].get("status") == "conflict" for cid in claims_by_person[pid]
         ) or any(par.get("status") == "conflict" for par in (p.get("parents") or []))
 
+        birth_sort_key = compute_birth_sort_key(pid, p, vital_resolved, other_events)
+
         enriched_persons[pid] = {
             "id": pid,
             "display_name": display_name,
@@ -250,6 +301,10 @@ def build_payload(project_root: Path) -> dict[str, Any]:
             "gen_row": gen_row,
             "gen_label": gen_label,
             "gen_is_estimated": gen_is_estimated,
+            "birth_sort_key": birth_sort_key,
+            "is_spouse_node": False,
+            "partner_of": None,
+            "spouse_role_label": None,
             "active_period": ap,
             "date_summary": date_summary,
             "vital_events": ve,
@@ -263,10 +318,72 @@ def build_payload(project_root: Path) -> dict[str, Any]:
             "search_text": " ".join(search_parts).lower(),
         }
 
-    # Build edges: parent_child + identity/conflict claims
+    # Detect linked spouse pairs and distinguish married-in spouses from lineage children
     edges: list[dict[str, Any]] = []
     seen_claim_edges: set[str] = set()
+    seen_spouse_pairs: set[frozenset[str]] = set()
 
+    def lineage_priority(pid: str) -> tuple[int, int, int, str]:
+        ep = enriched_persons[pid]
+        has_parents = 1 if any(par.get("person_id") in persons for par in ep["parents"]) else 0
+        has_fixed_gen = 1 if ep["generation"] is not None else 0
+        is_springorum = 1 if "springorum" in ((ep["names"].get("surname") or "").lower()) else 0
+        return (has_parents, has_fixed_gen, is_springorum, pid)
+
+    for pid, p in persons.items():
+        for sp in p.get("spouses") or []:
+            sp_id = sp.get("person_id")
+            if not sp_id or sp_id not in persons or sp_id == pid:
+                continue
+            pair = frozenset([pid, sp_id])
+            if pair in seen_spouse_pairs:
+                continue
+            seen_spouse_pairs.add(pair)
+
+            # Determine lineage primary vs. married-in spouse
+            if lineage_priority(pid) >= lineage_priority(sp_id):
+                primary_id, spouse_id = pid, sp_id
+            else:
+                primary_id, spouse_id = sp_id, pid
+
+            # Mark married-in partner when they have no parents in the tree
+            spouse_ep = enriched_persons[spouse_id]
+            if not any(par.get("person_id") in persons for par in spouse_ep["parents"]):
+                spouse_ep["is_spouse_node"] = True
+                spouse_ep["partner_of"] = primary_id
+                sex = spouse_ep.get("sex", "unknown")
+                spouse_ep["spouse_role_label"] = (
+                    "Echtgenote" if sex == "female" else ("Echtgenoot" if sex == "male" else "Partner")
+                )
+
+            # Merge sources from both directions of the spouse relationship
+            merged_sources: list[dict[str, Any]] = []
+            seen_src_keys: set[tuple[str, str]] = set()
+            for owner_id, target_id in ((primary_id, spouse_id), (spouse_id, primary_id)):
+                for s_entry in persons[owner_id].get("spouses") or []:
+                    if s_entry.get("person_id") == target_id:
+                        for sr in s_entry.get("sources") or []:
+                            k = (str(sr.get("source_id") or ""), str(sr.get("location") or ""))
+                            if k not in seen_src_keys:
+                                seen_src_keys.add(k)
+                                merged_sources.append(sr)
+
+            cid = sp.get("claim_id")
+            if cid:
+                seen_claim_edges.add(cid)
+            edges.append({
+                "id": f"edge_sp_{primary_id}__{spouse_id}",
+                "edge_type": "spouse",
+                "source": primary_id,
+                "target": spouse_id,
+                "role": "spouse",
+                "status": sp.get("status", "secondary_only"),
+                "claim_id": cid,
+                "sources": merged_sources,
+                "cross_island": enriched_persons[primary_id]["island"] != enriched_persons[spouse_id]["island"],
+            })
+
+    # Build parent_child edges
     for pid, p in persons.items():
         for idx, par in enumerate(p.get("parents") or []):
             par_id = par.get("person_id")
@@ -609,6 +726,38 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     stroke-width: 2.4;
     fill: #f0fdfa;
   }
+  .node-group.spouse-node .node-card {
+    fill: #faf5ff;
+    stroke: #c084fc;
+    stroke-width: 1.5;
+    stroke-dasharray: 4 3;
+  }
+  .node-group.spouse-node:hover .node-card {
+    stroke: #9333ea;
+    stroke-width: 2.2;
+  }
+  .node-group.spouse-node.selected .node-card {
+    stroke: #581c87;
+    stroke-width: 2.6;
+  }
+  .node-group.spouse-node .node-name {
+    fill: #3b0764;
+    font-weight: 600;
+  }
+  .spouse-pill-bg {
+    fill: #f3e8ff;
+    stroke: #d8b4fe;
+    stroke-width: 1;
+    rx: 7;
+    ry: 7;
+  }
+  .spouse-pill-text {
+    font-size: 9.5px;
+    font-weight: 700;
+    fill: #6b21a8;
+    text-anchor: middle;
+    dominant-baseline: central;
+  }
   .node-group.unlinked .node-card {
     stroke-dasharray: 5 3;
   }
@@ -685,6 +834,47 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .edge-secondary_only { stroke: var(--c-secondary); }
   .edge-hypothesis { stroke: var(--c-hypothesis); stroke-dasharray: 3 5; stroke-width: 2.6; }
   .edge-conflict { stroke: var(--c-conflict); stroke-dasharray: 8 5; stroke-width: 2.6; }
+  .edge-marriage {
+    fill: none;
+    stroke: #7c3aed;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+  }
+  .edge-group:hover .edge-marriage,
+  .edge-group.selected .edge-marriage {
+    stroke: #5b21b6;
+    stroke-width: 2.3;
+  }
+  .marriage-badge-bg {
+    fill: #faf5ff;
+    stroke: #a855f7;
+    stroke-width: 1.3;
+  }
+  .marriage-badge-text {
+    font-size: 11px;
+    font-weight: 700;
+    fill: #6b21a8;
+    text-anchor: middle;
+    dominant-baseline: central;
+  }
+  .couple-stem {
+    fill: none;
+    stroke: #94a3b8;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+  }
+  .legend-static {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    border: 1px dashed #d8b4fe;
+    background: #faf5ff;
+    font-size: 12px;
+    font-weight: 500;
+    color: #6b21a8;
+  }
 
   .edge-badge-bg {
     fill: #fee2e2;
@@ -1091,18 +1281,43 @@ const state = {
   layout: null,
 };
 
-// Build non-conflict parent->children adjacency for collapsing
+// Chronological birth -> fallback baptism -> rightmost comparator
+function comparePersonsChrono(a, b) {
+  const ka = (a && a.birth_sort_key) || [2, "9999-99-99", a ? a.id : ""];
+  const kb = (b && b.birth_sort_key) || [2, "9999-99-99", b ? b.id : ""];
+  if (ka[0] !== kb[0]) return ka[0] - kb[0];
+  if (ka[1] !== kb[1]) return ka[1].localeCompare(kb[1]);
+  return ka[2].localeCompare(kb[2]);
+}
+
+// Build non-conflict parent->children adjacency & spouse lookup
 const childrenByParent = {};
 const nonConflictParentsByChild = {};
+const spouseEdgeByPair = {};
+const spousesByPrimary = {};
+
 Object.keys(DATA.persons).forEach(pid => {
   childrenByParent[pid] = [];
   nonConflictParentsByChild[pid] = [];
+  spousesByPrimary[pid] = [];
 });
+
 DATA.edges.forEach(e => {
   if (e.edge_type === "parent_child" && e.status !== "conflict") {
     if (!childrenByParent[e.source].includes(e.target)) childrenByParent[e.source].push(e.target);
     if (!nonConflictParentsByChild[e.target].includes(e.source)) nonConflictParentsByChild[e.target].push(e.source);
+  } else if (e.edge_type === "spouse") {
+    spouseEdgeByPair[`${e.source}__${e.target}`] = e;
+    spouseEdgeByPair[`${e.target}__${e.source}`] = e;
+    if (DATA.persons[e.target] && DATA.persons[e.target].is_spouse_node && DATA.persons[e.target].partner_of === e.source) {
+      if (!spousesByPrimary[e.source].includes(e.target)) spousesByPrimary[e.source].push(e.target);
+    }
   }
+});
+
+// Sort every parent's children chronologically (birth -> fallback baptism -> undated rightmost)
+Object.keys(childrenByParent).forEach(pid => {
+  childrenByParent[pid].sort((aId, bId) => comparePersonsChrono(DATA.persons[aId], DATA.persons[bId]));
 });
 
 function getDescendants(pid) {
@@ -1113,22 +1328,34 @@ function getDescendants(pid) {
     if (!seen.has(cur)) {
       seen.add(cur);
       (childrenByParent[cur] || []).forEach(ch => stack.push(ch));
+      (spousesByPrimary[cur] || []).forEach(sp => seen.add(sp));
     }
   }
   return seen;
 }
 
 function getHiddenPersons() {
-  // A person is hidden if ALL of their non-conflict parents are hidden or collapsed (and they have at least one non-conflict parent)
+  // Hide children if their lineage parent is collapsed/hidden, and hide married-in spouses when their partner is hidden
   const hidden = new Set();
   let changed = true;
   while (changed) {
     changed = false;
     for (const pid of Object.keys(DATA.persons)) {
       if (hidden.has(pid)) continue;
+      const p = DATA.persons[pid];
+      if (p.is_spouse_node && p.partner_of) {
+        if (hidden.has(p.partner_of)) {
+          hidden.add(pid);
+          changed = true;
+        }
+        continue;
+      }
       const pars = nonConflictParentsByChild[pid] || [];
       if (pars.length === 0) continue;
-      const allBlocked = pars.every(par => state.collapsed.has(par) || hidden.has(par));
+      // Ignore married-in spouse parents when checking whether the lineage parent is collapsed/hidden
+      const lineagePars = pars.filter(parId => !(DATA.persons[parId] && DATA.persons[parId].is_spouse_node));
+      const checkPars = lineagePars.length ? lineagePars : pars;
+      const allBlocked = checkPars.every(par => state.collapsed.has(par) || hidden.has(par));
       if (allBlocked) {
         hidden.add(pid);
         changed = true;
@@ -1141,8 +1368,9 @@ function getHiddenPersons() {
 // Layout geometry constants
 const CARD_W = 224;
 const CARD_H = 78;
-const COL_GAP = 92;
-const ROW_H = 148;
+const COL_GAP = 64;
+const SPOUSE_GAP = 44;
+const ROW_H = 152;
 const ISLAND_PAD_X = 36;
 const ISLAND_PAD_TOP = 64;
 const ISLAND_PAD_BOT = 36;
@@ -1152,12 +1380,14 @@ const LEFT_AXIS_W = 104;
 function computeLayout() {
   const hidden = getHiddenPersons();
   const visiblePersons = Object.values(DATA.persons).filter(p => !hidden.has(p.id));
+  const visibleIds = new Set(visiblePersons.map(p => p.id));
 
   const allRows = visiblePersons.map(p => p.gen_row);
   const minRow = allRows.length ? Math.min(...allRows) : -6;
   const maxRow = allRows.length ? Math.max(...allRows) : 4;
 
   const nodePos = {};
+  const coupleMidpoints = {}; // key: "primaryId__spouseId" -> { x, y, primaryId, spouseId }
   const islandBoxes = [];
   let cursorX = LEFT_AXIS_W + 24;
 
@@ -1173,40 +1403,119 @@ function computeLayout() {
     });
 
     const rows = Object.keys(byRow).map(Number).sort((a, b) => a - b);
-    // Deterministic stable ordering inside each row (put spouses/parents nicely ordered)
+
+    // Build horizontal units per row: each primary person + attached married-in spouse(s) side-by-side
+    const unitsByRow = {};
+    const rowWidths = {};
+
     rows.forEach(r => {
-      byRow[r].sort((a, b) => {
-        // Put anchor or primary parents first
-        if (a.id === "reinhard_springorum_1593") return -1;
-        if (b.id === "reinhard_springorum_1593") return 1;
-        const aChildren = (childrenByParent[a.id] || []).length;
-        const bChildren = (childrenByParent[b.id] || []).length;
-        if (aChildren !== bChildren) return bChildren - aChildren;
-        return a.id.localeCompare(b.id);
+      const rowSet = new Set(byRow[r].map(m => m.id));
+      const attachedSpouses = new Set();
+      const units = [];
+
+      byRow[r].forEach(m => {
+        if (m.is_spouse_node && m.partner_of && rowSet.has(m.partner_of)) {
+          attachedSpouses.add(m.id);
+        }
       });
+
+      byRow[r].forEach(m => {
+        if (attachedSpouses.has(m.id)) return;
+        const mySpouses = (spousesByPrimary[m.id] || [])
+          .filter(spId => attachedSpouses.has(spId))
+          .map(spId => DATA.persons[spId]);
+        const unitMembers = [m, ...mySpouses];
+        const width = unitMembers.length * CARD_W + (unitMembers.length - 1) * SPOUSE_GAP;
+        units.push({
+          primary: m,
+          members: unitMembers,
+          width,
+        });
+      });
+
+      unitsByRow[r] = units;
+      const totalRowW = units.reduce((acc, u) => acc + u.width, 0) + Math.max(0, units.length - 1) * COL_GAP;
+      rowWidths[r] = totalRowW;
     });
 
-    const maxCols = Math.max(...rows.map(r => byRow[r].length), 1);
-    const innerW = Math.max(maxCols * CARD_W + (maxCols - 1) * COL_GAP, 260);
+    const innerW = Math.max(...rows.map(r => rowWidths[r]), 260);
     const boxW = innerW + ISLAND_PAD_X * 2;
-
     const islMinRow = Math.min(...rows);
     const islMaxRow = Math.max(...rows);
     const topY = (islMinRow - minRow) * ROW_H + 30;
     const botY = (islMaxRow - minRow) * ROW_H + 30 + ISLAND_PAD_TOP + CARD_H + ISLAND_PAD_BOT;
 
+    // Position rows top-down so child rows group by parent X and sort siblings chronologically
     rows.forEach(r => {
-      const rowMembers = byRow[r];
-      const rowW = rowMembers.length * CARD_W + (rowMembers.length - 1) * COL_GAP;
-      const startX = cursorX + ISLAND_PAD_X + (innerW - rowW) / 2;
+      const units = unitsByRow[r];
+
+      // Determine parent anchor X for each unit (if parent already placed in an earlier row)
+      function parentAnchorX(u) {
+        const pars = (nonConflictParentsByChild[u.primary.id] || []).filter(pid => nodePos[pid] && visibleIds.has(pid));
+        if (!pars.length) return null;
+        // Prefer couple midpoint if both parents form a positioned couple
+        if (pars.length >= 2) {
+          for (const a of pars) {
+            for (const b of pars) {
+              if (a !== b && coupleMidpoints[`${a}__${b}`]) {
+                return coupleMidpoints[`${a}__${b}`].x;
+              }
+            }
+          }
+        }
+        const sum = pars.reduce((acc, pid) => acc + nodePos[pid].cx, 0);
+        return sum / pars.length;
+      }
+
+      units.sort((ua, ub) => {
+        if (ua.primary.id === "reinhard_springorum_1593") return -1;
+        if (ub.primary.id === "reinhard_springorum_1593") return 1;
+        const pa = parentAnchorX(ua);
+        const pb = parentAnchorX(ub);
+        if (pa !== null && pb !== null && Math.abs(pa - pb) > 1) return pa - pb;
+        if (pa !== null && pb === null) return -1;
+        if (pa === null && pb !== null) return 1;
+        return comparePersonsChrono(ua.primary, ub.primary);
+      });
+
+      const rowW = rowWidths[r];
+      const minStartX = cursorX + ISLAND_PAD_X;
+      const maxStartX = cursorX + ISLAND_PAD_X + innerW - rowW;
+
+      // Center row under its parents' mean X when all units share positioned parents, clamped inside island
+      const anchoredXs = units.map(parentAnchorX).filter(x => x !== null);
+      let startX = minStartX + (innerW - rowW) / 2;
+      if (anchoredXs.length === units.length && anchoredXs.length > 0) {
+        const meanParentX = anchoredXs.reduce((a, b) => a + b, 0) / anchoredXs.length;
+        startX = Math.max(minStartX, Math.min(maxStartX, meanParentX - rowW / 2));
+      }
+
       const y = (r - minRow) * ROW_H + 30 + ISLAND_PAD_TOP;
-      rowMembers.forEach((m, i) => {
-        nodePos[m.id] = {
-          x: startX + i * (CARD_W + COL_GAP),
-          y,
-          cx: startX + i * (CARD_W + COL_GAP) + CARD_W / 2,
-          cy: y + CARD_H / 2,
-        };
+      let ux = startX;
+      units.forEach(u => {
+        let mx = ux;
+        u.members.forEach((m, idx) => {
+          nodePos[m.id] = {
+            x: mx,
+            y,
+            cx: mx + CARD_W / 2,
+            cy: y + CARD_H / 2,
+          };
+          if (idx > 0) {
+            const primaryId = u.primary.id;
+            const prevPos = nodePos[u.members[idx - 1].id];
+            const mid = {
+              x: (prevPos.x + CARD_W + mx) / 2,
+              y: y + CARD_H / 2,
+              primaryId,
+              spouseId: m.id,
+            };
+            coupleMidpoints[`${primaryId}__${m.id}`] = mid;
+            coupleMidpoints[`${m.id}__${primaryId}`] = mid;
+          }
+          mx += CARD_W + SPOUSE_GAP;
+        });
+        ux += u.width + COL_GAP;
       });
     });
 
@@ -1225,7 +1534,7 @@ function computeLayout() {
   const totalW = cursorX + 40;
   const totalH = (maxRow - minRow + 1) * ROW_H + 140;
 
-  return { hidden, nodePos, islandBoxes, minRow, maxRow, totalW, totalH };
+  return { hidden, nodePos, coupleMidpoints, islandBoxes, minRow, maxRow, totalW, totalH };
 }
 
 function svgEl(tag, attrs = {}, text = null) {
@@ -1246,7 +1555,7 @@ function renderLegend() {
   bar.innerHTML = "";
   const counts = { proven_primary: 0, secondary_only: 0, hypothesis: 0, conflict: 0 };
   DATA.edges.forEach(e => {
-    if (counts[e.status] !== undefined) counts[e.status]++;
+    if (e.edge_type !== "spouse" && counts[e.status] !== undefined) counts[e.status]++;
   });
 
   for (const [key, meta] of Object.entries(STATUS_META)) {
@@ -1267,6 +1576,19 @@ function renderLegend() {
     });
     bar.appendChild(pill);
   }
+
+  // Visual key for marriage / partner link
+  const marriageKey = document.createElement("span");
+  marriageKey.className = "legend-static";
+  marriageKey.title = "Horizontale huwelijkslijn tussen partners; kinderen ontspringen onder ∞";
+  marriageKey.innerHTML = `
+    <svg class="legend-line" viewBox="0 0 22 10">
+      <line x1="1" y1="3.2" x2="21" y2="3.2" stroke="#7c3aed" stroke-width="1.5"/>
+      <line x1="1" y1="6.8" x2="21" y2="6.8" stroke="#7c3aed" stroke-width="1.5"/>
+    </svg>
+    <span>∞ Huwelijk / Partner</span>
+  `;
+  bar.appendChild(marriageKey);
 }
 
 function applyTransform() {
@@ -1381,8 +1703,49 @@ function renderGraph() {
 
   // 3. Edges
   const edgeLayer = svgEl("g", { class: "layer-edges" });
+
+  // Identify shared children of visible horizontal couples so their lines descend from the couple midpoint
+  const coupleChildSkipEdges = new Set(); // secondary (spouse -> child) edge IDs merged into the couple line
+  const coupleChildOrigin = {}; // primaryEdgeId -> { x, y, primaryId, spouseId, partnerEdge }
+  const coupleHasVisibleChildren = new Set(); // "primaryId__spouseId"
+
+  const pcEdgesByChild = {};
+  DATA.edges.forEach(e => {
+    if (e.edge_type === "parent_child" && e.status !== "conflict" && layout.nodePos[e.source] && layout.nodePos[e.target]) {
+      if (!pcEdgesByChild[e.target]) pcEdgesByChild[e.target] = [];
+      pcEdgesByChild[e.target].push(e);
+    }
+  });
+
+  for (const [childId, cEdges] of Object.entries(pcEdgesByChild)) {
+    if (cEdges.length < 2) continue;
+    for (let i = 0; i < cEdges.length; i++) {
+      for (let j = i + 1; j < cEdges.length; j++) {
+        const ea = cEdges[i];
+        const eb = cEdges[j];
+        const mid = layout.coupleMidpoints[`${ea.source}__${eb.source}`];
+        if (!mid) continue;
+        // Pick the lineage primary's edge to render from the couple midpoint, skip the married-in spouse's duplicate edge
+        const primaryEdge = ea.source === mid.primaryId ? ea : eb;
+        const spouseEdge = ea.source === mid.primaryId ? eb : ea;
+        coupleChildSkipEdges.add(spouseEdge.id);
+        coupleChildOrigin[primaryEdge.id] = {
+          x: mid.x,
+          y: mid.y + 11,
+          primaryId: mid.primaryId,
+          spouseId: mid.spouseId,
+          partnerEdge: spouseEdge,
+        };
+        if (state.activeStatuses.has(primaryEdge.status)) {
+          coupleHasVisibleChildren.add(`${mid.primaryId}__${mid.spouseId}`);
+        }
+      }
+    }
+  }
+
   for (const e of DATA.edges) {
-    if (!state.activeStatuses.has(e.status)) continue;
+    if (coupleChildSkipEdges.has(e.id)) continue;
+    if (e.edge_type !== "spouse" && !state.activeStatuses.has(e.status)) continue;
     const p1 = layout.nodePos[e.source];
     const p2 = layout.nodePos[e.target];
     if (!p1 || !p2) continue;
@@ -1393,10 +1756,64 @@ function renderGraph() {
         (hasSearch && !state.matchedPersonIds.has(e.source) && !state.matchedPersonIds.has(e.target) ? " dimmed" : ""),
     });
 
+    // Special horizontal double marriage line with ∞ badge
+    if (e.edge_type === "spouse") {
+      const leftToRight = p1.cx <= p2.cx;
+      const x1 = leftToRight ? p1.x + CARD_W : p1.x;
+      const x2 = leftToRight ? p2.x : p2.x + CARD_W;
+      const y = (p1.cy + p2.cy) / 2;
+      const mx = (x1 + x2) / 2;
+
+      g.appendChild(svgEl("path", { class: "edge-hit", d: `M ${x1} ${y} L ${x2} ${y}` }));
+      g.appendChild(svgEl("line", { class: "edge-marriage", x1, y1: y - 2.4, x2, y2: y - 2.4 }));
+      g.appendChild(svgEl("line", { class: "edge-marriage", x1, y1: y + 2.4, x2, y2: y + 2.4 }));
+
+      // Short vertical drop from ∞ when shared children descend from this couple
+      if (coupleHasVisibleChildren.has(`${e.source}__${e.target}`) || coupleHasVisibleChildren.has(`${e.target}__${e.source}`)) {
+        g.appendChild(svgEl("line", {
+          class: "couple-stem",
+          x1: mx,
+          y1: y + 10,
+          x2: mx,
+          y2: y + 24,
+        }));
+      }
+
+      g.appendChild(svgEl("circle", {
+        class: "marriage-badge-bg",
+        cx: mx,
+        cy: y,
+        r: 10.5,
+      }));
+      g.appendChild(svgEl("text", {
+        class: "marriage-badge-text",
+        x: mx,
+        y: y + 0.5,
+      }, "∞"));
+
+      g.addEventListener("click", ev => {
+        ev.stopPropagation();
+        selectEdge(e.id);
+      });
+      edgeLayer.appendChild(g);
+      continue;
+    }
+
     let dPath = "";
     let midX = 0, midY = 0;
+    const coupleOrig = coupleChildOrigin[e.id];
 
-    if (e.edge_type === "parent_child" && !e.cross_island && Math.abs(p1.y - p2.y) >= 20) {
+    if (coupleOrig && !e.cross_island) {
+      // Shared child descending directly from beneath the couple's ∞ marriage line
+      const x1 = coupleOrig.x;
+      const y1 = coupleOrig.y + 13;
+      const x2 = p2.cx;
+      const y2 = p2.y;
+      const dy = Math.max(32, Math.abs(y2 - y1) * 0.52);
+      dPath = `M ${x1} ${y1} C ${x1} ${y1 + dy}, ${x2} ${y2 - dy}, ${x2} ${y2}`;
+      midX = (x1 + x2) / 2;
+      midY = (y1 + y2) / 2;
+    } else if (e.edge_type === "parent_child" && !e.cross_island && Math.abs(p1.y - p2.y) >= 20) {
       // Smooth vertical cubic bezier from parent bottom to child top
       const x1 = p1.cx;
       const y1 = p1.y + CARD_H;
@@ -1419,15 +1836,25 @@ function renderGraph() {
       dPath = `M ${x1} ${y1} C ${cx1} ${y1}, ${cx2} ${y2}, ${x2} ${y2}`;
       midX = (x1 + x2) / 2;
       midY = y1 - 16;
+    } else if (e.edge_type === "identity") {
+      // Cross-island identity conflict arc: soar cleanly OVER intermediate sibling/spouse cards
+      const x1 = p1.cx;
+      const y1 = p1.y;
+      const x2 = p2.cx;
+      const y2 = p2.y;
+      const archY = Math.min(y1, y2) - 56;
+      dPath = `M ${x1} ${y1} C ${x1} ${archY}, ${x2} ${archY}, ${x2} ${y2}`;
+      midX = (x1 + x2) / 2;
+      midY = archY + 12;
     } else {
-      // Cross-island or identity conflict arc (connect nearest left/right sides)
+      // Other cross-island conflict arc (connect nearest left/right sides)
       const leftToRight = p1.cx <= p2.cx;
       const x1 = leftToRight ? p1.x + CARD_W : p1.x;
       const y1 = p1.cy;
       const x2 = leftToRight ? p2.x : p2.x + CARD_W;
       const y2 = p2.cy;
       const bend = Math.min(110, Math.abs(x2 - x1) * 0.35 + 24);
-      const lift = e.edge_type === "identity" ? -42 : 24;
+      const lift = 24;
       const cx1 = leftToRight ? x1 + bend : x1 - bend;
       const cx2 = leftToRight ? x2 - bend : x2 + bend;
       dPath = `M ${x1} ${y1} C ${cx1} ${y1 + lift}, ${cx2} ${y2 + lift}, ${x2} ${y2}`;
@@ -1494,13 +1921,15 @@ function renderGraph() {
   for (const [pid, pos] of Object.entries(layout.nodePos)) {
     const p = DATA.persons[pid];
     const isAnchor = pid === "reinhard_springorum_1593";
+    const isSpouse = Boolean(p.is_spouse_node);
     const isSelected = state.selectedType === "person" && state.selectedId === pid;
     const isMatch = hasSearch && state.matchedPersonIds.has(pid);
     const isDimmed = hasSearch && !isMatch;
-    const isUnlinked = p.gen_is_estimated && (nonConflictParentsByChild[pid] || []).length === 0 && (childrenByParent[pid] || []).length === 0;
+    const isUnlinked = !isSpouse && p.gen_is_estimated && (nonConflictParentsByChild[pid] || []).length === 0 && (childrenByParent[pid] || []).length === 0;
 
     const classes = ["node-group"];
     if (isAnchor) classes.push("anchor");
+    if (isSpouse) classes.push("spouse-node");
     if (isSelected) classes.push("selected");
     if (isMatch) classes.push("match");
     if (isDimmed) classes.push("dimmed");
@@ -1517,14 +1946,14 @@ function renderGraph() {
       height: CARD_H,
     }));
 
-    // Left accent bar
+    // Left accent bar: distinct thin lavender strip for married-in spouses vs. island accent for lineage members
     g.appendChild(svgEl("rect", {
       x: 0,
       y: 0,
-      width: 6,
+      width: isSpouse ? 4 : 6,
       height: CARD_H,
-      rx: 3,
-      fill: islandAccentMap[p.island] || "#64748b",
+      rx: 2,
+      fill: isSpouse ? "#c084fc" : (islandAccentMap[p.island] || "#64748b"),
     }));
 
     // Name
@@ -1532,7 +1961,7 @@ function renderGraph() {
       class: "node-name",
       x: 15,
       y: 24,
-    }, truncate(p.display_name, 26)));
+    }, truncate(p.display_name, 25)));
 
     // Dates (strictly labeled)
     g.appendChild(svgEl("text", {
@@ -1547,6 +1976,24 @@ function renderGraph() {
       x: 15,
       y: 62,
     }, p.gen_label));
+
+    // Distinct Partner / Echtgenote badge at bottom-right of spouse cards
+    if (isSpouse) {
+      const roleLbl = p.spouse_role_label || "Partner";
+      const pw = roleLbl.length * 6.0 + 14;
+      g.appendChild(svgEl("rect", {
+        class: "spouse-pill-bg",
+        x: CARD_W - pw - 8,
+        y: CARD_H - 23,
+        width: pw,
+        height: 16,
+      }));
+      g.appendChild(svgEl("text", {
+        class: "spouse-pill-text",
+        x: CARD_W - pw / 2 - 8,
+        y: CARD_H - 15,
+      }, roleLbl));
+    }
 
     // Conflict indicator badge on top-right of card
     if (p.has_conflict) {
@@ -1563,14 +2010,21 @@ function renderGraph() {
       }, "!"));
     }
 
-    // Collapse / expand toggle if person has non-conflict children
-    const directChildren = childrenByParent[pid] || [];
+    // Collapse / expand toggle: only on lineage primary parents (not duplicated on married-in spouses)
+    const directChildren = isSpouse ? [] : (childrenByParent[pid] || []);
     if (directChildren.length > 0) {
       const isCol = state.collapsed.has(pid);
-      const hiddenDescCount = isCol ? getDescendants(pid).size : 0;
+      const hiddenDescCount = isCol ? [...getDescendants(pid)].filter(id => !(DATA.persons[id] && DATA.persons[id].is_spouse_node)).length : 0;
+
+      // If this parent has a visible attached spouse right next to them, position collapse toggle under the ∞ midpoint
+      const attachedSpouseId = (spousesByPrimary[pid] || []).find(spId => layout.coupleMidpoints[`${pid}__${spId}`]);
+      const cMid = attachedSpouseId ? layout.coupleMidpoints[`${pid}__${attachedSpouseId}`] : null;
+      const btnTx = cMid ? (cMid.x - pos.x) : (CARD_W / 2);
+      const btnTy = cMid ? (CARD_H / 2 + 24) : CARD_H;
+
       const btnG = svgEl("g", {
         class: "collapse-btn",
-        transform: `translate(${CARD_W / 2}, ${CARD_H})`,
+        transform: `translate(${btnTx}, ${btnTy})`,
       });
       if (isCol) {
         btnG.appendChild(svgEl("rect", {
@@ -1769,13 +2223,16 @@ function selectPerson(pid) {
     `;
   }).join("");
 
-  const childrenEdges = DATA.edges.filter(e => e.edge_type === "parent_child" && e.source === pid);
+  const childrenEdges = DATA.edges
+    .filter(e => e.edge_type === "parent_child" && e.source === pid)
+    .sort((a, b) => comparePersonsChrono(DATA.persons[a.target], DATA.persons[b.target]));
   const childrenHtml = childrenEdges.map(e => {
     const ch = DATA.persons[e.target];
     return `
       <div style="margin-bottom:5px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
         <span style="font-size:11.5px;color:#64748b;min-width:52px;">Kind:</span>
         <button class="person-link" data-jump="${escapeHtml(e.target)}">${escapeHtml(ch ? ch.display_name : e.target)}</button>
+        ${ch && ch.date_summary ? `<span style="font-size:11px;color:#64748b;">(${escapeHtml(ch.date_summary)})</span>` : ""}
         ${statusBadge(e.status)}
       </div>
     `;
@@ -1880,12 +2337,32 @@ function selectEdge(edgeId) {
 
   const p1 = DATA.persons[e.source];
   const p2 = DATA.persons[e.target];
-  const typeLabel = e.edge_type === "parent_child"
-    ? (e.role === "father" ? "Vader → Kind" : e.role === "mother" ? "Moeder → Kind" : "Ouder → Kind")
-    : "Identiteits- / bronconflict";
+
+  // Check if this parent_child edge also has a paired co-parent (shared couple child)
+  const coParentEdges = e.edge_type === "parent_child"
+    ? DATA.edges.filter(x => x.edge_type === "parent_child" && x.target === e.target && x.source !== e.source && spouseEdgeByPair[`${e.source}__${x.source}`])
+    : [];
+  const coParent = coParentEdges.length ? DATA.persons[coParentEdges[0].source] : null;
+
+  const typeLabel = e.edge_type === "spouse"
+    ? "Huwelijk / Partnerrelatie (∞)"
+    : e.edge_type === "parent_child"
+      ? (coParent ? "Ouderpaar → Kind" : (e.role === "father" ? "Vader → Kind" : e.role === "mother" ? "Moeder → Kind" : "Ouder → Kind"))
+      : "Identiteits- / bronconflict";
 
   document.getElementById("sidebar-title").textContent = typeLabel;
-  document.getElementById("sidebar-subtitle").textContent = `${e.source} ↔ ${e.target}`;
+  document.getElementById("sidebar-subtitle").textContent = coParent
+    ? `${e.source} ∞ ${coParent.id} → ${e.target}`
+    : `${e.source} ${e.edge_type === "spouse" ? "∞" : "↔"} ${e.target}`;
+
+  const mergedEdgeSources = [...(e.sources || [])];
+  if (coParentEdges.length) {
+    const seen = new Set(mergedEdgeSources.map(s => `${s.source_id}||${s.location || ""}`));
+    (coParentEdges[0].sources || []).forEach(s => {
+      const k = `${s.source_id}||${s.location || ""}`;
+      if (!seen.has(k)) { seen.add(k); mergedEdgeSources.push(s); }
+    });
+  }
 
   const body = document.getElementById("sidebar-body");
   body.innerHTML = `
@@ -1893,6 +2370,7 @@ function selectEdge(edgeId) {
       <div class="section-title">Status van deze verbinding</div>
       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
         ${statusBadge(e.status)}
+        ${e.edge_type === "spouse" ? `<span class="badge" style="background:#f3e8ff;color:#6b21a8;">∞ Huwelijk / Partner</span>` : ""}
         ${e.cross_island ? `<span class="badge" style="background:#f1f5f9;color:#334155;">Verbinding tussen eilanden</span>` : ""}
       </div>
     </div>
@@ -1901,7 +2379,8 @@ function selectEdge(edgeId) {
       <div class="section-title">Verbonden personen</div>
       <div>
         <button class="person-link" data-jump="${escapeHtml(e.source)}">${escapeHtml(p1 ? p1.display_name : e.source)}</button>
-        <span style="color:#64748b;margin:0 4px;">${e.edge_type === "parent_child" ? "→" : "↔"}</span>
+        ${coParent ? `<span style="color:#7c3aed;font-weight:700;margin:0 4px;">∞</span><button class="person-link" data-jump="${escapeHtml(coParent.id)}">${escapeHtml(coParent.display_name)}</button>` : ""}
+        <span style="color:#64748b;margin:0 4px;">${e.edge_type === "parent_child" ? "→" : e.edge_type === "spouse" ? "∞" : "↔"}</span>
         <button class="person-link" data-jump="${escapeHtml(e.target)}">${escapeHtml(p2 ? p2.display_name : e.target)}</button>
       </div>
     </div>
@@ -1915,7 +2394,7 @@ function selectEdge(edgeId) {
 
     <div class="section">
       <div class="section-title">Bronverwijzingen bij deze relatie</div>
-      ${renderSourceList(e.sources)}
+      ${renderSourceList(mergedEdgeSources)}
     </div>
   `;
 
