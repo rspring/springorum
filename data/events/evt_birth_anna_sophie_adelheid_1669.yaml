@@ -1,0 +1,15 @@
+id: evt_birth_anna_sophie_adelheid_1669
+event_type: birth
+person_ids:
+- anna_sophie_adelheid_springorum_1669
+date:
+  value: '1669'
+  precision: year
+  date_end: null
+  raw_text: "geb. 1669"
+place: Kirchende
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / gedrukt p. 36"
+notes: "Geboortejaar volgens Höfken I; nog niet primair geverifieerd."

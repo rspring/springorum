@@ -1,0 +1,17 @@
+id: evt_baptism_caspar_reinhard_1660
+event_type: baptism
+person_ids:
+- caspar_reinhard_springorum_1660
+date:
+  value: '1660-03-18'
+  precision: exact
+  date_end: null
+  raw_text: "get. 18. 3. 1660 (Wetter)"
+place: Wetter
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 48 / gedrukt p. 35"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 15 / gedrukt p. 9"
+notes: "Strikt geregistreerd als doopdatum (baptism) uit Höfken I en II; kerkboek Wetter nog niet lokaal aanwezig."

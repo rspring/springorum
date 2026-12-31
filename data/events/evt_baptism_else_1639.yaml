@@ -1,0 +1,17 @@
+id: evt_baptism_else_1639
+event_type: baptism
+person_ids:
+- else_springorum_1639
+date:
+  value: '1639-01-06'
+  precision: exact
+  date_end: null
+  raw_text: "Anno 1639. ... Am 6. Jan: getaufft Elsken, Reinhart Springorum Töchterlein"
+place: "Dortmund (St. Nicolai)"
+status: proven_primary
+sources:
+- source_id: scan_doop_else_1639
+  location: "Taufregister St. Nicolai Dortmund Anno 1639, fol. 99 / p. 163"
+- source_id: hoefken_1932_vol1
+  location: "PDF 44 / gedrukt p. 31 (hs. noot las foutief '6.6.1639')"
+notes: "Strikt geregistreerd als doopdatum (baptism). De primaire scan leest ondubbelzinnig 'Am 6. Jan:' (1639), niet 6 juni."

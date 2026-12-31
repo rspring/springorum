@@ -1,0 +1,51 @@
+id: johann_friedrich_springorum_1672
+names:
+  given: Johann Friedrich
+  surname: Springorum
+  call: Johann Friedrich
+  variants: []
+sex: male
+branch: dortmund_kirchende
+generation: 2
+estimated_generation: null
+active_period:
+  first_mention: '1672'
+  last_mention: '1717-01-10'
+vital_events:
+  birth: evt_birth_johann_friedrich_1672
+  baptism: null
+  death: null
+  burial: evt_burial_johann_friedrich_1717
+parents:
+- person_id: johannes_springorum_1625
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 49 / gedrukt p. 36"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 13 / gedrukt p. 7"
+spouses:
+- name: "Onbekend (1e echtgenote)"
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 49 / gedrukt p. 36"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 13 / gedrukt p. 7"
+- name: "Anna Josina Guda/Juda Vaerst (geb. 1693, begr. 2 jan. 1763; huw. 23/25 feb. 1710)"
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 49 / gedrukt p. 36 (25 feb. 1710)"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 13 / gedrukt p. 7 (23 feb. 1710)"
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / gedrukt p. 36"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 13 / gedrukt p. 7"
+notes: "Zoon van Pastor Johannes; 'Meister' (wolweefmeester) in Ende. 10 jan. 1717 is strikt de begrafenisdatum. Let op klein datumverschil voor 2e huwelijk: 25 feb. 1710 (Höfken I p. 36) vs. 23 feb. 1710 (Höfken II p. 7)."

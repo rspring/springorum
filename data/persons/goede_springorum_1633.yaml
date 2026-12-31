@@ -1,0 +1,45 @@
+id: goede_springorum_1633
+names:
+  given: Göde
+  surname: Springorum
+  call: Göde
+  variants:
+  - Göde Brockhaus
+  - Göden Springorum
+sex: female
+branch: dortmund_kirchende
+generation: 1
+estimated_generation: null
+active_period:
+  first_mention: '1633-11-06'
+  last_mention: '1655'
+vital_events:
+  birth: null
+  baptism: evt_baptism_goede_1633
+  death: null
+  burial: null
+parents:
+- person_id: reinhard_springorum_1593
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_goede_1633
+    location: "Taufregister St. Nicolai Dortmund 1633, p. 154 ('Dnica 24. [post Trinitatis] = 6 nov. 1633')"
+  - source_id: hoefken_1932_vol1
+    location: "PDF 44–45 / gedrukt pp. 31–32"
+spouses:
+- name: Georg Brockhaus (Pastor te Langendreer; 1e afkondiging 23e zondag na Trinitatis 1655)
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 45 / gedrukt p. 32"
+sources:
+- source_id: scan_doop_goede_1633
+  location: "Taufregister St. Nicolai Dortmund 1633, p. 154"
+- source_id: hoefken_1932_vol1
+  location: "PDF 44–45 / gedrukt pp. 31–32"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 10 / gedrukt p. 5"
+notes: "Dochter van Reinhard Springorum; een van de twee overlevende kinderen (naast Johannes). Primair bewezen gedoopt op Dominica 24 post Trinitatis 1633 (= 6 nov. 1633 greg.; corrigeert de foutieve bestandsnaam '24-6-1633' en Höfkens lezing '24. Sonntag des Jahres'). Huwde in 1655 met Pastor Georg Brockhaus in Langendreer."

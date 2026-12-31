@@ -1,0 +1,15 @@
+id: evt_birth_bernhard_friedrich_1693
+event_type: birth
+person_ids:
+- bernhard_friedrich_springorum_1693
+date:
+  value: '1693'
+  precision: year
+  date_end: null
+  raw_text: "geb. 1693"
+place: "Ende (Kirchende)"
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 13 / gedrukt p. 7 en PDF 60 / gedrukt p. 54"
+notes: "Geboortejaar 1693 volgens Höfken II (p. 7 en Anhang I p. 54); nog niet primair geverifieerd."

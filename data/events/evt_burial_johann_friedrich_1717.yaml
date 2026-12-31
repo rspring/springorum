@@ -1,0 +1,17 @@
+id: evt_burial_johann_friedrich_1717
+event_type: burial
+person_ids:
+- johann_friedrich_springorum_1672
+date:
+  value: '1717-01-10'
+  precision: exact
+  date_end: null
+  raw_text: "begr. 10. Januar 1717"
+place: "Ende (Kirchende)"
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / gedrukt p. 36"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 13 / gedrukt p. 7"
+notes: "Strikt geregistreerd als begrafenisdatum (burial) volgens Höfken I en II."

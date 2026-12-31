@@ -1,0 +1,43 @@
+id: bernhard_jacob_springorum_langendreer
+names:
+  given: Bernhard Jacob
+  surname: Springorum
+  call: Bernhard Jacob
+  variants:
+  - Bernhard Jakob Springorum
+  - Bernhard Jacob Bolte
+sex: male
+branch: dortmund_kirchende
+generation: 2
+estimated_generation: null
+active_period:
+  first_mention: '1698-12-18'
+  last_mention: '1705'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johannes_springorum_1625
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 49 / gedrukt p. 36"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 13 / gedrukt p. 7"
+spouses:
+- name: "Margarete Bolte (erfgename Boltenhof te Langendreer; huw. 1705 (?))"
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 49 / gedrukt p. 36"
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / gedrukt p. 36"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 13 / gedrukt p. 7"
+notes: "Zoon van Pastor Johannes. Geboortejaar onbekend ('geb.?'). In 1698 leraar (en later gerechtsschrijver) in Langendreer; verkocht op 18 dec. 1698 geërfde percelen in Dortmund. Nakomelingen op de Boltenhof droegen de naam Bolte. GEDCOM vermeldt zonder primaire bron een sterfjaar 1735 (niet opgenomen als vital_event)."

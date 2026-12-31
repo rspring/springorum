@@ -1,0 +1,15 @@
+id: evt_burial_heinrich_johann_1773
+event_type: burial
+person_ids:
+- heinrich_johann_springorum_1698
+date:
+  value: '1773-01-16'
+  precision: exact
+  date_end: null
+  raw_text: "wurde am 16. [Januar 1773] 'abends wegen der schlechten Umstände ... beigesetzt'"
+place: Hagen
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 14 / gedrukt p. 8"
+notes: "Strikt geregistreerd als begrafenisdatum (burial) volgens Höfken II (p. 8)."

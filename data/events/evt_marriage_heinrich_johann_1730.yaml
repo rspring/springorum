@@ -1,0 +1,17 @@
+id: evt_marriage_heinrich_johann_1730
+event_type: marriage
+person_ids:
+- heinrich_johann_springorum_1698
+date:
+  value: '1730-11-30'
+  precision: exact
+  date_end: null
+  raw_text: "Den 30. Nov. [1730] ist Henrich Johann Springorum mit Anna Catharina Buiren p past. Kalle copuliret."
+place: Herdecke
+status: proven_primary
+sources:
+- source_id: scan_huwelijk_heinrich_johann_1730
+  location: "Ev. Kirchenbuch Herdecke, Trauregister 1730, p. 374"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 14 / gedrukt p. 8"
+notes: "Primair bewezen luthers huwelijk met Anna Catharina Bühren (uit Breckerfeld) te Herdecke."

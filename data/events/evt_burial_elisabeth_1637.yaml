@@ -1,0 +1,17 @@
+id: evt_burial_elisabeth_1637
+event_type: burial
+person_ids:
+- elisabeth_springorum_d1637
+date:
+  value: '1637-08-26'
+  precision: exact
+  date_end: null
+  raw_text: "Anno 1637 ... [August:] 26. Lisbeth, des Stalmeisters Kind."
+place: "Dortmund (St. Nicolai)"
+status: proven_primary
+sources:
+- source_id: scan_begraven_kinderen_reinhard_1637
+  location: "Begräbnisregister St. Nicolai Dortmund Anno 1637, p. 290"
+- source_id: hoefken_1932_vol1
+  location: "PDF 44–45 / gedrukt pp. 31–32"
+notes: "Strikt geregistreerd als begrafenisdatum (burial). Doop niet geregistreerd in St. Nicolai."

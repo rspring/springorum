@@ -1,0 +1,15 @@
+id: evt_burial_klara_christine_elisabeth_1728
+event_type: burial
+person_ids:
+- klara_christine_elisabeth_springorum_1662
+date:
+  value: '1728-02-08'
+  precision: exact
+  date_end: null
+  raw_text: "begr. 8. Februar 1728 dort [Kirchende]"
+place: Kirchende
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 48 / gedrukt p. 35"
+notes: "Strikt geregistreerd als begrafenisdatum (burial) volgens Höfken I; corrigeert tevens de foutieve overname † 1706 op de website (RB-013)."

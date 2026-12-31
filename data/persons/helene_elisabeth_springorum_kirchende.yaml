@@ -1,0 +1,50 @@
+id: helene_elisabeth_springorum_kirchende
+names:
+  given: Helene Elisabeth
+  surname: Springorum
+  call: Helene Elisabeth
+  variants:
+  - Helena Elisabeth Springorum
+  - Helena Elisabeth Dorth
+sex: female
+branch: dortmund_kirchende
+generation: 3
+estimated_generation: null
+active_period:
+  first_mention: '1731-09-30'
+  last_mention: '1731-09-30'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_heinrich_springorum_kirchende
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 13–14 / gedrukt pp. 7–8"
+- person_id: sibylla_vasolt_1667
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 13–14 / gedrukt pp. 7–8"
+spouses:
+- name: "Verwalter Dorth (auf dem Hause Brücke)"
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: abschrift_doop_helena_gerdrauth_1731
+    location: "Herdecke Taufregister 1731 (Abschrift), p. 154, nr. 30 ('Hrrn Dorth Verwaltern auff dem Hause Brücke Ehefr.')"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 13–14 / gedrukt pp. 7–8"
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 13–14 / gedrukt pp. 7–8"
+- source_id: abschrift_doop_helena_gerdrauth_1731
+  location: "Herdecke Taufregister 1731 (Abschrift), p. 154, nr. 30 (30 sept. 1731)"
+notes: "Dochter van Johann Heinrich Springorum (Kirchende) en Sibylla Vasolt. Geboorte- en sterfdata onbekend; trad op 30 sept. 1731 op als peettante bij het oudste kind van haar broer Heinrich Johann in Herdecke."

@@ -1,0 +1,15 @@
+id: evt_death_caspar_reinhard_1731
+event_type: death
+person_ids:
+- caspar_reinhard_springorum_1660
+date:
+  value: '1731-08-13'
+  precision: exact
+  date_end: null
+  raw_text: "starb am 13. August 1731"
+place: "Wickede (Kreis Dortmund)"
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 15 / gedrukt p. 9 (via Familienbuch Pastor Zahn, 1850)"
+notes: "Overlijdensdatum volgens Höfken II (p. 9, naar de aantekeningen van pastoor Zahn in Wickede)."

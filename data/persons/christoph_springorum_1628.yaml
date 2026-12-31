@@ -1,0 +1,46 @@
+id: christoph_springorum_1628
+names:
+  given: Christoph
+  surname: Springorum
+  call: Christoph
+  variants:
+  - Christopffer Springorum
+  - Christoff Springorum
+  - Christopher Springorum
+sex: male
+branch: dortmund_kirchende
+generation: 1
+estimated_generation: null
+active_period:
+  first_mention: '1628-02-20'
+  last_mention: '1637-08-18'
+vital_events:
+  birth: null
+  baptism: evt_baptism_christoph_1628
+  death: null
+  burial: evt_burial_christoph_1637
+parents:
+- person_id: reinhard_springorum_1593
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_christoph_1628
+    location: "Taufregister St. Nicolai Dortmund 1628, fol. 88 / p. 145 (Zondag Septuagesima = 20 feb. 1628)"
+  - source_id: scan_begraven_kinderen_reinhard_1637
+    location: "Begräbnisregister St. Nicolai Dortmund Anno 1637, p. 290 ('August: 18. Christoff, des Stalmeisters Kind.')"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 10 / gedrukt p. 5"
+  - source_id: hoefken_1932_vol1
+    location: "PDF 44–45 / gedrukt pp. 31–32"
+spouses: []
+sources:
+- source_id: scan_doop_christoph_1628
+  location: "Taufregister St. Nicolai Dortmund 1628, fol. 88 / p. 145"
+- source_id: scan_begraven_kinderen_reinhard_1637
+  location: "Begräbnisregister St. Nicolai Dortmund Anno 1637, p. 290"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 10 / gedrukt p. 5"
+- source_id: hoefken_1932_vol1
+  location: "PDF 44–45 / gedrukt pp. 31–32"
+notes: "Tweede zoon van Reinhard Springorum. Primair bewezen gedoopt op Zondag Septuagesima 1628 (= 20 feb. 1628 greg., bewezen door kanttekening '23. Jan:' bij de voorgaande 3e zondag na Epifanie op p. 145; weerlegt zowel Höfken I '1629' als de bestandsnaam '22-1-1628') en begraven op 18 aug. 1637 ('Christoff, des Stalmeisters Kind')."

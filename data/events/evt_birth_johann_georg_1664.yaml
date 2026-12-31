@@ -1,0 +1,17 @@
+id: evt_birth_johann_georg_1664
+event_type: birth
+person_ids:
+- johann_georg_springorum_1664
+date:
+  value: '1664'
+  precision: year
+  date_end: null
+  raw_text: "geb. 1664"
+place: "Ende (Kirchende)"
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / gedrukt p. 36"
+- source_id: bauks_1980_pfarrer
+  location: "PDF 511 / gedrukt p. 483, nr. 5989 ('* Ende (5988)')"
+notes: "Geboortejaar 1664 volgens Höfken I (GEDCOM noemt zonder primaire bron '6 DEC 1664'; niet primair geverifieerd)."

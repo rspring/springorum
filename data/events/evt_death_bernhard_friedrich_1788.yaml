@@ -1,0 +1,15 @@
+id: evt_death_bernhard_friedrich_1788
+event_type: death
+person_ids:
+- bernhard_friedrich_springorum_1693
+date:
+  value: '1788-06-30'
+  precision: exact
+  date_end: null
+  raw_text: "starb am 30. Juni 1788 in Unna im hohen Alter von 95 Jahren"
+place: Unna
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 60 / gedrukt p. 54 (Anhang I)"
+notes: "Overlijdensdatum volgens Höfken II (Anhang I p. 54)."

@@ -1,0 +1,17 @@
+id: evt_baptism_goede_1633
+event_type: baptism
+person_ids:
+- goede_springorum_1633
+date:
+  value: '1633-11-06'
+  precision: exact
+  date_end: null
+  raw_text: "Dnica 24. [post Trinitatis 1633 greg. = 6 november 1633] getaufft Göden, Reinhart Springorums, Stalmeisters Töchterl."
+place: "Dortmund (St. Nicolai)"
+status: proven_primary
+sources:
+- source_id: scan_doop_goede_1633
+  location: "Taufregister St. Nicolai Dortmund 1633, p. 154"
+- source_id: hoefken_1932_vol1
+  location: "PDF 44 / gedrukt p. 31 (las 'Am 24. Sonntag des Jahres 1633')"
+notes: "Strikt geregistreerd als doopdatum (baptism). Op p. 154 volgt 'Dnica 24.' na 'Donnerstags den 26. Maij' (gregoriaans 1633) en 'Dnica 14./19./20./22. post Trinit.'; Dominica 24 post Trinitatis 1633 viel op 6 november 1633. Corrigeert de bestandsnaam en GEDCOM-datum '24-6-1633'."

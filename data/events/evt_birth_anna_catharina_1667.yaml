@@ -1,0 +1,15 @@
+id: evt_birth_anna_catharina_1667
+event_type: birth
+person_ids:
+- anna_catharina_springorum_1667
+date:
+  value: '1667'
+  precision: year
+  date_end: null
+  raw_text: "geb. 1667"
+place: Kirchende
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / gedrukt p. 36"
+notes: "Geboortejaar volgens Höfken I; nog niet primair geverifieerd."

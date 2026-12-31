@@ -1,0 +1,17 @@
+id: evt_burial_else_1644
+event_type: burial
+person_ids:
+- else_springorum_1639
+date:
+  value: '1644-11-27'
+  precision: exact
+  date_end: null
+  raw_text: "Anno 1644. begraben ... Novemb. 27. Elske Springor[um] od[er] Stalmeisters."
+place: "Dortmund (St. Nicolai)"
+status: proven_primary
+sources:
+- source_id: scan_begraven_else_1644
+  location: "Begräbnisregister St. Nicolai Dortmund Anno 1644, p. 294"
+- source_id: hoefken_1932_vol1
+  location: "PDF 45 / gedrukt p. 32"
+notes: "Strikt geregistreerd als begrafenisdatum (burial)."

@@ -1,0 +1,44 @@
+id: caspar_reinhard_springorum_1660
+names:
+  given: Caspar Reinhard
+  surname: Springorum
+  call: Caspar Reinhard
+  variants:
+  - Caspar Reinhard Mayland genannt Springorum
+sex: male
+branch: dortmund_kirchende
+generation: 2
+estimated_generation: null
+active_period:
+  first_mention: '1660-03-18'
+  last_mention: '1731-08-13'
+vital_events:
+  birth: null
+  baptism: evt_baptism_caspar_reinhard_1660
+  death: evt_death_caspar_reinhard_1731
+  burial: null
+parents:
+- person_id: johannes_springorum_1625
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 48, 50 / gedrukt pp. 35, 37"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 13, 15 / gedrukt pp. 7, 9"
+spouses:
+- name: "Anna Catharina / Anna Margarete Mayland (geb. sept. 1659, † 3 feb. 1736 Herdecke; huw. ca. 1685)"
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 50 / gedrukt p. 37 ('Anna Margarete Mailand')"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 15 / gedrukt p. 9 ('Anna Catharina Mayland', via Familienbuch Zahn 1850)"
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 48, 50 / gedrukt pp. 35, 37"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 13, 15 / gedrukt pp. 7, 9"
+notes: "Oudste zoon van Pastor Johannes, gedoopt te Wetter op 18 maart 1660 (tijdens zijn vaders vicariaat); landbouwer op de Mayland-hof te Wickede en stamvater van de Herdecke-tak (via zoon Johann Bernhard sr.). Voornaamsverschil echtgenote (Margarete vs. Catharina) valt onder RB-012."

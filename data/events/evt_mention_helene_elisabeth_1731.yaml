@@ -1,0 +1,17 @@
+id: evt_mention_helene_elisabeth_1731
+event_type: mention
+person_ids:
+- helene_elisabeth_springorum_kirchende
+date:
+  value: '1731-09-30'
+  precision: exact
+  date_end: null
+  raw_text: "Den 30 dito [7br. 1731] ... Tauffpathen wahren Helena Elisabeth Springorum Hrrn Dorth Verwaltern auff dem Hause Brücke Ehefr."
+place: Herdecke
+status: secondary_only
+sources:
+- source_id: abschrift_doop_helena_gerdrauth_1731
+  location: "Herdecke Taufregister 1731 (Abschrift), p. 154, nr. 30"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 13–14 / gedrukt pp. 7–8"
+notes: "Enig bekende gedateerde vermelding: peettante bij Helena Gerdrauth, oudste dochter van haar broer Heinrich Johann in Herdecke."

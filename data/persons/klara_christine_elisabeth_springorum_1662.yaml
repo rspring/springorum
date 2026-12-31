@@ -1,0 +1,39 @@
+id: klara_christine_elisabeth_springorum_1662
+names:
+  given: Klara Christine Elisabeth
+  surname: Springorum
+  call: Klara Christine Elisabeth
+  variants:
+  - Clara Christine Elisabeth Springorum
+  - Clara Christine Elisabeth Hansemann
+sex: female
+branch: dortmund_kirchende
+generation: 2
+estimated_generation: null
+active_period:
+  first_mention: '1662'
+  last_mention: '1728-02-08'
+vital_events:
+  birth: evt_birth_klara_christine_elisabeth_1662
+  baptism: null
+  death: null
+  burial: evt_burial_klara_christine_elisabeth_1728
+parents:
+- person_id: johannes_springorum_1625
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 48 / gedrukt p. 35"
+spouses:
+- name: Jost Hansemann (Kirchende)
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 48 / gedrukt p. 35"
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 48 / gedrukt p. 35"
+notes: "Dochter van Pastor Johannes. 8 feb. 1728 is strikt de begrafenisdatum volgens Höfken I p. 35 (corrigeert de websitefout † 1706, RB-013)."

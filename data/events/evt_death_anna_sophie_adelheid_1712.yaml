@@ -1,0 +1,15 @@
+id: evt_death_anna_sophie_adelheid_1712
+event_type: death
+person_ids:
+- anna_sophie_adelheid_springorum_1669
+date:
+  value: '1712-03-05'
+  precision: exact
+  date_end: null
+  raw_text: "gest. 5. 3. 1712 in Herdecke"
+place: Herdecke
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / gedrukt p. 36"
+notes: "Overlijdensdatum volgens Höfken I."

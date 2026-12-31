@@ -1,0 +1,15 @@
+id: evt_birth_heinrich_johann_1698
+event_type: birth
+person_ids:
+- heinrich_johann_springorum_1698
+date:
+  value: '1698-01-24'
+  precision: exact
+  date_end: null
+  raw_text: "geb. am 24. Januar 1698"
+place: "Ende (Kirchende)"
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 14 / gedrukt p. 8"
+notes: "Geboortedatum volgens Höfken II (p. 8); nog niet primair geverifieerd."

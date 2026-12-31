@@ -1,0 +1,15 @@
+id: evt_birth_klara_christine_elisabeth_1662
+event_type: birth
+person_ids:
+- klara_christine_elisabeth_springorum_1662
+date:
+  value: '1662'
+  precision: year
+  date_end: null
+  raw_text: "geb. 1662"
+place: Kirchende
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 48 / gedrukt p. 35"
+notes: "Geboortejaar volgens Höfken I; nog niet primair geverifieerd."

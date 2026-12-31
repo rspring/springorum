@@ -1,0 +1,17 @@
+id: evt_burial_christoph_1637
+event_type: burial
+person_ids:
+- christoph_springorum_1628
+date:
+  value: '1637-08-18'
+  precision: exact
+  date_end: null
+  raw_text: "Anno 1637 ... August: 18. Christoff, des Stalmeisters Kind."
+place: "Dortmund (St. Nicolai)"
+status: proven_primary
+sources:
+- source_id: scan_begraven_kinderen_reinhard_1637
+  location: "Begräbnisregister St. Nicolai Dortmund Anno 1637, p. 290"
+- source_id: hoefken_1932_vol1
+  location: "PDF 45 / gedrukt p. 32"
+notes: "Strikt geregistreerd als begrafenisdatum (burial)."

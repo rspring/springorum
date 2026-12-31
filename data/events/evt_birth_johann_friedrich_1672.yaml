@@ -1,0 +1,17 @@
+id: evt_birth_johann_friedrich_1672
+event_type: birth
+person_ids:
+- johann_friedrich_springorum_1672
+date:
+  value: '1672'
+  precision: year
+  date_end: null
+  raw_text: "geb. 1672"
+place: "Ende (Kirchende)"
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / gedrukt p. 36"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 13 / gedrukt p. 7"
+notes: "Geboortejaar volgens Höfken I en II; nog niet primair geverifieerd."

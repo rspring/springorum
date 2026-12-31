@@ -1,0 +1,19 @@
+id: evt_baptism_christoph_1628
+event_type: baptism
+person_ids:
+- christoph_springorum_1628
+date:
+  value: '1628-02-20'
+  precision: exact
+  date_end: null
+  raw_text: "Am Sontage Septuag: [1628 greg. = 20 februari 1628]"
+place: "Dortmund (St. Nicolai)"
+status: proven_primary
+sources:
+- source_id: scan_doop_christoph_1628
+  location: "Taufregister St. Nicolai Dortmund 1628, fol. 88 / p. 145"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 10 / gedrukt p. 5 (1628, Sonntag Septuagesima)"
+- source_id: hoefken_1932_vol1
+  location: "PDF 44 / gedrukt p. 31 (noemt foutief 1629)"
+notes: "Strikt geregistreerd als doopdatum (baptism). Uit de voorafgaande inschrijving op p. 145 ('Am 3. Sontag post Epiph:' met kanttekening '23. Jan:') blijkt eenduidig het jaar 1628 (gregoriaanse kalender); Septuagesima 1628 viel op 20 februari 1628 (vóór 'Den 24. Februarij'). Corrigeert zowel Höfken I (1629) als de bestandsnaam/GEDCOM '22-1-1628'."

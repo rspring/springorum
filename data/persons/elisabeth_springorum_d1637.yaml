@@ -1,0 +1,36 @@
+id: elisabeth_springorum_d1637
+names:
+  given: Elisabeth
+  surname: Springorum
+  call: Elisabeth (Lisbeth)
+  variants:
+  - Lisbeth Springorum
+sex: female
+branch: dortmund_kirchende
+generation: 1
+estimated_generation: null
+active_period:
+  first_mention: '1637-08-26'
+  last_mention: '1637-08-26'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: evt_burial_elisabeth_1637
+parents:
+- person_id: reinhard_springorum_1593
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_begraven_kinderen_reinhard_1637
+    location: "Begräbnisregister St. Nicolai Dortmund Anno 1637, p. 290 ('[August:] 26. Lisbeth, des Stalmeisters Kind.')"
+  - source_id: hoefken_1932_vol1
+    location: "PDF 44–45 / gedrukt pp. 31–32"
+spouses: []
+sources:
+- source_id: scan_begraven_kinderen_reinhard_1637
+  location: "Begräbnisregister St. Nicolai Dortmund Anno 1637, p. 290"
+- source_id: hoefken_1932_vol1
+  location: "PDF 44–45 / gedrukt pp. 31–32"
+notes: "Dochter van stalmeester Reinhard Springorum, primair bewezen via begraafakte St. Nicolai 26 aug. 1637 ('Lisbeth, des Stalmeisters Kind'). Doop niet geregistreerd (Höfken I p. 31; GEDCOM schat ongedocumenteerd 'abt 1630')."

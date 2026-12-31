@@ -1,0 +1,40 @@
+id: johann_georg_springorum_1664
+names:
+  given: Johann Georg
+  surname: Springorum
+  call: Pastor Johann Georg
+  variants:
+  - Jacobus Springorum (verschrijving St. Reinoldi 1695 volgens Höfken I p. 37)
+sex: male
+branch: dortmund_kirchende
+generation: 2
+estimated_generation: null
+active_period:
+  first_mention: '1664'
+  last_mention: '1706-12-08'
+vital_events:
+  birth: evt_birth_johann_georg_1664
+  baptism: null
+  death: evt_death_johann_georg_1706
+  burial: null
+parents:
+- person_id: johannes_springorum_1625
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 49–50 / gedrukt pp. 36–37"
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 12 / gedrukt p. 6"
+  - source_id: bauks_1980_pfarrer
+    location: "PDF 511 / gedrukt p. 483, nr. 5989 ('* Ende (5988)')"
+spouses: []
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49–50 / gedrukt pp. 36–37"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 12 / gedrukt p. 6"
+- source_id: bauks_1980_pfarrer
+  location: "PDF 511 / gedrukt p. 483, nr. 5989"
+notes: "Luthers predikant in Kirchende (adjunct 1691/ord. 5 okt. 1692, opvolger van zijn vader 1694–1706; in 1703 geschorst). Bleef uitdrukkelijk ongehuwd en kinderloos (Höfken I p. 37, II p. 6 — kan dus niet de voorvader van de Unna/Schwelm-tak zijn, zie RB-005). GEDCOM noemt zonder primaire bron '6 DEC 1664'."

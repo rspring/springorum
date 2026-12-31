@@ -1,0 +1,38 @@
+id: anna_sophie_adelheid_springorum_1669
+names:
+  given: Anna Sophie Adelheid
+  surname: Springorum
+  call: Anna Sophie Adelheid
+  variants:
+  - Anna Sophie Adelheid Möllenhoff
+sex: female
+branch: dortmund_kirchende
+generation: 2
+estimated_generation: null
+active_period:
+  first_mention: '1669'
+  last_mention: '1712-03-05'
+vital_events:
+  birth: evt_birth_anna_sophie_adelheid_1669
+  baptism: null
+  death: evt_death_anna_sophie_adelheid_1712
+  burial: null
+parents:
+- person_id: johannes_springorum_1625
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 49 / gedrukt p. 36 (hs. gecorrigeerd als 5e kind)"
+spouses:
+- name: Hermann Möllenhoff (gehuwd 14 mei 1706)
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 49 / gedrukt p. 36"
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / gedrukt p. 36"
+notes: "Dochter van Pastor Johannes; trouwde op 14 mei 1706 met Hermann Möllenhoff en overleed op 5 maart 1712 in Herdecke (Höfken I p. 36)."

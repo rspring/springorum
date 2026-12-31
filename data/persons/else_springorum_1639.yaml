@@ -1,0 +1,41 @@
+id: else_springorum_1639
+names:
+  given: Else
+  surname: Springorum
+  call: Else (Elske)
+  variants:
+  - Elsken Springorum
+  - Elske Springorum
+sex: female
+branch: dortmund_kirchende
+generation: 1
+estimated_generation: null
+active_period:
+  first_mention: '1639-01-06'
+  last_mention: '1644-11-27'
+vital_events:
+  birth: null
+  baptism: evt_baptism_else_1639
+  death: null
+  burial: evt_burial_else_1644
+parents:
+- person_id: reinhard_springorum_1593
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_else_1639
+    location: "Taufregister St. Nicolai Dortmund Anno 1639, fol. 99 / p. 163 ('Am 6. Jan: getaufft Elsken, Reinhart Springorum Töchterlein')"
+  - source_id: scan_begraven_else_1644
+    location: "Begräbnisregister St. Nicolai Dortmund Anno 1644, p. 294 ('Novemb. 27. Elske Springor[um] od[er] Stalmeisters.')"
+  - source_id: hoefken_1932_vol1
+    location: "PDF 44–45 / gedrukt pp. 31–32"
+spouses: []
+sources:
+- source_id: scan_doop_else_1639
+  location: "Taufregister St. Nicolai Dortmund Anno 1639, fol. 99 / p. 163"
+- source_id: scan_begraven_else_1644
+  location: "Begräbnisregister St. Nicolai Dortmund Anno 1644, p. 294"
+- source_id: hoefken_1932_vol1
+  location: "PDF 44–45 / gedrukt pp. 31–32"
+notes: "Jongste kind van Reinhard Springorum. Primair bewezen gedoopt op 6 jan. 1639 (weerlegt de handgeschreven toevoeging '6.6.1639' in Höfken I p. 31) en begraven op 27 nov. 1644."
