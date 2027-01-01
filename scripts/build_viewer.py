@@ -627,13 +627,21 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <title>Springorum — Bronkritische Stamboomviewer</title>
 <style>
   :root {
-    --bg: #f6f5f0;
+    --bg: #f8fafc;
+    --canvas-bg: #ffffff;
     --surface: #ffffff;
-    --surface-muted: #f8fafc;
+    --surface-muted: #f3f4f6;
+    --surface-subtle: #f8fafc;
     --border: #e2e8f0;
+    --border-strong: #cbd5e1;
     --text: #0f172a;
     --text-muted: #475569;
     --text-light: #64748b;
+
+    --teal: #0f766e;
+    --teal-dark: #115e59;
+    --teal-soft: #f0fdfa;
+    --teal-border: #99f6e4;
 
     --c-proven: #15803d;
     --c-proven-bg: #dcfce7;
@@ -644,9 +652,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     --c-conflict: #dc2626;
     --c-conflict-bg: #fee2e2;
 
-    --radius: 10px;
-    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
-    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.10);
+    --line-neutral: #94a3b8;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+    --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.10);
     --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   }
@@ -663,7 +671,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     background: var(--bg);
   }
 
-  /* Layout */
   .app {
     display: flex;
     flex-direction: column;
@@ -671,143 +678,118 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     height: 100%;
   }
 
-  /* Topbar */
+  /* ===== Topbar (Geneanet-style) ===== */
   .topbar {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    padding: 9px 16px;
     background: var(--surface);
     border-bottom: 1px solid var(--border);
-    box-shadow: var(--shadow-sm);
     z-index: 30;
+    flex-shrink: 0;
   }
-  .topbar-row {
+  .topbar-main {
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+    padding: 0 16px;
+    min-height: 48px;
+  }
+  .brand {
     display: flex;
     align-items: center;
     gap: 10px;
-    flex-wrap: wrap;
+    padding: 8px 0;
+    flex-shrink: 0;
   }
-
-  .brand {
+  .brand-mark {
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    background: var(--teal);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: -0.02em;
+  }
+  .brand-text {
     display: flex;
     flex-direction: column;
-    margin-right: 4px;
+    line-height: 1.15;
   }
   .brand-title {
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 700;
-    letter-spacing: -0.01em;
     color: var(--text);
+    letter-spacing: -0.01em;
   }
   .brand-sub {
-    font-size: 11px;
+    font-size: 10.5px;
     color: var(--text-light);
+    margin-top: 1px;
   }
 
-  /* View mode tabs */
+  /* Geneanet underline view tabs */
   .mode-tabs {
-    display: inline-flex;
-    background: #f1f5f9;
-    padding: 3px;
-    border-radius: 9px;
-    border: 1px solid var(--border);
-    gap: 2px;
+    display: flex;
+    align-items: stretch;
+    gap: 4px;
+    margin-left: 4px;
   }
   .mode-tab {
+    position: relative;
     border: none;
     background: transparent;
     color: var(--text-muted);
-    padding: 5px 11px;
-    border-radius: 6px;
-    font-size: 12px;
+    padding: 0 14px;
+    font-size: 13px;
     font-weight: 600;
     cursor: pointer;
-    transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
     white-space: nowrap;
+    border-bottom: 3px solid transparent;
+    transition: color 0.15s, border-color 0.15s;
   }
   .mode-tab:hover { color: var(--text); }
   .mode-tab.active {
-    background: #ffffff;
-    color: var(--text);
-    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
+    color: var(--teal);
+    border-bottom-color: var(--teal);
   }
 
-  /* Quick island navigation */
-  .island-nav {
-    display: inline-flex;
+  .topbar-right {
+    display: flex;
     align-items: center;
-    gap: 5px;
-    flex-wrap: wrap;
-  }
-  .island-nav-label {
-    font-size: 11px;
-    font-weight: 600;
-    color: var(--text-light);
-    margin-right: 2px;
-  }
-  .island-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    padding: 5px 10px;
-    border-radius: 999px;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--text);
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background 0.15s, border-color 0.15s, transform 0.1s;
-    white-space: nowrap;
-  }
-  .island-btn:hover {
-    background: #f8fafc;
-    border-color: #94a3b8;
-  }
-  .island-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    flex-shrink: 0;
-  }
-
-  .zoom-readout {
-    font-size: 11px;
-    font-family: var(--font-mono);
-    color: var(--text-muted);
-    min-width: 40px;
-    text-align: center;
-  }
-  .zoom-readout.overview {
-    color: #b45309;
-    font-weight: 700;
+    gap: 8px;
+    margin-left: auto;
+    padding: 7px 0;
   }
 
   /* Search box */
   .search-wrap {
     position: relative;
-    flex: 1 1 220px;
-    max-width: 320px;
+    width: 240px;
   }
   .search-input {
     width: 100%;
-    padding: 7px 30px 7px 12px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    font-size: 13px;
-    background: var(--surface-muted);
+    padding: 6px 28px 6px 11px;
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    font-size: 12.5px;
+    background: var(--surface-subtle);
     color: var(--text);
     outline: none;
-    transition: border-color 0.15s, background 0.15s;
+    transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
   }
   .search-input:focus {
-    border-color: #3b82f6;
-    background: #fff;
+    border-color: var(--teal);
+    background: #ffffff;
+    box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.12);
   }
   .search-clear {
     position: absolute;
-    right: 6px;
+    right: 5px;
     top: 50%;
     transform: translateY(-50%);
     border: none;
@@ -819,24 +801,24 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     padding: 2px 5px;
   }
   .search-clear.visible { display: block; }
-
   .search-results {
     position: absolute;
     top: calc(100% + 4px);
     left: 0;
     right: 0;
+    min-width: 290px;
     background: var(--surface);
-    border: 1px solid var(--border);
+    border: 1px solid var(--border-strong);
     border-radius: 8px;
     box-shadow: var(--shadow-md);
-    max-height: 300px;
+    max-height: 320px;
     overflow-y: auto;
     display: none;
-    z-index: 50;
+    z-index: 60;
   }
   .search-results.open { display: block; }
   .search-item {
-    padding: 8px 12px;
+    padding: 8px 11px;
     cursor: pointer;
     border-bottom: 1px solid #f1f5f9;
     display: flex;
@@ -845,81 +827,176 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     gap: 8px;
   }
   .search-item:last-child { border-bottom: none; }
-  .search-item:hover { background: #f1f5f9; }
-  .search-item-name { font-size: 13px; font-weight: 600; }
-  .search-item-meta { font-size: 11px; color: var(--text-light); }
+  .search-item:hover { background: var(--teal-soft); }
+  .search-item-name { font-size: 12.5px; font-weight: 600; color: var(--text); }
+  .search-item-meta { font-size: 11px; color: var(--text-light); margin-top: 1px; }
 
-  /* Legend filter bar */
+  /* Details toggle button in topbar */
+  .details-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 11px;
+    border-radius: 6px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text-muted);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+  }
+  .details-toggle-btn:hover {
+    background: var(--surface-muted);
+    color: var(--text);
+  }
+  .details-toggle-btn.active {
+    background: var(--teal-soft);
+    border-color: var(--teal);
+    color: var(--teal);
+  }
+
+  /* Calm subbar for Islands + Evidence legend */
+  .subbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 5px 16px;
+    background: var(--surface-subtle);
+    border-top: 1px solid #f1f5f9;
+    flex-wrap: wrap;
+  }
+  .island-nav {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .subbar-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-light);
+    margin-right: 2px;
+  }
+  .island-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-muted);
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.12s, border-color 0.12s, color 0.12s;
+    white-space: nowrap;
+  }
+  .island-btn:hover {
+    border-color: var(--teal);
+    color: var(--teal);
+    background: var(--teal-soft);
+  }
+  .island-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
   .legend {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 5px;
     flex-wrap: wrap;
   }
   .legend-pill {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    padding: 5px 10px;
+    gap: 5px;
+    padding: 3px 8px;
     border-radius: 999px;
     border: 1px solid var(--border);
     background: var(--surface);
-    font-size: 12px;
+    color: var(--text-muted);
+    font-size: 11px;
     font-weight: 500;
     cursor: pointer;
     user-select: none;
-    transition: opacity 0.15s, transform 0.1s, box-shadow 0.15s;
+    transition: opacity 0.15s, border-color 0.12s;
   }
-  .legend-pill:hover { box-shadow: var(--shadow-sm); }
-  .legend-pill.inactive { opacity: 0.38; text-decoration: line-through; }
-  .legend-line { width: 22px; height: 10px; flex-shrink: 0; }
+  .legend-pill:hover { border-color: var(--border-strong); color: var(--text); }
+  .legend-pill.inactive { opacity: 0.36; text-decoration: line-through; }
+  .legend-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
   .legend-count {
     font-size: 10px;
     font-family: var(--font-mono);
-    padding: 1px 5px;
-    border-radius: 999px;
-    background: #f1f5f9;
-    color: var(--text-muted);
+    color: var(--text-light);
   }
 
-  /* Controls */
-  .controls {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    margin-left: auto;
-  }
-  .btn {
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--text);
-    padding: 6px 10px;
-    border-radius: 7px;
-    font-size: 12px;
-    font-weight: 500;
-    cursor: pointer;
-    transition: background 0.15s, border-color 0.15s;
-  }
-  .btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
-  .btn-icon { width: 30px; padding: 6px 0; text-align: center; font-weight: 700; }
-
-  /* Workspace */
+  /* ===== Main Side-by-Side Flex Workspace ===== */
   .workspace {
-    position: relative;
     flex: 1;
+    min-height: 0;
     display: flex;
     overflow: hidden;
   }
 
-  /* Canvas */
+  .stage-wrap {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+  }
+
+  /* Collapse/expand divider tab on the right edge of the canvas/list stage */
+  .sidebar-divider-tab {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 22px;
+    height: 52px;
+    border: 1px solid var(--border-strong);
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+    background: var(--surface);
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: -2px 0 6px rgba(15, 23, 42, 0.06);
+    z-index: 25;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .sidebar-divider-tab:hover {
+    background: var(--teal-soft);
+    color: var(--teal);
+    border-color: var(--teal);
+  }
+
+  /* ===== Canvas ===== */
   .canvas-container {
     position: relative;
     flex: 1;
+    min-width: 0;
     overflow: hidden;
     cursor: grab;
-    background-color: var(--bg);
-    background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
-    background-size: 24px 24px;
+    background-color: #fbfcfd;
+    background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+    background-size: 22px 22px;
   }
   .canvas-container.dragging { cursor: grabbing; }
   svg#tree-svg {
@@ -928,137 +1005,346 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     display: block;
   }
 
-  /* SVG elements */
+  /* Vertical Floating Canvas Toolbar (top-left, Geneanet-style) */
+  .floating-tools {
+    position: absolute;
+    left: 14px;
+    top: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 10px;
+    box-shadow: var(--shadow-md);
+    padding: 4px;
+    gap: 2px;
+    z-index: 20;
+    width: 42px;
+  }
+  .ftool-btn {
+    width: 32px;
+    height: 30px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.12s, color 0.12s;
+  }
+  .ftool-btn:hover {
+    background: var(--teal-soft);
+    color: var(--teal);
+  }
+  .ftool-btn.small-txt {
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .ftool-sep {
+    width: 24px;
+    height: 1px;
+    background: var(--border);
+    margin: 2px 0;
+  }
+  .zoom-readout {
+    font-size: 9.5px;
+    font-family: var(--font-mono);
+    color: var(--text-light);
+    padding: 2px 0;
+    text-align: center;
+    user-select: none;
+  }
+  .zoom-readout.overview {
+    color: var(--c-hypothesis);
+    font-weight: 700;
+  }
+
+  /* Focus Breadcrumb Bar (to the right of floating toolbar) */
+  .focus-bar {
+    position: absolute;
+    left: 68px;
+    top: 14px;
+    right: 34px;
+    display: none;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 6px 11px;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(6px);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    z-index: 15;
+  }
+  .focus-bar.visible { display: flex; }
+  .focus-back-btn {
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text);
+    padding: 3px 9px;
+    border-radius: 5px;
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .focus-back-btn:hover:not(:disabled) {
+    background: var(--teal-soft);
+    border-color: var(--teal);
+    color: var(--teal);
+  }
+  .focus-back-btn:disabled { opacity: 0.38; cursor: not-allowed; }
+  .focus-crumbs {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    flex-wrap: wrap;
+    font-size: 12px;
+  }
+  .focus-crumb {
+    border: none;
+    background: transparent;
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 2px 6px;
+    border-radius: 5px;
+  }
+  .focus-crumb:hover { background: var(--teal-soft); text-decoration: underline; }
+  .focus-crumb.current {
+    color: #ffffff;
+    background: var(--teal);
+    cursor: default;
+    text-decoration: none;
+  }
+  .focus-crumb-sep { color: #94a3b8; font-size: 11px; }
+  .focus-scope-pill {
+    margin-left: auto;
+    font-size: 11px;
+    color: var(--text-light);
+  }
+
+  .canvas-hint {
+    position: absolute;
+    left: 14px;
+    bottom: 12px;
+    background: rgba(255, 255, 255, 0.90);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 4px 9px;
+    font-size: 10.5px;
+    color: var(--text-light);
+    pointer-events: none;
+  }
+
+  /* ===== SVG Tree Elements ===== */
   .island-box {
-    rx: 16;
-    ry: 16;
-    stroke-width: 1.5;
+    rx: 12;
+    ry: 12;
+    stroke-width: 1.2;
   }
   .island-title {
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 700;
     fill: #0f172a;
   }
   .island-subtitle {
     font-size: 11px;
-    fill: #475569;
+    fill: #64748b;
   }
-
   .gen-line {
-    stroke: #e2e8f0;
+    stroke: #edf2f7;
     stroke-width: 1;
     stroke-dasharray: 4 4;
   }
   .gen-label {
-    font-size: 11px;
+    font-size: 10.5px;
     font-family: var(--font-mono);
-    fill: #64748b;
+    fill: #94a3b8;
     font-weight: 600;
   }
   .gen-label.anchor {
-    fill: #0f766e;
+    fill: var(--teal);
     font-weight: 700;
   }
 
-  /* Node cards */
+  /* Geneanet-style Compact Person Cards */
   .node-group { cursor: pointer; }
   .node-card {
-    fill: #ffffff;
+    fill: #f3f4f6;
     stroke: #cbd5e1;
-    stroke-width: 1.5;
-    rx: 10;
-    ry: 10;
-    filter: drop-shadow(0 2px 4px rgba(15, 23, 42, 0.07));
-    transition: stroke 0.15s, stroke-width 0.15s;
-  }
-  .node-group:hover .node-card {
-    stroke: #3b82f6;
-    stroke-width: 2.2;
-  }
-  .node-group.selected .node-card {
-    stroke: #0f172a;
-    stroke-width: 2.8;
-    filter: drop-shadow(0 4px 12px rgba(15, 23, 42, 0.18));
-  }
-  .node-group.anchor .node-card {
-    stroke: #0f766e;
-    stroke-width: 2.4;
-    fill: #f0fdfa;
+    stroke-width: 1.25;
+    rx: 6;
+    ry: 6;
+    filter: drop-shadow(0 1px 2px rgba(15, 23, 42, 0.06));
+    transition: stroke 0.14s, fill 0.14s, stroke-width 0.14s;
   }
   .node-group.spouse-node .node-card {
-    fill: #faf5ff;
-    stroke: #c084fc;
-    stroke-width: 1.5;
+    fill: #ffffff;
+    stroke: #cbd5e1;
   }
-  .node-group.spouse-node:hover .node-card {
-    stroke: #9333ea;
-    stroke-width: 2.2;
+  .node-group:hover .node-card {
+    stroke: var(--teal);
+    stroke-width: 1.8;
   }
-  .node-group.spouse-node.selected .node-card {
-    stroke: #581c87;
-    stroke-width: 2.6;
-  }
-  .node-group.spouse-node .node-name {
-    fill: #3b0764;
-    font-weight: 600;
-  }
-  .spouse-pill-bg {
-    fill: #f3e8ff;
-    stroke: #d8b4fe;
-    stroke-width: 1;
-    rx: 7;
-    ry: 7;
-  }
-  .spouse-pill-text {
-    font-size: 9.5px;
-    font-weight: 700;
-    fill: #6b21a8;
-    text-anchor: middle;
-    dominant-baseline: central;
+  .node-group.anchor .node-card {
+    stroke: var(--teal);
+    stroke-width: 1.6;
   }
   .node-group.unlinked .node-card {
-    stroke-dasharray: 5 3;
+    stroke-dasharray: 4 3;
   }
+
+  /* Active focus / selected person card in dark teal (#0f766e) with white text */
+  .node-group.is-highlighted .node-card {
+    fill: #0f766e;
+    stroke: #0d5f58;
+    stroke-width: 1.8;
+    filter: drop-shadow(0 4px 12px rgba(15, 118, 110, 0.28));
+  }
+  .node-group.is-highlighted .node-name,
+  .node-group.is-highlighted .node-name-sm,
+  .node-group.is-highlighted .node-name-xs,
+  .node-group.is-highlighted .node-overview-name {
+    fill: #ffffff;
+  }
+  .node-group.is-highlighted .node-dates {
+    fill: #ccfbf1;
+  }
+  .node-group.is-highlighted .node-meta-tag {
+    fill: #99f6e4;
+  }
+  .node-group.is-highlighted .avatar-bg {
+    fill: rgba(255, 255, 255, 0.18);
+    stroke: rgba(255, 255, 255, 0.35);
+  }
+  .node-group.is-highlighted .avatar-glyph {
+    fill: #ffffff;
+  }
+  .node-group.is-highlighted .status-dot-ring {
+    stroke: #0f766e;
+  }
+
   .node-group.dimmed { opacity: 0.22; }
   .node-group.match .node-card {
     stroke: #f59e0b;
-    stroke-width: 3;
+    stroke-width: 2.6;
   }
-  .node-group.focus-center .node-card {
-    stroke: #2563eb;
-    stroke-width: 3.2;
-    fill: #eff6ff;
-    filter: drop-shadow(0 5px 14px rgba(37, 99, 235, 0.22));
+
+  .avatar-bg {
+    fill: #e2e8f0;
+    stroke: #cbd5e1;
+    stroke-width: 1;
+  }
+  .node-group.spouse-node .avatar-bg {
+    fill: #f1f5f9;
+    stroke: #e2e8f0;
+  }
+  .avatar-glyph {
+    fill: #64748b;
+  }
+  .status-dot-ring {
+    stroke: #ffffff;
+    stroke-width: 1.8;
   }
 
   .node-name {
-    font-size: 12.2px;
+    font-size: 12px;
     font-weight: 700;
     fill: #0f172a;
   }
-  .node-name-sub {
-    font-size: 11px;
-    font-weight: 600;
-    fill: #334155;
+  .node-name-sm {
+    font-size: 10.8px;
+    font-weight: 700;
+    fill: #0f172a;
+  }
+  .node-name-xs {
+    font-size: 9.6px;
+    font-weight: 700;
+    fill: #0f172a;
   }
   .node-dates {
-    font-size: 10.5px;
+    font-size: 10.3px;
     fill: #475569;
   }
-  .node-gen {
-    font-size: 10px;
-    font-family: var(--font-mono);
-    fill: #475569;
+  .node-meta-tag {
+    font-size: 9.2px;
+    font-weight: 600;
+    fill: #64748b;
+    text-anchor: end;
   }
-  .node-conflict-dot {
-    fill: #dc2626;
+
+  /* Top-left '+' icon for hidden ancestors / collapsed branches */
+  .plus-corner-btn { cursor: pointer; }
+  .plus-corner-bg {
+    fill: #ffffff;
+    stroke: #94a3b8;
+    stroke-width: 1.25;
+    transition: fill 0.12s, stroke 0.12s;
   }
-  .node-conflict-txt {
+  .plus-corner-txt {
+    font-size: 12px;
+    font-weight: 800;
+    fill: #334155;
+    text-anchor: middle;
+    dominant-baseline: central;
+    pointer-events: none;
+  }
+  .plus-corner-btn:hover .plus-corner-bg {
+    fill: var(--teal);
+    stroke: var(--teal);
+  }
+  .plus-corner-btn:hover .plus-corner-txt {
+    fill: #ffffff;
+  }
+
+  /* Bottom compact children expand/collapse pills */
+  .expand-hint-btn { cursor: pointer; }
+  .expand-hint-bg {
+    fill: #ffffff;
+    stroke: #94a3b8;
+    stroke-width: 1.2;
+    transition: fill 0.12s, stroke 0.12s;
+  }
+  .expand-hint-text {
     font-size: 10px;
     font-weight: 700;
-    fill: #ffffff;
+    fill: #334155;
     text-anchor: middle;
+    dominant-baseline: central;
+    pointer-events: none;
   }
+  .expand-hint-btn:hover .expand-hint-bg {
+    fill: var(--teal);
+    stroke: var(--teal);
+  }
+  .expand-hint-btn:hover .expand-hint-text { fill: #ffffff; }
+
+  .collapse-btn { cursor: pointer; }
+  .collapse-circle {
+    fill: #ffffff;
+    stroke: #94a3b8;
+    stroke-width: 1.2;
+  }
+  .collapse-btn:hover .collapse-circle {
+    fill: var(--teal);
+    stroke: var(--teal);
+  }
+  .collapse-text {
+    font-size: 11px;
+    font-weight: 700;
+    fill: #475569;
+    text-anchor: middle;
+    dominant-baseline: central;
+    pointer-events: none;
+  }
+  .collapse-btn:hover .collapse-text { fill: #ffffff; }
 
   /* Semantic zoom (< 45%) overview styling */
   .node-overview-group { display: none; }
@@ -1069,103 +1355,195 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   svg#tree-svg.zoom-overview .edge-badge-group { display: none; }
   svg#tree-svg.zoom-overview .island-subtitle { display: none; }
   .node-overview-name {
-    font-size: 16.5px;
+    font-size: 15.5px;
     font-weight: 800;
     fill: #0f172a;
     text-anchor: middle;
     dominant-baseline: central;
   }
-  .node-group.spouse-node .node-overview-name {
-    fill: #4c1d95;
+
+  /* ===== Calm Orthogonal Connecting Lines ===== */
+  .edge-group { cursor: pointer; }
+  .edge-hit {
+    fill: none;
+    stroke: transparent;
+    stroke-width: 14;
+  }
+  .edge-path {
+    fill: none;
+    stroke: var(--line-neutral);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: stroke 0.14s, stroke-width 0.14s, opacity 0.14s;
+  }
+  /* Only highlight conflict (red dashed), hypothesis (amber dotted), or hover/selection */
+  .edge-hypothesis {
+    stroke: var(--c-hypothesis);
+    stroke-dasharray: 3 4;
+    stroke-width: 2.1;
+  }
+  .edge-conflict {
+    stroke: var(--c-conflict);
+    stroke-dasharray: 6 4;
+    stroke-width: 2.2;
+  }
+  .edge-marriage {
+    fill: none;
+    stroke: var(--line-neutral);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    transition: stroke 0.14s, stroke-width 0.14s;
+  }
+  .edge-group.edge-marriage-conflict .edge-marriage {
+    stroke: var(--c-conflict);
+    stroke-dasharray: 5 3;
+    stroke-width: 2;
+  }
+  .edge-group.edge-marriage-hypothesis .edge-marriage {
+    stroke: var(--c-hypothesis);
+    stroke-dasharray: 3 3;
+    stroke-width: 2;
+  }
+  .marriage-badge-bg {
+    fill: #ffffff;
+    stroke: #cbd5e1;
+    stroke-width: 1.15;
+    transition: stroke 0.14s, fill 0.14s;
+  }
+  .marriage-badge-text {
+    font-size: 10.5px;
+    font-weight: 700;
+    fill: #64748b;
+    text-anchor: middle;
+    dominant-baseline: central;
+  }
+  .couple-stem {
+    fill: none;
+    stroke: var(--line-neutral);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    transition: stroke 0.14s, stroke-width 0.14s;
   }
 
-  /* Focus breadcrumb bar */
-  .focus-bar {
-    position: absolute;
-    left: 14px;
-    top: 14px;
-    right: 14px;
-    max-width: calc(100% - 28px);
-    display: none;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-    padding: 8px 12px;
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(6px);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    box-shadow: var(--shadow-sm);
-    z-index: 15;
+  /* Hover & selection highlight on lines */
+  .edge-group:hover .edge-path,
+  .edge-group.selected .edge-path,
+  .edge-group.related-active .edge-path {
+    stroke: var(--teal);
+    stroke-width: 2.4;
   }
-  .focus-bar.visible { display: flex; }
-  .focus-back-btn {
-    border: 1px solid var(--border);
-    background: var(--surface-muted);
-    color: var(--text);
-    padding: 4px 10px;
-    border-radius: 7px;
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
+  .edge-group.is-conflict:hover .edge-path,
+  .edge-group.is-conflict.selected .edge-path,
+  .edge-group.is-conflict.related-active .edge-path {
+    stroke: var(--c-conflict);
+    stroke-width: 2.8;
   }
-  .focus-back-btn:hover:not(:disabled) { background: #e2e8f0; }
-  .focus-back-btn:disabled { opacity: 0.4; cursor: not-allowed; }
-  .focus-crumbs {
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    flex-wrap: wrap;
-    font-size: 12px;
+  .edge-group.is-hypothesis:hover .edge-path,
+  .edge-group.is-hypothesis.selected .edge-path,
+  .edge-group.is-hypothesis.related-active .edge-path {
+    stroke: var(--c-hypothesis);
+    stroke-width: 2.8;
   }
-  .focus-crumb {
-    border: none;
-    background: transparent;
-    color: #2563eb;
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
-    padding: 2px 5px;
-    border-radius: 5px;
+  .edge-group:hover .edge-marriage,
+  .edge-group.selected .edge-marriage,
+  .edge-group.related-active .edge-marriage,
+  .edge-group:hover .couple-stem,
+  .edge-group.selected .couple-stem,
+  .edge-group.related-active .couple-stem {
+    stroke: var(--teal);
+    stroke-width: 2.2;
   }
-  .focus-crumb:hover { background: #eff6ff; text-decoration: underline; }
-  .focus-crumb.current {
-    color: var(--text);
-    background: #eff6ff;
-    border: 1px solid #bfdbfe;
-    cursor: default;
-    text-decoration: none;
+  .edge-group:hover .marriage-badge-bg,
+  .edge-group.selected .marriage-badge-bg,
+  .edge-group.related-active .marriage-badge-bg {
+    stroke: var(--teal);
+    fill: var(--teal-soft);
   }
-  .focus-crumb-sep { color: #94a3b8; font-size: 11px; }
-  .focus-scope-pill {
-    margin-left: auto;
-    font-size: 11px;
-    color: var(--text-muted);
-    background: #f1f5f9;
-    padding: 3px 9px;
-    border-radius: 999px;
+  .edge-group:hover .marriage-badge-text,
+  .edge-group.selected .marriage-badge-text,
+  .edge-group.related-active .marriage-badge-text {
+    fill: var(--teal);
+  }
+  .edge-group.dimmed { opacity: 0.14; }
+
+  .edge-badge-bg {
+    fill: #fee2e2;
+    stroke: #dc2626;
+    stroke-width: 1.1;
+    rx: 8;
+    ry: 8;
+  }
+  .edge-badge-text {
+    font-size: 9.5px;
+    font-weight: 700;
+    fill: #991b1b;
+    text-anchor: middle;
+    dominant-baseline: central;
+  }
+  .edge-badge-hyp-bg {
+    fill: #fef3c7;
+    stroke: #d97706;
+    stroke-width: 1.1;
+    rx: 8;
+    ry: 8;
+  }
+  .edge-badge-hyp-text {
+    font-size: 9.5px;
+    font-weight: 700;
+    fill: #92400e;
+    text-anchor: middle;
+    dominant-baseline: central;
   }
 
-  /* List / Tree View */
+  /* ===== List View ===== */
   .list-container {
     display: none;
     flex: 1;
+    min-width: 0;
     overflow-y: auto;
-    padding: 18px 22px 60px;
+    padding: 16px 26px 56px 20px;
     background: var(--bg);
   }
   .list-container.visible { display: block; }
+  .list-toolbar {
+    max-width: 1080px;
+    margin: 0 auto 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .list-toolbar-btns {
+    display: flex;
+    gap: 6px;
+  }
+  .btn-sm {
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text-muted);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .btn-sm:hover {
+    border-color: var(--teal);
+    color: var(--teal);
+    background: var(--teal-soft);
+  }
   .list-inner {
-    max-width: 1120px;
+    max-width: 1080px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 14px;
   }
   .list-island {
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: 8px;
     box-shadow: var(--shadow-sm);
     overflow: hidden;
   }
@@ -1173,33 +1551,24 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: 11px 16px;
+    padding: 10px 14px;
     border-bottom: 1px solid var(--border);
     cursor: pointer;
     user-select: none;
   }
-  .list-island-title {
-    font-size: 14px;
-    font-weight: 700;
-    color: var(--text);
-  }
-  .list-island-sub {
-    font-size: 11.5px;
-    color: var(--text-muted);
-  }
+  .list-island-title { font-size: 13.5px; font-weight: 700; color: var(--text); }
+  .list-island-sub { font-size: 11px; color: var(--text-light); }
   .list-island-count {
     margin-left: auto;
     font-size: 11px;
     font-family: var(--font-mono);
-    background: rgba(255, 255, 255, 0.8);
+    background: #ffffff;
     padding: 2px 8px;
     border-radius: 999px;
     border: 1px solid var(--border);
     color: var(--text-muted);
   }
-  .list-island-body {
-    padding: 8px 12px 12px;
-  }
+  .list-island-body { padding: 8px 10px 12px; }
   .list-island-body.collapsed { display: none; }
 
   .tree-node { margin: 1px 0; }
@@ -1208,22 +1577,22 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     align-items: center;
     gap: 7px;
     padding: 5px 8px;
-    border-radius: 7px;
+    border-radius: 6px;
     cursor: pointer;
     transition: background 0.12s;
     flex-wrap: wrap;
   }
   .tree-row:hover { background: #f1f5f9; }
-  .tree-row.selected { background: #dbeafe; outline: 1px solid #93c5fd; }
+  .tree-row.selected { background: var(--teal-soft); outline: 1px solid var(--teal-border); }
   .tree-row.match { background: #fef3c7; outline: 1px solid #f59e0b; }
-  .tree-row.dimmed { opacity: 0.35; }
+  .tree-row.dimmed { opacity: 0.34; }
   .tree-toggle {
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
     border: none;
     background: transparent;
     color: var(--text-muted);
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 700;
     cursor: pointer;
     border-radius: 4px;
@@ -1233,341 +1602,377 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     flex-shrink: 0;
   }
   .tree-toggle:hover { background: #e2e8f0; color: var(--text); }
-  .tree-leaf-dot {
-    width: 20px;
-    text-align: center;
-    color: #cbd5e1;
-    font-size: 11px;
-    flex-shrink: 0;
-  }
-  .tree-name {
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--text);
-  }
-  .tree-anchor-star {
-    color: #0f766e;
-    font-weight: 800;
-  }
-  .tree-dates {
-    font-size: 11.5px;
-    color: var(--text-muted);
-  }
+  .tree-leaf-dot { width: 18px; text-align: center; color: #cbd5e1; font-size: 11px; flex-shrink: 0; }
+  .tree-name { font-size: 12.5px; font-weight: 700; color: var(--text); }
+  .tree-anchor-star { color: var(--teal); font-weight: 800; }
+  .tree-dates { font-size: 11.5px; color: var(--text-muted); }
   .tree-gen {
-    font-size: 10.5px;
+    font-size: 10px;
     font-family: var(--font-mono);
     color: var(--text-light);
     background: #f1f5f9;
     padding: 1px 6px;
-    border-radius: 5px;
+    border-radius: 4px;
   }
-  .tree-spouse-chip {
+  .tree-kids-pill {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
-    font-size: 11.5px;
-    font-weight: 600;
-    color: #6b21a8;
-    background: #faf5ff;
-    border: 1px solid #d8b4fe;
+    gap: 3px;
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--teal);
+    background: var(--teal-soft);
+    border: 1px solid var(--teal-border);
     padding: 1px 7px;
     border-radius: 999px;
     cursor: pointer;
   }
-  .tree-spouse-chip:hover { background: #f3e8ff; border-color: #a855f7; }
-  .tree-badges {
+  .tree-kids-pill:hover { background: var(--teal); border-color: var(--teal); color: #ffffff; }
+  .tree-spouse-chip {
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    margin-left: auto;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-muted);
+    background: #ffffff;
+    border: 1px solid var(--border-strong);
+    padding: 1px 7px;
+    border-radius: 999px;
+    cursor: pointer;
   }
+  .tree-spouse-chip:hover { border-color: var(--teal); color: var(--teal); background: var(--teal-soft); }
+  .tree-badges { display: inline-flex; align-items: center; gap: 4px; margin-left: auto; }
   .tree-focus-btn {
     border: 1px solid var(--border);
     background: #ffffff;
     color: var(--text-muted);
-    font-size: 11px;
+    font-size: 10.5px;
     font-weight: 600;
     padding: 2px 7px;
-    border-radius: 6px;
+    border-radius: 5px;
     cursor: pointer;
   }
-  .tree-focus-btn:hover { border-color: #2563eb; color: #2563eb; background: #eff6ff; }
+  .tree-focus-btn:hover { border-color: var(--teal); color: var(--teal); background: var(--teal-soft); }
   .tree-children {
-    margin-left: 20px;
+    margin-left: 18px;
     padding-left: 10px;
     border-left: 1px solid #e2e8f0;
   }
   .tree-children.collapsed { display: none; }
 
-  /* Collapse button */
-  .collapse-btn { cursor: pointer; }
-  .collapse-circle {
-    fill: #ffffff;
-    stroke: #475569;
-    stroke-width: 1.5;
-  }
-  .collapse-btn:hover .collapse-circle {
-    fill: #0f172a;
-    stroke: #0f172a;
-  }
-  .collapse-text {
-    font-size: 11px;
-    font-weight: 700;
-    fill: #0f172a;
-    text-anchor: middle;
-    dominant-baseline: central;
-    pointer-events: none;
-  }
-  .collapse-btn:hover .collapse-text { fill: #ffffff; }
-
-  /* Prominent expandable children / parents hint pills (Focus & collapsed Canvas branches) */
-  .expand-hint-btn { cursor: pointer; }
-  .expand-hint-bg {
-    fill: #eff6ff;
-    stroke: #2563eb;
-    stroke-width: 1.6;
-    filter: drop-shadow(0 1px 3px rgba(37, 99, 235, 0.18));
-    transition: fill 0.15s, stroke 0.15s;
-  }
-  .expand-hint-text {
-    font-size: 10.5px;
-    font-weight: 700;
-    fill: #1d4ed8;
-    text-anchor: middle;
-    dominant-baseline: central;
-    pointer-events: none;
-  }
-  .expand-hint-btn:hover .expand-hint-bg {
-    fill: #2563eb;
-    stroke: #1d4ed8;
-  }
-  .expand-hint-btn:hover .expand-hint-text { fill: #ffffff; }
-
-  .expand-up-bg {
-    fill: #f0fdfa;
-    stroke: #0f766e;
-    stroke-width: 1.4;
-    transition: fill 0.15s, stroke 0.15s;
-  }
-  .expand-up-text {
-    font-size: 10px;
-    font-weight: 700;
-    fill: #0f766e;
-    text-anchor: middle;
-    dominant-baseline: central;
-    pointer-events: none;
-  }
-  .expand-hint-btn:hover .expand-up-bg {
-    fill: #0f766e;
-    stroke: #115e59;
-  }
-  .expand-hint-btn:hover .expand-up-text { fill: #ffffff; }
-
-  .tree-kids-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 3px;
-    font-size: 11px;
-    font-weight: 700;
-    color: #1d4ed8;
-    background: #eff6ff;
-    border: 1px solid #bfdbfe;
-    padding: 1px 7px;
-    border-radius: 999px;
-    cursor: pointer;
-  }
-  .tree-kids-pill:hover {
-    background: #2563eb;
-    border-color: #1d4ed8;
-    color: #ffffff;
-  }
-
-  /* Edges */
-  .edge-group { cursor: pointer; }
-  .edge-hit {
-    fill: none;
-    stroke: transparent;
-    stroke-width: 16;
-  }
-  .edge-path {
-    fill: none;
-    stroke-width: 2.4;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    transition: stroke-width 0.15s, opacity 0.15s;
-  }
-  .edge-group:hover .edge-path,
-  .edge-group.selected .edge-path {
-    stroke-width: 4;
-  }
-  .edge-group.dimmed { opacity: 0.14; }
-  .edge-proven_primary { stroke: var(--c-proven); }
-  .edge-secondary_only { stroke: var(--c-secondary); }
-  .edge-hypothesis { stroke: var(--c-hypothesis); stroke-dasharray: 3 5; stroke-width: 2.6; }
-  .edge-conflict { stroke: var(--c-conflict); stroke-dasharray: 8 5; stroke-width: 2.6; }
-  .edge-marriage {
-    fill: none;
-    stroke: #7c3aed;
-    stroke-width: 1.5;
-    stroke-linecap: round;
-  }
-  .edge-group:hover .edge-marriage,
-  .edge-group.selected .edge-marriage {
-    stroke: #5b21b6;
-    stroke-width: 2.3;
-  }
-  .marriage-badge-bg {
-    fill: #faf5ff;
-    stroke: #a855f7;
-    stroke-width: 1.3;
-  }
-  .marriage-badge-text {
-    font-size: 11px;
-    font-weight: 700;
-    fill: #6b21a8;
-    text-anchor: middle;
-    dominant-baseline: central;
-  }
-  .couple-stem {
-    fill: none;
-    stroke: #94a3b8;
-    stroke-width: 1.8;
-    stroke-linecap: round;
-  }
-  .legend-static {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 5px 10px;
-    border-radius: 999px;
-    border: 1px solid #d8b4fe;
-    background: #faf5ff;
-    font-size: 12px;
-    font-weight: 500;
-    color: #6b21a8;
-  }
-
-  .edge-badge-bg {
-    fill: #fee2e2;
-    stroke: #dc2626;
-    stroke-width: 1.2;
-    rx: 9;
-    ry: 9;
-  }
-  .edge-badge-text {
-    font-size: 10px;
-    font-weight: 700;
-    fill: #991b1b;
-    text-anchor: middle;
-    dominant-baseline: central;
-  }
-  .edge-badge-hyp-bg {
-    fill: #fef3c7;
-    stroke: #d97706;
-    stroke-width: 1.2;
-    rx: 9;
-    ry: 9;
-  }
-  .edge-badge-hyp-text {
-    font-size: 10px;
-    font-weight: 700;
-    fill: #92400e;
-    text-anchor: middle;
-    dominant-baseline: central;
-  }
-
-  /* Floating canvas hint */
-  .canvas-hint {
-    position: absolute;
-    left: 14px;
-    bottom: 14px;
-    background: rgba(255, 255, 255, 0.92);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 6px 10px;
-    font-size: 11px;
-    color: var(--text-muted);
-    box-shadow: var(--shadow-sm);
-    pointer-events: none;
-  }
-
-  /* Side panel */
+  /* ===== Side-by-Side Collapsible Right Sidebar (340px, Geneanet-style) ===== */
   .sidebar {
-    width: 440px;
-    max-width: 92vw;
+    width: 340px;
+    flex: 0 0 340px;
     background: var(--surface);
     border-left: 1px solid var(--border);
-    box-shadow: -4px 0 20px rgba(15, 23, 42, 0.08);
     display: flex;
     flex-direction: column;
-    transform: translateX(100%);
-    transition: transform 0.2s ease;
-    position: absolute;
-    right: 0;
-    top: 0;
-    bottom: 0;
-    z-index: 25;
+    overflow: hidden;
+    transition: width 0.18s ease, flex-basis 0.18s ease;
+    z-index: 20;
   }
-  .sidebar.open { transform: translateX(0); }
+  .sidebar.collapsed {
+    width: 0;
+    flex-basis: 0;
+    border-left: none;
+  }
 
   .sidebar-header {
-    padding: 16px 18px 12px;
+    padding: 14px 16px 12px;
     border-bottom: 1px solid var(--border);
+    background: #ffffff;
+    flex-shrink: 0;
+  }
+  .sidebar-header-top {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
-    gap: 10px;
+    gap: 8px;
   }
   .sidebar-title {
     margin: 0;
-    font-size: 17px;
+    font-size: 15.5px;
     font-weight: 700;
     line-height: 1.25;
+    color: var(--text);
   }
   .sidebar-subtitle {
-    margin-top: 4px;
-    font-size: 12px;
+    margin-top: 3px;
+    font-size: 11px;
     color: var(--text-light);
     font-family: var(--font-mono);
+    word-break: break-all;
   }
-  .sidebar-close {
-    border: 1px solid var(--border);
-    background: var(--surface-muted);
+  .sidebar-meta-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+  }
+  .sidebar-actions {
+    display: flex;
+    gap: 6px;
+    margin-top: 9px;
+  }
+  .sidebar-action-btn {
+    flex: 1;
+    border: 1px solid var(--border-strong);
+    background: var(--surface-subtle);
     color: var(--text-muted);
-    width: 28px;
-    height: 28px;
-    border-radius: 7px;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
     cursor: pointer;
-    font-size: 16px;
-    flex-shrink: 0;
+    text-align: center;
   }
-  .sidebar-close:hover { background: #e2e8f0; color: var(--text); }
+  .sidebar-action-btn:hover {
+    border-color: var(--teal);
+    color: var(--teal);
+    background: var(--teal-soft);
+  }
+  .sidebar-action-btn.primary {
+    background: var(--teal-soft);
+    border-color: var(--teal-border);
+    color: var(--teal);
+  }
 
   .sidebar-body {
     flex: 1;
     overflow-y: auto;
-    padding: 16px 18px 28px;
+    padding: 12px 15px 18px;
   }
 
-  .section { margin-bottom: 18px; }
-  .section-title {
-    font-size: 11px;
+  /* Bottom Geneanet two-tab footer: Individual | Family */
+  .sidebar-footer {
+    display: flex;
+    border-top: 1px solid var(--border);
+    background: var(--surface-subtle);
+    flex-shrink: 0;
+  }
+  .sidebar-tab-btn {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 10px 8px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-top: 3px solid transparent;
+    transition: color 0.15s, background 0.15s, border-color 0.15s;
+  }
+  .sidebar-tab-btn:hover {
+    color: var(--text);
+    background: #f1f5f9;
+  }
+  .sidebar-tab-btn.active {
+    color: var(--teal);
+    background: #ffffff;
+    border-top-color: var(--teal);
+  }
+  .sidebar-footer.hidden { display: none; }
+
+  /* Sidebar content components */
+  .sb-section { margin-bottom: 14px; }
+  .sb-section-label {
+    font-size: 10.5px;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.05em;
     color: var(--text-light);
-    margin: 0 0 8px;
+    margin: 0 0 7px;
+  }
+
+  /* Generation strip */
+  .gen-strip {
+    padding: 7px 10px;
+    border-radius: 6px;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: var(--text-muted);
+  }
+  .gen-strip.anchor {
+    background: var(--teal-soft);
+    border-color: var(--teal-border);
+    color: var(--teal-dark);
+  }
+
+  /* Geneanet Individual Events List */
+  .ev-list {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid #f1f5f9;
+  }
+  .ev-row {
+    padding: 8px 0;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  .ev-row-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .ev-type-lbl {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--teal);
+    flex-shrink: 0;
+  }
+  .ev-date-val {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text);
+    text-align: right;
+  }
+  .ev-date-val.empty {
+    font-weight: 400;
+    font-style: italic;
+    color: #94a3b8;
+  }
+  .ev-place {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+  .ev-raw {
+    font-size: 10.5px;
+    color: var(--text-light);
+    font-style: italic;
+    margin-top: 2px;
+    line-height: 1.35;
+  }
+  .ev-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin-top: 4px;
+    flex-wrap: wrap;
+  }
+  .ev-src-short {
+    font-size: 9.8px;
+    font-family: var(--font-mono);
+    color: var(--text-light);
+    word-break: break-word;
+  }
+
+  /* Dark Teal Notities Block (Geneanet-style) */
+  .notes-panel {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+    background: #ffffff;
+  }
+  .notes-panel-header {
+    background: var(--teal);
+    color: #ffffff;
+    padding: 7px 11px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .notes-panel-body {
+    padding: 10px 11px;
+    font-size: 11.8px;
+    line-height: 1.48;
+    color: var(--text-muted);
+  }
+  .notes-text {
+    margin-bottom: 10px;
+    white-space: pre-wrap;
+  }
+  .notes-variants {
+    font-size: 11px;
+    color: var(--text-muted);
+    background: var(--surface-subtle);
+    padding: 6px 8px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    border: 1px solid var(--border);
+  }
+  .notes-sources-title {
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--teal);
+    margin: 6px 0 6px;
+  }
+
+  /* Family mini-cards */
+  .fam-card {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    text-align: left;
+    padding: 8px 9px;
+    margin-bottom: 6px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--surface-subtle);
+    cursor: pointer;
+    transition: border-color 0.12s, background 0.12s;
+  }
+  .fam-card:hover {
+    border-color: var(--teal);
+    background: var(--teal-soft);
+  }
+  .fam-card.static {
+    cursor: default;
+  }
+  .fam-card.static:hover {
+    border-color: var(--border);
+    background: var(--surface-subtle);
+  }
+  .fam-avatar {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+  .fam-info {
+    flex: 1;
+    min-width: 0;
+  }
+  .fam-role {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--teal);
+    letter-spacing: 0.03em;
+  }
+  .fam-name {
+    font-size: 12.2px;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.25;
+  }
+  .fam-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 1px;
   }
 
   /* Badges */
   .badge {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
-    padding: 2px 8px;
+    gap: 3px;
+    padding: 1.5px 7px;
     border-radius: 999px;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 600;
+    white-space: nowrap;
   }
   .badge-proven_primary { background: var(--c-proven-bg); color: var(--c-proven); }
   .badge-secondary_only { background: var(--c-secondary-bg); color: var(--c-secondary); }
@@ -1578,117 +1983,38 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .badge-manuscript { background: #f3e8ff; color: #6b21a8; }
   .badge-online_database { background: #f1f5f9; color: #475569; }
   .badge-dna { background: #fce7f3; color: #9d174d; }
+  .badge-island { background: #f1f5f9; color: #334155; border: 1px solid #e2e8f0; }
 
-  /* Vital events 2x2 grid */
-  .vitals-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-  }
-  .vital-card {
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 9px 10px;
-    background: var(--surface-muted);
-  }
-  .vital-card.known { background: #ffffff; }
-  .vital-label {
-    font-size: 10.5px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--text-light);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 4px;
-  }
-  .vital-date {
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--text);
-  }
-  .vital-empty {
-    font-size: 12px;
-    font-style: italic;
-    color: #94a3b8;
-  }
-  .vital-place {
-    font-size: 11px;
-    color: var(--text-muted);
-    margin-top: 2px;
-  }
-  .vital-raw {
-    font-size: 10.5px;
-    color: var(--text-light);
-    margin-top: 3px;
-    font-style: italic;
-  }
-
-  /* Generation box */
-  .gen-box {
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 10px 12px;
-    background: #f8fafc;
-    font-size: 12.5px;
-    line-height: 1.45;
-  }
-  .gen-box.anchor {
-    background: #f0fdfa;
-    border-color: #99f6e4;
-  }
-
-  /* Link buttons inside sidebar */
-  .person-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 5px 9px;
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    background: #fff;
-    color: var(--text);
-    font-size: 12.5px;
-    font-weight: 600;
-    cursor: pointer;
-    margin: 2px 4px 4px 0;
-  }
-  .person-link:hover { border-color: #3b82f6; background: #eff6ff; }
-
-  /* Source cards */
+  /* Source cards inside Notities */
   .source-item {
     border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 8px 10px;
+    border-radius: 6px;
+    padding: 7px 9px;
     margin-bottom: 6px;
-    background: #fff;
-    font-size: 12px;
+    background: #ffffff;
+    font-size: 11.2px;
   }
   .source-head {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 6px;
-    margin-bottom: 3px;
+    margin-bottom: 2px;
+    flex-wrap: wrap;
   }
   .source-id {
     font-family: var(--font-mono);
-    font-size: 11px;
+    font-size: 10.5px;
     font-weight: 700;
-    color: #0f172a;
+    color: var(--text);
+    word-break: break-all;
   }
-  .source-title { color: var(--text-muted); font-size: 11.5px; }
-  .source-loc {
-    margin-top: 3px;
-    font-size: 11px;
-    color: #1e40af;
-    font-weight: 500;
-  }
+  .source-title { color: var(--text-muted); font-size: 11px; line-height: 1.35; }
+  .source-loc { margin-top: 2px; font-size: 10.5px; color: var(--teal-dark); font-weight: 600; }
   .source-path {
     margin-top: 2px;
     font-family: var(--font-mono);
-    font-size: 10px;
+    font-size: 9.5px;
     color: var(--text-light);
     word-break: break-all;
   }
@@ -1696,151 +2022,150 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   /* Claim & side-by-side positions */
   .claim-card {
     border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 11px 12px;
-    margin-bottom: 10px;
-    background: #fff;
+    border-radius: 7px;
+    padding: 9px 10px;
+    margin-bottom: 8px;
+    background: #ffffff;
   }
-  .claim-card.conflict {
-    border-color: #fca5a5;
-    background: #fff5f5;
-  }
-  .claim-card.hypothesis {
-    border-color: #fcd34d;
-    background: #fffbeb;
-  }
+  .claim-card.conflict { border-color: #fca5a5; background: #fff5f5; }
+  .claim-card.hypothesis { border-color: #fcd34d; background: #fffbeb; }
   .claim-statement {
-    font-size: 12.5px;
+    font-size: 11.8px;
     font-weight: 600;
-    margin: 6px 0 8px;
+    margin: 5px 0 7px;
     line-height: 1.4;
   }
   .positions-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-    gap: 8px;
-    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 6px;
   }
   .position-card {
     background: #ffffff;
     border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 8px 9px;
-    font-size: 11.5px;
-    line-height: 1.4;
+    border-radius: 6px;
+    padding: 7px 8px;
+    font-size: 11px;
+    line-height: 1.38;
   }
   .position-label {
     font-weight: 700;
-    font-size: 11px;
-    color: #0f172a;
-    margin-bottom: 4px;
-    padding-bottom: 3px;
+    font-size: 10.8px;
+    color: var(--text);
+    margin-bottom: 3px;
+    padding-bottom: 2px;
     border-bottom: 1px solid #f1f5f9;
   }
   .position-ev {
-    margin-top: 6px;
+    margin-top: 5px;
     padding-top: 4px;
     border-top: 1px dashed #e2e8f0;
-    font-size: 10.5px;
+    font-size: 10px;
     color: var(--text-muted);
   }
   .resolution-box {
-    margin-top: 8px;
-    padding: 7px 9px;
-    background: rgba(255,255,255,0.85);
-    border-left: 3px solid #64748b;
-    font-size: 11.5px;
+    margin-top: 6px;
+    padding: 6px 8px;
+    background: rgba(255,255,255,0.88);
+    border-left: 3px solid var(--teal);
+    font-size: 10.8px;
     color: var(--text-muted);
-  }
-  .notes-box {
-    font-size: 12.5px;
-    line-height: 1.5;
-    color: var(--text-muted);
-    background: #f8fafc;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 9px 11px;
   }
 </style>
 </head>
 <body>
 <div class="app">
   <header class="topbar">
-    <div class="topbar-row">
+    <div class="topbar-main">
       <div class="brand">
-        <div class="brand-title">Springorum — Stamboomviewer</div>
-        <div class="brand-sub" id="meta-summary">Laden…</div>
+        <div class="brand-mark">Sp</div>
+        <div class="brand-text">
+          <div class="brand-title">Springorum</div>
+          <div class="brand-sub" id="meta-summary">Laden…</div>
+        </div>
       </div>
 
-      <div class="mode-tabs" id="mode-tabs" role="tablist" aria-label="Weergavemodus">
-        <button class="mode-tab active" data-mode="focus" role="tab" title="Focuspersoon met 2 generaties omhoog en 2 omlaag">🎯 Focus</button>
-        <button class="mode-tab" data-mode="list" role="tab" title="Compacte verticaal ingesprongen boomlijst">📋 Lijst</button>
-        <button class="mode-tab" data-mode="canvas" role="tab" title="Volledige kaart met alle 3 eilanden en orthogonale lijnen">🗺️ Volledige kaart</button>
-      </div>
+      <nav class="mode-tabs" id="mode-tabs" role="tablist" aria-label="Hoofdweergave">
+        <button class="mode-tab active" data-mode="focus" role="tab" title="Focus-stamboom (2 generaties omhoog en omlaag)">Stamboom</button>
+        <button class="mode-tab" data-mode="list" role="tab" title="Compacte verticaal ingesprongen boomlijst">Lijst</button>
+        <button class="mode-tab" data-mode="canvas" role="tab" title="Volledige kaart met alle eilanden en orthogonale lijnen">Volledige kaart</button>
+      </nav>
 
-      <div class="island-nav" id="island-nav" title="Spring direct naar eiland"></div>
-
-      <div class="search-wrap">
-        <input id="search-input" class="search-input" type="text" placeholder="Zoek op naam, variant of jaartal (bijv. 1625, Sibertus)…" autocomplete="off">
-        <button id="search-clear" class="search-clear" title="Wis zoekopdracht">&times;</button>
-        <div id="search-results" class="search-results"></div>
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <input id="search-input" class="search-input" type="text" placeholder="Zoek op naam of jaartal…" autocomplete="off">
+          <button id="search-clear" class="search-clear" title="Wis zoekopdracht">&times;</button>
+          <div id="search-results" class="search-results"></div>
+        </div>
+        <button class="details-toggle-btn active" id="btn-toggle-sidebar" title="Toon of verberg het detailpaneel">Details</button>
       </div>
     </div>
 
-    <div class="topbar-row">
+    <div class="subbar">
+      <div class="island-nav" id="island-nav" title="Spring direct naar eiland"></div>
       <div class="legend" id="legend-bar" title="Klik om relatietypes te filteren"></div>
-
-      <div class="controls">
-        <button class="btn" id="btn-expand-all" title="Alle takken uitklappen">Alles +</button>
-        <button class="btn" id="btn-collapse-all" title="Subtakken inklappen">Alles −</button>
-        <button class="btn btn-icon" id="btn-zoom-out" title="Uitzoomen">−</button>
-        <span class="zoom-readout" id="zoom-readout" title="Huidig zoomniveau (< 45% schakelt overzichtsmodus in)">100%</span>
-        <button class="btn btn-icon" id="btn-zoom-in" title="Inzoomen">+</button>
-        <button class="btn" id="btn-fit" title="Passend in venster">Passend</button>
-      </div>
     </div>
   </header>
 
   <main class="workspace">
-    <div class="canvas-container" id="canvas-container">
-      <div class="focus-bar" id="focus-bar">
-        <button class="focus-back-btn" id="focus-back-btn" disabled title="Vorige focuspersoon">← Terug</button>
-        <div class="focus-crumbs" id="focus-crumbs"></div>
-        <span class="focus-scope-pill" id="focus-scope-pill">2 gen. omhoog · 2 gen. omlaag · klik op kaart om te focussen</span>
-      </div>
-      <svg id="tree-svg" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <marker id="arrow-proven_primary" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
-          </marker>
-          <marker id="arrow-secondary_only" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
-          </marker>
-          <marker id="arrow-hypothesis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
-          </marker>
-          <marker id="arrow-conflict" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
-          </marker>
-        </defs>
-        <g id="viewport"></g>
-      </svg>
-      <div class="canvas-hint" id="canvas-hint">Sleep om te pannen · Scroll om te zoomen · Klik op persoon om te focussen of lijn voor bronnen</div>
-    </div>
+    <div class="stage-wrap" id="stage-wrap">
+      <div class="canvas-container" id="canvas-container">
+        <!-- Vertical floating toolbar top-left (Geneanet-style) -->
+        <div class="floating-tools" id="floating-tools">
+          <button class="ftool-btn" id="btn-zoom-in" title="Inzoomen">+</button>
+          <div class="zoom-readout" id="zoom-readout" title="Huidig zoomniveau (< 45% = overzichtsmodus)">100%</div>
+          <button class="ftool-btn" id="btn-zoom-out" title="Uitzoomen">−</button>
+          <div class="ftool-sep"></div>
+          <button class="ftool-btn small-txt" id="btn-fit" title="Passend in venster">⊡</button>
+          <div class="ftool-sep" id="ftool-sep-branch"></div>
+          <button class="ftool-btn small-txt" id="btn-expand-all" title="Alle takken uitklappen">⊞</button>
+          <button class="ftool-btn small-txt" id="btn-collapse-all" title="Subtakken inklappen">⊟</button>
+        </div>
 
-    <div class="list-container" id="list-container">
-      <div class="list-inner" id="list-inner"></div>
+        <div class="focus-bar" id="focus-bar">
+          <button class="focus-back-btn" id="focus-back-btn" disabled title="Vorige focuspersoon">← Terug</button>
+          <div class="focus-crumbs" id="focus-crumbs"></div>
+          <span class="focus-scope-pill" id="focus-scope-pill">2 gen. omhoog · 2 gen. omlaag</span>
+        </div>
+
+        <svg id="tree-svg" xmlns="http://www.w3.org/2000/svg">
+          <g id="viewport"></g>
+        </svg>
+
+        <div class="canvas-hint" id="canvas-hint">Sleep om te pannen · Scroll om te zoomen · Klik kaart om te focussen</div>
+      </div>
+
+      <div class="list-container" id="list-container">
+        <div class="list-toolbar">
+          <span style="font-size:12px;color:var(--text-muted);font-weight:600;">Boomoverzicht per eiland</span>
+          <div class="list-toolbar-btns">
+            <button class="btn-sm" id="list-expand-all">Alles uitklappen</button>
+            <button class="btn-sm" id="list-collapse-all">Subtakken inklappen</button>
+          </div>
+        </div>
+        <div class="list-inner" id="list-inner"></div>
+      </div>
+
+      <button class="sidebar-divider-tab" id="sidebar-divider-tab" title="Zijpaneel verbergen">»</button>
     </div>
 
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-header">
-        <div>
-          <h2 class="sidebar-title" id="sidebar-title">Details</h2>
-          <div class="sidebar-subtitle" id="sidebar-subtitle"></div>
+        <div class="sidebar-header-top">
+          <div style="min-width:0;flex:1;">
+            <h2 class="sidebar-title" id="sidebar-title">Details</h2>
+            <div class="sidebar-subtitle" id="sidebar-subtitle"></div>
+          </div>
         </div>
-        <button class="sidebar-close" id="sidebar-close" title="Sluiten">&times;</button>
+        <div class="sidebar-meta-row" id="sidebar-meta-row"></div>
+        <div class="sidebar-actions" id="sidebar-actions"></div>
       </div>
       <div class="sidebar-body" id="sidebar-body"></div>
+      <div class="sidebar-footer" id="sidebar-footer">
+        <button class="sidebar-tab-btn active" data-sbtab="individual">Individual</button>
+        <button class="sidebar-tab-btn" data-sbtab="family">Family</button>
+      </div>
     </aside>
   </main>
 </div>
@@ -1850,18 +2175,51 @@ const DATA = __DATA_JSON__;
 
 const STATUS_META = {
   proven_primary: { label: "Primair bewezen", short: "primair",   color: "#15803d", dash: "" },
-  secondary_only: { label: "Secundaire bron", short: "secundair", color: "#1d4ed8", dash: "" },
-  hypothesis:     { label: "Hypothese",       short: "hypothese", color: "#d97706", dash: "3 5" },
-  conflict:       { label: "Conflict",        short: "conflict",  color: "#dc2626", dash: "8 5" },
+  secondary_only: { label: "Secundair",       short: "secundair", color: "#1d4ed8", dash: "" },
+  hypothesis:     { label: "Hypothese",       short: "hypothese", color: "#d97706", dash: "3 4" },
+  conflict:       { label: "Conflict",        short: "conflict",  color: "#dc2626", dash: "6 4" },
 };
 
 const SOURCE_TYPE_LABEL = {
-  primary: "Primaire bron",
-  secondary: "Secundaire literatuur",
+  primary: "Primair",
+  secondary: "Secundair",
   manuscript: "Manuscript",
-  online_database: "Online / Website",
+  online_database: "Website",
   dna: "DNA",
 };
+
+const EVENT_TYPE_LABEL = {
+  birth: "Geboorte",
+  baptism: "Doop",
+  marriage: "Huwelijk",
+  death: "Overlijden",
+  burial: "Begrafenis",
+  mention: "Vermelding",
+  will: "Testament",
+  office: "Ambt",
+  property: "Bezit / Akte",
+  other: "Overig",
+};
+
+const SIDEBAR_STORAGE_KEY = "springorum_sidebar_open";
+
+function loadSidebarOpenPref() {
+  try {
+    const v = window.localStorage.getItem(SIDEBAR_STORAGE_KEY);
+    if (v === "0" || v === "false") return false;
+  } catch (e) {
+    // Ignore storage errors under strict file:// settings
+  }
+  return true; // Default: open
+}
+
+function saveSidebarOpenPref(isOpen) {
+  try {
+    window.localStorage.setItem(SIDEBAR_STORAGE_KEY, isOpen ? "1" : "0");
+  } catch (e) {
+    // Ignore storage errors
+  }
+}
 
 const DEFAULT_FOCUS_ID = DATA.persons["reinhard_springorum_1593"]
   ? "reinhard_springorum_1593"
@@ -1870,26 +2228,32 @@ const DEFAULT_FOCUS_ID = DATA.persons["reinhard_springorum_1593"]
 const state = {
   viewMode: "focus", // "focus" | "list" | "canvas"
   focusId: DEFAULT_FOCUS_ID,
-  focusHistory: [], // stack of previous focusIds for Back & breadcrumbs
+  focusHistory: [],
   activeStatuses: new Set(["proven_primary", "secondary_only", "hypothesis", "conflict"]),
-  collapsed: new Set(), // canvas collapsed nodes
-  listCollapsed: new Set(), // list collapsed nodes
+  collapsed: new Set(),
+  listCollapsed: new Set(),
   listCollapsedIslands: new Set(),
   canvasInitialized: false,
-  selectedType: null, // "person" | "edge"
-  selectedId: null,
+  sidebarOpen: loadSidebarOpenPref(),
+  sidebarTab: "individual", // "individual" | "family"
+  selectedType: "person", // "person" | "edge"
+  selectedId: DEFAULT_FOCUS_ID,
   searchQuery: "",
   matchedPersonIds: new Set(),
   transform: { x: 40, y: 40, k: 0.9 },
   layout: null,
 };
 
-// Build adjacency maps (including all parent_child edges, spouses, and claim links)
+// ===== Adjacency & Lookups =====
 const allParentsByChild = {};
 const allChildrenByParent = {};
 const allSpousesOf = {};
+const childrenByParent = {};
+const nonConflictParentsByChild = {};
+const spouseEdgeByPair = {};
+const spousesByPrimary = {};
+const marriageEventsByPerson = {};
 
-// Chronological birth -> fallback baptism -> rightmost comparator
 function comparePersonsChrono(a, b) {
   const ka = (a && a.birth_sort_key) || [2, "9999-99-99", a ? a.id : ""];
   const kb = (b && b.birth_sort_key) || [2, "9999-99-99", b ? b.id : ""];
@@ -1898,12 +2262,6 @@ function comparePersonsChrono(a, b) {
   return ka[2].localeCompare(kb[2]);
 }
 
-// Build non-conflict parent->children adjacency & spouse lookup
-const childrenByParent = {};
-const nonConflictParentsByChild = {};
-const spouseEdgeByPair = {};
-const spousesByPrimary = {};
-
 Object.keys(DATA.persons).forEach(pid => {
   childrenByParent[pid] = [];
   nonConflictParentsByChild[pid] = [];
@@ -1911,6 +2269,20 @@ Object.keys(DATA.persons).forEach(pid => {
   allParentsByChild[pid] = [];
   allChildrenByParent[pid] = [];
   allSpousesOf[pid] = [];
+  marriageEventsByPerson[pid] = [];
+});
+
+Object.values(DATA.events).forEach(ev => {
+  if (ev.event_type === "marriage") {
+    (ev.person_ids || []).forEach(pid => {
+      if (marriageEventsByPerson[pid]) marriageEventsByPerson[pid].push(ev);
+    });
+  }
+});
+Object.keys(marriageEventsByPerson).forEach(pid => {
+  marriageEventsByPerson[pid].sort((a, b) =>
+    String((a.date && a.date.value) || "9999").localeCompare(String((b.date && b.date.value) || "9999"))
+  );
 });
 
 DATA.edges.forEach(e => {
@@ -1932,14 +2304,12 @@ DATA.edges.forEach(e => {
   }
 });
 
-// Sort every parent's children chronologically (birth -> fallback baptism -> undated rightmost)
 Object.keys(childrenByParent).forEach(pid => {
   childrenByParent[pid].sort((aId, bId) => comparePersonsChrono(DATA.persons[aId], DATA.persons[bId]));
   allChildrenByParent[pid].sort((aId, bId) => comparePersonsChrono(DATA.persons[aId], DATA.persons[bId]));
 });
 
 function initDefaultCanvasCollapse() {
-  // Collapse deep sub-branches from gen_row >= 5 so the full canvas starts clean & immediately readable
   state.collapsed.clear();
   Object.values(DATA.persons).forEach(p => {
     if (!p.is_spouse_node && p.gen_row >= 5 && (childrenByParent[p.id] || []).length > 0) {
@@ -1963,7 +2333,6 @@ function getDescendants(pid) {
 }
 
 function getHiddenPersons() {
-  // Hide children if their lineage parent is collapsed/hidden, and hide married-in spouses when their partner is hidden
   const hidden = new Set();
   let changed = true;
   while (changed) {
@@ -1980,11 +2349,9 @@ function getHiddenPersons() {
       }
       const pars = nonConflictParentsByChild[pid] || [];
       if (pars.length === 0) continue;
-      // Ignore married-in spouse parents when checking whether the lineage parent is collapsed/hidden
       const lineagePars = pars.filter(parId => !(DATA.persons[parId] && DATA.persons[parId].is_spouse_node));
       const checkPars = lineagePars.length ? lineagePars : pars;
-      const allBlocked = checkPars.every(par => state.collapsed.has(par) || hidden.has(par));
-      if (allBlocked) {
+      if (checkPars.every(par => state.collapsed.has(par) || hidden.has(par))) {
         hidden.add(pid);
         changed = true;
       }
@@ -1993,17 +2360,17 @@ function getHiddenPersons() {
   return hidden;
 }
 
-// Layout geometry constants
-const CARD_W = 256;
-const CARD_H = 98;
-const COL_GAP = 60;
-const SPOUSE_GAP = 44;
-const ROW_H = 176;
-const ISLAND_PAD_X = 36;
-const ISLAND_PAD_TOP = 64;
-const ISLAND_PAD_BOT = 36;
-const ISLAND_GAP = 140;
-const LEFT_AXIS_W = 104;
+// ===== Compact Geneanet Card Geometry =====
+const CARD_W = 266;
+const CARD_H = 82;
+const COL_GAP = 46;
+const SPOUSE_GAP = 38;
+const ROW_H = 152;
+const ISLAND_PAD_X = 34;
+const ISLAND_PAD_TOP = 60;
+const ISLAND_PAD_BOT = 34;
+const ISLAND_GAP = 120;
+const LEFT_AXIS_W = 94;
 
 function computeLayout() {
   const hidden = getHiddenPersons();
@@ -2015,7 +2382,7 @@ function computeLayout() {
   const maxRow = allRows.length ? Math.max(...allRows) : 4;
 
   const nodePos = {};
-  const coupleMidpoints = {}; // key: "primaryId__spouseId" -> { x, y, primaryId, spouseId }
+  const coupleMidpoints = {};
   const islandBoxes = [];
   let cursorX = LEFT_AXIS_W + 24;
 
@@ -2023,16 +2390,13 @@ function computeLayout() {
     const members = visiblePersons.filter(p => p.island === isl.id);
     if (!members.length) continue;
 
-    // Group members by gen_row
     const byRow = {};
     members.forEach(m => {
       if (!byRow[m.gen_row]) byRow[m.gen_row] = [];
       byRow[m.gen_row].push(m);
     });
-
     const rows = Object.keys(byRow).map(Number).sort((a, b) => a - b);
 
-    // Build horizontal units per row: each primary person + attached married-in spouse(s) side-by-side
     const unitsByRow = {};
     const rowWidths = {};
 
@@ -2054,45 +2418,33 @@ function computeLayout() {
           .map(spId => DATA.persons[spId]);
         const unitMembers = [m, ...mySpouses];
         const width = unitMembers.length * CARD_W + (unitMembers.length - 1) * SPOUSE_GAP;
-        units.push({
-          primary: m,
-          members: unitMembers,
-          width,
-        });
+        units.push({ primary: m, members: unitMembers, width });
       });
 
       unitsByRow[r] = units;
-      const totalRowW = units.reduce((acc, u) => acc + u.width, 0) + Math.max(0, units.length - 1) * COL_GAP;
-      rowWidths[r] = totalRowW;
+      rowWidths[r] = units.reduce((acc, u) => acc + u.width, 0) + Math.max(0, units.length - 1) * COL_GAP;
     });
 
-    const innerW = Math.max(...rows.map(r => rowWidths[r]), 260);
+    const innerW = Math.max(...rows.map(r => rowWidths[r]), 280);
     const boxW = innerW + ISLAND_PAD_X * 2;
     const islMinRow = Math.min(...rows);
     const islMaxRow = Math.max(...rows);
-    const topY = (islMinRow - minRow) * ROW_H + 30;
-    const botY = (islMaxRow - minRow) * ROW_H + 30 + ISLAND_PAD_TOP + CARD_H + ISLAND_PAD_BOT;
+    const topY = (islMinRow - minRow) * ROW_H + 26;
+    const botY = (islMaxRow - minRow) * ROW_H + 26 + ISLAND_PAD_TOP + CARD_H + ISLAND_PAD_BOT;
 
-    // Position rows top-down so child rows group by parent X and sort siblings chronologically
     rows.forEach(r => {
       const units = unitsByRow[r];
-
-      // Determine parent anchor X for each unit (if parent already placed in an earlier row)
       function parentAnchorX(u) {
         const pars = (nonConflictParentsByChild[u.primary.id] || []).filter(pid => nodePos[pid] && visibleIds.has(pid));
         if (!pars.length) return null;
-        // Prefer couple midpoint if both parents form a positioned couple
         if (pars.length >= 2) {
           for (const a of pars) {
             for (const b of pars) {
-              if (a !== b && coupleMidpoints[`${a}__${b}`]) {
-                return coupleMidpoints[`${a}__${b}`].x;
-              }
+              if (a !== b && coupleMidpoints[`${a}__${b}`]) return coupleMidpoints[`${a}__${b}`].x;
             }
           }
         }
-        const sum = pars.reduce((acc, pid) => acc + nodePos[pid].cx, 0);
-        return sum / pars.length;
+        return pars.reduce((acc, pid) => acc + nodePos[pid].cx, 0) / pars.length;
       }
 
       units.sort((ua, ub) => {
@@ -2109,8 +2461,6 @@ function computeLayout() {
       const rowW = rowWidths[r];
       const minStartX = cursorX + ISLAND_PAD_X;
       const maxStartX = cursorX + ISLAND_PAD_X + innerW - rowW;
-
-      // Center row under its parents' mean X when all units share positioned parents, clamped inside island
       const anchoredXs = units.map(parentAnchorX).filter(x => x !== null);
       let startX = minStartX + (innerW - rowW) / 2;
       if (anchoredXs.length === units.length && anchoredXs.length > 0) {
@@ -2118,17 +2468,12 @@ function computeLayout() {
         startX = Math.max(minStartX, Math.min(maxStartX, meanParentX - rowW / 2));
       }
 
-      const y = (r - minRow) * ROW_H + 30 + ISLAND_PAD_TOP;
+      const y = (r - minRow) * ROW_H + 26 + ISLAND_PAD_TOP;
       let ux = startX;
       units.forEach(u => {
         let mx = ux;
         u.members.forEach((m, idx) => {
-          nodePos[m.id] = {
-            x: mx,
-            y,
-            cx: mx + CARD_W / 2,
-            cy: y + CARD_H / 2,
-          };
+          nodePos[m.id] = { x: mx, y, cx: mx + CARD_W / 2, cy: y + CARD_H / 2 };
           if (idx > 0) {
             const primaryId = u.primary.id;
             const prevPos = nodePos[u.members[idx - 1].id];
@@ -2155,42 +2500,43 @@ function computeLayout() {
       h: botY - topY,
       count: members.length,
     });
-
     cursorX += boxW + ISLAND_GAP;
   }
 
-  const totalW = cursorX + 40;
-  const totalH = (maxRow - minRow + 1) * ROW_H + 140;
-
-  return { mode: "canvas", hidden, nodePos, coupleMidpoints, islandBoxes, minRow, maxRow, totalW, totalH };
+  return {
+    mode: "canvas",
+    hidden,
+    nodePos,
+    coupleMidpoints,
+    islandBoxes,
+    minRow,
+    maxRow,
+    totalW: cursorX + 40,
+    totalH: (maxRow - minRow + 1) * ROW_H + 130,
+  };
 }
 
 function computeFocusSubset(focusId) {
   const included = new Set();
   if (!focusId || !DATA.persons[focusId]) return included;
 
-  const addWithSpouses = (pid) => {
+  const addWithSpouses = pid => {
     if (!pid || !DATA.persons[pid]) return;
     included.add(pid);
     (allSpousesOf[pid] || []).forEach(sp => included.add(sp));
   };
 
-  // Focus person + spouse(s)
   addWithSpouses(focusId);
 
-  // Up to 2 generations UP (parents + grandparents, including conflict parent links)
   const genUp1 = new Set();
   (allParentsByChild[focusId] || []).forEach(par => {
     genUp1.add(par);
     addWithSpouses(par);
   });
   genUp1.forEach(par => {
-    (allParentsByChild[par] || []).forEach(gp => {
-      addWithSpouses(gp);
-    });
+    (allParentsByChild[par] || []).forEach(gp => addWithSpouses(gp));
   });
 
-  // Up to 2 generations DOWN (children + grandchildren of focus person and their spouse(s))
   const focusAndSpouses = [focusId, ...(allSpousesOf[focusId] || [])];
   const genDown1 = new Set();
   focusAndSpouses.forEach(pid => {
@@ -2201,13 +2547,10 @@ function computeFocusSubset(focusId) {
   });
   genDown1.forEach(ch => {
     [ch, ...(allSpousesOf[ch] || [])].forEach(pid => {
-      (allChildrenByParent[pid] || []).forEach(gc => {
-        addWithSpouses(gc);
-      });
+      (allChildrenByParent[pid] || []).forEach(gc => addWithSpouses(gc));
     });
   });
 
-  // Direct cross-island identity / sibling / branch_link claim counterparts of focusId
   DATA.edges.forEach(e => {
     if (e.edge_type !== "parent_child" && e.edge_type !== "spouse") {
       if (e.source === focusId && DATA.persons[e.target]) addWithSpouses(e.target);
@@ -2233,7 +2576,6 @@ function computeFocusLayout(focusId) {
   });
   const rows = Object.keys(byRow).map(Number).sort((a, b) => a - b);
 
-  // Build horizontal couple/person units per row
   const unitsByRow = {};
   const rowWidths = {};
 
@@ -2242,7 +2584,6 @@ function computeFocusLayout(focusId) {
     const attached = new Set();
     const units = [];
 
-    // Pair spouses in the same row side-by-side (prefer focusId or lineage primary on the left)
     const rowSorted = [...byRow[r]].sort((a, b) => {
       if (a.id === focusId) return -1;
       if (b.id === focusId) return 1;
@@ -2268,8 +2609,8 @@ function computeFocusLayout(focusId) {
     rowWidths[r] = units.reduce((acc, u) => acc + u.width, 0) + Math.max(0, units.length - 1) * COL_GAP;
   });
 
-  const innerW = Math.max(...rows.map(r => rowWidths[r]), 520);
-  const topOffset = 82; // leave clean room for the floating Focus breadcrumb bar
+  const innerW = Math.max(...rows.map(r => rowWidths[r]), 540);
+  const topOffset = 78;
   const baseLeft = LEFT_AXIS_W + 44;
 
   const nodePos = {};
@@ -2326,8 +2667,6 @@ function computeFocusLayout(focusId) {
     });
   });
 
-  const totalW = baseLeft + innerW + 80;
-  const totalH = (maxRow - minRow + 1) * ROW_H + topOffset + 70;
   return {
     mode: "focus",
     focusId,
@@ -2337,12 +2676,13 @@ function computeFocusLayout(focusId) {
     islandBoxes: [],
     minRow,
     maxRow,
-    totalW,
-    totalH,
+    totalW: baseLeft + innerW + 80,
+    totalH: (maxRow - minRow + 1) * ROW_H + topOffset + 66,
     topOffset,
   };
 }
 
+// ===== SVG & Text Helpers =====
 function svgEl(tag, attrs = {}, text = null) {
   const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
   for (const [k, v] of Object.entries(attrs)) {
@@ -2352,29 +2692,148 @@ function svgEl(tag, attrs = {}, text = null) {
   return el;
 }
 
+function escapeHtml(s) {
+  return String(s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
 function truncate(str, max) {
   return str && str.length > max ? str.slice(0, max - 1) + "…" : (str || "");
 }
 
-function wrapCardName(str, maxLine = 27) {
+// Wrap name into max 2 lines WITHOUT truncating "Springorum" or surname
+function wrapCardNameFull(str, maxLine = 26) {
   const s = (str || "").trim();
-  if (s.length <= maxLine) return [s];
-  // Prefer splitting cleanly before a trailing contextual parenthetical like '(koster Henrichenburg)'
+  if (s.length <= maxLine) return { lines: [s], size: "normal" };
+
+  const pickSize = (l1, l2) => {
+    const mx = Math.max(l1.length, l2.length);
+    if (mx > 31) return "xs";
+    if (mx > maxLine) return "sm";
+    return "normal";
+  };
+
   const parenIdx = s.indexOf(" (");
-  if (parenIdx > 0 && parenIdx <= maxLine) {
-    return [s.slice(0, parenIdx), truncate(s.slice(parenIdx + 1), maxLine + 3)];
+  if (parenIdx > 0 && parenIdx <= maxLine + 6) {
+    const l1 = s.slice(0, parenIdx);
+    const l2 = s.slice(parenIdx + 1);
+    return { lines: [l1, l2], size: pickSize(l1, l2) };
   }
-  // Otherwise break at last space within maxLine
-  const cut = s.lastIndexOf(" ", maxLine);
-  if (cut > 0) {
-    return [s.slice(0, cut), truncate(s.slice(cut + 1), maxLine + 2)];
+
+  // Split cleanly near midpoint so both lines stay balanced and nothing gets cut off
+  const words = s.split(/\s+/);
+  if (words.length >= 2) {
+    let bestSplit = 1;
+    let bestScore = Infinity;
+    for (let i = 1; i < words.length; i++) {
+      const a = words.slice(0, i).join(" ");
+      const b = words.slice(i).join(" ");
+      const score = Math.max(a.length, b.length);
+      if (score < bestScore) {
+        bestScore = score;
+        bestSplit = i;
+      }
+    }
+    const l1 = words.slice(0, bestSplit).join(" ");
+    const l2 = words.slice(bestSplit).join(" ");
+    return { lines: [l1, l2], size: pickSize(l1, l2) };
   }
-  return [truncate(s, maxLine)];
+
+  return { lines: [s], size: s.length > 31 ? "xs" : "sm" };
 }
 
+function splitCardDatesNoTruncate(rawDates) {
+  const s = (rawDates || "").trim();
+  if (!s) return [];
+  if (s.includes(" – ") && s.length > 24) {
+    return s.split(" – ");
+  }
+  return [s];
+}
+
+function formatEventDateFull(ev) {
+  if (!ev || !ev.date) return "onbekend";
+  const d = ev.date;
+  if (!d.value) return "onbekend";
+  if (d.precision === "between" && d.date_end) return `${d.value}–${d.date_end}`;
+  const prefix = { circa: "ca. ", before: "vóór ", after: "na " }[d.precision] || "";
+  return `${prefix}${d.value}`;
+}
+
+// Inline SVG silhouette icon for cards (34x34 at x,y) + bottom-right status dot
+function appendSilhouetteAvatar(parentG, sex, statusColor, x, y) {
+  const avG = svgEl("g", { transform: `translate(${x}, ${y})` });
+  avG.appendChild(svgEl("rect", {
+    class: "avatar-bg",
+    x: 0,
+    y: 0,
+    width: 34,
+    height: 34,
+    rx: 17,
+    ry: 17,
+  }));
+
+  if (sex === "female") {
+    // Clean female head/hair + shoulders silhouette
+    avG.appendChild(svgEl("path", {
+      class: "avatar-glyph",
+      d: "M17 7.5c-3.1 0-5.4 2.3-5.4 5.6 0 1.4.4 2.7 1.1 3.5l-.9 1.7c.9.3 1.8.4 2.6.2.8.5 1.7.8 2.6.8s1.8-.3 2.6-.8c.8.2 1.7.1 2.6-.2l-.9-1.7c.7-.8 1.1-2.1 1.1-3.5 0-3.3-2.3-5.6-5.4-5.6zm0 13.1c-4.5 0-8.1 2.3-8.9 5.5 2.2 2.1 5.4 3.4 8.9 3.4s6.7-1.3 8.9-3.4c-.8-3.2-4.4-5.5-8.9-5.5z",
+    }));
+  } else if (sex === "male") {
+    // Clean male head + broad shoulders silhouette
+    avG.appendChild(svgEl("path", {
+      class: "avatar-glyph",
+      d: "M17 7.8a4.6 4.6 0 1 0 0 9.2 4.6 4.6 0 0 0 0-9.2zm0 11.4c-4.8 0-8.6 2.5-9.2 6.2 2.3 2.2 5.6 3.6 9.2 3.6s6.9-1.4 9.2-3.6c-.6-3.7-4.4-6.2-9.2-6.2z",
+    }));
+  } else {
+    // Neutral unknown silhouette
+    avG.appendChild(svgEl("circle", {
+      class: "avatar-glyph",
+      cx: 17,
+      cy: 13,
+      r: 4.1,
+    }));
+    avG.appendChild(svgEl("path", {
+      class: "avatar-glyph",
+      d: "M9.5 25.5c1.1-3.3 3.9-5.1 7.5-5.1s6.4 1.8 7.5 5.1c-2.1 1.9-4.7 3-7.5 3s-5.4-1.1-7.5-3z",
+      opacity: 0.78,
+    }));
+  }
+
+  // Colored evidence status dot bottom-right on the silhouette icon
+  avG.appendChild(svgEl("circle", {
+    class: "status-dot-ring",
+    cx: 30,
+    cy: 30,
+    r: 5.2,
+    fill: statusColor,
+  }));
+
+  parentG.appendChild(avG);
+}
+
+// Inline HTML SVG mini-silhouette for sidebar Family cards
+function miniAvatarHtml(sex, status) {
+  const color = (STATUS_META[status] || STATUS_META.secondary_only).color;
+  const glyph = sex === "female"
+    ? `<path fill="#64748b" d="M15 6.4c-2.7 0-4.7 2-4.7 4.9 0 1.2.3 2.3.9 3l-.8 1.5c.8.3 1.6.3 2.3.2.7.4 1.5.7 2.3.7s1.6-.3 2.3-.7c.7.1 1.5.1 2.3-.2l-.8-1.5c.6-.7.9-1.8.9-3 0-2.9-2-4.9-4.7-4.9zm0 11.4c-3.9 0-7 2-7.8 4.8 1.9 1.8 4.7 2.9 7.8 2.9s5.9-1.1 7.8-2.9c-.8-2.8-3.9-4.8-7.8-4.8z"/>`
+    : `<path fill="#64748b" d="M15 6.6a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm0 9.9c-4.2 0-7.5 2.2-8 5.4 2 1.9 4.9 3.1 8 3.1s6-1.2 8-3.1c-.5-3.2-3.8-5.4-8-5.4z"/>`;
+  return `
+    <svg class="fam-avatar" viewBox="0 0 32 32" aria-hidden="true">
+      <rect x="1" y="1" width="28" height="28" rx="14" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+      ${glyph}
+      <circle cx="25.5" cy="25.5" r="4.6" fill="${color}" stroke="#ffffff" stroke-width="1.6"/>
+    </svg>
+  `;
+}
+
+// ===== Topbar / Subbar Rendering =====
 function renderLegend() {
   const bar = document.getElementById("legend-bar");
-  bar.innerHTML = "";
+  bar.innerHTML = `<span class="subbar-label">Bewijs:</span>`;
   const counts = { proven_primary: 0, secondary_only: 0, hypothesis: 0, conflict: 0 };
   DATA.edges.forEach(e => {
     if (e.edge_type !== "spouse" && counts[e.status] !== undefined) counts[e.status]++;
@@ -2384,9 +2843,7 @@ function renderLegend() {
     const pill = document.createElement("button");
     pill.className = "legend-pill" + (state.activeStatuses.has(key) ? "" : " inactive");
     pill.innerHTML = `
-      <svg class="legend-line" viewBox="0 0 22 10">
-        <line x1="1" y1="5" x2="21" y2="5" stroke="${meta.color}" stroke-width="2.6" stroke-linecap="round" ${meta.dash ? `stroke-dasharray="${meta.dash}"` : ""}/>
-      </svg>
+      <span class="legend-dot" style="background:${meta.color};"></span>
       <span>${meta.label}</span>
       <span class="legend-count">${counts[key]}</span>
     `;
@@ -2398,24 +2855,11 @@ function renderLegend() {
     });
     bar.appendChild(pill);
   }
-
-  // Visual key for marriage / partner link
-  const marriageKey = document.createElement("span");
-  marriageKey.className = "legend-static";
-  marriageKey.title = "Horizontale huwelijkslijn tussen partners; kinderen ontspringen onder ∞";
-  marriageKey.innerHTML = `
-    <svg class="legend-line" viewBox="0 0 22 10">
-      <line x1="1" y1="3.2" x2="21" y2="3.2" stroke="#7c3aed" stroke-width="1.5"/>
-      <line x1="1" y1="6.8" x2="21" y2="6.8" stroke="#7c3aed" stroke-width="1.5"/>
-    </svg>
-    <span>∞ Huwelijk / Partner</span>
-  `;
-  bar.appendChild(marriageKey);
 }
 
 function renderIslandNav() {
   const nav = document.getElementById("island-nav");
-  nav.innerHTML = `<span class="island-nav-label">Eilanden:</span>`;
+  nav.innerHTML = `<span class="subbar-label">Eilanden:</span>`;
   for (const isl of DATA.islands) {
     const btn = document.createElement("button");
     btn.className = "island-btn";
@@ -2426,13 +2870,41 @@ function renderIslandNav() {
   }
 }
 
+// ===== Sidebar Open/Collapse State =====
+function applySidebarOpenState() {
+  const sb = document.getElementById("sidebar");
+  const tab = document.getElementById("sidebar-divider-tab");
+  const topBtn = document.getElementById("btn-toggle-sidebar");
+
+  sb.classList.toggle("collapsed", !state.sidebarOpen);
+  if (tab) {
+    tab.textContent = state.sidebarOpen ? "»" : "«";
+    tab.title = state.sidebarOpen ? "Zijpaneel verbergen" : "Zijpaneel tonen";
+  }
+  if (topBtn) {
+    topBtn.classList.toggle("active", state.sidebarOpen);
+  }
+}
+
+function toggleSidebar(forceState = null) {
+  state.sidebarOpen = forceState !== null ? Boolean(forceState) : !state.sidebarOpen;
+  saveSidebarOpenPref(state.sidebarOpen);
+  applySidebarOpenState();
+}
+
+function updateSidebarTabButtons() {
+  document.querySelectorAll(".sidebar-tab-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.getAttribute("data-sbtab") === state.sidebarTab);
+  });
+}
+
+// ===== Zoom & Pan =====
 function applyTransform() {
   const vp = document.getElementById("viewport");
   const svg = document.getElementById("tree-svg");
   const { x, y, k } = state.transform;
   vp.setAttribute("transform", `translate(${x}, ${y}) scale(${k})`);
 
-  // Semantic zoom: hide fine details & emphasize name + evidence bar when zoomed out < 45%
   const isOverview = k < 0.45;
   svg.classList.toggle("zoom-overview", isOverview);
 
@@ -2440,17 +2912,14 @@ function applyTransform() {
   if (readout) {
     readout.textContent = `${Math.round(k * 100)}%`;
     readout.classList.toggle("overview", isOverview);
-    readout.title = isOverview
-      ? "Overzichtsmodus actief (< 45%): detailregels verborgen, klik kaart voor zijpaneel"
-      : "Huidig zoomniveau (< 45% schakelt overzichtsmodus in)";
   }
 }
 
-function fitToView(maxScale = 1.05, minScale = 0.25) {
+function fitToView(maxScale = 1.02, minScale = 0.25) {
   if (!state.layout) return;
   const container = document.getElementById("canvas-container");
-  const cw = container.clientWidth || window.innerWidth;
-  const ch = container.clientHeight || (window.innerHeight - 110);
+  const cw = container.clientWidth || (window.innerWidth - (state.sidebarOpen ? 340 : 0));
+  const ch = container.clientHeight || (window.innerHeight - 96);
   const { totalW, totalH } = state.layout;
   const pad = 28;
   const k = Math.min((cw - pad * 2) / totalW, (ch - pad * 2) / totalH, maxScale);
@@ -2458,7 +2927,7 @@ function fitToView(maxScale = 1.05, minScale = 0.25) {
   state.transform = {
     k: clampedK,
     x: (cw - totalW * clampedK) / 2,
-    y: Math.max(16, (ch - totalH * clampedK) / 2),
+    y: Math.max(18, (ch - totalH * clampedK) / 2),
   };
   applyTransform();
 }
@@ -2471,10 +2940,10 @@ function fitToIsland(islandId) {
     return;
   }
   const container = document.getElementById("canvas-container");
-  const cw = container.clientWidth || window.innerWidth;
-  const ch = container.clientHeight || (window.innerHeight - 110);
+  const cw = container.clientWidth || (window.innerWidth - (state.sidebarOpen ? 340 : 0));
+  const ch = container.clientHeight || (window.innerHeight - 96);
   const pad = 34;
-  const k = Math.min((cw - pad * 2) / box.w, (ch - pad * 2) / box.h, 0.98);
+  const k = Math.min((cw - pad * 2) / box.w, (ch - pad * 2) / box.h, 0.96);
   const clampedK = Math.max(0.32, k);
   state.transform = {
     k: clampedK,
@@ -2507,13 +2976,13 @@ function jumpToIsland(islandId) {
     return;
   }
 
-  // Canvas mode: ensure island box exists and center smoothly on it
   if (!state.layout || state.layout.mode !== "canvas") {
     renderCanvasView();
   }
   fitToIsland(islandId);
 }
 
+// ===== View Modes =====
 function updateToolbarForMode() {
   document.querySelectorAll(".mode-tab").forEach(btn => {
     btn.classList.toggle("active", btn.getAttribute("data-mode") === state.viewMode);
@@ -2525,19 +2994,16 @@ function updateToolbarForMode() {
   document.getElementById("list-container").classList.toggle("visible", isList);
   document.getElementById("focus-bar").classList.toggle("visible", isFocus);
 
-  // Show expand/collapse buttons in Canvas & List; zoom/fit buttons in Focus & Canvas
-  document.getElementById("btn-expand-all").style.display = isFocus ? "none" : "";
-  document.getElementById("btn-collapse-all").style.display = isFocus ? "none" : "";
-  document.getElementById("btn-zoom-out").style.display = isList ? "none" : "";
-  document.getElementById("zoom-readout").style.display = isList ? "none" : "";
-  document.getElementById("btn-zoom-in").style.display = isList ? "none" : "";
-  document.getElementById("btn-fit").style.display = isList ? "none" : "";
+  const showBranchTools = !isFocus;
+  document.getElementById("ftool-sep-branch").style.display = showBranchTools ? "" : "none";
+  document.getElementById("btn-expand-all").style.display = showBranchTools ? "" : "none";
+  document.getElementById("btn-collapse-all").style.display = showBranchTools ? "" : "none";
 
   const hint = document.getElementById("canvas-hint");
   if (hint) {
     hint.textContent = isFocus
-      ? "Focus-weergave (2 gen. omhoog & omlaag) · Klik op een andere persoon om te focussen · Sleep/scroll om te bewegen"
-      : "Volledige kaart · Sleep om te pannen · Scroll om te zoomen (< 45% = overzichtsmodus) · Klik op persoon of lijn voor bronnen";
+      ? "Stamboom (2 gen. omhoog & omlaag) · Klik kaart om te focussen · Sleep/scroll om te bewegen"
+      : "Volledige kaart · Sleep om te pannen · Scroll om te zoomen (< 45% = overzichtsmodus)";
   }
 }
 
@@ -2556,7 +3022,6 @@ function setViewMode(mode, skipAutoFit = false) {
     }
     renderCanvasView();
     if (!skipAutoFit) {
-      // Start full canvas at a readable zoom centered on the active focus person's island
       const focusP = DATA.persons[state.focusId];
       const startIsland = (focusP && focusP.island) || "dortmund_kirchende";
       fitToIsland(startIsland);
@@ -2608,7 +3073,7 @@ function renderFocusBar() {
     const isLast = i === trail.length - 1;
     const btn = document.createElement("button");
     btn.className = "focus-crumb" + (isLast ? " current" : "");
-    btn.textContent = truncate(p.display_name, 28);
+    btn.textContent = truncate(p.display_name, 26);
     if (!isLast) {
       const histIdx = startIdx + i;
       btn.addEventListener("click", () => {
@@ -2628,7 +3093,7 @@ function renderFocusView(autoFit = false) {
   state.layout = layout;
   renderSvgLayout(layout);
   if (autoFit) {
-    fitToView(1.0, 0.45);
+    fitToView(1.0, 0.48);
   }
 }
 
@@ -2654,7 +3119,6 @@ function focusPerson(pid) {
   }
 
   if (state.viewMode === "list") {
-    // Expand island & all ancestors in list view, then scroll row into view
     const p = DATA.persons[pid];
     state.listCollapsedIslands.delete(p.island);
     const toVisit = [...(nonConflictParentsByChild[pid] || [])];
@@ -2688,20 +3152,19 @@ function focusPerson(pid) {
       state.collapsed.delete(cur);
       expandedAny = true;
     }
-    (nonConflictParentsByChild[cur] || []).forEach(p => toVisit.push(p));
+    (nonConflictParentsByChild[cur] || []).forEach(par => toVisit.push(par));
   }
   if (expandedAny || !state.layout || state.layout.mode !== "canvas") renderCanvasView();
 
   const pos = state.layout && state.layout.nodePos[pid];
   if (pos) {
     const container = document.getElementById("canvas-container");
-    const sidebarW = 440;
-    const availW = Math.max(container.clientWidth - sidebarW, 300);
-    const ch = container.clientHeight;
+    const cw = container.clientWidth || 600;
+    const ch = container.clientHeight || 500;
     const targetK = Math.max(state.transform.k, 0.88);
     state.transform = {
       k: targetK,
-      x: availW / 2 - pos.cx * targetK,
+      x: cw / 2 - pos.cx * targetK,
       y: ch / 2 - pos.cy * targetK,
     };
     applyTransform();
@@ -2709,19 +3172,26 @@ function focusPerson(pid) {
   selectPerson(pid, false);
 }
 
-function renderGraph() {
-  renderActiveView();
+function highlightRelatedEdges(pid) {
+  document.querySelectorAll("#viewport .edge-group").forEach(el => {
+    const s = el.getAttribute("data-source");
+    const t = el.getAttribute("data-target");
+    const co = el.getAttribute("data-coparent");
+    const match = pid && (s === pid || t === pid || co === pid);
+    el.classList.toggle("related-active", Boolean(match));
+  });
 }
 
+// ===== SVG Rendering =====
 function renderSvgLayout(layout) {
   const vp = document.getElementById("viewport");
   vp.innerHTML = "";
 
   const isFocusMode = layout.mode === "focus";
   const hasSearch = state.searchQuery.trim().length > 0;
-  const baseTopOffset = isFocusMode ? (layout.topOffset || 82) : (30 + ISLAND_PAD_TOP);
+  const baseTopOffset = isFocusMode ? (layout.topOffset || 78) : (26 + ISLAND_PAD_TOP);
 
-  // 1. Horizontal generation axis guide lines
+  // 1. Subtle generation guide lines
   const axisGroup = svgEl("g", { class: "layer-axis" });
   for (let r = layout.minRow; r <= layout.maxRow; r++) {
     const y = (r - layout.minRow) * ROW_H + baseTopOffset + CARD_H / 2;
@@ -2741,7 +3211,7 @@ function renderSvgLayout(layout) {
   }
   vp.appendChild(axisGroup);
 
-  // 2. Disconnected Island cards (Canvas mode)
+  // 2. Island containers (Canvas mode)
   const islandGroup = svgEl("g", { class: "layer-islands" });
   for (const box of layout.islandBoxes) {
     islandGroup.appendChild(svgEl("rect", {
@@ -2755,21 +3225,20 @@ function renderSvgLayout(layout) {
     }));
     islandGroup.appendChild(svgEl("text", {
       class: "island-title",
-      x: box.x + 18,
-      y: box.y + 25,
+      x: box.x + 16,
+      y: box.y + 23,
     }, box.title));
     islandGroup.appendChild(svgEl("text", {
       class: "island-subtitle",
-      x: box.x + 18,
-      y: box.y + 42,
+      x: box.x + 16,
+      y: box.y + 39,
     }, box.subtitle));
   }
   vp.appendChild(islandGroup);
 
-  // 3. Edges (with 90-degree orthogonal family bus lines!)
+  // 3. Calm 90° Orthogonal Edges
   const edgeLayer = svgEl("g", { class: "layer-edges" });
 
-  // Identify shared children of visible horizontal couples so their lines descend from the couple midpoint
   const coupleChildSkipEdges = new Set();
   const coupleChildOrigin = {};
   const coupleHasVisibleChildren = new Set();
@@ -2795,7 +3264,7 @@ function renderSvgLayout(layout) {
         coupleChildSkipEdges.add(spouseEdge.id);
         coupleChildOrigin[primaryEdge.id] = {
           x: mid.x,
-          y: mid.y + 11,
+          y: mid.y + 9,
           primaryId: mid.primaryId,
           spouseId: mid.spouseId,
           partnerEdge: spouseEdge,
@@ -2807,9 +3276,8 @@ function renderSvgLayout(layout) {
     }
   }
 
-  // Group orthogonal parent_child edges by family & parent row to compute staggered horizontal family bus Y
-  const familyBucketsByRow = {}; // parentRowY -> Map(famKey -> { famKey, ox, minChildY })
-  const edgeFamilyMeta = {}; // edge.id -> { ox, oy, famKey, parentRowY }
+  const familyBucketsByRow = {};
+  const edgeFamilyMeta = {};
 
   for (const e of DATA.edges) {
     if (coupleChildSkipEdges.has(e.id)) continue;
@@ -2819,17 +3287,17 @@ function renderSvgLayout(layout) {
     const p2 = layout.nodePos[e.target];
     if (!p1 || !p2) continue;
     const treatSameTree = isFocusMode || !e.cross_island;
-    if (!treatSameTree || (p2.y - p1.y) < 20) continue;
+    if (!treatSameTree || (p2.y - p1.y) < 16) continue;
 
     const coupleOrig = coupleChildOrigin[e.id];
     const famKey = coupleOrig
       ? `couple__${coupleOrig.primaryId}__${coupleOrig.spouseId}`
       : `single__${e.source}`;
     const ox = coupleOrig ? coupleOrig.x : p1.cx;
-    const oy = coupleOrig ? (coupleOrig.y + 13) : (p1.y + CARD_H);
+    const oy = coupleOrig ? (coupleOrig.y + 12) : (p1.y + CARD_H);
     const parentRowY = Math.round(p1.y);
 
-    edgeFamilyMeta[e.id] = { ox, oy, famKey, parentRowY };
+    edgeFamilyMeta[e.id] = { ox, oy, famKey, parentRowY, coParentId: coupleOrig ? coupleOrig.spouseId : "" };
     if (!familyBucketsByRow[parentRowY]) familyBucketsByRow[parentRowY] = {};
     if (!familyBucketsByRow[parentRowY][famKey]) {
       familyBucketsByRow[parentRowY][famKey] = { famKey, ox, minChildY: p2.y };
@@ -2838,16 +3306,15 @@ function renderSvgLayout(layout) {
     }
   }
 
-  // Assign clean staggered busY per family on each parent row so parallel horizontal buses never overlap
-  const familyBusY = {}; // `${parentRowY}::${famKey}` -> busY
+  const familyBusY = {};
   for (const [rowYStr, famMap] of Object.entries(familyBucketsByRow)) {
     const parentRowY = Number(rowYStr);
     const fams = Object.values(famMap).sort((a, b) => a.ox - b.ox);
     const count = fams.length;
     fams.forEach((f, idx) => {
-      const corridorTop = parentRowY + CARD_H + 20;
-      const corridorBot = Math.max(corridorTop + 8, f.minChildY - 18);
-      const span = Math.min(36, corridorBot - corridorTop);
+      const corridorTop = parentRowY + CARD_H + 18;
+      const corridorBot = Math.max(corridorTop + 8, f.minChildY - 16);
+      const span = Math.min(32, corridorBot - corridorTop);
       let busY;
       if (count <= 1) {
         busY = (corridorTop + corridorBot) / 2;
@@ -2860,6 +3327,8 @@ function renderSvgLayout(layout) {
     });
   }
 
+  const activeSelPerson = state.selectedType === "person" ? state.selectedId : null;
+
   for (const e of DATA.edges) {
     if (coupleChildSkipEdges.has(e.id)) continue;
     if (e.edge_type !== "spouse" && !state.activeStatuses.has(e.status)) continue;
@@ -2867,14 +3336,29 @@ function renderSvgLayout(layout) {
     const p2 = layout.nodePos[e.target];
     if (!p1 || !p2) continue;
 
+    const fmeta = edgeFamilyMeta[e.id];
+    const coParentId = (fmeta && fmeta.coParentId) || "";
+    const isRelated = activeSelPerson && (e.source === activeSelPerson || e.target === activeSelPerson || coParentId === activeSelPerson);
+
+    const cls = ["edge-group"];
+    if (state.selectedType === "edge" && state.selectedId === e.id) cls.push("selected");
+    if (isRelated) cls.push("related-active");
+    if (e.status === "conflict") cls.push("is-conflict");
+    if (e.status === "hypothesis") cls.push("is-hypothesis");
+    if (hasSearch && !state.matchedPersonIds.has(e.source) && !state.matchedPersonIds.has(e.target)) cls.push("dimmed");
+
     const g = svgEl("g", {
-      class: "edge-group" +
-        (state.selectedType === "edge" && state.selectedId === e.id ? " selected" : "") +
-        (hasSearch && !state.matchedPersonIds.has(e.source) && !state.matchedPersonIds.has(e.target) ? " dimmed" : ""),
+      class: cls.join(" "),
+      "data-source": e.source,
+      "data-target": e.target,
+      "data-coparent": coParentId,
     });
 
-    // Horizontal double marriage line with ∞ badge
+    // Horizontal spouse connector with subtle ∞ badge
     if (e.edge_type === "spouse") {
+      if (e.status === "conflict") g.classList.add("edge-marriage-conflict");
+      if (e.status === "hypothesis") g.classList.add("edge-marriage-hypothesis");
+
       const leftToRight = p1.cx <= p2.cx;
       const x1 = leftToRight ? p1.x + CARD_W : p1.x;
       const x2 = leftToRight ? p2.x : p2.x + CARD_W;
@@ -2882,16 +3366,15 @@ function renderSvgLayout(layout) {
       const mx = (x1 + x2) / 2;
 
       g.appendChild(svgEl("path", { class: "edge-hit", d: `M ${x1} ${y} L ${x2} ${y}` }));
-      g.appendChild(svgEl("line", { class: "edge-marriage", x1, y1: y - 2.4, x2, y2: y - 2.4 }));
-      g.appendChild(svgEl("line", { class: "edge-marriage", x1, y1: y + 2.4, x2, y2: y + 2.4 }));
+      g.appendChild(svgEl("line", { class: "edge-marriage", x1, y1: y, x2, y2: y }));
 
       if (coupleHasVisibleChildren.has(`${e.source}__${e.target}`) || coupleHasVisibleChildren.has(`${e.target}__${e.source}`)) {
         g.appendChild(svgEl("line", {
           class: "couple-stem",
           x1: mx,
-          y1: y + 10,
+          y1: y + 9,
           x2: mx,
-          y2: y + 24,
+          y2: y + 21,
         }));
       }
 
@@ -2899,7 +3382,7 @@ function renderSvgLayout(layout) {
         class: "marriage-badge-bg",
         cx: mx,
         cy: y,
-        r: 10.5,
+        r: 9,
       }));
       g.appendChild(svgEl("text", {
         class: "marriage-badge-text",
@@ -2917,10 +3400,8 @@ function renderSvgLayout(layout) {
 
     let dPath = "";
     let midX = 0, midY = 0;
-    const fmeta = edgeFamilyMeta[e.id];
 
     if (fmeta) {
-      // 90-degree orthogonal connector using shared horizontal family bus line
       const { ox, oy, famKey, parentRowY } = fmeta;
       const x2 = p2.cx;
       const y2 = p2.y;
@@ -2935,7 +3416,6 @@ function renderSvgLayout(layout) {
         midY = (busY + y2) / 2;
       }
     } else if (e.edge_type === "parent_child" && (isFocusMode || !e.cross_island)) {
-      // Same-row parent->child (estimated_generation rounding): clean 90-degree side connector
       const leftToRight = p1.cx <= p2.cx;
       const x1 = leftToRight ? p1.x + CARD_W : p1.x;
       const y1 = p1.cy;
@@ -2944,26 +3424,24 @@ function renderSvgLayout(layout) {
       const midHoriz = (x1 + x2) / 2;
       dPath = `M ${x1} ${y1} L ${midHoriz} ${y1} L ${midHoriz} ${y2} L ${x2} ${y2}`;
       midX = midHoriz;
-      midY = y1 - 14;
+      midY = y1 - 12;
     } else if (e.edge_type === "identity") {
-      // Cross-island identity claim arc: soar cleanly OVER intermediate cards
       const x1 = p1.cx;
       const y1 = p1.y;
       const x2 = p2.cx;
       const y2 = p2.y;
-      const archY = Math.min(y1, y2) - 56;
+      const archY = Math.min(y1, y2) - 52;
       dPath = `M ${x1} ${y1} C ${x1} ${archY}, ${x2} ${archY}, ${x2} ${y2}`;
       midX = (x1 + x2) / 2;
       midY = archY + 12;
     } else {
-      // Other cross-island conflict arc
       const leftToRight = p1.cx <= p2.cx;
       const x1 = leftToRight ? p1.x + CARD_W : p1.x;
       const y1 = p1.cy;
       const x2 = leftToRight ? p2.x : p2.x + CARD_W;
       const y2 = p2.cy;
-      const bend = Math.min(110, Math.abs(x2 - x1) * 0.35 + 24);
-      const lift = 24;
+      const bend = Math.min(100, Math.abs(x2 - x1) * 0.35 + 22);
+      const lift = 22;
       const cx1 = leftToRight ? x1 + bend : x1 - bend;
       const cx2 = leftToRight ? x2 - bend : x2 + bend;
       dPath = `M ${x1} ${y1} C ${cx1} ${y1 + lift}, ${cx2} ${y2 + lift}, ${x2} ${y2}`;
@@ -2971,50 +3449,29 @@ function renderSvgLayout(layout) {
       midY = (y1 + y2) / 2 + lift * 0.72;
     }
 
-    const markerAttr = e.edge_type === "parent_child"
-      ? { "marker-end": `url(#arrow-${e.status})` }
-      : {};
+    const statusEdgeClass = e.status === "conflict"
+      ? "edge-conflict"
+      : (e.status === "hypothesis" ? "edge-hypothesis" : "");
 
     g.appendChild(svgEl("path", { class: "edge-hit", d: dPath }));
     g.appendChild(svgEl("path", {
-      class: `edge-path edge-${e.status}`,
+      class: `edge-path ${statusEdgeClass}`.trim(),
       d: dPath,
-      ...markerAttr,
     }));
 
     if (e.status === "conflict") {
       const lbl = e.edge_type === "identity" ? "⚠ Identiteitsconflict" : "⚠ Conflict";
-      const bw = lbl.length * 6.3 + 16;
+      const bw = lbl.length * 5.9 + 14;
       const bg = svgEl("g", { class: "edge-badge-group" });
-      bg.appendChild(svgEl("rect", {
-        class: "edge-badge-bg",
-        x: midX - bw / 2,
-        y: midY - 10,
-        width: bw,
-        height: 20,
-      }));
-      bg.appendChild(svgEl("text", {
-        class: "edge-badge-text",
-        x: midX,
-        y: midY,
-      }, lbl));
+      bg.appendChild(svgEl("rect", { class: "edge-badge-bg", x: midX - bw / 2, y: midY - 9, width: bw, height: 18 }));
+      bg.appendChild(svgEl("text", { class: "edge-badge-text", x: midX, y: midY }, lbl));
       g.appendChild(bg);
     } else if (e.status === "hypothesis") {
       const lbl = "? Hypothese";
-      const bw = 74;
+      const bw = 68;
       const bg = svgEl("g", { class: "edge-badge-group" });
-      bg.appendChild(svgEl("rect", {
-        class: "edge-badge-hyp-bg",
-        x: midX - bw / 2,
-        y: midY - 9,
-        width: bw,
-        height: 18,
-      }));
-      bg.appendChild(svgEl("text", {
-        class: "edge-badge-hyp-text",
-        x: midX,
-        y: midY,
-      }, lbl));
+      bg.appendChild(svgEl("rect", { class: "edge-badge-hyp-bg", x: midX - bw / 2, y: midY - 8.5, width: bw, height: 17 }));
+      bg.appendChild(svgEl("text", { class: "edge-badge-hyp-text", x: midX, y: midY }, lbl));
       g.appendChild(bg);
     }
 
@@ -3026,10 +3483,8 @@ function renderSvgLayout(layout) {
   }
   vp.appendChild(edgeLayer);
 
-  // 4. Person nodes
+  // 4. Geneanet-style Person Cards
   const nodeLayer = svgEl("g", { class: "layer-nodes" });
-  const islandAccentMap = {};
-  DATA.islands.forEach(i => { islandAccentMap[i.id] = i.accent; });
 
   for (const [pid, pos] of Object.entries(layout.nodePos)) {
     const p = DATA.persons[pid];
@@ -3037,6 +3492,7 @@ function renderSvgLayout(layout) {
     const isFocusCenter = isFocusMode && pid === layout.focusId;
     const isSpouse = Boolean(p.is_spouse_node);
     const isSelected = state.selectedType === "person" && state.selectedId === pid;
+    const isHighlighted = isFocusCenter || (!isFocusMode && isSelected);
     const isMatch = hasSearch && state.matchedPersonIds.has(pid);
     const isDimmed = hasSearch && !isMatch;
     const isUnlinked = !isSpouse && p.gen_is_estimated && (nonConflictParentsByChild[pid] || []).length === 0 && (childrenByParent[pid] || []).length === 0;
@@ -3044,9 +3500,8 @@ function renderSvgLayout(layout) {
 
     const classes = ["node-group"];
     if (isAnchor) classes.push("anchor");
-    if (isFocusCenter) classes.push("focus-center");
     if (isSpouse) classes.push("spouse-node");
-    if (isSelected) classes.push("selected");
+    if (isHighlighted) classes.push("is-highlighted");
     if (isMatch) classes.push("match");
     if (isDimmed) classes.push("dimmed");
     if (isUnlinked) classes.push("unlinked");
@@ -3056,7 +3511,6 @@ function renderSvgLayout(layout) {
       transform: `translate(${pos.x}, ${pos.y})`,
     });
 
-    // Native tooltip with full summary (especially handy in semantic zoom overview)
     const statusText = (STATUS_META[p.evidence_status] || {}).label || p.evidence_status;
     g.appendChild(svgEl("title", {}, `${p.full_name || p.display_name}\n${p.date_summary} · ${p.gen_label}\nBewijsniveau: ${statusText}`));
 
@@ -3066,158 +3520,119 @@ function renderSvgLayout(layout) {
       height: CARD_H,
     }));
 
-    // Left accent bar: lavender for married-in spouses vs. island accent for lineage members
-    g.appendChild(svgEl("rect", {
-      x: 0,
-      y: 0,
-      width: isSpouse ? 4 : 6,
-      height: CARD_H,
-      rx: 2,
-      fill: isSpouse ? "#c084fc" : (islandAccentMap[p.island] || "#64748b"),
-    }));
-
-    // Full-width colored evidence status strip shown at semantic zoom (< 45%)
+    // Colored status strip shown in semantic zoom (< 45%)
     g.appendChild(svgEl("rect", {
       class: "node-status-strip",
       x: 0,
-      y: CARD_H - 12,
+      y: CARD_H - 10,
       width: CARD_W,
-      height: 12,
+      height: 10,
       rx: 3,
       fill: statusColor,
     }));
 
-    // Normal detail content (hidden when zoomed out < 45%)
+    // Normal detail content
     const detailG = svgEl("g", { class: "node-detail-group" });
-    const nameLines = wrapCardName(p.display_name, 29);
-    const rawDates = p.date_summary || "";
-    const dateLines = (rawDates.includes(" – ") && rawDates.length > 28)
-      ? rawDates.split(" – ")
-      : [rawDates];
+    appendSilhouetteAvatar(detailG, p.sex, statusColor, 11, Math.round((CARD_H - 34) / 2));
 
-    if (nameLines.length === 1 && dateLines.length === 1) {
-      detailG.appendChild(svgEl("text", { class: "node-name", x: 15, y: 26 }, nameLines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 50 }, dateLines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-gen", x: 15, y: 80 }, p.gen_label));
-    } else if (nameLines.length === 1 && dateLines.length > 1) {
-      detailG.appendChild(svgEl("text", { class: "node-name", x: 15, y: 23 }, nameLines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 44 }, dateLines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 59 }, dateLines[1]));
-      detailG.appendChild(svgEl("text", { class: "node-gen", x: 15, y: 83 }, p.gen_label));
-    } else if (nameLines.length > 1 && dateLines.length === 1) {
-      detailG.appendChild(svgEl("text", { class: "node-name", x: 15, y: 21 }, nameLines[0]));
-      const secondIsParen = nameLines[1].startsWith("(");
-      detailG.appendChild(svgEl("text", { class: secondIsParen ? "node-name-sub" : "node-name", x: 15, y: 36 }, nameLines[1]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 58 }, dateLines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-gen", x: 15, y: 83 }, p.gen_label));
+    const textX = 54;
+    const wrapped = wrapCardNameFull(p.display_name, 26);
+    const nameCls = wrapped.size === "xs" ? "node-name-xs" : (wrapped.size === "sm" ? "node-name-sm" : "node-name");
+    const dateLines = splitCardDatesNoTruncate(p.date_summary);
+
+    if (wrapped.lines.length === 1 && dateLines.length <= 1) {
+      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 31 }, wrapped.lines[0]));
+      if (dateLines[0]) detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 51 }, dateLines[0]));
+    } else if (wrapped.lines.length === 1 && dateLines.length > 1) {
+      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 24 }, wrapped.lines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 44 }, dateLines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 59 }, dateLines[1]));
+    } else if (wrapped.lines.length > 1 && dateLines.length <= 1) {
+      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 23 }, wrapped.lines[0]));
+      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 38 }, wrapped.lines[1]));
+      if (dateLines[0]) detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 58 }, dateLines[0]));
     } else {
-      detailG.appendChild(svgEl("text", { class: "node-name", x: 15, y: 19 }, nameLines[0]));
-      const secondIsParen = nameLines[1].startsWith("(");
-      detailG.appendChild(svgEl("text", { class: secondIsParen ? "node-name-sub" : "node-name", x: 15, y: 33 }, nameLines[1]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 51 }, dateLines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: 15, y: 65 }, dateLines[1]));
-      detailG.appendChild(svgEl("text", { class: "node-gen", x: 15, y: 85 }, p.gen_label));
+      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 20 }, wrapped.lines[0]));
+      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 34 }, wrapped.lines[1]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 52 }, dateLines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 66 }, dateLines[1]));
     }
 
-    // Small evidence status dot bottom-right (or before spouse pill)
-    detailG.appendChild(svgEl("circle", {
-      cx: isSpouse ? 12 : (CARD_W - 14),
-      cy: isSpouse ? (CARD_H - 8) : (CARD_H - 14),
-      r: 4,
-      fill: statusColor,
-      opacity: 0.9,
-    }));
+    // Subtle right-aligned tag at bottom right (★ Gen. 0 or Partner)
+    const metaTag = isAnchor ? "★ Gen. 0" : (isSpouse ? (p.spouse_role_label || "Partner") : p.gen_label);
+    detailG.appendChild(svgEl("text", {
+      class: "node-meta-tag",
+      x: CARD_W - 8,
+      y: CARD_H - 7,
+    }, metaTag));
 
-    if (isSpouse) {
-      const roleLbl = p.spouse_role_label || "Partner";
-      const pw = roleLbl.length * 6.0 + 14;
-      detailG.appendChild(svgEl("rect", {
-        class: "spouse-pill-bg",
-        x: CARD_W - pw - 8,
-        y: CARD_H - 23,
-        width: pw,
-        height: 16,
-      }));
-      detailG.appendChild(svgEl("text", {
-        class: "spouse-pill-text",
-        x: CARD_W - pw / 2 - 8,
-        y: CARD_H - 15,
-      }, roleLbl));
-    }
     g.appendChild(detailG);
 
-    // Semantic zoom overview content: bold readable name only (shown < 45%)
+    // Semantic zoom overview content (< 45%)
     const overviewG = svgEl("g", { class: "node-overview-group" });
-    const ovLines = wrapCardName(p.display_name, 20);
-    if (ovLines.length === 1) {
-      overviewG.appendChild(svgEl("text", {
-        class: "node-overview-name",
-        x: CARD_W / 2,
-        y: 43,
-      }, ovLines[0]));
+    const ovWrapped = wrapCardNameFull(p.display_name, 19);
+    if (ovWrapped.lines.length === 1) {
+      overviewG.appendChild(svgEl("text", { class: "node-overview-name", x: CARD_W / 2, y: 38 }, ovWrapped.lines[0]));
     } else {
-      overviewG.appendChild(svgEl("text", {
-        class: "node-overview-name",
-        x: CARD_W / 2,
-        y: 31,
-      }, ovLines[0]));
-      overviewG.appendChild(svgEl("text", {
-        class: "node-overview-name",
-        x: CARD_W / 2,
-        y: 53,
-      }, truncate(ovLines[1], 21)));
+      overviewG.appendChild(svgEl("text", { class: "node-overview-name", x: CARD_W / 2, y: 26 }, ovWrapped.lines[0]));
+      overviewG.appendChild(svgEl("text", { class: "node-overview-name", x: CARD_W / 2, y: 47 }, ovWrapped.lines[1]));
     }
     g.appendChild(overviewG);
 
-    // Conflict indicator badge on top-right of card
-    if (p.has_conflict) {
-      g.appendChild(svgEl("circle", {
-        class: "node-conflict-dot",
-        cx: CARD_W - 14,
-        cy: 14,
-        r: 8,
+    // Small '+' icon top-left on cards with hidden parents/ancestors (Focus) or collapsed branches (Canvas)
+    const hiddenPars = isFocusMode ? (allParentsByChild[pid] || []).filter(parId => !layout.nodePos[parId]) : [];
+    const isCollapsedBranch = !isFocusMode && !isSpouse && state.collapsed.has(pid) && (childrenByParent[pid] || []).length > 0;
+
+    if (hiddenPars.length > 0 || isCollapsedBranch) {
+      const plusG = svgEl("g", {
+        class: "plus-corner-btn",
+        transform: "translate(0, 0)",
+      });
+      plusG.appendChild(svgEl("title", {}, hiddenPars.length > 0
+        ? `${hiddenPars.length} verborgen ${hiddenPars.length === 1 ? "ouder" : "ouders"} — klik om omhoog te focussen`
+        : `Tak ingeklapt — klik om uit te klappen`));
+      plusG.appendChild(svgEl("rect", {
+        class: "plus-corner-bg",
+        x: -7,
+        y: -7,
+        width: 17,
+        height: 17,
+        rx: 4,
       }));
-      g.appendChild(svgEl("text", {
-        class: "node-conflict-txt",
-        x: CARD_W - 14,
-        y: 17.5,
-      }, "!"));
+      plusG.appendChild(svgEl("text", {
+        class: "plus-corner-txt",
+        x: 1.5,
+        y: 1.8,
+      }, "+"));
+      plusG.addEventListener("click", ev => {
+        ev.stopPropagation();
+        if (hiddenPars.length > 0) {
+          setFocusPerson(pid, true);
+          selectPerson(pid, true);
+        } else {
+          state.collapsed.delete(pid);
+          renderCanvasView();
+        }
+      });
+      g.appendChild(plusG);
     }
 
-    // Focus mode hints: clearly show hidden children (down) and hidden parents (up) outside the 2-gen window
+    // Focus mode bottom children indicator when children exist outside the 2-gen window
     if (isFocusMode && !isSpouse) {
       const attachedSpouseId = (allSpousesOf[pid] || []).find(spId => layout.coupleMidpoints[`${pid}__${spId}`]);
       const cMid = attachedSpouseId ? layout.coupleMidpoints[`${pid}__${attachedSpouseId}`] : null;
-
-      // Collect hidden children of pid (and of attached visible spouse) not currently visible in Focus view
       const childSet = new Set(allChildrenByParent[pid] || []);
-      if (attachedSpouseId) {
-        (allChildrenByParent[attachedSpouseId] || []).forEach(cid => childSet.add(cid));
-      }
+      if (attachedSpouseId) (allChildrenByParent[attachedSpouseId] || []).forEach(cid => childSet.add(cid));
       const hiddenKids = [...childSet].filter(cid => !layout.nodePos[cid]);
       if (hiddenKids.length > 0) {
         const lbl = `▾ ${hiddenKids.length} ${hiddenKids.length === 1 ? "kind" : "kinderen"}`;
-        const pw = Math.max(76, lbl.length * 6.5 + 16);
+        const pw = Math.max(72, lbl.length * 6.2 + 14);
         const btnTx = cMid ? (cMid.x - pos.x) : (CARD_W / 2);
-        const btnTy = cMid ? (CARD_H + 8) : (CARD_H + 6);
-        const hintG = svgEl("g", {
-          class: "expand-hint-btn",
-          transform: `translate(${btnTx}, ${btnTy})`,
-        });
+        const btnTy = CARD_H + 8;
+        const hintG = svgEl("g", { class: "expand-hint-btn", transform: `translate(${btnTx}, ${btnTy})` });
         hintG.appendChild(svgEl("title", {}, `${hiddenKids.length} verborgen ${hiddenKids.length === 1 ? "kind" : "kinderen"} — klik om op ${p.display_name} te focussen`));
-        hintG.appendChild(svgEl("rect", {
-          class: "expand-hint-bg",
-          x: -pw / 2,
-          y: -10.5,
-          width: pw,
-          height: 21,
-          rx: 10.5,
-        }));
-        hintG.appendChild(svgEl("text", {
-          class: "expand-hint-text",
-          x: 0,
-          y: 0.5,
-        }, lbl));
+        hintG.appendChild(svgEl("rect", { class: "expand-hint-bg", x: -pw / 2, y: -9.5, width: pw, height: 19, rx: 9.5 }));
+        hintG.appendChild(svgEl("text", { class: "expand-hint-text", x: 0, y: 0.5 }, lbl));
         hintG.addEventListener("click", ev => {
           ev.stopPropagation();
           setFocusPerson(pid, true);
@@ -3225,73 +3640,26 @@ function renderSvgLayout(layout) {
         });
         g.appendChild(hintG);
       }
-
-      // Collect hidden parents of pid not currently visible in Focus view
-      const hiddenPars = (allParentsByChild[pid] || []).filter(parId => !layout.nodePos[parId]);
-      if (hiddenPars.length > 0) {
-        const lbl = `▴ ${hiddenPars.length === 1 ? "1 ouder" : hiddenPars.length + " ouders"}`;
-        const pw = Math.max(70, lbl.length * 6.4 + 14);
-        const upG = svgEl("g", {
-          class: "expand-hint-btn",
-          transform: `translate(${CARD_W / 2}, -6)`,
-        });
-        upG.appendChild(svgEl("title", {}, `${hiddenPars.length} verborgen ${hiddenPars.length === 1 ? "ouder" : "ouders"} — klik om op ${p.display_name} te focussen`));
-        upG.appendChild(svgEl("rect", {
-          class: "expand-up-bg",
-          x: -pw / 2,
-          y: -10,
-          width: pw,
-          height: 20,
-          rx: 10,
-        }));
-        upG.appendChild(svgEl("text", {
-          class: "expand-up-text",
-          x: 0,
-          y: 0.5,
-        }, lbl));
-        upG.addEventListener("click", ev => {
-          ev.stopPropagation();
-          setFocusPerson(pid, true);
-          selectPerson(pid, true);
-        });
-        g.appendChild(upG);
-      }
     }
 
-    // Collapse / expand toggle (Canvas mode only)
+    // Canvas mode collapse / expand controls
     const directChildren = (!isFocusMode && !isSpouse) ? (childrenByParent[pid] || []) : [];
     if (directChildren.length > 0) {
       const isCol = state.collapsed.has(pid);
       const hiddenDescCount = isCol ? [...getDescendants(pid)].filter(id => !(DATA.persons[id] && DATA.persons[id].is_spouse_node)).length : 0;
-
       const attachedSpouseId = (spousesByPrimary[pid] || []).find(spId => layout.coupleMidpoints[`${pid}__${spId}`]);
       const cMid = attachedSpouseId ? layout.coupleMidpoints[`${pid}__${attachedSpouseId}`] : null;
       const btnTx = cMid ? (cMid.x - pos.x) : (CARD_W / 2);
-      const btnTy = cMid ? (CARD_H / 2 + 26) : (CARD_H + 4);
 
       if (isCol) {
         const lbl = directChildren.length === hiddenDescCount
           ? `▾ ${directChildren.length} ${directChildren.length === 1 ? "kind" : "kinderen"}`
-          : `▾ ${directChildren.length} kind. (+${hiddenDescCount})`;
-        const pw = Math.max(82, lbl.length * 6.4 + 16);
-        const btnG = svgEl("g", {
-          class: "expand-hint-btn",
-          transform: `translate(${btnTx}, ${btnTy})`,
-        });
-        btnG.appendChild(svgEl("title", {}, `${directChildren.length} directe kinderen (${hiddenDescCount} nakomelingen in totaal) — klik om uit te klappen`));
-        btnG.appendChild(svgEl("rect", {
-          class: "expand-hint-bg",
-          x: -pw / 2,
-          y: -11,
-          width: pw,
-          height: 22,
-          rx: 11,
-        }));
-        btnG.appendChild(svgEl("text", {
-          class: "expand-hint-text",
-          x: 0,
-          y: 0.5,
-        }, lbl));
+          : `▾ ${directChildren.length} (+${hiddenDescCount})`;
+        const pw = Math.max(76, lbl.length * 6.2 + 14);
+        const btnG = svgEl("g", { class: "expand-hint-btn", transform: `translate(${btnTx}, ${CARD_H + 8})` });
+        btnG.appendChild(svgEl("title", {}, `${directChildren.length} kinderen (${hiddenDescCount} nakomelingen) — klik om uit te klappen`));
+        btnG.appendChild(svgEl("rect", { class: "expand-hint-bg", x: -pw / 2, y: -9.5, width: pw, height: 19, rx: 9.5 }));
+        btnG.appendChild(svgEl("text", { class: "expand-hint-text", x: 0, y: 0.5 }, lbl));
         btnG.addEventListener("click", ev => {
           ev.stopPropagation();
           state.collapsed.delete(pid);
@@ -3299,22 +3667,10 @@ function renderSvgLayout(layout) {
         });
         g.appendChild(btnG);
       } else {
-        const btnG = svgEl("g", {
-          class: "collapse-btn",
-          transform: `translate(${btnTx}, ${cMid ? (CARD_H / 2 + 24) : CARD_H})`,
-        });
+        const btnG = svgEl("g", { class: "collapse-btn", transform: `translate(${btnTx}, ${cMid ? (CARD_H / 2 + 21) : CARD_H})` });
         btnG.appendChild(svgEl("title", {}, `Klap ${directChildren.length} ${directChildren.length === 1 ? "kind" : "kinderen"} in`));
-        btnG.appendChild(svgEl("circle", {
-          class: "collapse-circle",
-          cx: 0,
-          cy: 0,
-          r: 10,
-        }));
-        btnG.appendChild(svgEl("text", {
-          class: "collapse-text",
-          x: 0,
-          y: 0,
-        }, "−"));
+        btnG.appendChild(svgEl("circle", { class: "collapse-circle", cx: 0, cy: 0, r: 9 }));
+        btnG.appendChild(svgEl("text", { class: "collapse-text", x: 0, y: 0 }, "−"));
         btnG.addEventListener("click", ev => {
           ev.stopPropagation();
           state.collapsed.add(pid);
@@ -3323,6 +3679,10 @@ function renderSvgLayout(layout) {
         g.appendChild(btnG);
       }
     }
+
+    // Hover highlights connected orthogonal lines
+    g.addEventListener("mouseenter", () => highlightRelatedEdges(pid));
+    g.addEventListener("mouseleave", () => highlightRelatedEdges(state.selectedType === "person" ? state.selectedId : null));
 
     g.addEventListener("click", ev => {
       ev.stopPropagation();
@@ -3340,15 +3700,13 @@ function renderSvgLayout(layout) {
   applyTransform();
 }
 
-// List / Indented Tree View
+// ===== List / Indented Tree View =====
 function renderListView() {
   const inner = document.getElementById("list-inner");
   if (!inner) return;
   inner.innerHTML = "";
 
   const hasSearch = state.searchQuery.trim().length > 0;
-
-  // Auto-expand ancestor paths of search matches so matches are always immediately visible
   const forceOpen = new Set();
   if (hasSearch) {
     state.matchedPersonIds.forEach(mid => {
@@ -3372,7 +3730,6 @@ function renderListView() {
     const memberSet = new Set(members.map(m => m.id));
     const isIslandCollapsed = state.listCollapsedIslands.has(isl.id) && !hasSearch;
 
-    // Roots in this island: lineage persons with no non-conflict parent inside the same island
     const roots = members.filter(m => {
       if (m.is_spouse_node && m.partner_of && memberSet.has(m.partner_of)) return false;
       const inIslandPars = (nonConflictParentsByChild[m.id] || []).filter(par => memberSet.has(par));
@@ -3392,9 +3749,9 @@ function renderListView() {
     const head = document.createElement("div");
     head.className = "list-island-head";
     head.style.background = isl.bg;
-    head.style.borderLeft = `5px solid ${isl.accent}`;
+    head.style.borderLeft = `4px solid ${isl.accent}`;
     head.innerHTML = `
-      <span style="font-size:13px;font-weight:800;color:${isl.accent};">${isIslandCollapsed ? "▸" : "▾"}</span>
+      <span style="font-size:12px;font-weight:800;color:${isl.accent};">${isIslandCollapsed ? "▸" : "▾"}</span>
       <div>
         <div class="list-island-title">${escapeHtml(isl.title)}</div>
         <div class="list-island-sub">${escapeHtml(isl.subtitle)}</div>
@@ -3419,17 +3776,14 @@ function renderListView() {
       const p = DATA.persons[pid];
       if (!p) return null;
 
-      // Direct children inside this island (chronologically sorted)
       const kids = (childrenByParent[pid] || []).filter(cid => memberSet.has(cid) && !renderedInIsland.has(cid));
       const hasKids = kids.length > 0;
       const isCol = hasKids && state.listCollapsed.has(pid) && !forceOpen.has(pid);
 
-      // Spouses of this person
       const spouseIds = (spousesByPrimary[pid] || []).filter(sid => memberSet.has(sid));
       const spouseMatch = hasSearch && spouseIds.some(sid => state.matchedPersonIds.has(sid));
       const selfMatch = hasSearch && (state.matchedPersonIds.has(pid) || spouseMatch);
 
-      // Determine evidence status badges
       const incomingEdges = DATA.edges.filter(e => e.edge_type === "parent_child" && e.target === pid);
       const statusForFilter = incomingEdges.length
         ? incomingEdges.some(e => state.activeStatuses.has(e.status))
@@ -3482,7 +3836,6 @@ function renderListView() {
       if (hasKids) {
         const kidsBtn = document.createElement("button");
         kidsBtn.className = "tree-kids-pill";
-        kidsBtn.title = isCol ? "Klik om kinderen uit te klappen" : "Klik om kinderen in te klappen";
         kidsBtn.textContent = `${isCol ? "▸" : "▾"} ${kids.length} ${kids.length === 1 ? "kind" : "kinderen"}`;
         kidsBtn.addEventListener("click", ev => {
           ev.stopPropagation();
@@ -3493,13 +3846,11 @@ function renderListView() {
         row.appendChild(kidsBtn);
       }
 
-      // Inline spouse chips
       spouseIds.forEach(sid => {
         const sp = DATA.persons[sid];
         if (!sp) return;
         const chip = document.createElement("button");
         chip.className = "tree-spouse-chip";
-        chip.title = `Bekijk partner ${sp.display_name} in zijpaneel`;
         chip.textContent = `∞ ${sp.display_name}`;
         chip.addEventListener("click", ev => {
           ev.stopPropagation();
@@ -3508,7 +3859,6 @@ function renderListView() {
         row.appendChild(chip);
       });
 
-      // Right side: colored evidence badges + Focus jump button
       const badgeWrap = document.createElement("span");
       badgeWrap.className = "tree-badges";
       const vitMeta = STATUS_META[p.vital_evidence_status] || STATUS_META.secondary_only;
@@ -3517,8 +3867,8 @@ function renderListView() {
 
       const focBtn = document.createElement("button");
       focBtn.className = "tree-focus-btn";
-      focBtn.title = "Open in Focus-weergave (2 gen. omhoog/omlaag)";
-      focBtn.textContent = "🎯 Focus";
+      focBtn.textContent = "Stamboom";
+      focBtn.title = "Open in Stamboom (Focus-weergave)";
       focBtn.addEventListener("click", ev => {
         ev.stopPropagation();
         setFocusPerson(pid, true);
@@ -3539,7 +3889,6 @@ function renderListView() {
         });
         nodeWrap.appendChild(childWrap);
       }
-
       return nodeWrap;
     }
 
@@ -3547,8 +3896,6 @@ function renderListView() {
       const el = buildTreeNode(r.id);
       if (el) body.appendChild(el);
     });
-
-    // Any remaining unrendered non-spouse nodes (e.g. cycles/disconnected)
     members.forEach(m => {
       if (!renderedInIsland.has(m.id) && !(m.is_spouse_node && m.partner_of && memberSet.has(m.partner_of))) {
         const el = buildTreeNode(m.id);
@@ -3561,22 +3908,15 @@ function renderListView() {
   }
 }
 
-function escapeHtml(s) {
-  return String(s ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
-}
-
-function statusBadge(status) {
-  const m = STATUS_META[status] || { label: status || "onbekend" };
-  return `<span class="badge badge-${escapeHtml(status)}">${escapeHtml(m.label)}</span>`;
+// ===== Right Sidebar (Geneanet-style: Individual | Family) =====
+function statusBadge(status, useShort = false) {
+  const m = STATUS_META[status] || { label: status || "onbekend", short: status || "onbekend" };
+  return `<span class="badge badge-${escapeHtml(status)}">${escapeHtml(useShort ? m.short : m.label)}</span>`;
 }
 
 function renderSourceList(sourceRefs) {
   if (!sourceRefs || !sourceRefs.length) {
-    return `<div style="font-size:12px;color:#94a3b8;font-style:italic;">Geen bronverwijzingen opgegeven.</div>`;
+    return `<div style="font-size:11px;color:#94a3b8;font-style:italic;">Geen bronverwijzingen opgegeven.</div>`;
   }
   return sourceRefs.map(ref => {
     const src = DATA.sources[ref.source_id] || {};
@@ -3588,8 +3928,8 @@ function renderSourceList(sourceRefs) {
           <span class="badge badge-${escapeHtml(stype)}">${escapeHtml(SOURCE_TYPE_LABEL[stype] || stype)}</span>
         </div>
         <div class="source-title">${escapeHtml(src.title || ref.source_id)}</div>
-        ${ref.location ? `<div class="source-loc">Verwijzing: ${escapeHtml(ref.location)}</div>` : ""}
-        ${src.local_path ? `<div class="source-path">Bestand: ${escapeHtml(src.local_path)}</div>` : ""}
+        ${ref.location ? `<div class="source-loc">${escapeHtml(ref.location)}</div>` : ""}
+        ${src.local_path ? `<div class="source-path">${escapeHtml(src.local_path)}</div>` : ""}
       </div>
     `;
   }).join("");
@@ -3606,7 +3946,7 @@ function renderClaimCard(cid) {
       <div class="position-ev">
         ${(pos.evidence || []).map(ev => {
           const src = DATA.sources[ev.source_id] || {};
-          return `<div><strong>${escapeHtml(ev.source_id)}</strong>${ev.location ? ` — ${escapeHtml(ev.location)}` : ""}${src.local_path ? `<br><span style="font-family:var(--font-mono);font-size:9.5px;color:#64748b;">${escapeHtml(src.local_path)}</span>` : ""}</div>`;
+          return `<div><strong>${escapeHtml(ev.source_id)}</strong>${ev.location ? ` — ${escapeHtml(ev.location)}` : ""}${src.local_path ? `<br><span style="font-family:var(--font-mono);font-size:9px;color:#64748b;">${escapeHtml(src.local_path)}</span>` : ""}</div>`;
         }).join("")}
       </div>
     </div>
@@ -3614,240 +3954,296 @@ function renderClaimCard(cid) {
 
   return `
     <div class="claim-card ${escapeHtml(cl.status)}">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-        <span style="font-family:var(--font-mono);font-size:11px;font-weight:700;">${escapeHtml(cl.id)}</span>
-        <div style="display:flex;gap:6px;align-items:center;">
-          ${bItem ? `<span class="badge" style="background:#e2e8f0;color:#334155;">${escapeHtml(bItem.id)} (${escapeHtml(bItem.priority)})</span>` : ""}
-          ${statusBadge(cl.status)}
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+        <span style="font-family:var(--font-mono);font-size:10.5px;font-weight:700;">${escapeHtml(cl.id)}</span>
+        <div style="display:flex;gap:4px;align-items:center;">
+          ${bItem ? `<span class="badge" style="background:#e2e8f0;color:#334155;">${escapeHtml(bItem.id)}</span>` : ""}
+          ${statusBadge(cl.status, true)}
         </div>
       </div>
       <div class="claim-statement">${escapeHtml(cl.statement)}</div>
       ${positionsHtml ? `<div class="positions-grid">${positionsHtml}</div>` : ""}
-      ${cl.resolution_criteria ? `<div class="resolution-box"><strong>Oplossingscriterium:</strong> ${escapeHtml(cl.resolution_criteria)}</div>` : ""}
+      ${cl.resolution_criteria ? `<div class="resolution-box"><strong>Criterium:</strong> ${escapeHtml(cl.resolution_criteria)}</div>` : ""}
     </div>
   `;
 }
 
-function selectPerson(pid, skipRender = false) {
-  state.selectedType = "person";
-  state.selectedId = pid;
-  if (!skipRender) renderActiveView();
+function buildIndividualTabHtml(p) {
+  const pid = p.id;
 
-  const p = DATA.persons[pid];
-  if (!p) return;
-
-  document.getElementById("sidebar-title").textContent = p.full_name || p.display_name;
-  document.getElementById("sidebar-subtitle").textContent = `${p.id} · ${p.branch}`;
-
-  // 1. Vital events 2x2 grid (strictly separated)
-  const vitalDefs = [
-    ["birth", "Geboorte (birth)"],
-    ["baptism", "Doop (baptism)"],
-    ["death", "Overlijden (death)"],
-    ["burial", "Begrafenis (burial)"],
-  ];
-  const vitalsHtml = vitalDefs.map(([key, label]) => {
-    const eid = (p.vital_events || {})[key];
-    const ev = eid ? DATA.events[eid] : null;
-    if (!ev) {
-      return `
-        <div class="vital-card">
-          <div class="vital-label"><span>${label}</span></div>
-          <div class="vital-empty">Niet vastgesteld / onbekend</div>
-        </div>
-      `;
-    }
-    const d = ev.date || {};
-    const dateStr = d.value
-      ? (d.precision === "between" && d.date_end ? `${d.value}–${d.date_end}` : `${({circa:"ca. ",before:"vóór ",after:"na "}[d.precision]||"")}${d.value}`)
-      : "onbekend";
-    const srcShort = (ev.sources || []).map(s => `${s.source_id}${s.location ? ` (${s.location})` : ""}`).join("; ");
-    return `
-      <div class="vital-card known">
-        <div class="vital-label">
-          <span>${label}</span>
-          ${statusBadge(ev.status)}
-        </div>
-        <div class="vital-date">${escapeHtml(dateStr)}</div>
-        ${ev.place ? `<div class="vital-place">${escapeHtml(ev.place)}</div>` : ""}
-        ${d.raw_text ? `<div class="vital-raw">“${escapeHtml(d.raw_text)}”</div>` : ""}
-        ${srcShort ? `<div style="margin-top:4px;font-size:10px;font-family:var(--font-mono);color:#475569;">${escapeHtml(srcShort)}</div>` : ""}
-      </div>
-    `;
-  }).join("");
-
-  // 2. Generation box
+  // Generation strip
   let genHtml = "";
   if (p.generation !== null && p.generation !== undefined) {
     genHtml = `
-      <div class="gen-box ${p.generation === 0 ? "anchor" : ""}">
-        <strong>Vaste generatie: ${p.generation}</strong>
-        ${p.generation === 0
-          ? " — <strong>Referentie-anker</strong> van het hele Springorum-project."
-          : " (gedocumenteerde ouderlijn t.o.v. Reinhard Springorum = 0)."}
+      <div class="gen-strip ${p.generation === 0 ? "anchor" : ""}">
+        <strong>Vaste generatie: ${p.generation}</strong>${p.generation === 0 ? " ★ — Referentie-anker" : " t.o.v. Reinhard (0)"}
       </div>
     `;
   } else if (p.estimated_generation) {
     const eg = p.estimated_generation;
     genHtml = `
-      <div class="gen-box">
-        <strong>Geschatte generatie: ${eg.value} (± ${eg.margin})</strong> t.o.v.
-        <span style="font-family:var(--font-mono);">${escapeHtml(eg.reference)}</span> (0)
-        <div style="margin-top:4px;color:#475569;"><strong>Motivering:</strong> ${escapeHtml(eg.basis)}</div>
+      <div class="gen-strip">
+        <strong>Geschatte generatie: ${eg.value} (±${eg.margin})</strong> t.o.v. Reinhard (0)
+        <div style="margin-top:3px;font-size:11px;">${escapeHtml(eg.basis)}</div>
       </div>
     `;
   }
 
-  // 3. Relations (parents, children, spouses)
+  // Structured events list: Geboorte, Doop, Huwelijk(en), Overlijden, Begrafenis + overige
+  const eventRows = [];
+
+  function makeEventRow(label, ev, extraSub = "") {
+    if (!ev) {
+      return `
+        <div class="ev-row">
+          <div class="ev-row-head">
+            <span class="ev-type-lbl">${escapeHtml(label)}</span>
+            <span class="ev-date-val empty">onbekend</span>
+          </div>
+        </div>
+      `;
+    }
+    const dateStr = formatEventDateFull(ev);
+    const rawText = (ev.date && ev.date.raw_text) || "";
+    const srcShort = (ev.sources || []).map(s => s.source_id).join(", ");
+    return `
+      <div class="ev-row">
+        <div class="ev-row-head">
+          <span class="ev-type-lbl">${escapeHtml(label)}</span>
+          <span class="ev-date-val">${escapeHtml(dateStr)}</span>
+        </div>
+        ${extraSub ? `<div class="ev-place" style="font-weight:600;color:var(--text);">${extraSub}</div>` : ""}
+        ${ev.place ? `<div class="ev-place">${escapeHtml(ev.place)}</div>` : ""}
+        ${rawText ? `<div class="ev-raw">“${escapeHtml(rawText)}”</div>` : ""}
+        ${ev.notes ? `<div class="ev-raw" style="font-style:normal;color:#475569;">${escapeHtml(ev.notes)}</div>` : ""}
+        <div class="ev-meta">
+          ${statusBadge(ev.status, true)}
+          ${srcShort ? `<span class="ev-src-short">${escapeHtml(srcShort)}</span>` : ""}
+        </div>
+      </div>
+    `;
+  }
+
+  const ve = p.vital_events || {};
+  eventRows.push(makeEventRow("Geboorte", ve.birth ? DATA.events[ve.birth] : null));
+  eventRows.push(makeEventRow("Doop", ve.baptism ? DATA.events[ve.baptism] : null));
+
+  const marEvents = marriageEventsByPerson[pid] || [];
+  marEvents.forEach(mev => {
+    const partnerIds = (mev.person_ids || []).filter(x => x !== pid);
+    const partnerNames = partnerIds.map(x => (DATA.persons[x] ? DATA.persons[x].display_name : x)).join(", ");
+    eventRows.push(makeEventRow("Huwelijk", mev, partnerNames ? `∞ ${escapeHtml(partnerNames)}` : ""));
+  });
+
+  eventRows.push(makeEventRow("Overlijden", ve.death ? DATA.events[ve.death] : null));
+  eventRows.push(makeEventRow("Begrafenis", ve.burial ? DATA.events[ve.burial] : null));
+
+  // Non-marriage other events
+  const nonMarOthers = (p.other_event_ids || [])
+    .map(eid => DATA.events[eid])
+    .filter(ev => ev && ev.event_type !== "marriage");
+  nonMarOthers.forEach(ev => {
+    const lbl = EVENT_TYPE_LABEL[ev.event_type] || ev.event_type;
+    eventRows.push(makeEventRow(lbl, ev));
+  });
+
+  const claimsHtml = (p.claim_ids || []).map(renderClaimCard).join("");
+  const variants = (p.names && p.names.variants) || [];
+
+  return `
+    ${genHtml ? `<div class="sb-section">${genHtml}</div>` : ""}
+
+    <div class="sb-section">
+      <div class="sb-section-label">Gebeurtenissen</div>
+      <div class="ev-list">${eventRows.join("")}</div>
+    </div>
+
+    ${claimsHtml ? `
+      <div class="sb-section">
+        <div class="sb-section-label">Claims &amp; conflicten (${p.claim_ids.length})</div>
+        ${claimsHtml}
+      </div>
+    ` : ""}
+
+    <div class="sb-section">
+      <div class="notes-panel">
+        <div class="notes-panel-header">
+          <span>Notities</span>
+          <span style="font-size:10.5px;font-weight:500;opacity:0.9;">${(p.sources || []).length} bronnen</span>
+        </div>
+        <div class="notes-panel-body">
+          ${variants.length ? `<div class="notes-variants"><strong>Varianten:</strong> ${variants.map(escapeHtml).join(" · ")}</div>` : ""}
+          ${p.notes ? `<div class="notes-text">${escapeHtml(p.notes)}</div>` : `<div style="font-style:italic;color:#94a3b8;margin-bottom:8px;">Geen aanvullende notities.</div>`}
+          <div class="notes-sources-title">Bronverwijzingen</div>
+          ${renderSourceList(p.sources)}
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function buildFamilyTabHtml(p) {
+  const pid = p.id;
+
+  // 1. Parents
   const parentsHtml = (p.parents || []).map(par => {
     const parObj = DATA.persons[par.person_id];
-    const lbl = parObj ? parObj.display_name : par.person_id;
+    const roleLbl = par.role === "father" ? "Vader" : (par.role === "mother" ? "Moeder" : "Ouder");
+    if (!parObj) {
+      return `
+        <div class="fam-card static">
+          ${miniAvatarHtml("unknown", par.status)}
+          <div class="fam-info">
+            <div class="fam-role">${roleLbl}</div>
+            <div class="fam-name">${escapeHtml(par.person_id)}</div>
+          </div>
+          ${statusBadge(par.status, true)}
+        </div>
+      `;
+    }
     return `
-      <div style="margin-bottom:5px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-        <span style="font-size:11.5px;color:#64748b;min-width:52px;">${par.role === "father" ? "Vader" : "Moeder"}:</span>
-        <button class="person-link" data-jump="${escapeHtml(par.person_id)}">${escapeHtml(lbl)}</button>
-        ${statusBadge(par.status)}
-      </div>
+      <button class="fam-card" data-jump="${escapeHtml(parObj.id)}">
+        ${miniAvatarHtml(parObj.sex, par.status)}
+        <div class="fam-info">
+          <div class="fam-role">${roleLbl}</div>
+          <div class="fam-name">${escapeHtml(parObj.display_name)}</div>
+          <div class="fam-sub">${escapeHtml(parObj.date_summary)}</div>
+        </div>
+        ${statusBadge(par.status, true)}
+      </button>
     `;
   }).join("");
 
+  // 2. Spouses (with linked marriage date if present)
+  const marEvents = marriageEventsByPerson[pid] || [];
+  const spousesHtml = (p.spouses || []).map(sp => {
+    const spObj = sp.person_id ? DATA.persons[sp.person_id] : null;
+    const matchedMar = sp.person_id
+      ? marEvents.find(ev => (ev.person_ids || []).includes(sp.person_id))
+      : null;
+    const marInfo = matchedMar
+      ? `∞ ${formatEventDateFull(matchedMar)}${matchedMar.place ? ` · ${matchedMar.place}` : ""}`
+      : (spObj ? spObj.date_summary : "");
+
+    if (!spObj) {
+      return `
+        <div class="fam-card static">
+          ${miniAvatarHtml("unknown", sp.status)}
+          <div class="fam-info">
+            <div class="fam-role">Partner</div>
+            <div class="fam-name">${escapeHtml(sp.name || "Onbekend")}</div>
+            ${marInfo ? `<div class="fam-sub">${escapeHtml(marInfo)}</div>` : ""}
+          </div>
+          ${statusBadge(sp.status, true)}
+        </div>
+      `;
+    }
+    return `
+      <button class="fam-card" data-jump="${escapeHtml(spObj.id)}">
+        ${miniAvatarHtml(spObj.sex, sp.status)}
+        <div class="fam-info">
+          <div class="fam-role">${escapeHtml(spObj.spouse_role_label || "Partner")}</div>
+          <div class="fam-name">${escapeHtml(spObj.display_name)}</div>
+          ${marInfo ? `<div class="fam-sub">${escapeHtml(marInfo)}</div>` : ""}
+        </div>
+        ${statusBadge(sp.status, true)}
+      </button>
+    `;
+  }).join("");
+
+  // 3. Children (chronologically sorted)
   const childrenEdges = DATA.edges
     .filter(e => e.edge_type === "parent_child" && e.source === pid)
     .sort((a, b) => comparePersonsChrono(DATA.persons[a.target], DATA.persons[b.target]));
   const childrenHtml = childrenEdges.map(e => {
     const ch = DATA.persons[e.target];
+    if (!ch) return "";
     return `
-      <div style="margin-bottom:5px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-        <span style="font-size:11.5px;color:#64748b;min-width:52px;">Kind:</span>
-        <button class="person-link" data-jump="${escapeHtml(e.target)}">${escapeHtml(ch ? ch.display_name : e.target)}</button>
-        ${ch && ch.date_summary ? `<span style="font-size:11px;color:#64748b;">(${escapeHtml(ch.date_summary)})</span>` : ""}
-        ${statusBadge(e.status)}
-      </div>
-    `;
-  }).join("");
-
-  const spousesHtml = (p.spouses || []).map(sp => `
-    <div style="margin-bottom:5px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-      <span style="font-size:11.5px;color:#64748b;min-width:52px;">Partner:</span>
-      ${sp.person_id
-        ? `<button class="person-link" data-jump="${escapeHtml(sp.person_id)}">${escapeHtml(sp.name || sp.person_id)}</button>`
-        : `<span style="font-size:12.5px;font-weight:600;">${escapeHtml(sp.name)}</span>`}
-      ${statusBadge(sp.status)}
-    </div>
-  `).join("");
-
-  // 4. Other events
-  const otherEventsHtml = (p.other_event_ids || []).map(eid => {
-    const ev = DATA.events[eid];
-    if (!ev) return "";
-    const d = ev.date || {};
-    const dStr = d.value ? (d.precision === "between" && d.date_end ? `${d.value}–${d.date_end}` : d.value) : "?";
-    return `
-      <div class="source-item">
-        <div class="source-head">
-          <span style="font-weight:700;font-size:12px;">${escapeHtml(dStr)} · ${escapeHtml(ev.event_type)}</span>
-          ${statusBadge(ev.status)}
+      <button class="fam-card" data-jump="${escapeHtml(ch.id)}">
+        ${miniAvatarHtml(ch.sex, e.status)}
+        <div class="fam-info">
+          <div class="fam-name">${escapeHtml(ch.display_name)}</div>
+          <div class="fam-sub">${escapeHtml(ch.date_summary)}</div>
         </div>
-        ${ev.place ? `<div class="vital-place">${escapeHtml(ev.place)}</div>` : ""}
-        ${ev.notes ? `<div style="margin-top:4px;font-size:11.5px;color:#475569;">${escapeHtml(ev.notes)}</div>` : ""}
-      </div>
+        ${statusBadge(e.status, true)}
+      </button>
     `;
   }).join("");
 
-  // 5. Claims
-  const claimsHtml = (p.claim_ids || []).map(renderClaimCard).join("");
-
-  // 6. Variants
-  const variants = (p.names && p.names.variants) || [];
-
-  const body = document.getElementById("sidebar-body");
-  body.innerHTML = `
-    <div class="section" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px;">
-      <button class="btn" id="sidebar-set-focus" style="border-color:#93c5fd;background:#eff6ff;color:#1d4ed8;font-weight:600;">🎯 Open in Focus-weergave</button>
-      <button class="btn" id="sidebar-show-canvas" style="font-weight:500;">🗺️ Toon op volledige kaart</button>
-      ${p.living ? `<span class="badge" style="background:#fef3c7;color:#92400e;">🔒 Levend (privé)</span>` : ""}
+  return `
+    <div class="sb-section">
+      <div class="sb-section-label">Ouders (${(p.parents || []).length})</div>
+      ${parentsHtml || `<div style="font-size:11.5px;color:#94a3b8;font-style:italic;">Geen ouders gedocumenteerd.</div>`}
     </div>
-
-    ${variants.length ? `<div class="section"><div class="section-title">Naamvarianten</div><div style="font-size:12.5px;color:#334155;">${variants.map(escapeHtml).join(" · ")}</div></div>` : ""}
-
-    <div class="section">
-      <div class="section-title">Generatie t.o.v. Reinhard (0)</div>
-      ${genHtml}
+    <div class="sb-section">
+      <div class="sb-section-label">Partner(s) (${(p.spouses || []).length})</div>
+      ${spousesHtml || `<div style="font-size:11.5px;color:#94a3b8;font-style:italic;">Geen partner gedocumenteerd.</div>`}
     </div>
-
-    <div class="section">
-      <div class="section-title">Levensgebeurtenissen (strikt gescheiden)</div>
-      <div class="vitals-grid">${vitalsHtml}</div>
-    </div>
-
-    ${(parentsHtml || spousesHtml || childrenHtml) ? `
-      <div class="section">
-        <div class="section-title">Familierelaties</div>
-        ${parentsHtml}${spousesHtml}${childrenHtml}
-      </div>
-    ` : ""}
-
-    ${claimsHtml ? `
-      <div class="section">
-        <div class="section-title">Gekoppelde claims &amp; conflicten (${p.claim_ids.length})</div>
-        ${claimsHtml}
-      </div>
-    ` : ""}
-
-    ${otherEventsHtml ? `
-      <div class="section">
-        <div class="section-title">Overige gebeurtenissen &amp; vermeldingen</div>
-        ${otherEventsHtml}
-      </div>
-    ` : ""}
-
-    ${p.notes ? `
-      <div class="section">
-        <div class="section-title">Notities</div>
-        <div class="notes-box">${escapeHtml(p.notes)}</div>
-      </div>
-    ` : ""}
-
-    <div class="section">
-      <div class="section-title">Bronverwijzingen (${(p.sources || []).length})</div>
-      ${renderSourceList(p.sources)}
+    <div class="sb-section">
+      <div class="sb-section-label">Kinderen (${childrenEdges.length})</div>
+      ${childrenHtml || `<div style="font-size:11.5px;color:#94a3b8;font-style:italic;">Geen kinderen gedocumenteerd.</div>`}
     </div>
   `;
+}
 
-  const focusBtn = document.getElementById("sidebar-set-focus");
-  if (focusBtn) {
-    focusBtn.addEventListener("click", () => {
-      setFocusPerson(pid, true);
-      selectPerson(pid, true);
-    });
+function renderSidebarForCurrentSelection() {
+  if (state.selectedType === "edge" && state.selectedId) {
+    renderEdgeSidebar(state.selectedId);
+  } else {
+    const pid = (state.selectedId && DATA.persons[state.selectedId]) ? state.selectedId : state.focusId;
+    renderPersonSidebar(pid);
   }
-  const canvasBtn = document.getElementById("sidebar-show-canvas");
-  if (canvasBtn) {
-    canvasBtn.addEventListener("click", () => {
-      setViewMode("canvas", true);
-      focusPerson(pid);
-    });
-  }
+}
+
+function renderPersonSidebar(pid) {
+  const p = DATA.persons[pid];
+  if (!p) return;
+
+  const isl = DATA.islands.find(i => i.id === p.island);
+
+  document.getElementById("sidebar-title").textContent = p.full_name || p.display_name;
+  document.getElementById("sidebar-subtitle").textContent = p.id;
+
+  const metaRow = document.getElementById("sidebar-meta-row");
+  metaRow.innerHTML = `
+    ${isl ? `<span class="badge badge-island"><span class="island-dot" style="background:${isl.accent};width:6px;height:6px;"></span> ${escapeHtml(isl.short_label || isl.title)}</span>` : ""}
+    ${statusBadge(p.evidence_status, false)}
+    ${p.living ? `<span class="badge" style="background:#fef3c7;color:#92400e;">🔒 Levend</span>` : ""}
+  `;
+
+  const actionsRow = document.getElementById("sidebar-actions");
+  actionsRow.innerHTML = `
+    <button class="sidebar-action-btn primary" id="sb-act-focus">Focus in stamboom</button>
+    <button class="sidebar-action-btn" id="sb-act-canvas">Toon op kaart</button>
+  `;
+  document.getElementById("sb-act-focus").addEventListener("click", () => {
+    setFocusPerson(pid, true);
+    selectPerson(pid, true);
+  });
+  document.getElementById("sb-act-canvas").addEventListener("click", () => {
+    setViewMode("canvas", true);
+    focusPerson(pid);
+  });
+
+  document.getElementById("sidebar-footer").classList.remove("hidden");
+  updateSidebarTabButtons();
+
+  const body = document.getElementById("sidebar-body");
+  body.innerHTML = state.sidebarTab === "family"
+    ? buildFamilyTabHtml(p)
+    : buildIndividualTabHtml(p);
 
   body.querySelectorAll("[data-jump]").forEach(btn => {
     btn.addEventListener("click", () => focusPerson(btn.getAttribute("data-jump")));
   });
-
-  document.getElementById("sidebar").classList.add("open");
 }
 
-function selectEdge(edgeId) {
-  state.selectedType = "edge";
-  state.selectedId = edgeId;
-  renderGraph();
-
+function renderEdgeSidebar(edgeId) {
   const e = DATA.edges.find(x => x.id === edgeId);
   if (!e) return;
 
   const p1 = DATA.persons[e.source];
   const p2 = DATA.persons[e.target];
-
-  // Check if this parent_child edge also has a paired co-parent (shared couple child)
   const coParentEdges = e.edge_type === "parent_child"
     ? DATA.edges.filter(x => x.edge_type === "parent_child" && x.target === e.target && x.source !== e.source && spouseEdgeByPair[`${e.source}__${x.source}`])
     : [];
@@ -3857,12 +4253,19 @@ function selectEdge(edgeId) {
     ? "Huwelijk / Partnerrelatie (∞)"
     : e.edge_type === "parent_child"
       ? (coParent ? "Ouderpaar → Kind" : (e.role === "father" ? "Vader → Kind" : e.role === "mother" ? "Moeder → Kind" : "Ouder → Kind"))
-      : "Identiteits- / bronconflict";
+      : "Relatie / Claim";
 
   document.getElementById("sidebar-title").textContent = typeLabel;
   document.getElementById("sidebar-subtitle").textContent = coParent
     ? `${e.source} ∞ ${coParent.id} → ${e.target}`
     : `${e.source} ${e.edge_type === "spouse" ? "∞" : "↔"} ${e.target}`;
+
+  document.getElementById("sidebar-meta-row").innerHTML = `
+    ${statusBadge(e.status, false)}
+    ${e.cross_island ? `<span class="badge badge-island">Tussen eilanden</span>` : ""}
+  `;
+  document.getElementById("sidebar-actions").innerHTML = "";
+  document.getElementById("sidebar-footer").classList.add("hidden");
 
   const mergedEdgeSources = [...(e.sources || [])];
   if (coParentEdges.length) {
@@ -3875,80 +4278,64 @@ function selectEdge(edgeId) {
 
   const body = document.getElementById("sidebar-body");
   body.innerHTML = `
-    <div class="section">
-      <div class="section-title">Status van deze verbinding</div>
-      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-        ${statusBadge(e.status)}
-        ${e.edge_type === "spouse" ? `<span class="badge" style="background:#f3e8ff;color:#6b21a8;">∞ Huwelijk / Partner</span>` : ""}
-        ${e.cross_island ? `<span class="badge" style="background:#f1f5f9;color:#334155;">Verbinding tussen eilanden</span>` : ""}
-      </div>
-    </div>
-
-    <div class="section">
-      <div class="section-title">Verbonden personen</div>
-      <div>
-        <button class="person-link" data-jump="${escapeHtml(e.source)}">${escapeHtml(p1 ? p1.display_name : e.source)}</button>
-        ${coParent ? `<span style="color:#7c3aed;font-weight:700;margin:0 4px;">∞</span><button class="person-link" data-jump="${escapeHtml(coParent.id)}">${escapeHtml(coParent.display_name)}</button>` : ""}
-        <span style="color:#64748b;margin:0 4px;">${e.edge_type === "parent_child" ? "→" : e.edge_type === "spouse" ? "∞" : "↔"}</span>
-        <button class="person-link" data-jump="${escapeHtml(e.target)}">${escapeHtml(p2 ? p2.display_name : e.target)}</button>
-      </div>
+    <div class="sb-section">
+      <div class="sb-section-label">Verbonden personen</div>
+      ${p1 ? `<button class="fam-card" data-jump="${escapeHtml(p1.id)}">${miniAvatarHtml(p1.sex, p1.evidence_status)}<div class="fam-info"><div class="fam-name">${escapeHtml(p1.display_name)}</div><div class="fam-sub">${escapeHtml(p1.date_summary)}</div></div></button>` : ""}
+      ${coParent ? `<button class="fam-card" data-jump="${escapeHtml(coParent.id)}">${miniAvatarHtml(coParent.sex, coParent.evidence_status)}<div class="fam-info"><div class="fam-role">Partner</div><div class="fam-name">${escapeHtml(coParent.display_name)}</div><div class="fam-sub">${escapeHtml(coParent.date_summary)}</div></div></button>` : ""}
+      ${p2 ? `<button class="fam-card" data-jump="${escapeHtml(p2.id)}">${miniAvatarHtml(p2.sex, p2.evidence_status)}<div class="fam-info"><div class="fam-name">${escapeHtml(p2.display_name)}</div><div class="fam-sub">${escapeHtml(p2.date_summary)}</div></div></button>` : ""}
     </div>
 
     ${e.claim_id ? `
-      <div class="section">
-        <div class="section-title">Gekoppelde claim &amp; concurrerende posities</div>
+      <div class="sb-section">
+        <div class="sb-section-label">Gekoppelde claim &amp; posities</div>
         ${renderClaimCard(e.claim_id)}
       </div>
     ` : ""}
 
-    <div class="section">
-      <div class="section-title">Bronverwijzingen bij deze relatie</div>
-      ${renderSourceList(mergedEdgeSources)}
+    <div class="sb-section">
+      <div class="notes-panel">
+        <div class="notes-panel-header">
+          <span>Bronverwijzingen</span>
+          <span style="font-size:10.5px;font-weight:500;opacity:0.9;">${mergedEdgeSources.length}</span>
+        </div>
+        <div class="notes-panel-body">
+          ${renderSourceList(mergedEdgeSources)}
+        </div>
+      </div>
     </div>
   `;
-
-  const focusBtn = document.getElementById("sidebar-set-focus");
-  if (focusBtn) {
-    focusBtn.addEventListener("click", () => {
-      setFocusPerson(pid, true);
-      selectPerson(pid, true);
-    });
-  }
-  const canvasBtn = document.getElementById("sidebar-show-canvas");
-  if (canvasBtn) {
-    canvasBtn.addEventListener("click", () => {
-      setViewMode("canvas", true);
-      focusPerson(pid);
-    });
-  }
 
   body.querySelectorAll("[data-jump]").forEach(btn => {
     btn.addEventListener("click", () => focusPerson(btn.getAttribute("data-jump")));
   });
-
-  document.getElementById("sidebar").classList.add("open");
 }
 
-function closeSidebar() {
-  document.getElementById("sidebar").classList.remove("open");
-  state.selectedType = null;
-  state.selectedId = null;
-  renderGraph();
+function selectPerson(pid, skipRender = false) {
+  state.selectedType = "person";
+  state.selectedId = pid;
+  if (!skipRender) renderActiveView();
+  renderPersonSidebar(pid);
 }
 
-// Pan & Zoom interactions
+function selectEdge(edgeId) {
+  state.selectedType = "edge";
+  state.selectedId = edgeId;
+  renderActiveView();
+  renderEdgeSidebar(edgeId);
+  if (!state.sidebarOpen) toggleSidebar(true);
+}
+
+// ===== Pan & Zoom =====
 function initPanZoom() {
   const container = document.getElementById("canvas-container");
   let dragging = false;
-  let dragged = false;
   let startX = 0, startY = 0;
   let origX = 0, origY = 0;
 
   container.addEventListener("mousedown", ev => {
     if (ev.button !== 0) return;
-    if (ev.target.closest(".focus-bar")) return;
+    if (ev.target.closest(".focus-bar") || ev.target.closest(".floating-tools")) return;
     dragging = true;
-    dragged = false;
     startX = ev.clientX;
     startY = ev.clientY;
     origX = state.transform.x;
@@ -3958,11 +4345,8 @@ function initPanZoom() {
 
   window.addEventListener("mousemove", ev => {
     if (!dragging) return;
-    const dx = ev.clientX - startX;
-    const dy = ev.clientY - startY;
-    if (Math.abs(dx) > 4 || Math.abs(dy) > 4) dragged = true;
-    state.transform.x = origX + dx;
-    state.transform.y = origY + dy;
+    state.transform.x = origX + (ev.clientX - startX);
+    state.transform.y = origY + (ev.clientY - startY);
     applyTransform();
   });
 
@@ -3986,13 +4370,8 @@ function initPanZoom() {
     applyTransform();
   }, { passive: false });
 
-  container.addEventListener("click", ev => {
-    if (dragged) { dragged = false; return; }
-    if (ev.target.closest(".focus-bar")) return;
-    closeSidebar();
-  });
+  // Note: Clicking empty canvas intentionally does NOT auto-close the side panel!
 
-  // Touch pan support
   let touchId = null;
   container.addEventListener("touchstart", ev => {
     if (ev.touches.length === 1) {
@@ -4013,7 +4392,7 @@ function initPanZoom() {
   container.addEventListener("touchend", () => { touchId = null; });
 }
 
-// Search interactions
+// ===== Search =====
 function initSearch() {
   const input = document.getElementById("search-input");
   const clearBtn = document.getElementById("search-clear");
@@ -4028,24 +4407,24 @@ function initSearch() {
     if (!q) {
       resultsEl.classList.remove("open");
       resultsEl.innerHTML = "";
-      renderGraph();
+      renderActiveView();
       return;
     }
 
     const matches = Object.values(DATA.persons).filter(p => p.search_text.includes(q));
     matches.forEach(m => state.matchedPersonIds.add(m.id));
-    renderGraph();
+    renderActiveView();
 
     if (!matches.length) {
       resultsEl.innerHTML = `<div class="search-item"><span class="search-item-meta">Geen resultaten voor “${escapeHtml(input.value)}”</span></div>`;
     } else {
-      resultsEl.innerHTML = matches.map(m => `
+      resultsEl.innerHTML = matches.slice(0, 60).map(m => `
         <div class="search-item" data-pid="${escapeHtml(m.id)}">
           <div>
             <div class="search-item-name">${escapeHtml(m.display_name)}</div>
             <div class="search-item-meta">${escapeHtml(m.date_summary)} · ${escapeHtml(m.gen_label)}</div>
           </div>
-          ${m.has_conflict ? `<span class="badge badge-conflict">Conflict</span>` : ""}
+          ${statusBadge(m.evidence_status, true)}
         </div>
       `).join("");
       resultsEl.querySelectorAll("[data-pid]").forEach(item => {
@@ -4079,10 +4458,24 @@ function initSearch() {
   });
 }
 
+// ===== Controls & Init =====
 function initControls() {
-  document.getElementById("sidebar-close").addEventListener("click", closeSidebar);
+  document.getElementById("btn-toggle-sidebar").addEventListener("click", () => toggleSidebar());
+  document.getElementById("sidebar-divider-tab").addEventListener("click", () => toggleSidebar());
 
-  // Mode tab switches
+  // Sidebar bottom tabs: Individual | Family
+  document.querySelectorAll(".sidebar-tab-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const t = btn.getAttribute("data-sbtab");
+      if (t && t !== state.sidebarTab) {
+        state.sidebarTab = t;
+        updateSidebarTabButtons();
+        renderSidebarForCurrentSelection();
+      }
+    });
+  });
+
+  // Main view mode tabs: Stamboom | Lijst | Volledige kaart
   document.querySelectorAll(".mode-tab").forEach(btn => {
     btn.addEventListener("click", () => {
       const m = btn.getAttribute("data-mode");
@@ -4098,7 +4491,8 @@ function initControls() {
     selectPerson(prev, true);
   });
 
-  document.getElementById("btn-fit").addEventListener("click", () => fitToView(1.05, 0.18));
+  // Floating canvas controls
+  document.getElementById("btn-fit").addEventListener("click", () => fitToView(1.02, 0.18));
   document.getElementById("btn-zoom-in").addEventListener("click", () => {
     state.transform.k = Math.min(2.4, state.transform.k * 1.2);
     applyTransform();
@@ -4108,33 +4502,32 @@ function initControls() {
     applyTransform();
   });
   document.getElementById("btn-expand-all").addEventListener("click", () => {
-    if (state.viewMode === "list") {
-      state.listCollapsed.clear();
-      state.listCollapsedIslands.clear();
-      renderListView();
-    } else {
-      state.collapsed.clear();
-      renderCanvasView();
-    }
+    state.collapsed.clear();
+    renderCanvasView();
   });
   document.getElementById("btn-collapse-all").addEventListener("click", () => {
-    if (state.viewMode === "list") {
-      Object.keys(DATA.persons).forEach(pid => {
-        if ((childrenByParent[pid] || []).length > 0 && (nonConflictParentsByChild[pid] || []).length > 0) {
-          state.listCollapsed.add(pid);
-        }
-      });
-      renderListView();
-    } else {
-      // Collapse sub-branches from gen >= 4 on Canvas for crisp overview
-      state.collapsed.clear();
-      Object.values(DATA.persons).forEach(p => {
-        if (!p.is_spouse_node && (childrenByParent[p.id] || []).length > 0 && (nonConflictParentsByChild[p.id] || []).length === 0) {
-          state.collapsed.add(p.id);
-        }
-      });
-      renderCanvasView();
-    }
+    state.collapsed.clear();
+    Object.values(DATA.persons).forEach(p => {
+      if (!p.is_spouse_node && (childrenByParent[p.id] || []).length > 0 && (nonConflictParentsByChild[p.id] || []).length === 0) {
+        state.collapsed.add(p.id);
+      }
+    });
+    renderCanvasView();
+  });
+
+  // List view expand/collapse buttons
+  document.getElementById("list-expand-all").addEventListener("click", () => {
+    state.listCollapsed.clear();
+    state.listCollapsedIslands.clear();
+    renderListView();
+  });
+  document.getElementById("list-collapse-all").addEventListener("click", () => {
+    Object.keys(DATA.persons).forEach(pid => {
+      if ((childrenByParent[pid] || []).length > 0 && (nonConflictParentsByChild[pid] || []).length > 0) {
+        state.listCollapsed.add(pid);
+      }
+    });
+    renderListView();
   });
 }
 
@@ -4143,19 +4536,22 @@ function init() {
   const nSources = Object.keys(DATA.sources).length;
   const nConflicts = Object.values(DATA.claims).filter(c => c.status === "conflict").length;
   const privTag = DATA.privacy_mode === "private_local"
-    ? " · 🔒 Privé-build (incl. levende personen)"
-    : (DATA.privacy_mode === "public_anonymized" ? " · Privé geanonimiseerd" : "");
+    ? " · 🔒 Privé"
+    : (DATA.privacy_mode === "public_anonymized" ? " · Geanonimiseerd" : "");
   document.getElementById("meta-summary").textContent =
-    `${nPersons} personen · ${DATA.islands.length} eilanden · ${nSources} bronnen · ${nConflicts} open conflicten · gegenereerd ${DATA.generated_at}${privTag}`;
+    `${nPersons} personen · ${nSources} bronnen · ${nConflicts} conflicten${privTag}`;
 
   renderLegend();
   renderIslandNav();
   initDefaultCanvasCollapse();
   state.canvasInitialized = true;
+  applySidebarOpenState();
   initPanZoom();
   initSearch();
   initControls();
   setViewMode("focus", false);
+  // Immediately populate right sidebar with the default focus person
+  renderPersonSidebar(state.focusId);
 }
 
 window.addEventListener("resize", () => applyTransform());
