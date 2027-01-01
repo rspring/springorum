@@ -38,6 +38,8 @@ sources:
   location: INDI @I0319@ (samengevoegd GEDCOM-record I/IV; zie notes)
 - source_id: hoefken_vol2_1700_1800
   location: 'PDF 60 / gedrukt p. 54 (Anhang I, zoon I: Bernhard Diedrich 1731–29.7.1797)'
+- source_id: stammtafel_springorum_1901
+  location: 'PDF 10, nr. 1: Bernhard Diedrich Springorum *1731, †29.7.1797'
 spouses:
 - name: Anna Clara Katharina Bothe
   person_id: anna_clara_katharina_bothe_1751

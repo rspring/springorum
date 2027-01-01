@@ -12,5 +12,10 @@ status: secondary_only
 sources:
 - source_id: hoefken_vol2_1700_1800
   location: PDF 60 & 64 / gedrukt pp. 54 & 58 (Anhang I, zoon VI)
-notes: Doopdatum (get.) volgens Höfken II. Vervangt het GEDCOM-geboortejaar 1760 (evt_birth_johann_david_springorum_1760,
-  verwijderd).
+- source_id: stammtafel_springorum_1901
+  location: PDF 11, nr. 10 (afwijkende lezing gt. 10.6.1757)
+notes: >-
+  Doopdatum volgens Höfken II is 16.6.1757; de Stammtafel ca. 1901 leest 10.6.1757. Beide bronnen zijn
+  secundair en er is geen primaire doopscan aanwezig. Het event blijft daarom secondary_only; beide lezingen
+  zijn bewaard in clm_david_heinrich_doopdatum_1757. De datum vervangt het GEDCOM-geboortejaar 1760 niet
+  als primaire correctie.

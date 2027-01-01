@@ -6,13 +6,15 @@ statement: "Chronologie van de Bochumer primissarius Johann: secundair 1635–16
 status: conflict
 backlog_ref: RB-007
 positions:
-- label: "Höfken I + Darpe II-B — Johann 1635–1668; Jodocus 1671–1678"
+- label: "Höfken I + Darpe II-B + Stammtafel ca. 1901 — Johann 1635–1668; Jodocus 1671–1678"
   assertion: "De secundaire primissariuslijsten laten Johann in 1668 eindigen en noemen Jodocus als opvolger in 1671–1678."
   evidence:
   - source_id: hoefken_1932_vol1
     location: "PDF 33–35 / gedrukt pp. 20–22"
   - source_id: darpe_2b_bochum
     location: "PDF 54 / gedrukt p. 275"
+  - source_id: stammtafel_springorum_1901
+    location: "PDF 8, koptekst: 'Johann Spr. 1635–1668 kath. Geistlicher (Primissar) zu Bochum; Jodokus Spr. ebenso 1671–1678'"
 - label: "Primaire Marienborn-instrumenten — Johann nog in 1670/1671 en overleden vóór uitreiking van de akte uit 1682"
   assertion: "De lehnbrief en het revers noemen Johannem/Johannes Springorum als primissarius/vicarius te Bochum in november 1670/1671; de lehnbrief van 1682 noemt hem posthuum. Jodocus wordt niet betrouwbaar genoemd en 'Melchior ...' is niet geïdentificeerd."
   evidence:

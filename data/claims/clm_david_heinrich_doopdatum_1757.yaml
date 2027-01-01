@@ -1,0 +1,23 @@
+id: clm_david_heinrich_doopdatum_1757
+claim_type: date
+subject_id: johann_david_springorum_1760
+related_id: null
+statement: >-
+  Doopdatum van David Heinrich Springorum: 10 juni 1757 volgens de Stammtafel ca. 1901 versus
+  16 juni 1757 volgens Höfken II. Beide lezingen zijn secundair; er is geen primaire doopscan aanwezig.
+status: conflict
+backlog_ref: RB-005
+positions:
+- label: Stammtafel ca. 1901 — 10 juni 1757
+  assertion: "PDF 11 vermeldt bij nr. 10 David Heinrich Springorum letterlijk 'gt. 10. 6. 1757'."
+  evidence:
+  - source_id: stammtafel_springorum_1901
+    location: PDF 11, kinderenreeks nr. 10 (visueel gelezen)
+- label: Höfken II — 16 juni 1757
+  assertion: "Höfken II geeft David Heinrich als zesde zoon van Bernhard Friedrich met doopdatum 16 juni 1757."
+  evidence:
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 60 en 64 / gedrukt pp. 54 en 58 (Anhang I, zoon VI)
+resolution_criteria: >-
+  Raadpleeg het primaire doopregister van Unna voor juni 1757 en controleer dag, maand en identiteit
+  rechtstreeks. Tot die tijd blijft het bestaande doopevent secondary_only en worden beide lezingen bewaard.

@@ -25,6 +25,8 @@ parents:
   - source_id: hoefken_vol2_1700_1800
     location: 'PDF 60 & 64 / gedrukt pp. 54 & 58 (Anhang I, zoon VI: David Heinrich, 6e zoon uit 2e huwelijk 1751
       met Katharina Vollmer)'
+  - source_id: stammtafel_springorum_1901
+    location: 'PDF 7 en 10–11: Bernhard Diedrich (Friedrich) 1693 en kinderenreeks met David Heinrich als nr. 10'
   - source_id: gedcom_springorum_2026
     location: INDI @I0271@ (GEDCOM koppelde aan Bernhard Gottfried 1740 via FAMC @F0173@ — verworpen)
 spouses:
@@ -37,6 +39,8 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0271@
+- source_id: stammtafel_springorum_1901
+  location: 'PDF 11, nr. 10: David Heinrich Springorum gt. 10.6.1757 (afwijkend van Höfken II)'
 - source_id: scan_proclamatie_johann_david_wuesterfeld_1779
   location: "Derde proclamatie, 29 mei 1779 ('Joh: Dav: Springorum' en 'Bernh: Springorum in Unna als Vater')"
 - source_id: hoefken_vol2_1700_1800
@@ -49,4 +53,6 @@ notes: "HERKOPPELD (Höfken II Batch 5, 2B-3): GEDCOM INDI @I0271@ noemde 'Johan
   behouden. De primaire scan van 29 mei 1779 bewijst de derde proclamatie met Maria Catharina
   Wüstenfeld en noemt 'Bernh: Springorum in Unna als Vater', maar identificeert niet eenduidig de
   bestaande vader-ID; die relatie blijft daarom secondary_only. Höfken vermeldt 29 maart 1779 en
-  GEDCOM Wipperfeld; de eigenlijke huwelijksvoltrekking blijft secondary_only. De doopscan van 15 augustus 1779 bevestigt vervolgens het ouderschap met Maria Catharina Wüsterfeld over Johann Peter David; Wupperfeld is woonparochie, niet noodzakelijk doopplaats."
+  GEDCOM Wipperfeld; de eigenlijke huwelijksvoltrekking blijft secondary_only. De doopscan van 15 augustus 1779 bevestigt vervolgens het ouderschap met Maria Catharina Wüsterfeld over Johann Peter David; Wupperfeld is woonparochie, niet noodzakelijk doopplaats. De Stammtafel ondersteunt de plaatsing bij
+  Bernhard Friedrich, maar geeft doop 10.6.1757 tegenover Höfken II 16.6.1757; zie
+  clm_david_heinrich_doopdatum_1757. Beide datumlezingen blijven secundair."

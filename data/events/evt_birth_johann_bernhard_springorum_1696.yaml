@@ -12,6 +12,8 @@ status: proven_primary
 sources:
 - source_id: scan_grabplatte_brenschede_springorum_1778
   location: "Gezamenlijk grafschrift Springorum–Brenschede, naam-/geboorteveld Johann Bernhard"
+- source_id: stammtafel_springorum_1901
+  location: 'PDF 6: Johann Bernhard Springorum *1696 in Wickede (alleen jaar, geen exacte dag)'
 - source_id: gedcom_springorum_2026
   location: "INDI @I0183@ (BIRT: 19 MAY 1696 — afwijkende secundaire lezing)"
 - source_id: hoefken_1932_vol1
@@ -19,4 +21,5 @@ sources:
 notes: "De primaire grafschriftregistratie geeft 4 februari 1695 en wint van de secundaire lezing
   19 mei 1696 uit GEDCOM/Höfken. Die laatste datum en de plaats Wickede blijven hier als alternatieve
   lezing behouden. De historische id-suffix 1696 wordt niet gewijzigd; de gestructureerde geboorte-
-  datum en active_period worden wel gecorrigeerd. Er is geen afzonderlijke doopdatum afgeleid."
+  datum en active_period worden wel gecorrigeerd. De Stammtafel PDF 6 geeft alleen *1696 en verandert
+  deze primair gestuurde correctie niet. Er is geen afzonderlijke doopdatum afgeleid."

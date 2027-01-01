@@ -217,26 +217,42 @@ items:
     related_persons:
       - johannes_springorum_1625
       - johann_heinrich_springorum_kirchende
-    related_claims: []
+      - bernhard_diedrich_springorum_1731
+      - bernhard_diedrich_springorum_1747
+      - bernhard_friedrich_springorum_1693
+      - thomas_melchior_springorum_1736
+      - bernhard_thomas_springorum_1767
+      - marie_kuppers_1770
+      - johann_david_springorum_1760
+    related_claims:
+      - clm_david_heinrich_doopdatum_1757
     summary: >
       Twee ernstige stamboomfouten op de Zuid-Afrika-pagina's van springorum.nl tegenover Höfken II:
       (1) Karl Christian Wilhelm (1857–1911) wordt daar Carl Hermann Wilhelm genoemd en gekoppeld
       aan zijn oom Wilhelm August Hermann (1830–1909) i.p.v. vader Karl Hermann Wilhelm (1824–1895)
       & Amalie Philippine Schuberg; (2) de Unna/Schwelm-tak loopt foutief via de ongehuwde Johann
       Georg (1664–1706) en Bernhard Gottfried (1740) i.p.v. Johann Heinrich -> Bernhard Friedrich
-      (1693) -> David Heinrich (1757) -> Johann Abraham / Johann Peter Kaspar.
+      (1693) -> David Heinrich (1757) -> Johann Abraham / Johann Peter Kaspar. De Stammtafel ca. 1901
+      (PDF 7, 10–11 en 13–14) is visueel geaudit en ondersteunt de splitsing Bernhard Diedrich 1731/1747,
+      de tussengeneratie Bernhard Thomas 1767–1838 en de plaatsing van David Heinrich bij Bernhard Friedrich.
+      PDF 14 vermeldt bovendien expliciet Maria Küppers aus Krefeld als echtgenote van Bernhard Thomas.
     conflicts_or_gaps:
       - "Naam & ouders Carl (1857–1911) botsen met Höfken II PDF 57–59 / pp. 51–53."
       - "Migratiejaar 1875 (Höfken II) vs. passagierslijst Gascon 6 okt. 1893 (gezinsoverkomst)."
       - "Johann Georg (1664–1706) bleef ongehuwd (Höfken II p. 6) en kan niet de vader van Bernhard Friedrich zijn."
       - "David Heinrich (1757–1806) wordt op de website overgeslagen en vervangen door 'Johann David (1760)'."
+      - "OPEN (Stammtafel versus Höfken II): doop David Heinrich 10.6.1757 versus 16.6.1757; beide lezingen zijn secundair en er is geen primaire doopscan. Zie clm_david_heinrich_doopdatum_1757."
+      - "ONDERSTEUNEND (Maria Küppers): Stammtafel PDF 14 noemt haar uitdrukkelijk als echtgenote van Bernhard Thomas (secondary_only). De moederschapsrelaties blijven hypothesis; de oude GEDCOM-koppeling aan Thomas Melchior is eveneens hypothesis."
     local_sources_checked:
       - "hoefken_vol2_1700_1800 (PDF 12–14, 57–64 / pp. 6–8, 51–58)"
+      - "stammtafel_springorum_1901 (PDF 7, 10–11 en 13–14; Unna-correcties en Maria Küppers aus Krefeld; zie research/notes/stammtafel_1901_audit.md)"
     external_sources_needed:
       - "Geboorteakte Düsseldorf 16 maart 1857 (Karl Christian Wilhelm Springorum)"
       - "Kerkregisters Unna/Schwelm (1757–1853) en Zuid-Afrikaanse immigratie-/huwelijksakten"
+      - "Primair doopregister Unna juni 1757 voor David Heinrich (10 versus 16 juni) en Krefeldse huwelijks-/gezinsakten voor Bernhard Thomas × Maria Küppers en het moederschap"
     next_actions:
-      - "Voeg de Herdecke- en Unna/Schwelm-personen toe aan data/persons/ volgens Höfken II met status secondary_only."
+      - "Behoud de reeds opgenomen Herdecke- en Unna/Schwelm-personen op secondary_only en verifieer gericht; importeer geen nieuwe secundaire zijtakken in bulk."
+      - "Beslecht de doopdatum van David Heinrich via het primaire Unna-register en verifieer het huwelijk en moederschap van Maria Küppers via Krefeldse akten; de Stammtafel alleen is daarvoor onvoldoende."
       - "Verifieer de geboorteakte van 16 maart 1857 (Düsseldorf) om de correctie primair te staven."
     acceptance_criteria: >
       Gecorrigeerde Herdecke- en Unna/Schwelm-ketens in data/ en primaire bevestiging van de
@@ -294,9 +310,11 @@ items:
       november 1670/1671; een lehnbrief van 1682 vermeldt hem posthuum. Hiervoor is een afzonderlijke
       losse persoon johann_springorum_primissarius_bochum aangemaakt. Er is geen merge met Pastor
       Johannes (1625) of een andere bestaande Johannes. Höfken I en Darpe II-B geven secundair
-      Johann 1635–1668 gevolgd door Jodocus 1671–1678.
+      Johann 1635–1668 gevolgd door Jodocus 1671–1678. De Stammtafel ca. 1901 (PDF 8) herhaalt deze
+      secundaire chronologie in de koptekst, maar vormt geen onafhankelijk primair bewijs.
     conflicts_or_gaps:
       - "OPEN CONFLICT (clm_johann_primissarius_bochum_chronology): primaire vermeldingen in november 1670/1671 versus de secundaire beëindiging in 1668 en opvolging door Jodocus in 1671–1678."
+      - "De Stammtafel PDF 8 ondersteunt alleen de secundaire positie Johann 1635–1668/Jodokus 1671–1678 en beslecht het primaire conflict niet."
       - "ONZEKER JAARTAL: de bestandsnaam van de eerste lehnbrief zegt 1670, terwijl de slotregel november 1671 lijkt; het revers heeft 19 november maar geen betrouwbaar leesbaar jaartal."
       - "D 114u en de nrs. 73–75 zijn niet zichtbaar op de scans. Nr. 73 (1667) is niet aantoonbaar aanwezig; nrs. 74 en 75 zijn alleen waarschijnlijke kandidaten en geen geverifieerde signaturen."
       - "De akte van 1682 bewijst uitsluitend dat Johann vóór uitreiking overleden was; zij geeft geen exacte sterf- of begraafdatum in 1682."
@@ -304,6 +322,7 @@ items:
     local_sources_checked:
       - "hoefken_1932_vol1 (PDF 33–35 / pp. 20–22)"
       - "darpe_2b_bochum (PDF 54 / p. 275)"
+      - "stammtafel_springorum_1901 (PDF 8, koptekst primissarii; secundaire herhaling)"
       - "scan_lehnbrief_johann_primissarius_mersche_1670_1671 (lehnbrief aan Johannem Springorum; datum unknown)"
       - "scan_revers_johann_primissarius_mersche_1670_1671 (eigen revers, 19 november; jaar unknown)"
       - "scan_lehnbrief_mersche_melchior_1682 (posthume vermelding; w-kloster-marienborn-urk-075-3599x2291_orig.png is duplicaat/alternatieve bewerking)"

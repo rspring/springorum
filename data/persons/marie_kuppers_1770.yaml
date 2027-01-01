@@ -2,16 +2,18 @@ id: marie_kuppers_1770
 names:
   given: Marie
   surname: Küppers
-  variants: []
+  variants:
+  - Maria Küppers aus Krefeld
+  - Marie Küppers
 sex: female
 branch: dortmund_kirchende
 generation: null
 estimated_generation:
-  value: 4
+  value: 5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Thomas Melchior (Melcher) Springorum (generatie 4 t.o.v. Reinhard = 0); geen bloedverwant
-    van Reinhard.
+  basis: Aangetrouwde partner van Bernhard Thomas Springorum (generatie 5 t.o.v. Reinhard = 0) volgens de
+    secundaire Stammtafel; geen bloedverwant van Reinhard.
 active_period:
   first_mention: '1770'
   last_mention: '1795-07-05'
@@ -24,12 +26,25 @@ parents: []
 spouses:
 - name: Thomas Melchior (Melcher) Springorum
   person_id: thomas_melchior_springorum_1736
-  status: secondary_only
+  status: hypothesis
   sources:
   - source_id: gedcom_springorum_2026
-    location: FAM @F0169@
+    location: FAM @F0169@ (alleen GEDCOM; geen bewijs)
+  - source_id: stammtafel_springorum_1901
+    location: 'PDF 14: Marie wordt aan Bernhard Thomas gekoppeld, niet aan Thomas Melchior'
+- name: Bernhard Thomas Springorum
+  person_id: bernhard_thomas_springorum_1767
+  status: secondary_only
+  sources:
+  - source_id: stammtafel_springorum_1901
+    location: "PDF 14: 'h.: Maria Küppers aus Krefeld' bij Bernhard Thomas"
 sources:
+- source_id: stammtafel_springorum_1901
+  location: "PDF 14: 'Maria Küppers aus Krefeld' als echtgenote van Bernhard Thomas"
 - source_id: gedcom_springorum_2026
   location: INDI @I0388@
-notes: Overgenomen uit GEDCOM (@I0388@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+notes: >-
+  De Stammtafel ca. 1901 vermeldt expliciet Maria Küppers aus Krefeld als echtgenote van Bernhard Thomas;
+  die partnerrelatie is secondary_only. De oudere GEDCOM-koppeling aan Thomas Melchior is gedegradeerd tot
+  hypothesis omdat een gebruikersstamboom geen bewijs is en de Stammtafel een andere partner noemt. Haar
+  moederschap van Friedrich, Wilhelm en Johann Heinrich blijft afzonderlijk hypothesis.

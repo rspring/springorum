@@ -38,10 +38,12 @@ spouses:
     location: FAM @F0170@
 - name: Marie Küppers
   person_id: marie_kuppers_1770
-  status: secondary_only
+  status: hypothesis
   sources:
   - source_id: gedcom_springorum_2026
-    location: FAM @F0169@
+    location: FAM @F0169@ (alleen GEDCOM; geen bewijs)
+  - source_id: stammtafel_springorum_1901
+    location: 'PDF 14: Marie wordt aan zoon Bernhard Thomas gekoppeld, niet aan Thomas Melchior'
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0264@
@@ -49,4 +51,5 @@ notes: 'Overgenomen uit GEDCOM (@I0264@) als Categorie 1 historische kandidaat (
   Primaire verificatie nog vereist. Höfken II pp. 54–56: echtgenote Anna Maria Düllmann (1742–13.10.1804); oudste
   zoon Bernhard Thomas (1767–1838) is toegevoegd (bernhard_thomas_springorum_1767). De GEDCOM-kinderen Friedrich
   1798, Johann Heinrich 1795 en Wilhelm 1803 (FAM @F0169@ × Marie Küppers) zijn volgens Höfken II kleinzonen en
-  zijn herkoppeld naar Bernhard Thomas.'
+  zijn herkoppeld naar Bernhard Thomas. De Stammtafel PDF 14 noemt Marie Küppers uitdrukkelijk als
+  echtgenote van Bernhard Thomas; de oudere GEDCOM-partnerrelatie met Thomas Melchior is daarom hypothesis.'

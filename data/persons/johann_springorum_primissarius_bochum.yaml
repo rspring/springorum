@@ -34,6 +34,8 @@ sources:
   location: "Eigen revers 'Ich Johannes Springorum vicarius zu Bochum', 19 november, jaar onzeker"
 - source_id: scan_lehnbrief_mersche_melchior_1682
   location: "Posthume vermelding 'nach absterben ... Johannis Springorum Primissarii zu Bochum', 1682"
+- source_id: stammtafel_springorum_1901
+  location: 'PDF 8, koptekst: Johann 1635–1668 en Jodokus 1671–1678 (secundaire herhaling)'
 notes: "Afzonderlijke losse naamdrager voor de Bochumer primissarius/vicarius. De combinatie van naam,
   ambt, plaats en het goed 'die Mersche' ondersteunt de identiteit over de drie instrumenten, maar
   bewijst geen familieafstamming. Niet samengevoegd met johannes_springorum_1625 (Pastor Johannes te
@@ -41,4 +43,5 @@ notes: "Afzonderlijke losse naamdrager voor de Bochumer primissarius/vicarius. D
   secundair Johann 1635–1668 gevolgd door Jodocus 1671–1678; de primaire vermeldingen in 1670/1671
   en de posthume vermelding in een akte uit 1682 vormen een open chronologieconflict
   (clm_johann_primissarius_bochum_chronology).
-  Er is geen bewezen opvolging door Jodocus of Melchior en geen begraafdatum."
+  De Stammtafel PDF 8 herhaalt de secundaire jaartallen 1635–1668 en 1671–1678, maar lost het conflict
+  met de primaire instrumenten niet op. Er is geen bewezen opvolging door Jodocus of Melchior en geen begraafdatum."

@@ -23,6 +23,8 @@ parents:
   sources:
   - source_id: hoefken_vol2_1700_1800
     location: 'PDF 61–62 / gedrukt pp. 55–56 (Anhang I, II.1: Bernhard Thomas, oudste zoon van Thomas Melchior)'
+  - source_id: stammtafel_springorum_1901
+    location: 'PDF 11 en 14: Thomas Melchior in de Unna-kinderenreeks en Bernhard Thomas als nr. 2 met eigen nakomelingen'
 - person_id: jannae_mariae_duallman
   role: mother
   status: secondary_only
@@ -30,12 +32,22 @@ parents:
   sources:
   - source_id: hoefken_vol2_1700_1800
     location: 'PDF 61–62 / gedrukt pp. 55–56 (Anhang I: Thomas Melchior ∞ Anna Maria Düllmann, 1742–13.10.1804)'
-spouses: []
+spouses:
+- name: Maria Küppers aus Krefeld
+  person_id: marie_kuppers_1770
+  status: secondary_only
+  sources:
+  - source_id: stammtafel_springorum_1901
+    location: "PDF 14, Bernhard Thomas nr. 2: 'h.: Maria Küppers aus Krefeld'"
 sources:
+- source_id: stammtafel_springorum_1901
+  location: 'PDF 13–14: Bernhard Thomas 1767–1838, echtgenote Maria Küppers en nakomelingen'
 - source_id: hoefken_vol2_1700_1800
   location: 'PDF 61–62 / gedrukt pp. 55–56 (Anhang I, II.1: 3.10.1767–mei 1838, burger van Krefeld 24.6.1793)'
-notes: 'Nieuw opgenomen (Höfken II Batch 5, sectie 2B-2): ontbrekende tussengeneratie in GEDCOM. Bernhard Thomas
-  Springorum, geb. 3.10.1767, † mei 1838, burger van Krefeld op 24.6.1793, oudste zoon van Thomas Melchior × Anna
-  Maria Düllmann. Volgens Höfken II pp. 55–56 de vader van Friedrich (1800–1854), Wilhelm (1803–1852) en Johann
-  Heinrich (1805–1876). Echtgenote onbekend in Höfken II; GEDCOM koppelde de drie zonen rechtstreeks aan Thomas
-  Melchior × Marie Küppers (FAM @F0169@). Secundaire bron; primaire verificatie (Krefeld/Unna) nog vereist.'
+notes: >-
+  Ontbrekende tussengeneratie uit Höfken II Batch 5: Bernhard Thomas Springorum, geb. 3.10.1767, † mei 1838,
+  oudste zoon van Thomas Melchior × Anna Maria Düllmann en vader van Friedrich, Wilhelm en Johann Heinrich.
+  De Stammtafel bevestigt deze generatie en vermeldt op PDF 14 expliciet 'h.: Maria Küppers aus Krefeld'.
+  Het huwelijk is daarom secondary_only. Höfken II noemt geen echtgenote. De GEDCOM-koppeling van Marie
+  Küppers aan Thomas Melchior is slechts hypothesis; de moederschapsrelaties van de drie zonen blijven
+  eveneens hypothesis. Primaire verificatie (Krefeld/Unna) is nog vereist.

@@ -25,6 +25,8 @@ parents:
   - source_id: hoefken_vol2_1700_1800
     location: 'PDF 61–62 / gedrukt pp. 55–56 (Anhang I: zoon van Bernhard Thomas 1767–1838; GEDCOM koppelde aan
       grootvader Thomas Melchior)'
+  - source_id: stammtafel_springorum_1901
+    location: 'PDF 13–14: Bernhard Thomas met echtgenote Maria Küppers en eigen kinderenreeks'
 - person_id: marie_kuppers_1770
   role: mother
   status: hypothesis
@@ -34,6 +36,8 @@ parents:
   - source_id: hoefken_vol2_1700_1800
     location: 'Moederschap van Marie Küppers onbewezen: Höfken II noemt geen echtgenote van Bernhard Thomas; GEDCOM
       FAM @F0169@ koppelde haar aan Thomas Melchior'
+  - source_id: stammtafel_springorum_1901
+    location: 'PDF 14: Maria Küppers aus Krefeld als echtgenote van Bernhard Thomas; ondersteunend, geen primair moederschapsbewijs'
 spouses:
 - name: Anna Amalia Renckhoff
   person_id: anna_amalia_renckhoff_1815
@@ -47,5 +51,6 @@ sources:
 notes: 'Overgenomen uit GEDCOM (@I0389@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
   Primaire verificatie nog vereist. HERKOPPELD (Höfken II Batch 5, 2B-2): in GEDCOM @I0389@ zoon van Thomas Melchior
   (1736) × Marie Küppers (FAM @F0169@); volgens Höfken II pp. 55–56 kleinzoon van Thomas Melchior en zoon van Bernhard
-  Thomas (1767–1838). Moeder-koppeling blijft hypothese; Höfken II geeft afwijkende levensjaren (Friedrich 1800–1854,
+  Thomas (1767–1838). Moeder-koppeling blijft hypothese. De Stammtafel PDF 14 ondersteunt Marie Küppers als echtgenote van
+  Bernhard Thomas, maar is geen primair moederschapsbewijs; Höfken II geeft afwijkende levensjaren (Friedrich 1800–1854,
   Wilhelm 1803–1852, Johann Heinrich 1805–1876 vs. GEDCOM-datums).'
