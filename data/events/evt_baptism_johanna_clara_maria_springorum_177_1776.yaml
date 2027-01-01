@@ -8,7 +8,7 @@ date:
   date_end: null
   raw_text: JUN 1776
 place: Unna, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+status: unverified
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0369@ (CHR)

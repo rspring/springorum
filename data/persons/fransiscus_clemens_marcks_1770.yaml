@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Johanna Elisabeth Philippina Springorum
   person_id: johanna_elisabeth_philippina_springorum_1771
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0133@

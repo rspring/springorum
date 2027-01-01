@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Ruth Amalie Dorothea Springorum
   person_id: ruth_amalie_dorothea_springorum_1890
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0250@

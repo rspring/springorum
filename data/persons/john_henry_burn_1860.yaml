@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Maud Amelia Sybilla Springorum
   person_id: maud_amelia_sybilla_springorum_1885
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0251@

@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Friedrich Wilhelm Hermann Springorum
   person_id: friedrich_wilhelm_hermann_springorum_1865
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0244@

@@ -1,6 +1,6 @@
 # Project Springorum — Actueel Status- en Onderzoeksoverzicht
 
-- **Snapshot:** gecommitte `data/`, `research/` en viewer t/m `fcf3963`, na Batches A–N, de RB-001-modelupdates `ca5b30f`/`c7851e6` en de viewerfix `fcf3963`. De strikte validatie van deze gecommitte stand is voor deze STATUS-update opnieuw gedraaid; een afwijkende werkboomvalidator wordt in sectie 6 apart vermeld.
+- **Snapshot:** actuele **niet-gecommitte werkboom** bovenop `0ee304a`, na de GEDCOM-herclassificatie naar `legacy_import`/`unverified`, de schema- en validatorupdate en de viewerbuild met zichtbare relatie-bewijskracht. De strikte validatie van deze werkboom is opnieuw gedraaid; er is voor deze update geen commit gemaakt.
 - **Single Source of Truth:** `data/` (`persons/`, `events/`, `sources/`, `claims/`).
 - **Referentie-anker:** `reinhard_springorum_1593` (`generation: 0`).
 - **Onderzoeksbasis:** `research/research_backlog.yaml` (16 items) en `research/notes/primary_sources_audit.md` (502 bestanden, t/m Batch N en RB-001).
@@ -15,29 +15,32 @@
 | Entiteit | Totaal | Uitsplitsing |
 |---|---:|---|
 | **Personen** (`data/persons/`) | **554** | **551** niet als `living: true` gemarkeerd · **3** met `living: true` |
-| — *Generatie-ankering* | **554** | **250** met vaste `generation` t.o.v. Reinhard (0) · **304** met `estimated_generation` (± marge) |
-| **Gebeurtenissen** (`data/events/`) | **1.268** | **258** `proven_primary` · **1.003** `secondary_only` · **6** `hypothesis` · **1** `conflict` |
+| — *Generatie-ankering* | **554** | **44** met vaste `generation` t.o.v. Reinhard (0) · **510** met `estimated_generation` (± marge) |
+| **Gebeurtenissen** (`data/events/`) | **1.268** | **258** `proven_primary` · **245** `secondary_only` · **758** `unverified` · **6** `hypothesis` · **1** `conflict` |
 | — *Per event-type* | **1.268** | `birth`: 438 · `death`: 323 · `baptism`: 227 · `marriage`: 152 · `mention`: 47 · `burial`: 46 · `office`: 16 · `property`: 14 · `will`: 3 · `other`: 1 · `residence`: 1 |
-| **Bronnen** (`data/sources/`) | **225** | **205** `primary` · **17** `secondary` · **1** `manuscript` (NAP 1965) · **1** `online_database` (springorum.nl) · **1** `dna` (MyHeritage DNA 2025) |
+| **Bronnen** (`data/sources/`) | **225** | **205** `primary` · **16** `secondary` · **1** `manuscript` (NAP 1965) · **1** `online_database` (springorum.nl) · **1** `dna` (MyHeritage DNA 2025) · **1** `legacy_import` (GEDCOM) |
 | **Claims** (`data/claims/`) | **13** | **1** `proven_primary` · **0** `secondary_only` · **6** `hypothesis` · **6** `conflict` |
 
-De validatie van de gecommitte stand meldt **7 open bronconflicten**: **6 claims** met status `conflict` plus **1 event** (`evt_mention_schriver_springorum_1518`). Dit is een andere telling dan de 16 onderzoeksitems in de backlog.
+`gedcom_springorum_2026` is nu `legacy_import`: een ruwe schets van eigen eerder onderzoek en géén onafhankelijke bewijsbron. Alle **2.516** GEDCOM-verwijzingen zijn als herkomst- en zoekhint behouden. De 758 uitsluitend GEDCOM-ondersteunde events, 408 ouderrelaties en 199 partnerrelaties zijn van `secondary_only` naar `unverified` omgezet; bestaande `hypothesis`- en `conflict`-statussen zijn intact. Omdat 206 vaste generations uitsluitend op die ouderlinks steunden, zijn zij volgens de generationsregel omgezet naar `estimated_generation` met behoud van de waarde, marge 1 en een expliciete legacy-basis.
+
+De validatie van de actuele werkboom meldt **7 open bronconflicten**: **6 claims** met status `conflict` plus **1 event** (`evt_mention_schriver_springorum_1518`). Dit is een andere telling dan de 16 onderzoeksitems in de backlog.
 
 ### Relaties en viewer-tellingen
 
 Onderstaande statussen voor YAML betreffen **vermeldingen**, niet noodzakelijk unieke relaties. Partnervermeldingen kunnen reciproque zijn of alleen een naam zonder bestaande `person_id` bevatten.
 
-| Relatie / telling | `proven_primary` | `secondary_only` | `hypothesis` | `conflict` | Totaal |
-|---|---:|---:|---:|---:|---:|
-| **Ouder-kind** (`parents`, YAML-vermeldingen) | **176** | **517** | **11** | **0** | **704** |
-| **Partner** (`spouses`, YAML-vermeldingen) | **86** | **293** | **4** | **2** | **385** |
-| **Publieke viewer: `parent_child`-edges** | **176** | **513** | **11** | **0** | **700** |
-| **Publieke viewer: `spouse`-edges** | **40** | **144** | **2** | **1** | **187** |
-| **Publieke viewer: `identity`-edges** | **0** | **0** | **2** | **0** | **2** |
+| Relatie / telling | `proven_primary` | `secondary_only` | `unverified` | `hypothesis` | `conflict` | Totaal |
+|---|---:|---:|---:|---:|---:|---:|
+| **Ouder-kind** (`parents`, YAML-vermeldingen) | **176** | **109** | **408** | **11** | **0** | **704** |
+| **Partner** (`spouses`, YAML-vermeldingen) | **86** | **94** | **199** | **4** | **2** | **385** |
+| **Publieke viewer: `parent_child`-edges** | **176** | **105** | **408** | **11** | **0** | **700** |
+| **Publieke viewer: `spouse`-edges** | **42** | **50** | **92** | **2** | **1** | **187** |
+| **Publieke viewer: `identity`-edges** | **0** | **0** | **0** | **2** | **0** | **2** |
 
+- Partneredges dedupliceren reciproque YAML-vermeldingen. Bij afwijkende statussen aan beide kanten bepaalt de sterkste onafhankelijke status de lijn; een open conflict blijft zichtbaar. Daarom zijn de 199 `unverified`-partnervermeldingen in YAML niet één-op-één gelijk aan de 92 publieke `unverified`-partneredges.
 - In YAML zijn **188 unieke partnerparen** met een bestaande `person_id` te dedupliceren. De huidige publieke viewer heeft **187 `spouse`-edges** na het privacyfilter.
 - Het huidige HTML-bestand is **`public_omit`**: **551 personen**, **3** levende personen gefilterd en **889 edges** in totaal (700 parent, 187 spouse, 2 identity). Vier ouderlinks en één partnerpaar vallen door dat filter weg; dit is geen wijziging in `data/`.
-- Het HTML-bestand bevat **225 bronnen** en **13 claims**.
+- Het HTML-bestand bevat **225 bronnen** en **13 claims**. Relatielijnen tonen bewijskracht via kleur, dikte en lijnstijl; de 500 publieke `unverified`-edges zijn lichtgrijs gestippeld (`4 4`, 1 px). De legenda filtert alle statussen inclusief partnerlijnen.
 
 ### De drie eilanden in de huidige publieke viewer
 
@@ -52,7 +55,7 @@ Onderstaande statussen voor YAML betreffen **vermeldingen**, niet noodzakelijk u
 
 - `data/SCHEMA.md`, `scripts/validate_tree.py` en `scripts/build_viewer.py` ondersteunen `living: true`, een publieke weglaatmodus, een geanonimiseerde modus en een lokale privé-build.
 - Het **aanwezige** `site/stamboom_viewer.html` is **`public_omit`** en bevat geen levende personen. Een lokale build met `--include-living` kan alle **554** datapersonen tonen; `--anonymize-living` behoudt de structuur zonder privé-gegevens.
-- Deze STATUS-wijziging bouwt de viewer niet opnieuw en wijzigt geen viewercode of data.
+- Voor deze GEDCOM-update is de publieke viewer opnieuw gegenereerd; de privacymodus en het aantal gefilterde levende personen zijn ongewijzigd.
 
 ---
 
@@ -76,6 +79,7 @@ De batchresultaten hieronder komen uit `research/notes/primary_sources_audit.md`
 | **Secundaire audit Stammtafel ca. 1901** (`cc5e75b`) | `stammtafel_springorum_1901` geregistreerd als `secondary`. De audit bevestigt de Unna-correcties: Bernhard Diedrich 1731 versus 1747, tussengeneratie Bernhard Thomas 1767–1838 en David Heinrich (1757) onder Bernhard Diedrich/Friedrich (1693). Maria Küppers aus Krefeld is uitsluitend een ondersteunende `secondary_only`-bronverwijzing. David Heinrichs doopdatum 10 versus 16 juni 1757 blijft een secundair conflict; ook Johann Bernhard sr. (1696 versus grafplaat 4 feb. 1695) en de secundaire koptekst over Johann (1635–1668) en Jodocus (1671–1678) blijven aandachtspunten. |
 | **RB-001-modelupdates** (`ca5b30f`, `c7851e6`) | `clm_sibertus_reinhard_relation` ging van `conflict` naar `hypothesis`; `clm_sibertus_parent_johann_ii` en de ouderlink naar Johann II gingen van `secondary_only` naar `hypothesis`. Geen nieuwe Sibertus-persoon aangemaakt. Hermann (1637) versus Philipp Hermann blijft primair beslecht; externe archiefvragen blijven open. |
 | **Viewerfix hypothese-links** (`fcf3963`) | Hypothese-ouderlinks worden algemeen als generatiesprong behandeld in de viewerlayout; geen wijziging in `data/`. De publieke data-tellingen blijven 551 personen en 889 edges. |
+| **GEDCOM legacy-herclassificatie** (werkboom, nog geen commit) | `gedcom_springorum_2026` → `legacy_import`; **758 events**, **408 ouderrelaties** en **199 partnerrelaties** → `unverified`. Alle 2.516 GEDCOM-hints behouden. **206** afhankelijke vaste generations → `estimated_generation`. Validator dwingt onafhankelijke bronnen af; viewer toont nieuwe badges, filters en relatie-lijnstijlen. Website en tweede GEDCOM blijven bewust voor een vervolgstap. |
 
 ---
 
@@ -84,7 +88,7 @@ De batchresultaten hieronder komen uit `research/notes/primary_sources_audit.md`
 1. **Primair vastgesteld:** Hermann (ged. 6 apr. 1637, begr. 2 sept. 1637) is een jong gestorven zuigeling van Reinhard en is primair gescheiden van de Bochumse notaris Philipp Hermann (`clm_hermann_vs_philipp_hermann`: `proven_primary`). Reinhards begrafenis op 27 sept. 1666 noemt geen ouders of leeftijd.
 2. **RB-001 is geen bewezen filiatie:** Sibertus–Reinhard (vader-zoon, broer/halfbroer of onbewezen) en Johann II → Sibertus (zoonlezing versus Höfken I's open “broer oder Sohn”) zijn hypothesen. Definitief bewijs wacht onder meer op de Bochumse Stadtrechnung 1620, Bürgerbuch 1650, Mallinckrodt Bd. 2 nrs. 658/685/976/1124 en Archiv Brünninghausen.
 3. **Marienborn/RB-007 — datering expliciet onzeker:** de lehnbrief heeft **bestandsnaam 1670** maar een **slotlezing november 1671**; het revers vermeldt **19 november zonder betrouwbaar jaartal** (“19 nov. zonder jaar”). De akte uit **1682** noemt Johann alleen posthuum en bewijst geen exacte sterf- of begraafdatum. Er is geen bewezen merge met Pastor Johannes (1625).
-4. **Primaire scans krijgen voorrang:** afwijkende GEDCOM- en secundaire lezingen blijven in `notes` bewaard. Geboorte/doop en overlijden/begrafenis zijn strikt gescheiden in het YAML-model; een doopdatum wordt niet als geboortedatum en een begraafdatum niet als overlijdensdatum gebruikt.
+4. **Primaire scans krijgen voorrang; GEDCOM is geen bewijs:** eigen GEDCOM-exporten zijn `legacy_import`. Uitsluitend hieruit overgenomen gegevens zijn `unverified`; `INDI`/`FAM`-ID's en afwijkende oude data/plaatsen blijven alleen als herkomst- en zoekhint bewaard. Pas na bevestiging door een echte primaire of secundaire bron mag de status verhogen. Geboorte/doop en overlijden/begrafenis zijn strikt gescheiden in het YAML-model.
 5. **Uitgesloten of niet samengevoegd:** onder meer zes VOC-Springhorn/Sprinkhoorn-bestanden uit Hamburg/Elmshorn en Hendrik Sprinkhoorn uit Hannover. Naamovereenkomst alleen leidt niet tot een merge.
 6. **Open bronkritische vragen uit Batches I–N:** Strijk 1742 versus Elisabeth Springori 1758 (hypothese), ‘Jongman’ versus Eva Kaa (conflict), Anna Eva 3 okt./16 okt./3 nov. 1739 (conflict), Marienborn-chronologie/inventaris, de getuige `J. Springorum` van 27 juli 1741, Petrus Jacobus versus Pieter Johannes en David Heinrich 10 versus 16 juni 1757.
 
@@ -92,7 +96,7 @@ De batchresultaten hieronder komen uit `research/notes/primary_sources_audit.md`
 
 | Claim ID | Status | Backlog | Kern van de kwestie |
 |---|---|---|---|
-| `clm_anna_eva_steinhaus_geboortedatum` | **`conflict`** | — | Anna Eva Catharina Gertrud Steinhaus: 3 okt. 1739 (GEDCOM), 16 okt. 1739 (Höfken II) of 3 nov. 1739 (onzekere grafische transcriptie). |
+| `clm_anna_eva_steinhaus_geboortedatum` | **`conflict`** | — | Anna Eva Catharina Gertrud Steinhaus: 3 okt. 1739 (GEDCOM-legacyhint), 16 okt. 1739 (Höfken II) of 3 nov. 1739 (onzekere grafische transcriptie). |
 | `clm_david_heinrich_doopdatum_1757` | **`conflict`** | `RB-005` | Doop David Heinrich: 10 juni 1757 (Stammtafel) versus 16 juni 1757 (Höfken II); beide secundair, geen primaire doopscan. |
 | `clm_hermann_vs_philipp_hermann` | **`proven_primary`** | `RB-001` | **Primair beslecht:** Hermann (1637) en notaris Philipp Hermann zijn twee verschillende personen. |
 | `clm_joan_diederich_jongman_vs_eva_kaa` | **`conflict`** | `RB-015` | Consentakte 30 mei 1772 noemt Joan Diederik ‘Jongman’; doop Johanna Maria 1754 noemt Johan Diderik en Eva Kaa als ouders. Doop bewijst geen huwelijksvoltrekking. |
@@ -100,7 +104,7 @@ De batchresultaten hieronder komen uit `research/notes/primary_sources_audit.md`
 | `clm_johannes_spouse_clara_reinermann` | **`hypothesis`** | `RB-006` | Naam echtgenote Pastor Johannes niet overgeleverd; ‘Clara Reinermann’ komt uitsluitend uit een onbevestigde MyHeritage Smart Match. |
 | `clm_margarete_maiden_name` | **`conflict`** | `RB-004` | Margarete, vrouw van Johann I: ‘Margrete, Eluden’/‘Margaretha Bluden’ versus ‘Margarete von der Hembecke’. |
 | `clm_nese_schriver_descent` | **`hypothesis`** | `RB-003` | Vroege Bochumse lijn via Nese Springorum × Johann Schriver II → Johann Schriver genannt Springorum × Anna von Eickel; de Schriver-vermelding heeft bovendien een datumconflict 1513/1518. |
-| `clm_petrus_springorum_1861_voornaam` | **`conflict`** | `RB-016` | Twee patientenregisters lezen Petrus Jacobus, één Pieter Johannes; GEDCOM’s Petrus Johannus is secundair en krijgt geen voorrang. |
+| `clm_petrus_springorum_1861_voornaam` | **`conflict`** | `RB-016` | Twee patientenregisters lezen Petrus Jacobus, één Pieter Johannes; GEDCOM’s Petrus Johannus is alleen een legacy-hint en krijgt geen voorrang. |
 | `clm_sibertus_parent_johann_ii` | **`hypothesis`** | `RB-001` | Sibertus als zoon van Johann II volgens Brinkmann fn. 174/NAP 1965; Höfken I p. 19 houdt zowel ‘broer’ als ‘zoon’ open. Definitief bewijs wacht op de Stadtrechnung 1620. |
 | `clm_sibertus_reinhard_relation` | **`hypothesis`** | `RB-001` | Vader-zoon (website), broer/halfbroer (NAP 1965 zonder directe filiatie-akte) of onbewezen (Höfken I/II); externe archieven blijven nodig. |
 | `clm_strijk_springorum_1742_springori_1758_identity` | **`hypothesis`** | `RB-015` | Mogelijke identiteit van Elisabet Catharina Springorum (ondertrouw 1742) en Elisabeth Springori (begraven 1758); geen merge zonder identiteitscontinuïteit. |
@@ -120,7 +124,7 @@ De volledige inventarisatie staat in `research/notes/primary_sources_audit.md`. 
 | **`uitgesloten/geen Springorum`** | **78** | **15,5%** | Auditcategorie voor uitsluitingen, inclusief vijf `archiefregister_1766`-delen die alleen **via de index** negatief zijn bevonden. |
 | **Totaal** | **502** | **100%** | — |
 
-- `data/sources/` bevat **205** records met `source_type: primary`. Daarnaast zijn er **17 secondary**-records in het totale aantal van 225 bronnen; van deze 17 staan vier secundaire krantenknipsels fysiek onder `resources/primary/` (`krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`).
+- `data/sources/` bevat **205** records met `source_type: primary`, **16** `secondary`-records en **1** `legacy_import`-record (GEDCOM) in het totale aantal van 225 bronnen. Van de 16 secundaire records staan vier krantenknipsels fysiek onder `resources/primary/` (`krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`).
 - **Indexvoorbehoud Batch N:** part0001 heeft een positieve verwijzing ‘Joan Diderik Springorum — 69’ en is deels gekoppeld; part0002 is de gekoppelde akte; part0003–part0007 zijn negatief via de index. Dat is een zoekstatus, **geen bewezen afwezigheid** van getuige- of oudervermeldingen.
 
 ### Open lokale bestanden volgens de audit (171 totaal)
@@ -175,13 +179,18 @@ De volledige inventarisatie staat in `research/notes/primary_sources_audit.md`. 
 
 - **Actuele viewer:** het huidige publieke HTML-bestand is `public_omit` met **551 personen** en **889 edges**; drie `living: true`-personen zijn gefilterd. Een privé-build met `--include-living` kan alle **554** datapersonen tonen. Publiek delen vereist een publieke privacymodus, niet `--include-living`.
 - **Viewer-opties:** verder verfijnen voor **554 datapersonen** (551 in de huidige publieke build), bijvoorbeeld filters per eiland/tak, visuele markering van levende kaarten in een privé-build en export van bronlijsten.
-- **Workflow:** `AGENTS.md` bevat inmiddels ook de regel voor eenmalig transcriberen en hergebruik van OCR/transcripties (`3b8b9d4`). De strikte validatie blijft verplicht na iedere datawijziging; deze STATUS-only update wijzigt geen data en vereist daarom geen nieuwe viewerbuild.
+- **Workflow:** `AGENTS.md` bevat ook de regel voor eenmalig transcriberen en hergebruik van OCR/transcripties (`3b8b9d4`). De strikte validatie blijft verplicht na iedere datawijziging; voor de huidige GEDCOM-update zijn validatie, viewerbuild en JavaScript-controle opnieuw uitgevoerd.
+
+### D. GEDCOM-vervolgpunten — bewust niet in deze stap gewijzigd
+
+1. **`springorum_nl_website`:** de **112 gemengde events** met GEDCOM plus uitsluitend `springorum_nl_website` zijn ongemoeid gelaten. Beoordeel in een aparte stap of de website een onafhankelijke secundaire bron is; zo niet, krijgen ook deze records `unverified` en blijft de websiteverwijzing alleen een hint.
+2. **Tweede GEDCOM-bestand:** `data/gedcom/springorum_original_with_sources.ged` heeft nog geen eigen bronrecord. De directe verwijzing in `clm_johannes_spouse_clara_reinermann` (waaronder de MyHeritage Smart Match `Kukuk-Stamer`) is in deze stap niet gewijzigd. Registreer en classificeer dit bestand in een vervolgstap eveneens als `legacy_import`, zonder de bestaande `hypothesis` stilletjes op te hogen.
 
 ---
 
 ## 6. Validatie (`python3 scripts/validate_tree.py --strict`)
 
-Onderstaand blok is de uitkomst van de **gecommitte validator uit `HEAD`**, uitgevoerd tegen dezelfde projectroot. De afwijkende werkboomversie wordt hierna afzonderlijk vermeld.
+Onderstaand blok is de uitkomst van de **actuele werkboomvalidator** na de GEDCOM-herclassificatie, uitgevoerd tegen deze projectroot. De open conflicten zijn ongewijzigd.
 
 ```text
 === SPRINGORUM DATAVALIDATIE ===
@@ -199,4 +208,4 @@ Resultaat:   0 fouten | 0 waarschuwingen | 7 open bronconflicten
   [status_conflict] claim:clm_petrus_springorum_1861_voornaam: Open bronconflict (RB-016): Voornaam van de in drie patientenregisters met dezelfde geboortedatum, ouders, adres en beroep genoemde Springorum: Petrus Jacobus (twee registers) versus Pieter Johannes (een register). GEDCOM heeft bovendien de secundaire vorm Petrus Johannus; die krijgt geen voorrang boven de primaire scans.
 ```
 
-**Werkboomnotitie (niet onderdeel van deze STATUS-commit):** de niet-gecommitte wijziging in `scripts/validate_tree.py` voegt een controle op `estimated_generation = oudergeneratie + 1` toe. Met die werkboomversie geeft hetzelfde strict commando **0 fouten | 5 waarschuwingen | 7 open bronconflicten**. De waarschuwingen betreffen `friedrich_carl_springorum_1827`, `johan_caspar_friedrich_springorum_1822`, `johann_schriver_dictus_springorum_1518`, `philipp_hermann_springorum_bochum` en `sibertus_springorum_bochum`. Die wijziging is ongemoeid gelaten; het bovenstaande blok met 0 waarschuwingen is expliciet de validatie van de gecommitte `HEAD`-stand.
+**Actuele werkboomcontrole:** `python3 scripts/validate_tree.py --strict` geeft **0 fouten | 0 waarschuwingen | 7 open bronconflicten**. `python3 scripts/build_viewer.py` genereert opnieuw 551 publieke personen en 889 edges; `node --check` op het gegenereerde `<script>`-blok slaagt. De vooraf bestaande, afzonderlijke `evidence_status`-validatie is behouden en niet vermengd met het core-statusdomein. `unverified`-links worden uitgesloten van vaste generatie-ankering en van de generatieconsistentiecontrole. Er is geen git commit gemaakt.

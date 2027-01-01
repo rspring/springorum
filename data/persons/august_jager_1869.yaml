@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Pauline Friederike Julie Emilie Springorum
   person_id: pauline_friederike_julie_emilie_springorum_1873
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0197@

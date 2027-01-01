@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Ernst Carl Springorum
   person_id: ernst_carl_springorum_1861
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0256@

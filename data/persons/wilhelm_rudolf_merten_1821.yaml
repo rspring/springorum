@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Maria Adolphina Springorum
   person_id: maria_adolphina_springorum_1820
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0154@

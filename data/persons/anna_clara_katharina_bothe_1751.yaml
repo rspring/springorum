@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Bernhard Diedrich Springorum (I, 1731–1797)
   person_id: bernhard_diedrich_springorum_1731
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0188@

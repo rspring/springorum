@@ -32,7 +32,7 @@ parents:
 spouses:
 - name: Johann David Springorum
   person_id: johann_david_springorum_1760
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0174@

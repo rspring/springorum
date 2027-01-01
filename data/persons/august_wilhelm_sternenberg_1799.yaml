@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Bertha Constance Springorum
   person_id: bertha_constance_springorum_1812
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0144@

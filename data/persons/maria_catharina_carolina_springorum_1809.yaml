@@ -5,8 +5,12 @@ names:
   variants: []
 sex: female
 branch: dortmund_kirchende
-generation: 6
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1809-08-30'
   last_mention: '1880-08-06'

@@ -5,8 +5,12 @@ names:
   variants: []
 sex: male
 branch: dortmund_kirchende
-generation: 9
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 9
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1912-12-23'
   last_mention: '2000'
@@ -18,20 +22,20 @@ vital_events:
 parents:
 - person_id: friedrich_august_johannes_fritz_springorum_1886
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0407@ / FAMC @F0216@
 - person_id: klara_wenker_1888
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0407@ / FAMC @F0216@
 spouses:
 - name: Marieluise Durrer-Etricht
   person_id: marieluise_durrer_etricht_1920
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0229@

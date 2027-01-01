@@ -4,7 +4,7 @@ Validatiescript voor het datagedreven genealogische YAML-model van Project Sprin
 
 Controleert:
 1. Structuur & schema:
-   - Geldige statuswaarden: proven_primary | secondary_only | hypothesis | conflict
+   - Geldige statuswaarden: proven_primary | secondary_only | unverified | hypothesis | conflict
    - Strikte scheiding van birth, baptism, death, burial in vital_events <-> events/*.yaml
    - Verplichte estimated_generation (± marge t.o.v. Reinhard = 0) voor losse naamdragers
      zonder bewezen ouderlijn naar het referentie-anker
@@ -14,6 +14,8 @@ Controleert:
    - Bestaan van elke source_id, person_id, event_id en claim_id
    - Bestaan van lokale bronbestanden (local_path, transcript_paths) op schijf
    - proven_primary MOET minstens één bron met source_type == primary bevatten
+   - secondary_only MOET minstens één onafhankelijke, niet-legacy bron bevatten
+   - legacy_import (waaronder GEDCOM) is alleen een herkomsthint en telt niet als bewijs
    - Waarschuwing bij ontbrekende bronverwijzingen
 3. Chronologische fouten:
    - baptism vóór birth, burial vóór death, death/burial vóór birth/baptism
@@ -52,8 +54,9 @@ from typing import Any
 
 import yaml
 
-VALID_STATUSES = {"proven_primary", "secondary_only", "hypothesis", "conflict"}
-VALID_SOURCE_TYPES = {"primary", "secondary", "manuscript", "online_database", "dna"}
+VALID_STATUSES = {"proven_primary", "secondary_only", "unverified", "hypothesis", "conflict"}
+VALID_EVIDENCE_STATUSES = {"primair", "secundair", "berekend", "hypothese", "conflict", "ontkracht"}
+VALID_SOURCE_TYPES = {"primary", "secondary", "manuscript", "online_database", "dna", "legacy_import"}
 VALID_VITAL_KEYS = ("birth", "baptism", "death", "burial")
 VALID_EVENT_TYPES = {
     "birth", "baptism", "death", "burial", "marriage",
@@ -185,6 +188,7 @@ def check_source_refs(
         return
 
     has_primary = False
+    has_independent = False
     for ref in refs:
         if not isinstance(ref, dict) or not ref.get("source_id"):
             findings.append(Finding("ERROR", "source", entity_label, "Bronverwijzing mist verplicht veld 'source_id'."))
@@ -192,8 +196,12 @@ def check_source_refs(
         sid = ref["source_id"]
         if sid not in sources:
             findings.append(Finding("ERROR", "source", entity_label, f"Onbekende bronverwijzing: source_id='{sid}'."))
-        elif sources[sid].get("source_type") == "primary":
+            continue
+        source_type = sources[sid].get("source_type")
+        if source_type == "primary":
             has_primary = True
+        if source_type in VALID_SOURCE_TYPES and source_type != "legacy_import":
+            has_independent = True
 
     if status == "proven_primary" and not has_primary:
         findings.append(
@@ -204,6 +212,87 @@ def check_source_refs(
                 "Status 'proven_primary' vereist minstens één bron met source_type='primary'.",
             )
         )
+
+    if status == "secondary_only" and not has_independent:
+        findings.append(
+            Finding(
+                "ERROR",
+                "source",
+                entity_label,
+                "Status 'secondary_only' vereist minstens één onafhankelijke bron die niet "
+                "source_type='legacy_import' heeft; GEDCOM/legacy-import is alleen een zoekhint.",
+            )
+        )
+
+    if status == "unverified" and has_independent:
+        findings.append(
+            Finding(
+                "ERROR",
+                "source",
+                entity_label,
+                "Status 'unverified' heeft een onafhankelijke bron; verifieer de onderbouwing "
+                "en verhoog de status naar 'secondary_only' of 'proven_primary'.",
+            )
+        )
+
+
+def validate_evidence_status(record: dict[str, Any], entity: str, findings: list[Finding]) -> None:
+    """Valideer optionele evidence_status-velden uitsluitend met waarschuwingen."""
+    if not isinstance(record, dict) or "evidence_status" not in record:
+        return
+
+    status = record.get("evidence_status")
+    if status not in VALID_EVIDENCE_STATUSES:
+        findings.append(
+            Finding("WARNING", "schema", entity, f"Ongeldige evidence_status '{status}' (toegestaan: {sorted(VALID_EVIDENCE_STATUSES)}).")
+        )
+        return
+
+    if status in ("primair", "secundair"):
+        source_ids = [record.get("source_id")]
+        refs = record.get("sources") or []
+        if isinstance(refs, dict):
+            refs = [refs]
+        if isinstance(refs, list):
+            source_ids.extend(ref.get("source_id") if isinstance(ref, dict) else None for ref in refs)
+        if not any(isinstance(source_id, str) and source_id.strip() for source_id in source_ids):
+            findings.append(
+                Finding("WARNING", "schema", entity, f"evidence_status '{status}' vereist een niet-lege source_id.")
+            )
+
+    elif status == "berekend":
+        rule = record.get("derivation_rule")
+        if not isinstance(rule, str) or not rule.strip():
+            findings.append(
+                Finding("WARNING", "schema", entity, "evidence_status 'berekend' vereist een niet-lege derivation_rule.")
+            )
+
+        bound_fields = ("display", "min_year", "max_year")
+        if any(field in record for field in bound_fields):
+            missing = [field for field in bound_fields if field not in record or record[field] is None]
+            if missing:
+                findings.append(
+                    Finding("WARNING", "schema", entity, f"Onvolledig schattingsdrietal; ontbrekend: {', '.join(missing)}.")
+                )
+            else:
+                display = record["display"]
+                min_year = record["min_year"]
+                max_year = record["max_year"]
+                if not isinstance(display, str) or not display.strip() or type(min_year) is not int or type(max_year) is not int:
+                    findings.append(
+                        Finding("WARNING", "schema", entity, "Schatting vereist een niet-lege display en integer min_year/max_year.")
+                    )
+                elif min_year > max_year:
+                    findings.append(
+                        Finding("WARNING", "schema", entity, f"Ongeldig schattingsbereik: min_year={min_year} > max_year={max_year}.")
+                    )
+
+    elif status in ("hypothese", "conflict"):
+        notes = record.get("notes")
+        if not isinstance(notes, str) or not notes.strip():
+            findings.append(
+                Finding("WARNING", "schema", entity, f"evidence_status '{status}' vereist niet-lege notes.")
+            )
 
 
 def validate_events(
@@ -330,6 +419,9 @@ def validate_parent_generation_consistency(
         child_generation = estimated["value"]
 
         for parent_ref in person.get("parents") or []:
+            # Unverified legacy links are search hints, not generation evidence.
+            if parent_ref.get("status") == "unverified":
+                continue
             parent_id = parent_ref.get("person_id")
             if parent_id not in persons:
                 continue
@@ -410,8 +502,9 @@ def validate_persons_and_chronology(
     vital_bounds: dict[str, dict[str, tuple[datetime.date, datetime.date]]] = defaultdict(dict)
 
     for pid, p in persons.items():
-        # Basic person sources
-        check_source_refs(f"person:{pid}", "secondary_only", p.get("sources"), sources, findings, require_any=True)
+        # Person-level sources are provenance hints. Evidence statuses and independence
+        # requirements apply to the linked events and parent/spouse relationships below.
+        check_source_refs(f"person:{pid}", None, p.get("sources"), sources, findings, require_any=True)
 
         # Vital events strict separation
         ve = p.get("vital_events")
@@ -770,6 +863,23 @@ def run_validation(
                     backlog_ids.add(item["id"])
         except Exception as exc:
             findings.append(Finding("ERROR", "schema", "research_backlog.yaml", f"Ongeldige YAML in backlog: {exc}"))
+
+    for pid, person in persons.items():
+        validate_evidence_status(person, f"person:{pid}", findings)
+        for idx, parent in enumerate(person.get("parents") or []):
+            parent_id = parent.get("person_id") if isinstance(parent, dict) else idx
+            validate_evidence_status(parent, f"person:{pid}->parent:{parent_id}", findings)
+        for idx, spouse in enumerate(person.get("spouses") or []):
+            if isinstance(spouse, dict):
+                spouse_id = spouse.get("person_id") or spouse.get("name") or idx
+            else:
+                spouse_id = idx
+            validate_evidence_status(spouse, f"person:{pid}->spouse:{spouse_id}", findings)
+
+    for eid, event in events.items():
+        validate_evidence_status(event, f"event:{eid}", findings)
+    for cid, claim in claims.items():
+        validate_evidence_status(claim, f"claim:{cid}", findings)
 
     validate_sources(sources, project_root, findings)
     validate_events(events, persons, sources, findings)

@@ -27,7 +27,7 @@ parents:
       record 1747)
 - person_id: anna_clara_katharina_bothe_1751
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0372@ / FAMC @F0188@

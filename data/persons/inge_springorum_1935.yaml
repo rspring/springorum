@@ -5,8 +5,12 @@ names:
   variants: []
 sex: female
 branch: dortmund_kirchende
-generation: 10
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 10
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1935-08-21'
   last_mention: '2016-03-07'
@@ -18,20 +22,20 @@ vital_events:
 parents:
 - person_id: alfred_springorum_1905
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0307@ / FAMC @F0183@
 - person_id: pauline_kukiolczinski_1901
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0307@ / FAMC @F0183@
 spouses:
 - name: Otto Gotthilf Kull
   person_id: otto_gotthilf_kull_1938
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0184@

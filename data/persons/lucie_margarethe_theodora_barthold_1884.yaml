@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Paul Moritz Springorum
   person_id: paul_moritz_springorum_1867
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0245@

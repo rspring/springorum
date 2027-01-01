@@ -27,20 +27,20 @@ parents:
       record 1747)
 - person_id: anna_clara_katharina_bothe_1751
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0321@ / FAMC @F0188@
 spouses:
 - name: Johanna Maria Catharin Lappa
   person_id: johanna_maria_catharin_lappa_1777
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0189@
 - name: Anna Wilhelmina Christina Sophia Preller
   person_id: anna_wilhelmina_christina_sophia_preller
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0190@

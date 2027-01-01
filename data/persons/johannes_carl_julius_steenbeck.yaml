@@ -25,7 +25,7 @@ parents: []
 spouses:
 - name: Ottilie Rosalie Amalie Springorum
   person_id: ottilie_rosalie_amalie_springorum_1860
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0241@

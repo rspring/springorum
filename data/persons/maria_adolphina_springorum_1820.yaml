@@ -5,8 +5,12 @@ names:
   variants: []
 sex: female
 branch: dortmund_kirchende
-generation: 6
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1820-09-30'
   last_mention: '1850-05-12'
@@ -18,20 +22,20 @@ vital_events:
 parents:
 - person_id: hermann_heinrich_wilhelm_springorum_1790
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0232@ / FAMC @F0134@
 - person_id: rosalia_schnabel_1802
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0232@ / FAMC @F0134@
 spouses:
 - name: Wilhelm Rudolf Merten
   person_id: wilhelm_rudolf_merten_1821
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0154@

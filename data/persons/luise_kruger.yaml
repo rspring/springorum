@@ -23,7 +23,7 @@ parents: []
 spouses:
 - name: Heinrich Springorum
   person_id: heinrich_springorum_1839
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0181@

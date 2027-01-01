@@ -27,7 +27,7 @@ parents:
     location: PDF 49 / p. 36
 - person_id: anna_josine_guda_vaerst_1693
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0461@ / FAMC @F0195@

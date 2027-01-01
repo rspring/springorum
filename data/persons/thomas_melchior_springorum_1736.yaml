@@ -6,8 +6,12 @@ names:
   variants: []
 sex: male
 branch: dortmund_kirchende
-generation: 4
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1736-09-27'
   last_mention: '1823-10-28'
@@ -19,20 +23,20 @@ vital_events:
 parents:
 - person_id: bernhard_friedrich_springorum_1693
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0264@ / FAMC @F0168@
 - person_id: katharina_elisabeth_wunnemann
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0264@ / FAMC @F0168@
 spouses:
 - name: Jannae Mariae Duallman
   person_id: jannae_mariae_duallman
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0170@

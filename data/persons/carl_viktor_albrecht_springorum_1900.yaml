@@ -5,8 +5,12 @@ names:
   variants: []
 sex: male
 branch: dortmund_kirchende
-generation: 8
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1900-04-22'
   last_mention: '1975-09-27'
@@ -18,13 +22,13 @@ vital_events:
 parents:
 - person_id: ernst_carl_springorum_1861
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0507@ / FAMC @F0256@
 - person_id: anna_margaretha_diehl_1861
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0507@ / FAMC @F0256@

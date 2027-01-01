@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Mathilde Emilie Springorum
   person_id: mathilde_emilie_springorum_1821
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0146@

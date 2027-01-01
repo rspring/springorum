@@ -8,7 +8,7 @@ date:
   date_end: null
   raw_text: 10 FEB 1900
 place: Holzwickede, North Rhine-Westphalia, Germany
-status: secondary_only
+status: unverified
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0236@ (DEAT)

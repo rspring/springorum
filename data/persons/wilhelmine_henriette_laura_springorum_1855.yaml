@@ -5,8 +5,12 @@ names:
   variants: []
 sex: female
 branch: dortmund_kirchende
-generation: 7
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1855-01-23'
   last_mention: '1855-01-23'
@@ -18,20 +22,20 @@ vital_events:
 parents:
 - person_id: carl_heinrich_melchior_springorum_1821
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0863@ / FAMC @F0172@
 - person_id: emma_henriette_zapp_1831
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0863@ / FAMC @F0172@
 spouses:
 - name: Theodor Vosswinkel
   person_id: theodor_vosswinkel
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0380@

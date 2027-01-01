@@ -27,14 +27,14 @@ parents:
       record 1747)
 - person_id: anna_clara_katharina_bothe_1751
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0369@ / FAMC @F0188@
 spouses:
 - name: Gottfried Henrich Mathias Lähnemann
   person_id: gottfried_henrich_mathias_lahnemann_1767
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0214@

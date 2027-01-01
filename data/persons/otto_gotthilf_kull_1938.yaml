@@ -23,7 +23,7 @@ parents: []
 spouses:
 - name: Inge Springorum
   person_id: inge_springorum_1935
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0184@

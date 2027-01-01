@@ -5,8 +5,12 @@ names:
   variants: []
 sex: male
 branch: dortmund_kirchende
-generation: 5
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1790-01-28'
   last_mention: '1867-10-17'
@@ -18,20 +22,20 @@ vital_events:
 parents:
 - person_id: johann_bernhard_springorum_1726
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0203@ / FAMC @F0121@
 - person_id: adolphina_katharina_christiana_wilhelmina_schmit_1748
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0203@ / FAMC @F0121@
 spouses:
 - name: Rosalia Schnabel
   person_id: rosalia_schnabel_1802
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0134@

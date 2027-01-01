@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Adolphina Theodora Henrietta Springorum
   person_id: adolphina_theodora_henrietta_springorum_1775
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0142@

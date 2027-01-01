@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Carl Heinrich Melchior Springorum
   person_id: carl_heinrich_melchior_springorum_1821
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0172@

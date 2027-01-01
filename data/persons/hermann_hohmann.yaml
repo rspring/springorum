@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Margarete Sibilla Springorum
   person_id: margarete_sibilla_springorum_1713
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0246@

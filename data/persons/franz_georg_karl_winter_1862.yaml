@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Else Rosalie Bertha Springorum
   person_id: else_rosalie_bertha_springorum_1881
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0255@

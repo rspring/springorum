@@ -29,7 +29,7 @@ parents: []
 spouses:
 - name: Nese Springorum
   person_id: nese_springorum_kaland
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0411@

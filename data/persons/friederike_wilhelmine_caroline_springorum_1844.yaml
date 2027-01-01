@@ -5,8 +5,12 @@ names:
   variants: []
 sex: female
 branch: dortmund_kirchende
-generation: 7
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1844-06-09'
   last_mention: '1875-03-16'
@@ -18,20 +22,20 @@ vital_events:
 parents:
 - person_id: johann_gottfried_carl_springorum_1815
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0694@ / FAMC @F0193@
 - person_id: caroline_hopstensach_1809
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0694@ / FAMC @F0193@
 spouses:
 - name: August Sudhaus
   person_id: august_sudhaus_1838
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0327@

@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Johann Gottfried Carl Springorum
   person_id: johann_gottfried_carl_springorum_1815
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0193@

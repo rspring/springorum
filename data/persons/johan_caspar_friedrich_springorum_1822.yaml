@@ -29,7 +29,7 @@ parents:
     location: INDI @I0285@ / FAMC @F0175@
 - person_id: maria_catharina_christina_hageman_1787
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0285@ / FAMC @F0175@

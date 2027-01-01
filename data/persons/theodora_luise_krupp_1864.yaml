@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Wilhelm August Hermann "Hermann" Springorum
   person_id: wilhelm_august_hermann_hermann_springorum_1830
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0159@

@@ -5,8 +5,12 @@ names:
   variants: []
 sex: female
 branch: dortmund_kirchende
-generation: 7
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 7
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1860-05-17'
   last_mention: '1892-03-02'
@@ -18,20 +22,20 @@ vital_events:
 parents:
 - person_id: johann_bernhard_springorum_1822
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0446@ / FAMC @F0155@
 - person_id: ottilie_rosalie_wilhelmine_striegnitz_1831
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0446@ / FAMC @F0155@
 spouses:
 - name: Johannes Carl Julius (Jean) Steenbeck
   person_id: johannes_carl_julius_steenbeck
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0241@

@@ -2,9 +2,9 @@ id: gedcom_springorum_2026
 title: "GEDCOM-export Project Springorum (springorum_latest_2026-03-25.ged)"
 author: "Rudolf Springorum"
 year: 2026
-source_type: secondary
+source_type: legacy_import
 archive: "Project Springorum (GEDCOM-referentiebestand)"
 signature: "springorum_latest_2026-03-25.ged"
 local_path: "data/gedcom/springorum_latest_2026-03-25.ged"
 transcript_paths: []
-reliability_notes: "Samengesteld genealogisch werkbestand op basis van eerdere archief- en website-inventarisaties (o.a. Stadsarchief Amsterdam, OpenArchieven en Matricula). Alle hieruit overgenomen personen en gebeurtenissen krijgen status 'secondary_only' totdat de onderliggende primaire aktes afzonderlijk zijn geverifieerd en gekoppeld (zie RB-016)."
+reliability_notes: "Ruwe schets van eigen eerder onderzoek, samengesteld uit eerdere archief- en website-inventarisaties. Deze legacy-import is géén onafhankelijk bewijs en telt nergens mee voor bewijskracht. Uitsluitend hieruit overgenomen gegevens en relaties hebben status 'unverified' (nog te verifiëren). INDI/FAM-verwijzingen, oude data, plaatsen en naamsvarianten blijven uitsluitend als herkomst- en zoekhint bewaard. Pas na bevestiging door een echte primaire of secundaire bron mag de status worden opgehoogd (zie RB-016)."

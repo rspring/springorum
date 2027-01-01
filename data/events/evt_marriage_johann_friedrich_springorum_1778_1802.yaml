@@ -9,7 +9,7 @@ date:
   date_end: null
   raw_text: '1802'
 place: null
-status: secondary_only
+status: unverified
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0189@ (MARR)

@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Friedrich Wilhelm Ewald Springorum
   person_id: friedrich_wilhelm_ewald_springorum_1868
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0340@

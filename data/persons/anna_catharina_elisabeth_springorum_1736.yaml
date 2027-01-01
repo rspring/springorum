@@ -26,14 +26,14 @@ parents:
     location: INDI @I0252@ / FAMC @F0120@
 - person_id: gertrud_elisabeth_brenschede_1694
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0252@ / FAMC @F0120@
 spouses:
 - name: Georg Philipp Overweg
   person_id: georg_philipp_overweg_1722
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0163@

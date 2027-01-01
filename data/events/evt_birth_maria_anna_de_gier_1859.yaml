@@ -8,7 +8,7 @@ date:
   date_end: null
   raw_text: 22 AUG 1859
 place: Cape Town, Cape of Good Hope, South Africa
-status: secondary_only
+status: unverified
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0484@ (BIRT)

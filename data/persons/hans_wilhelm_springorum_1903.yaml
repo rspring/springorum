@@ -5,8 +5,12 @@ names:
   variants: []
 sex: male
 branch: dortmund_kirchende
-generation: 8
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1903-01-23'
   last_mention: '1965-12-23'
@@ -18,20 +22,20 @@ vital_events:
 parents:
 - person_id: wilhelm_springorum_1874
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0516@ / FAMC @F0258@
 - person_id: lotte_jordan_1880
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0516@ / FAMC @F0258@
 spouses:
 - name: Joan Clement
   person_id: joan_clement_1903
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0260@

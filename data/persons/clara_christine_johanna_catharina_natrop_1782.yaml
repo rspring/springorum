@@ -26,7 +26,7 @@ parents: []
 spouses:
 - name: Johann Bernhard Springorum
   person_id: johann_bernhard_springorum_1763
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0115@

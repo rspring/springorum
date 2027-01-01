@@ -5,8 +5,12 @@ names:
   variants: []
 sex: female
 branch: dortmund_kirchende
-generation: 6
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1827-06-21'
   last_mention: '1897-06-02'
@@ -18,20 +22,20 @@ vital_events:
 parents:
 - person_id: friedrich_wilhelm_springorum_1782
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0224@ / FAMC @F0138@
 - person_id: augusta_henriette_sternenberg_1797
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0224@ / FAMC @F0138@
 spouses:
 - name: Julius Moeller
   person_id: julius_moeller_1817
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0149@

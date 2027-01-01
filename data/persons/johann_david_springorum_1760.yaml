@@ -32,7 +32,7 @@ parents:
 spouses:
 - name: Maria Catharina Wuesterfeld
   person_id: maria_catharina_wuesterfeld
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0174@

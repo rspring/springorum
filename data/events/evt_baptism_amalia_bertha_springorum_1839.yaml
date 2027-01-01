@@ -8,7 +8,7 @@ date:
   date_end: null
   raw_text: 21 FEB 1839
 place: Mülheim an der Ruhr, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+status: unverified
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0686@ (CHR)

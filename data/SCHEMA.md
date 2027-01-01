@@ -41,14 +41,24 @@ estimated_birth:
 - Als geen `birth`- of `baptism`-event bestaat, toont de viewer de band als `* schatting earliest–latest` in cursief en rood (`font-style: italic; color: #b91c1c;`). Het detailpaneel toont ook de `midpoint` en de `basis`. Bij een bestaand `birth`- of `baptism`-event krijgt dat event voorrang en wordt de schatting niet als datumregel getoond.
 
 ### 3. Expliciete zekerheidsstatus per claim, gebeurtenis en relatie
-Elke claim, gebeurtenis en ouder-/partnerrelatie heeft een verplichte `status` uit exact vier waarden:
+Elke claim, gebeurtenis en ouder-/partnerrelatie heeft een verplichte `status` uit exact vijf waarden:
 
 | Status | Betekenis | Vereiste onderbouwing |
 |---|---|---|
 | `proven_primary` | Rechtstreeks bewezen door minstens één primaire bron (originele akte, kerkboek, oorkonde) | Minstens één bron met `source_type: primary` verplicht |
-| `secondary_only` | Ondersteund door secundaire literatuur of manuscripten (bijv. Höfken I/II, NAP 1965, Darpe, Symann, Bauks), nog niet primair geverifieerd | Minstens één bron verplicht |
+| `secondary_only` | Ondersteund door een onafhankelijke secundaire bron, literatuur of manuscript (bijv. Höfken I/II, NAP 1965, Darpe, Symann, Bauks), nog niet primair geverifieerd | Minstens één geldige bron met een andere `source_type` dan `legacy_import` verplicht |
+| `unverified` | Ruwe schets of losse aanwijzing, nog te verifiëren; bijvoorbeeld uitsluitend overgenomen uit een eigen GEDCOM-export | Geen onafhankelijke bevestiging; een legacy-verwijzing is alleen een herkomst- en zoekhint. Bij bevestiging door een echte bron moet de status worden opgehoogd |
 | `hypothesis` | Werkhypothese of onbewezen schatting (bijv. op basis van DNA, naamsovereenkomst of indirecte aanwijzingen) | Toelichting/bronvermelding gewenst; mag nooit als bewezen worden gepresenteerd |
 | `conflict` | Bronnen spreken elkaar rechtstreeks tegen (bijv. Sibertus vader vs. broer van Reinhard) | Verwijzing naar een claim in `data/claims/` met minstens 2 concurrerende posities (`positions`) |
+
+### Bronclassificatie en legacy-imports
+De toegestane `source_type`-waarden zijn `primary`, `secondary`, `manuscript`, `online_database`, `dna` en `legacy_import`.
+
+- `legacy_import` is bedoeld voor eigen eerdere onderzoeks-exporten, zoals GEDCOM. Zo'n bron is **géén onafhankelijk bewijs** en telt nergens mee voor bewijskracht.
+- GEDCOM-verwijzingen met `INDI`/`FAM`-ID's, oude data, plaatsen en naamsvarianten blijven in `sources` of claim-`evidence` bewaard als herkomst- en zoekhint. De viewer labelt ze expliciet als legacy-hint.
+- `proven_primary` vereist een echte `primary`-bron. `secondary_only` vereist minstens één geldige, onafhankelijke bron die niet `legacy_import` is. Een record met uitsluitend legacy-bewijs krijgt `unverified`.
+- Bronverwijzingen op het hoogste niveau van een persoonsrecord zijn herkomsthints voor de persoon zelf; de bewijsstatus van concrete data en relaties staat op de gekoppelde events en relaties.
+- Een `unverified`-ouderlink telt niet mee voor een vaste `generation`. Zonder onafhankelijke ouderlijn naar Reinhard wordt `estimated_generation` gebruikt.
 
 ### 4. Generatie-ankering t.o.v. Reinhard Springorum (`0`)
 - **Reinhard Springorum** (`reinhard_springorum_1593`) is het vaste referentiepunt met `generation: 0`.

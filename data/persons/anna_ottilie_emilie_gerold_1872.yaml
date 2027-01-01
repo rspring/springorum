@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Carl Ludwig Eduard Springorum
   person_id: carl_ludwig_eduard_springorum_1858
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0381@

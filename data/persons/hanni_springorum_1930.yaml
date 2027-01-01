@@ -5,8 +5,12 @@ names:
   variants: []
 sex: female
 branch: dortmund_kirchende
-generation: 10
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 10
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1930-05-11'
   last_mention: '2006-10-24'
@@ -18,13 +22,13 @@ vital_events:
 parents:
 - person_id: friedrich_springorum_1903
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0817@ / FAMC @F0187@
 - person_id: hedwig_theresia_amalie_stiller_1902
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0817@ / FAMC @F0187@

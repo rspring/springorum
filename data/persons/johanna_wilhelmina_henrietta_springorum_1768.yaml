@@ -5,8 +5,12 @@ names:
   variants: []
 sex: female
 branch: dortmund_kirchende
-generation: 5
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1768-05-11'
   last_mention: '1827-02-19'
@@ -18,20 +22,20 @@ vital_events:
 parents:
 - person_id: johann_bernhard_springorum_1726
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0200@ / FAMC @F0114@
 - person_id: anna_eva_catharina_gertrud_steinhaus_1739
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0200@ / FAMC @F0114@
 spouses:
 - name: Franz Wilhelm Kampmann
   person_id: franz_wilhelm_kampmann
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0131@

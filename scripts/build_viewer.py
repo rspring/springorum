@@ -351,17 +351,12 @@ def build_payload(
         else:
             date_summary = "datering onbekend"
 
-        # Effective generation row (integer)
-        if p.get("generation") is not None:
-            gen_row = int(p["generation"])
-            gen_label = f"Gen. {gen_row}" + (" ★" if gen_row == 0 else "")
-            gen_is_estimated = False
-        else:
-            est = p.get("estimated_generation") or {}
-            gen_row = int(est.get("value", 0))
-            margin = est.get("margin", 1)
-            gen_label = f"Gen. ~{gen_row} (±{margin})"
-            gen_is_estimated = True
+        # Generation rows and labels are derived in the viewer from one graph
+        # traversal. YAML generation fields remain source data, not layout input.
+        gen_row = None
+        gen_label = ""
+        gen_tooltip_label = ""
+        gen_is_estimated = True
 
         # Non-vital events for side panel
         vital_ids = {ve.get(k) for k in ("birth", "baptism", "death", "burial") if ve.get(k)}
@@ -428,7 +423,9 @@ def build_payload(
         elif "hypothesis" in ev_statuses:
             vital_evidence_status = "hypothesis"
         else:
-            vital_evidence_status = "secondary_only"
+            # Legacy-only and otherwise undocumented persons must never fall back
+            # to an independent-looking secondary evidence badge.
+            vital_evidence_status = "unverified"
 
         evidence_status = "conflict" if has_conflict else vital_evidence_status
 
@@ -453,6 +450,7 @@ def build_payload(
                 "estimated_birth_label": None,
                 "gen_row": gen_row,
                 "gen_label": gen_label,
+                "gen_tooltip_label": gen_tooltip_label,
                 "gen_is_estimated": gen_is_estimated,
                 "birth_sort_key": [2, "9999-99-99", pid],
                 "is_spouse_node": False,
@@ -477,8 +475,8 @@ def build_payload(
                 "sources": [],
                 "claim_ids": [],
                 "has_conflict": False,
-                "evidence_status": "secondary_only",
-                "vital_evidence_status": "secondary_only",
+                "evidence_status": "unverified",
+                "vital_evidence_status": "unverified",
                 "notes": "Gegevens verborgen wegens privacy (living: true).",
                 "search_text": "prive levend",
             }
@@ -499,6 +497,7 @@ def build_payload(
                 "estimated_birth_label": estimated_birth_label,
                 "gen_row": gen_row,
                 "gen_label": gen_label,
+                "gen_tooltip_label": gen_tooltip_label,
                 "gen_is_estimated": gen_is_estimated,
                 "birth_sort_key": birth_sort_key,
                 "is_spouse_node": False,
@@ -524,12 +523,11 @@ def build_payload(
     seen_claim_edges: set[str] = set()
     seen_spouse_pairs: set[frozenset[str]] = set()
 
-    def lineage_priority(pid: str) -> tuple[int, int, int, str]:
+    def lineage_priority(pid: str) -> tuple[int, int, str]:
         ep = enriched_persons[pid]
         has_parents = 1 if any(par.get("person_id") in persons for par in ep["parents"]) else 0
-        has_fixed_gen = 1 if ep["generation"] is not None else 0
         is_springorum = 1 if "springorum" in ((ep["names"].get("surname") or "").lower()) else 0
-        return (has_parents, has_fixed_gen, is_springorum, pid)
+        return (has_parents, is_springorum, pid)
 
     for pid, p in persons.items():
         for sp in p.get("spouses") or []:
@@ -559,16 +557,29 @@ def build_payload(
 
             # Merge sources from both directions of the spouse relationship
             merged_sources: list[dict[str, Any]] = []
+            merged_statuses: list[str] = []
             seen_src_keys: set[tuple[str, str]] = set()
             for owner_id, target_id in ((primary_id, spouse_id), (spouse_id, primary_id)):
                 for s_entry in persons[owner_id].get("spouses") or []:
                     if s_entry.get("person_id") == target_id:
+                        if s_entry.get("status"):
+                            merged_statuses.append(s_entry["status"])
                         for sr in s_entry.get("sources") or []:
                             k = (str(sr.get("source_id") or ""), str(sr.get("location") or ""))
                             if k not in seen_src_keys:
                                 seen_src_keys.add(k)
                                 merged_sources.append(sr)
 
+            # Reciprocal YAML entries can differ. Never let file ordering hide
+            # independent evidence or an open conflict on the rendered partner line.
+            edge_status = next(
+                (
+                    status
+                    for status in ("conflict", "proven_primary", "secondary_only", "hypothesis", "unverified")
+                    if status in merged_statuses
+                ),
+                sp.get("status", "unverified"),
+            )
             cid = sp.get("claim_id")
             if cid:
                 seen_claim_edges.add(cid)
@@ -578,7 +589,7 @@ def build_payload(
                 "source": primary_id,
                 "target": spouse_id,
                 "role": "spouse",
-                "status": sp.get("status", "secondary_only"),
+                "status": edge_status,
                 "claim_id": cid,
                 "sources": merged_sources,
                 "cross_island": enriched_persons[primary_id]["island"] != enriched_persons[spouse_id]["island"],
@@ -605,7 +616,7 @@ def build_payload(
                 "cross_island": enriched_persons[par_id]["island"] != enriched_persons[pid]["island"],
             })
 
-    # Add open identity / sibling / spouse conflict or hypothesis edges between two persons from claims
+    # Add open identity / sibling / spouse conflict, hypothesis or unverified edges from claims
     for cid, cl in claims.items():
         if cid in seen_claim_edges:
             continue
@@ -615,7 +626,7 @@ def build_payload(
             subj in persons
             and rel in persons
             and cl.get("claim_type") in ("identity", "sibling", "spouse", "branch_link")
-            and cl.get("status") in ("conflict", "hypothesis")
+            and cl.get("status") in ("conflict", "hypothesis", "unverified")
         ):
             edges.append({
                 "id": f"edge_clm_{cid}",
@@ -680,6 +691,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     --c-hypothesis-bg: #fef3c7;
     --c-conflict: #dc2626;
     --c-conflict-bg: #fee2e2;
+    --c-unverified: #64748b;
+    --c-unverified-bg: #f1f5f9;
+    --c-legacy: #64748b;
+    --c-legacy-bg: #f8fafc;
 
     --line-neutral: #94a3b8;
     --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
@@ -964,6 +979,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     height: 8px;
     border-radius: 50%;
     flex-shrink: 0;
+  }
+  .legend-line {
+    width: 24px;
+    height: 8px;
+    flex-shrink: 0;
+    overflow: visible;
   }
   .legend-count {
     font-size: 10px;
@@ -1352,47 +1373,27 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     fill: #ffffff;
   }
 
-  /* Bottom compact children expand/collapse pills */
-  .expand-hint-btn { cursor: pointer; }
-  .expand-hint-bg {
+  /* Compact round +/− toggle in the white gap below a parent card */
+  .fam-toggle-btn { cursor: pointer; }
+  .fam-toggle-bg {
     fill: #ffffff;
     stroke: #94a3b8;
     stroke-width: 1.2;
     transition: fill 0.12s, stroke 0.12s;
   }
-  .expand-hint-text {
-    font-size: 10px;
-    font-weight: 700;
-    fill: #334155;
-    text-anchor: middle;
-    dominant-baseline: central;
-    pointer-events: none;
-  }
-  .expand-hint-btn:hover .expand-hint-bg {
-    fill: var(--teal);
-    stroke: var(--teal);
-  }
-  .expand-hint-btn:hover .expand-hint-text { fill: #ffffff; }
-
-  .collapse-btn { cursor: pointer; }
-  .collapse-circle {
-    fill: #ffffff;
-    stroke: #94a3b8;
-    stroke-width: 1.2;
-  }
-  .collapse-btn:hover .collapse-circle {
-    fill: var(--teal);
-    stroke: var(--teal);
-  }
-  .collapse-text {
+  .fam-toggle-text {
     font-size: 11px;
-    font-weight: 700;
+    font-weight: 800;
     fill: #475569;
     text-anchor: middle;
     dominant-baseline: central;
     pointer-events: none;
   }
-  .collapse-btn:hover .collapse-text { fill: #ffffff; }
+  .fam-toggle-btn:hover .fam-toggle-bg {
+    fill: var(--teal);
+    stroke: var(--teal);
+  }
+  .fam-toggle-btn:hover .fam-toggle-text { fill: #ffffff; }
 
   /* Semantic zoom (< 45%) overview styling */
   .node-overview-group { display: none; }
@@ -1410,7 +1411,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     dominant-baseline: central;
   }
 
-  /* ===== Calm Orthogonal Connecting Lines ===== */
+  /* ===== Unified geometry layers: edges < cards < badges ===== */
+  #layer-edges { z-index: 0; }
+  #layer-nodes { z-index: 1; }
+  #layer-edge-badges { z-index: 2; }
   .edge-group { cursor: pointer; }
   .edge-hit {
     fill: none;
@@ -1419,39 +1423,57 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .edge-path {
     fill: none;
-    stroke: var(--line-neutral);
-    stroke-width: 1.5;
+    stroke: #64748b;
+    stroke-width: 1.8;
     stroke-linecap: round;
     stroke-linejoin: round;
     transition: stroke 0.14s, stroke-width 0.14s, opacity 0.14s;
   }
-  /* Only highlight conflict (red dashed), hypothesis (amber dotted), or hover/selection */
-  .edge-hypothesis {
-    stroke: var(--c-hypothesis);
-    stroke-dasharray: 3 4;
-    stroke-width: 2.1;
-  }
-  .edge-conflict {
-    stroke: var(--c-conflict);
-    stroke-dasharray: 6 4;
-    stroke-width: 2.2;
-  }
   .edge-marriage {
     fill: none;
-    stroke: var(--line-neutral);
-    stroke-width: 1.5;
+    stroke: #64748b;
+    stroke-width: 1.8;
     stroke-linecap: round;
     transition: stroke 0.14s, stroke-width 0.14s;
   }
-  .edge-group.edge-marriage-conflict .edge-marriage {
-    stroke: var(--c-conflict);
-    stroke-dasharray: 5 3;
-    stroke-width: 2;
+  /* Family stem + bus: always one calm neutral line; only the per-child
+     drops carry an evidence status color. */
+  .family-neutral { pointer-events: none; }
+  .family-neutral-path {
+    fill: none;
+    stroke: #64748b;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
-  .edge-group.edge-marriage-hypothesis .edge-marriage {
+  /* Relationship evidence is encoded directly in color, width and dash style.
+     Proven and secondary share one calm neutral line; only unverified,
+     hypothesis and conflict deviate from it. */
+  .edge-path.edge-proven_primary,
+  .edge-marriage.edge-proven_primary,
+  .edge-path.edge-secondary_only,
+  .edge-marriage.edge-secondary_only {
+    stroke: #64748b;
+    stroke-width: 1.6;
+    stroke-dasharray: none;
+  }
+  .edge-path.edge-unverified,
+  .edge-marriage.edge-unverified {
+    stroke: #cbd5e1;
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
+  }
+  .edge-path.edge-hypothesis,
+  .edge-marriage.edge-hypothesis {
     stroke: var(--c-hypothesis);
-    stroke-dasharray: 3 3;
+    stroke-width: 2.1;
+    stroke-dasharray: 3 4;
+  }
+  .edge-path.edge-conflict,
+  .edge-marriage.edge-conflict {
+    stroke: var(--c-conflict);
     stroke-width: 2;
+    stroke-dasharray: 6 3 2 3;
   }
   .marriage-badge-bg {
     fill: #ffffff;
@@ -1492,6 +1514,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .edge-group.is-hypothesis.related-active .edge-path {
     stroke: var(--c-hypothesis);
     stroke-width: 2.8;
+  }
+  .edge-group.is-unverified:hover .edge-path,
+  .edge-group.is-unverified.selected .edge-path,
+  .edge-group.is-unverified.related-active .edge-path {
+    stroke: #94a3b8;
+    stroke-width: 1.5;
   }
   .edge-group:hover .edge-marriage,
   .edge-group.selected .edge-marriage,
@@ -2034,6 +2062,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .badge-proven_primary { background: var(--c-proven-bg); color: var(--c-proven); }
   .badge-secondary_only { background: var(--c-secondary-bg); color: var(--c-secondary); }
+  .badge-unverified { background: var(--c-unverified-bg); color: var(--c-unverified); border: 1px dashed #cbd5e1; }
   .badge-hypothesis { background: var(--c-hypothesis-bg); color: #92400e; }
   .badge-conflict { background: var(--c-conflict-bg); color: var(--c-conflict); }
   .badge-primary { background: #dcfce7; color: #166534; }
@@ -2041,6 +2070,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .badge-manuscript { background: #f3e8ff; color: #6b21a8; }
   .badge-online_database { background: #f1f5f9; color: #475569; }
   .badge-dna { background: #fce7f3; color: #9d174d; }
+  .badge-legacy_import { background: var(--c-legacy-bg); color: var(--c-legacy); border: 1px dashed #cbd5e1; }
   .badge-island { background: #f1f5f9; color: #334155; border: 1px solid #e2e8f0; }
 
   /* Source cards inside Notities */
@@ -2068,6 +2098,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     word-break: break-all;
   }
   .source-title { color: var(--text-muted); font-size: 11px; line-height: 1.35; }
+  .source-legacy-note {
+    margin-top: 3px;
+    color: var(--c-legacy);
+    font-size: 10px;
+    font-style: italic;
+  }
   .source-loc { margin-top: 2px; font-size: 10.5px; color: var(--teal-dark); font-weight: 600; }
   .source-path {
     margin-top: 2px;
@@ -2162,7 +2198,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     <div class="subbar">
       <div class="island-nav" id="island-nav" title="Spring direct naar eiland"></div>
-      <div class="legend" id="legend-bar" title="Klik om relatietypes te filteren"></div>
+      <div class="legend" id="legend-bar" title="Klik om bewijsstatussen te filteren; tellers inclusief ouder-, partner- en claimlijnen"></div>
     </div>
   </header>
 
@@ -2232,10 +2268,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 const DATA = __DATA_JSON__;
 
 const STATUS_META = {
-  proven_primary: { label: "Primair bewezen", short: "primair",   color: "#15803d", dash: "" },
-  secondary_only: { label: "Secundair",       short: "secundair", color: "#1d4ed8", dash: "" },
-  hypothesis:     { label: "Hypothese",       short: "hypothese", color: "#d97706", dash: "3 4" },
-  conflict:       { label: "Conflict",        short: "conflict",  color: "#dc2626", dash: "6 4" },
+  proven_primary: { label: "Primair bewezen", short: "primair", color: "#15803d", edgeColor: "#64748b", edgeWidth: 1.6, dash: "" },
+  secondary_only: { label: "Secundair", short: "secundair", color: "#1d4ed8", edgeColor: "#64748b", edgeWidth: 1.6, dash: "" },
+  unverified: { label: "Ruwe schets — nog te verifiëren", short: "nog te verifiëren", color: "#64748b", edgeColor: "#cbd5e1", edgeWidth: 1, dash: "4 4" },
+  hypothesis: { label: "Hypothese", short: "hypothese", color: "#d97706", edgeColor: "#d97706", edgeWidth: 2.1, dash: "3 4" },
+  conflict: { label: "Conflict", short: "conflict", color: "#dc2626", edgeColor: "#dc2626", edgeWidth: 2, dash: "6 3 2 3" },
 };
 
 const SOURCE_TYPE_LABEL = {
@@ -2244,6 +2281,7 @@ const SOURCE_TYPE_LABEL = {
   manuscript: "Manuscript",
   online_database: "Website",
   dna: "DNA",
+  legacy_import: "Legacy-import (geen bewijs)",
 };
 
 const EVENT_TYPE_LABEL = {
@@ -2286,8 +2324,9 @@ const DEFAULT_FOCUS_ID = DATA.persons["reinhard_springorum_1593"]
 const state = {
   viewMode: "focus", // "focus" | "list" | "canvas"
   focusId: DEFAULT_FOCUS_ID,
+  anchorId: DEFAULT_FOCUS_ID,
   focusHistory: [],
-  activeStatuses: new Set(["proven_primary", "secondary_only", "hypothesis", "conflict"]),
+  activeStatuses: new Set(["proven_primary", "secondary_only", "unverified", "hypothesis", "conflict"]),
   collapsed: new Set(),
   listCollapsed: new Set(),
   listCollapsedIslands: new Set(),
@@ -2423,125 +2462,237 @@ const CARD_W = 216;
 const CARD_H = 68;
 const COL_GAP = 26;
 const SPOUSE_GAP = 26;
-const ROW_H = 114;
+const ROW_H = 132;
 const ISLAND_PAD_X = 22;
 const ISLAND_PAD_TOP = 48;
 const ISLAND_PAD_BOT = 24;
 const ISLAND_GAP = 72;
 const LEFT_AXIS_W = 76;
 
-let hypothesisAwareRowsCache = null;
+// ===== Single generation model: partner groups + deterministic BFS =====
+const GENERATION_STATUS_RANK = {
+  proven_primary: 0,
+  secondary_only: 1,
+  unverified: 2,
+  hypothesis: 3,
+};
+const GENERATION_RANK_STATUS = ["proven_primary", "secondary_only", "unverified", "hypothesis"];
 
-function getHypothesisAwareRows() {
-  if (hypothesisAwareRowsCache) return hypothesisAwareRowsCache;
+function computeGenerationModel(anchorId) {
+  const ids = Object.keys(DATA.persons).sort();
+  const parent = Object.fromEntries(ids.map(pid => [pid, pid]));
 
-  const persons = DATA.persons;
-  const ids = Object.keys(persons);
-  const baseRows = {};
-  const rows = {};
-  const adjacency = {};
-  const constraints = [];
+  function find(pid) {
+    let root = pid;
+    while (parent[root] !== root) root = parent[root];
+    while (parent[pid] !== pid) {
+      const next = parent[pid];
+      parent[pid] = root;
+      pid = next;
+    }
+    return root;
+  }
 
-  ids.forEach(pid => {
-    baseRows[pid] = persons[pid].gen_row;
-    rows[pid] = persons[pid].gen_row;
-    adjacency[pid] = new Set();
-  });
+  function union(a, b) {
+    const ra = find(a);
+    const rb = find(b);
+    if (ra === rb) return;
+    const keep = ra < rb ? ra : rb;
+    const drop = ra < rb ? rb : ra;
+    parent[drop] = keep;
+  }
 
+  // Partners are generation-equivalent. Union-find makes that invariant explicit,
+  // including persons with more than one recorded partner.
   DATA.edges.forEach(e => {
-    if (!persons[e.source] || !persons[e.target]) return;
-    if (e.edge_type === "parent_child" && e.status !== "conflict") {
-      const baseDelta = baseRows[e.target] - baseRows[e.source];
-      // Every hypothesis is a real downward generation step. Other parent links
-      // keep at least their documented relative distance.
-      const requiredDelta = e.status === "hypothesis" ? Math.max(1, baseDelta) : baseDelta;
-      constraints.push({ source: e.source, target: e.target, delta: requiredDelta });
-      adjacency[e.source].add(e.target);
-      adjacency[e.target].add(e.source);
-    } else if (e.edge_type === "spouse") {
-      // Keep existing couples together when a hypothesis moves a family row.
-      const baseDelta = baseRows[e.target] - baseRows[e.source];
-      constraints.push({ source: e.source, target: e.target, delta: baseDelta });
-      constraints.push({ source: e.target, target: e.source, delta: -baseDelta });
-      adjacency[e.source].add(e.target);
-      adjacency[e.target].add(e.source);
+    if (e.edge_type === "spouse" && e.status !== "conflict" && DATA.persons[e.source] && DATA.persons[e.target]) {
+      union(e.source, e.target);
     }
   });
 
-  // Longest-path relaxation: children move only as far as the constraints require.
-  let converged = ids.length === 0;
-  for (let iteration = 0; iteration < ids.length && !converged; iteration++) {
-    converged = true;
-    for (const c of constraints) {
-      const candidate = rows[c.source] + c.delta;
-      if (candidate > rows[c.target]) {
-        rows[c.target] = candidate;
-        converged = false;
-      }
-    }
-  }
-  if (!converged) {
-    // A positive constraint cycle has no valid top-to-bottom layout.
-    console.warn("Hypothesis-layouts: constraintcyclus gevonden; basisgeneraties behouden.");
-    hypothesisAwareRowsCache = baseRows;
-    return hypothesisAwareRowsCache;
-  }
+  const groups = {};
+  ids.forEach(pid => {
+    const rep = find(pid);
+    if (!groups[rep]) groups[rep] = [];
+    groups[rep].push(pid);
+  });
+  Object.values(groups).forEach(members => members.sort());
 
-  // Normalize each connected family component independently. The most common
-  // offset among fixed generations keeps documented anchor rows in place without
-  // moving unrelated islands.
-  const unseen = new Set(ids);
+  const groupRank = Object.fromEntries(Object.keys(groups).map(rep => [rep, 0]));
+  DATA.edges.forEach(e => {
+    if (e.edge_type !== "spouse" || e.status === "conflict") return;
+    const rep = find(e.source);
+    const rank = GENERATION_STATUS_RANK[e.status] ?? 2;
+    groupRank[rep] = Math.max(groupRank[rep], rank);
+  });
+
+  const adjacency = {};
+  const conflicts = [];
+  Object.keys(groups).forEach(rep => { adjacency[rep] = []; });
+  DATA.edges.forEach(e => {
+    if (e.edge_type !== "parent_child" || e.status === "conflict") return;
+    if (!DATA.persons[e.source] || !DATA.persons[e.target]) return;
+    const parentGroup = find(e.source);
+    const childGroup = find(e.target);
+    if (parentGroup === childGroup) {
+      conflicts.push({ type: "partner-parent-cycle", edgeId: e.id, source: e.source, target: e.target });
+      return;
+    }
+    const status = e.status || "unverified";
+    adjacency[parentGroup].push({ to: childGroup, delta: 1, status, edgeId: e.id });
+    adjacency[childGroup].push({ to: parentGroup, delta: -1, status, edgeId: e.id });
+  });
+  Object.values(adjacency).forEach(links => {
+    links.sort((a, b) => a.to.localeCompare(b.to) || a.edgeId.localeCompare(b.edgeId) || a.delta - b.delta);
+  });
+
+  const anchorGroup = find(anchorId);
+  const unseen = new Set(Object.keys(groups).sort());
+  const model = { anchorId, anchorGroup, persons: {}, components: [], conflicts };
+
   while (unseen.size) {
     const start = unseen.values().next().value;
+    const component = new Set([start]);
     const stack = [start];
-    const component = [];
-    unseen.delete(start);
     while (stack.length) {
-      const pid = stack.pop();
-      component.push(pid);
-      adjacency[pid].forEach(next => {
-        if (unseen.delete(next)) stack.push(next);
+      const current = stack.pop();
+      (adjacency[current] || []).forEach(link => {
+        if (!component.has(link.to)) {
+          component.add(link.to);
+          stack.push(link.to);
+        }
+      });
+    }
+    component.forEach(rep => unseen.delete(rep));
+
+    let localAnchor = component.has(anchorGroup) ? anchorGroup : null;
+    if (!localAnchor) {
+      const islandAnchor = DATA.islands
+        .map(isl => isl.anchor_id)
+        .find(pid => pid && DATA.persons[pid] && component.has(find(pid)));
+      if (islandAnchor) localAnchor = find(islandAnchor);
+    }
+    if (!localAnchor) localAnchor = [...component].sort()[0];
+
+    const isLocal = localAnchor !== anchorGroup;
+    const rows = new Map([[localAnchor, 0]]);
+    const ranks = new Map([[localAnchor, groupRank[localAnchor] || 0]]);
+    const queue = [localAnchor];
+    for (let index = 0; index < queue.length; index++) {
+      const current = queue[index];
+      (adjacency[current] || []).forEach(link => {
+        if (!component.has(link.to)) return;
+        const candidateRow = rows.get(current) + link.delta;
+        const candidateRank = Math.max(
+          ranks.get(current),
+          GENERATION_STATUS_RANK[link.status] ?? 2,
+          groupRank[link.to] || 0
+        );
+        if (!rows.has(link.to)) {
+          rows.set(link.to, candidateRow);
+          ranks.set(link.to, candidateRank);
+          queue.push(link.to);
+        } else if (rows.get(link.to) !== candidateRow) {
+          conflicts.push({
+            type: "generation-constraint",
+            edgeId: link.edgeId,
+            from: current,
+            to: link.to,
+            expected: candidateRow,
+            actual: rows.get(link.to),
+          });
+        }
       });
     }
 
-    const offsets = new Map();
-    component.forEach(pid => {
-      const generation = persons[pid].generation;
-      if (generation === null || generation === undefined) return;
-      const offset = baseRows[pid] - rows[pid];
-      offsets.set(offset, (offsets.get(offset) || 0) + 1);
+    const anchorName = DATA.persons[anchorId] ? DATA.persons[anchorId].display_name : anchorId;
+    const localAnchorName = DATA.persons[groups[localAnchor][0]]
+      ? DATA.persons[groups[localAnchor][0]].display_name
+      : localAnchor;
+    rows.forEach((row, rep) => {
+      const rank = ranks.get(rep) || 0;
+      const estimated = rank >= 2;
+      const weakest = GENERATION_RANK_STATUS[Math.min(rank, 3)];
+      groups[rep].forEach(pid => {
+        const baseLabel = `Gen. ${estimated ? "~" : ""}${row}`;
+        model.persons[pid] = {
+          row,
+          rank,
+          estimated,
+          local: isLocal,
+          anchor: localAnchor,
+          label: baseLabel,
+          tooltipLabel: `${baseLabel}${isLocal ? " (lok.)" : ""}`,
+          basis: isLocal
+            ? `Lokale BFS vanaf ${localAnchorName}; geen topologische verbinding met ${anchorName}.`
+            : (pid === anchorId
+              ? `Gekozen viewer-anker: ${anchorName}.`
+              : `BFS vanaf ${anchorName}; zwakste schakel: ${weakest}.`),
+          generationConflict: false,
+        };
+      });
     });
-
-    let shift = 0;
-    let bestCount = -1;
-    offsets.forEach((count, offset) => {
-      const betterTie = count === bestCount && (
-        Math.abs(offset) < Math.abs(shift) ||
-        (Math.abs(offset) === Math.abs(shift) && offset < shift)
-      );
-      if (count > bestCount || betterTie) {
-        shift = offset;
-        bestCount = count;
-      }
-    });
-    component.forEach(pid => { rows[pid] += shift; });
+    model.components.push({ anchor: localAnchor, local: isLocal, groups: component.size });
   }
 
-  hypothesisAwareRowsCache = rows;
-  return hypothesisAwareRowsCache;
+  const conflictEdgeIds = {};
+  conflicts.forEach(conflict => {
+    const involved = conflict.type === "partner-parent-cycle"
+      ? [conflict.source, conflict.target]
+      : [conflict.from, conflict.to];
+    involved.forEach(pid => {
+      const rep = find(pid);
+      (groups[rep] || []).forEach(member => {
+        if (!conflictEdgeIds[member]) conflictEdgeIds[member] = new Set();
+        conflictEdgeIds[member].add(conflict.edgeId);
+      });
+    });
+  });
+  Object.entries(conflictEdgeIds).forEach(([pid, edgeIds]) => {
+    const item = model.persons[pid];
+    if (!item) return;
+    item.generationConflict = true;
+    item.label += " ⚠";
+    item.tooltipLabel += " ⚠";
+    item.basis += ` Generatieconflict via ${[...edgeIds].sort().join(", ")}.`;
+  });
+  return model;
+}
+
+function rebuildGenerationModel(anchorId) {
+  const model = computeGenerationModel(anchorId);
+  Object.entries(model.persons).forEach(([pid, generation]) => {
+    const person = DATA.persons[pid];
+    person.gen_row = generation.row;
+    person.gen_label = generation.label;
+    person.gen_tooltip_label = generation.tooltipLabel;
+    person.gen_is_estimated = generation.estimated;
+    person.generation_basis = generation.basis;
+    person.generation_conflict = generation.generationConflict;
+    person.generation_anchor = generation.anchor;
+    person.generation_local = generation.local;
+  });
+  state.anchorId = anchorId;
+  DATA.generationModel = model;
+  return model;
+}
+
+function getGenerationRows() {
+  return Object.fromEntries(Object.entries(DATA.persons).map(([pid, person]) => [pid, person.gen_row]));
 }
 
 function computeLayout() {
   const hidden = getHiddenPersons();
   const visiblePersons = Object.values(DATA.persons).filter(p => !hidden.has(p.id));
   const visibleIds = new Set(visiblePersons.map(p => p.id));
-  const genRows = getHypothesisAwareRows();
+  const genRows = getGenerationRows();
 
   const allRows = visiblePersons.map(p => genRows[p.id]);
   const minRow = allRows.length ? Math.min(...allRows) : -6;
   const maxRow = allRows.length ? Math.max(...allRows) : 4;
 
   const nodePos = {};
+  // Positioning-only spouse anchors; rendered edges derive from nodeBoxes.
   const coupleMidpoints = {};
   const islandBoxes = [];
   let cursorX = LEFT_AXIS_W + 24;
@@ -2563,21 +2714,28 @@ function computeLayout() {
 
     rows.forEach(r => {
       const rowSet = new Set(byRow[r].map(m => m.id));
-      const attachedSpouses = new Set();
+      const attached = new Set();
       const units = [];
-
-      byRow[r].forEach(m => {
-        if (m.is_spouse_node && m.partner_of && rowSet.has(m.partner_of)) {
-          attachedSpouses.add(m.id);
-        }
+      const rowSorted = [...byRow[r]].sort((a, b) => {
+        if (a.id === state.anchorId) return -1;
+        if (b.id === state.anchorId) return 1;
+        if (a.is_spouse_node !== b.is_spouse_node) return a.is_spouse_node ? 1 : -1;
+        return comparePersonsChrono(a, b);
       });
 
-      byRow[r].forEach(m => {
-        if (attachedSpouses.has(m.id)) return;
-        const mySpouses = (spousesByPrimary[m.id] || [])
-          .filter(spId => attachedSpouses.has(spId))
-          .map(spId => DATA.persons[spId]);
-        const unitMembers = [m, ...mySpouses];
+      // A partner group is one layout unit even when both partners have their
+      // own parents. This keeps every marriage and family stem in a real gap
+      // between adjacent cards instead of routing through intervening cards.
+      rowSorted.forEach(m => {
+        if (attached.has(m.id)) return;
+        attached.add(m.id);
+        const partners = (allSpousesOf[m.id] || [])
+          .filter(spId => rowSet.has(spId) && !attached.has(spId))
+          .map(spId => {
+            attached.add(spId);
+            return DATA.persons[spId];
+          });
+        const unitMembers = [m, ...partners];
         const width = unitMembers.length * CARD_W + (unitMembers.length - 1) * SPOUSE_GAP;
         units.push({ primary: m, members: unitMembers, width });
       });
@@ -2609,8 +2767,8 @@ function computeLayout() {
       }
 
       units.sort((ua, ub) => {
-        if (ua.primary.id === "reinhard_springorum_1593") return -1;
-        if (ub.primary.id === "reinhard_springorum_1593") return 1;
+        if (ua.primary.id === state.anchorId) return -1;
+        if (ub.primary.id === state.anchorId) return 1;
         const pa = parentAnchorX(ua);
         const pb = parentAnchorX(ub);
         if (pa !== null && pb !== null && Math.abs(pa - pb) > 1) return pa - pb;
@@ -2725,7 +2883,7 @@ function computeFocusSubset(focusId) {
 function computeFocusLayout(focusId) {
   const includedIds = computeFocusSubset(focusId);
   const visiblePersons = [...includedIds].map(id => DATA.persons[id]).filter(Boolean);
-  const genRows = getHypothesisAwareRows();
+  const genRows = getGenerationRows();
 
   const allRows = visiblePersons.map(p => genRows[p.id]);
   const minRow = allRows.length ? Math.min(...allRows) : 0;
@@ -2777,6 +2935,7 @@ function computeFocusLayout(focusId) {
   const baseLeft = LEFT_AXIS_W + 24;
 
   const nodePos = {};
+  // Positioning-only spouse anchors; rendered edges derive from nodeBoxes.
   const coupleMidpoints = {};
 
   rows.forEach(r => {
@@ -2981,7 +3140,7 @@ function formatEventDateFull(ev) {
 }
 
 function statusBorderColor(status) {
-  return (STATUS_META[status] || STATUS_META.secondary_only).color;
+  return (STATUS_META[status] || STATUS_META.unverified).color;
 }
 
 function getSexMeta(sex) {
@@ -3009,17 +3168,20 @@ function appendCardNameLine(parentG, cls, x, y, text, sexMeta) {
 // ===== Topbar / Subbar Rendering =====
 function renderLegend() {
   const bar = document.getElementById("legend-bar");
-  bar.innerHTML = `<span class="subbar-label">Bewijs:</span>`;
-  const counts = { proven_primary: 0, secondary_only: 0, hypothesis: 0, conflict: 0 };
+  bar.innerHTML = `<span class="subbar-label">Bewijs relaties:</span>`;
+  const counts = Object.fromEntries(Object.keys(STATUS_META).map(key => [key, 0]));
   DATA.edges.forEach(e => {
-    if (e.edge_type !== "spouse" && counts[e.status] !== undefined) counts[e.status]++;
+    if (counts[e.status] !== undefined) counts[e.status]++;
   });
 
   for (const [key, meta] of Object.entries(STATUS_META)) {
     const pill = document.createElement("button");
     pill.className = "legend-pill" + (state.activeStatuses.has(key) ? "" : " inactive");
+    pill.title = `${meta.label} — klik om deze relatielijnen te filteren`;
     pill.innerHTML = `
-      <span class="legend-dot" style="background:${meta.color};"></span>
+      <svg class="legend-line" viewBox="0 0 24 8" aria-hidden="true">
+        <line x1="1" y1="4" x2="23" y2="4" stroke="${meta.edgeColor}" stroke-width="${meta.edgeWidth}" stroke-dasharray="${meta.dash}" />
+      </svg>
       <span>${meta.label}</span>
       <span class="legend-count">${counts[key]}</span>
     `;
@@ -3218,6 +3380,7 @@ function setFocusPerson(pid, pushHistory = true) {
     if (state.focusHistory.length > 24) state.focusHistory.shift();
   }
   state.focusId = pid;
+  rebuildGenerationModel(pid);
   if (state.viewMode !== "focus") {
     state.viewMode = "focus";
     updateToolbarForMode();
@@ -3355,11 +3518,10 @@ function focusPerson(pid) {
 }
 
 function highlightRelatedEdges(pid) {
-  document.querySelectorAll("#viewport .edge-group").forEach(el => {
-    const s = el.getAttribute("data-source");
-    const t = el.getAttribute("data-target");
-    const co = el.getAttribute("data-coparent");
-    const match = pid && (s === pid || t === pid || co === pid);
+  document.querySelectorAll("#viewport .edge-group, #viewport .edge-badge-group").forEach(el => {
+    const related = (el.getAttribute("data-related-ids") || "").split(/\s+/).filter(Boolean);
+    const fallback = [el.getAttribute("data-source"), el.getAttribute("data-target"), el.getAttribute("data-coparent")].filter(Boolean);
+    const match = pid && (related.length ? related.includes(pid) : fallback.includes(pid));
     el.classList.toggle("related-active", Boolean(match));
   });
 }
@@ -3428,368 +3590,616 @@ function renderSvgLayout(layout) {
   }
   vp.appendChild(islandGroup);
 
-  // 3. Calm 90° Orthogonal Edges
-  const edgeLayer = svgEl("g", { class: "layer-edges" });
-
-  const coupleChildSkipEdges = new Set();
-  const coupleChildOrigin = {};
-  const coupleHasVisibleChildren = new Set();
-
-  const pcEdgesByChild = {};
-  DATA.edges.forEach(e => {
-    if (e.edge_type === "parent_child" && e.status !== "conflict" && layout.nodePos[e.source] && layout.nodePos[e.target]) {
-      if (!pcEdgesByChild[e.target]) pcEdgesByChild[e.target] = [];
-      pcEdgesByChild[e.target].push(e);
-    }
+  // 3. Unified node-box geometry for every edge and badge.
+  const nodeBoxes = {};
+  Object.entries(layout.nodePos).forEach(([pid, pos]) => {
+    nodeBoxes[pid] = {
+      id: pid,
+      x: pos.x,
+      y: pos.y,
+      w: CARD_W,
+      h: CARD_H,
+      left: pos.x,
+      right: pos.x + CARD_W,
+      top: pos.y,
+      bottom: pos.y + CARD_H,
+      cx: pos.cx,
+      cy: pos.cy,
+    };
   });
+  layout.geometry = { boxes: nodeBoxes, families: {}, exceptions: [], marriages: {} };
 
-  function hypothesisTargetOffsetX(e) {
-    if (e.status !== "hypothesis") return 0;
-    const parentEdges = pcEdgesByChild[e.target] || [];
-    if (parentEdges.length < 2) return 0;
-    const hypothesisEdges = parentEdges.filter(parentEdge => parentEdge.status === "hypothesis");
-    const laneIndex = hypothesisEdges.findIndex(parentEdge => parentEdge.id === e.id);
-    const rawOffset = hypothesisEdges.length > 1
-      ? (laneIndex - (hypothesisEdges.length - 1) / 2) * 12
-      : 8;
-    return Math.max(-CARD_W / 2 + 8, Math.min(CARD_W / 2 - 8, rawOffset));
-  }
-
-  for (const [childId, cEdges] of Object.entries(pcEdgesByChild)) {
-    if (cEdges.length < 2) continue;
-    for (let i = 0; i < cEdges.length; i++) {
-      for (let j = i + 1; j < cEdges.length; j++) {
-        const ea = cEdges[i];
-        const eb = cEdges[j];
-        const mid = layout.coupleMidpoints[`${ea.source}__${eb.source}`];
-        if (!mid) continue;
-        // Never hide a hypothesis inside a shared couple edge. Mixed and double
-        // hypothesis parents get independent routes and target lanes below.
-        if (ea.status === "hypothesis" || eb.status === "hypothesis") continue;
-        const primaryEdge = ea.source === mid.primaryId ? ea : eb;
-        const spouseEdge = ea.source === mid.primaryId ? eb : ea;
-        coupleChildSkipEdges.add(spouseEdge.id);
-        coupleChildOrigin[primaryEdge.id] = {
-          x: mid.x,
-          y: mid.y + 7.5,
-          primaryId: mid.primaryId,
-          spouseId: mid.spouseId,
-          partnerEdge: spouseEdge,
-        };
-        if (state.activeStatuses.has(primaryEdge.status)) {
-          coupleHasVisibleChildren.add(`${mid.primaryId}__${mid.spouseId}`);
-        }
-      }
-    }
-  }
-
-  // A hypothesis with one recorded parent can still start at a visible marriage
-  // node. This changes routing only; it does not infer a second parent relation.
-  for (const e of DATA.edges) {
-    if (e.edge_type !== "parent_child" || e.status !== "hypothesis" || coupleChildOrigin[e.id]) continue;
-    if (!layout.nodePos[e.source] || !layout.nodePos[e.target]) continue;
-    if ((pcEdgesByChild[e.target] || []).length > 1) continue;
-    const midpoints = (allSpousesOf[e.source] || [])
-      .map(spId => layout.coupleMidpoints[`${e.source}__${spId}`])
-      .filter(Boolean);
-    if (midpoints.length !== 1) continue;
-    const mid = midpoints[0];
-    coupleChildOrigin[e.id] = {
-      x: mid.x,
-      y: mid.y + 7.5,
-      primaryId: mid.primaryId,
-      spouseId: mid.spouseId,
-      partnerEdge: null,
-    };
-    if (state.activeStatuses.has(e.status)) {
-      coupleHasVisibleChildren.add(`${mid.primaryId}__${mid.spouseId}`);
-    }
-  }
-
-  const familyBucketsByRow = {};
-  const edgeFamilyMeta = {};
-
-  for (const e of DATA.edges) {
-    if (coupleChildSkipEdges.has(e.id)) continue;
-    if (e.edge_type !== "parent_child") continue;
-    if (!state.activeStatuses.has(e.status)) continue;
-    const p1 = layout.nodePos[e.source];
-    const p2 = layout.nodePos[e.target];
-    if (!p1 || !p2) continue;
-    const treatSameTree = isFocusMode || !e.cross_island || e.status === "hypothesis";
-    if (!treatSameTree || (p2.y - p1.y) < 16) continue;
-
-    const coupleOrig = coupleChildOrigin[e.id];
-    const famKey = coupleOrig
-      ? `couple__${coupleOrig.primaryId}__${coupleOrig.spouseId}`
-      : `single__${e.source}`;
-    const ox = coupleOrig ? coupleOrig.x : p1.cx;
-    const oy = coupleOrig ? (coupleOrig.y + 9) : (p1.y + CARD_H);
-    const parentRowY = Math.round(p1.y);
-
-    const otherCoParentEdge = (pcEdgesByChild[e.target] || []).find(other =>
-      other.id !== e.id && spouseEdgeByPair[`${e.source}__${other.source}`]
-    );
-    edgeFamilyMeta[e.id] = {
-      ox,
-      oy,
-      famKey,
-      parentRowY,
-      targetOffsetX: hypothesisTargetOffsetX(e),
-      coParentId: coupleOrig && coupleOrig.partnerEdge
-        ? coupleOrig.spouseId
-        : (otherCoParentEdge ? otherCoParentEdge.source : ""),
-    };
-    if (!familyBucketsByRow[parentRowY]) familyBucketsByRow[parentRowY] = {};
-    if (!familyBucketsByRow[parentRowY][famKey]) {
-      familyBucketsByRow[parentRowY][famKey] = { famKey, ox, minChildY: p2.y };
-    } else {
-      familyBucketsByRow[parentRowY][famKey].minChildY = Math.min(familyBucketsByRow[parentRowY][famKey].minChildY, p2.y);
-    }
-  }
-
-  const familyBusY = {};
-  for (const [rowYStr, famMap] of Object.entries(familyBucketsByRow)) {
-    const parentRowY = Number(rowYStr);
-    const fams = Object.values(famMap).sort((a, b) => a.ox - b.ox);
-    const count = fams.length;
-    fams.forEach((f, idx) => {
-      const corridorTop = parentRowY + CARD_H + 12;
-      const corridorBot = Math.max(corridorTop + 6, f.minChildY - 12);
-      const span = Math.min(20, corridorBot - corridorTop);
-      let busY;
-      if (count <= 1) {
-        busY = (corridorTop + corridorBot) / 2;
-      } else {
-        const slot = idx % Math.min(count, 6);
-        const denom = Math.max(1, Math.min(count, 6) - 1);
-        busY = corridorTop + (slot / denom) * span;
-      }
-      familyBusY[`${parentRowY}::${f.famKey}`] = busY;
-    });
-  }
+  const edgeLayer = svgEl("g", { id: "layer-edges", class: "layer-edges", style: "z-index:0" });
+  const badgeLayer = svgEl("g", { id: "layer-edge-badges", class: "layer-edge-badges", style: "z-index:2" });
+  vp.appendChild(edgeLayer);
 
   const activeSelPerson = state.selectedType === "person" ? state.selectedId : null;
 
-  for (const e of DATA.edges) {
-    if (coupleChildSkipEdges.has(e.id)) continue;
-    if (e.edge_type !== "spouse" && !state.activeStatuses.has(e.status)) continue;
-    const p1 = layout.nodePos[e.source];
-    const p2 = layout.nodePos[e.target];
-    if (!p1 || !p2) continue;
+  function relatedIds(edges) {
+    return [...new Set(edges.flatMap(e => [e.source, e.target]))].sort().join(" ");
+  }
 
-    const fmeta = edgeFamilyMeta[e.id];
-    const coParentId = (fmeta && fmeta.coParentId) || "";
-    const isRelated = activeSelPerson && (e.source === activeSelPerson || e.target === activeSelPerson || coParentId === activeSelPerson);
+  function edgeTooltip(edges) {
+    return edges.map(e => {
+      const source = DATA.persons[e.source];
+      const target = DATA.persons[e.target];
+      const sourceName = source ? source.display_name : e.source;
+      const targetName = target ? target.display_name : e.target;
+      const meta = STATUS_META[e.status] || STATUS_META.unverified;
+      return `${sourceName} → ${targetName} · ${meta.label} [${e.id}]`;
+    }).join("\n");
+  }
 
+  function makeEdgeGroup(edges, familyKey = "", extraClass = "") {
+    const primary = edges[0];
     const cls = ["edge-group"];
-    if (state.selectedType === "edge" && state.selectedId === e.id) cls.push("selected");
+    if (extraClass) cls.push(extraClass);
+    if (state.selectedType === "edge" && edges.some(e => e.id === state.selectedId)) cls.push("selected");
+    const isRelated = activeSelPerson && edges.some(e => e.source === activeSelPerson || e.target === activeSelPerson);
     if (isRelated) cls.push("related-active");
-    if (e.status === "conflict") cls.push("is-conflict");
-    if (e.status === "hypothesis") cls.push("is-hypothesis");
-    if (hasSearch && !state.matchedPersonIds.has(e.source) && !state.matchedPersonIds.has(e.target)) cls.push("dimmed");
-
+    if (STATUS_META[primary.status]) cls.push(`is-${primary.status}`);
+    if (hasSearch && edges.every(e => !state.matchedPersonIds.has(e.source) && !state.matchedPersonIds.has(e.target))) {
+      cls.push("dimmed");
+    }
     const g = svgEl("g", {
       class: cls.join(" "),
-      "data-source": e.source,
-      "data-target": e.target,
-      "data-coparent": coParentId,
+      "data-source": primary.source,
+      "data-target": primary.target,
+      "data-status": primary.status,
+      "data-family-key": familyKey,
+      "data-edge-ids": edges.map(e => e.id).join(","),
+      "data-related-ids": relatedIds(edges),
     });
+    g.appendChild(svgEl("title", {}, edgeTooltip(edges)));
+    g.addEventListener("click", ev => {
+      ev.stopPropagation();
+      selectEdge(primary.id);
+    });
+    return g;
+  }
 
-    // Horizontal spouse connector with subtle ∞ badge
-    if (e.edge_type === "spouse") {
-      if (e.status === "conflict") g.classList.add("edge-marriage-conflict");
-      if (e.status === "hypothesis") g.classList.add("edge-marriage-hypothesis");
-
-      const leftToRight = p1.cx <= p2.cx;
-      const x1 = leftToRight ? p1.x + CARD_W : p1.x;
-      const x2 = leftToRight ? p2.x : p2.x + CARD_W;
-      const y = (p1.cy + p2.cy) / 2;
-      const mx = (x1 + x2) / 2;
-
-      g.appendChild(svgEl("path", { class: "edge-hit", d: `M ${x1} ${y} L ${x2} ${y}` }));
-      g.appendChild(svgEl("line", { class: "edge-marriage", x1, y1: y, x2, y2: y }));
-
-      if (coupleHasVisibleChildren.has(`${e.source}__${e.target}`) || coupleHasVisibleChildren.has(`${e.target}__${e.source}`)) {
-        g.appendChild(svgEl("line", {
-          class: "couple-stem",
-          x1: mx,
-          y1: y + 7.5,
-          x2: mx,
-          y2: y + 16.5,
-        }));
-      }
-
-      g.appendChild(svgEl("circle", {
-        class: "marriage-badge-bg",
-        cx: mx,
-        cy: y,
-        r: 7.5,
+  function addEdgeBadge(edges, x, y, kind, label, width = 68, familyKey = "") {
+    const primary = edges[0];
+    const g = svgEl("g", {
+      class: `edge-badge-group badge-${kind}`,
+      "data-edge-id": primary.id,
+      "data-edge-ids": edges.map(e => e.id).join(","),
+      "data-source": primary.source,
+      "data-target": primary.target,
+      "data-related-ids": relatedIds(edges),
+      "data-family-key": familyKey,
+      transform: `translate(${x}, ${y})`,
+      style: "z-index:2",
+    });
+    g.appendChild(svgEl("title", {}, edgeTooltip(edges)));
+    if (kind === "marriage") {
+      g.appendChild(svgEl("circle", { class: "marriage-badge-bg", cx: 0, cy: 0, r: 7.5 }));
+      g.appendChild(svgEl("text", { class: "marriage-badge-text", x: 0, y: 0.5 }, "∞"));
+    } else {
+      const conflict = kind === "conflict";
+      g.appendChild(svgEl("rect", {
+        class: conflict ? "edge-badge-bg" : "edge-badge-hyp-bg",
+        x: -width / 2,
+        y: -9,
+        width,
+        height: 18,
+        rx: 8,
+        ry: 8,
       }));
       g.appendChild(svgEl("text", {
-        class: "marriage-badge-text",
-        x: mx,
-        y: y + 0.5,
-      }, "∞"));
+        class: conflict ? "edge-badge-text" : "edge-badge-hyp-text",
+        x: 0,
+        y: 0.5,
+      }, label));
+    }
+    g.addEventListener("click", ev => {
+      ev.stopPropagation();
+      selectEdge(primary.id);
+    });
+    badgeLayer.appendChild(g);
+  }
 
-      g.addEventListener("click", ev => {
-        ev.stopPropagation();
-        selectEdge(e.id);
+  // One marriage geometry supplies both the visible edge and the family stem.
+  // KISS spouse routing:
+  // - adjacent (1st) spouse: one horizontal line at cy with ∞ in the partner gap;
+  // - 2nd+ spouse on the same row: a parallel horizontal line just below the
+  //   first (cy+14, cy+28, …) running straight from one card side to the other.
+  //   The edge layer is painted below the node layer, so intervening cards
+  //   (incl. the 1st spouse) hide the line — no corridor below the row, so it
+  //   can never cross the family bus or the − toggle. The ∞ badge sits in the
+  //   empty gap right before the next spouse's card.
+  const marriageGeometries = {};
+
+  function isAdjacentPair(a, b) {
+    const leftToRight = a.cx <= b.cx;
+    const sameRow = Math.abs(a.cy - b.cy) < 1;
+    const leftBox = leftToRight ? a : b;
+    const rightBox = leftToRight ? b : a;
+    const gapLeft = leftBox.right;
+    const gapRight = rightBox.left;
+    const rowTop = Math.min(a.top, b.top);
+    const rowBottom = Math.max(a.bottom, b.bottom);
+    const hasInterveningCard = Object.values(nodeBoxes).some(box =>
+      box.id !== a.id && box.id !== b.id &&
+      box.top < rowBottom && box.bottom > rowTop &&
+      box.right > gapLeft + 0.5 && box.left < gapRight - 0.5
+    );
+    return sameRow && gapLeft <= gapRight && !hasInterveningCard;
+  }
+
+  // The "main" person of a spouse edge is the non-spouse-node endpoint (else
+  // the one with more spouses); its 2nd+ spouse gets the offset line.
+  function spouseEdgeMain(e) {
+    const a = DATA.persons[e.source];
+    const b = DATA.persons[e.target];
+    if (a && b) {
+      if (Boolean(a.is_spouse_node) !== Boolean(b.is_spouse_node)) return a.is_spouse_node ? e.target : e.source;
+      const aN = (allSpousesOf[e.source] || []).length;
+      const bN = (allSpousesOf[e.target] || []).length;
+      if (aN !== bN) return aN > bN ? e.source : e.target;
+    }
+    return e.source;
+  }
+
+  // Deterministic overflow slots per main person: 2nd spouse cy+14, 3rd cy+28…
+  const spouseOverflow = {};
+  {
+    const byMain = {};
+    DATA.edges.forEach(e => {
+      if (e.edge_type !== "spouse") return;
+      if (!nodeBoxes[e.source] || !nodeBoxes[e.target]) return;
+      const m = spouseEdgeMain(e);
+      if (!byMain[m]) byMain[m] = [];
+      byMain[m].push(e);
+    });
+    Object.values(byMain).forEach(edges => {
+      const overflowEdges = edges.filter(e => {
+        const a = nodeBoxes[e.source];
+        const b = nodeBoxes[e.target];
+        return Math.abs(a.cy - b.cy) < 1 && !isAdjacentPair(a, b);
       });
-      edgeLayer.appendChild(g);
-      continue;
+      overflowEdges.sort((e1, e2) => {
+        const m = spouseEdgeMain(e1);
+        const s1 = e1.source === m ? e1.target : e1.source;
+        const s2 = e2.source === m ? e2.target : e2.source;
+        return nodeBoxes[s1].cx - nodeBoxes[s2].cx || e1.id.localeCompare(e2.id);
+      });
+      overflowEdges.forEach((e, i) => { spouseOverflow[e.id] = i + 1; });
+    });
+  }
+
+  function marriageGeometry(a, b, overflow = 0, mainId = null) {
+    const leftToRight = a.cx <= b.cx;
+    const sameRow = Math.abs(a.cy - b.cy) < 1;
+    const leftBox = leftToRight ? a : b;
+    const rightBox = leftToRight ? b : a;
+    if (isAdjacentPair(a, b)) {
+      const x1 = leftToRight ? a.right : a.left;
+      const x2 = leftToRight ? b.left : b.right;
+      const y = (a.cy + b.cy) / 2;
+      return {
+        d: `M ${x1} ${y} L ${x2} ${y}`,
+        badgeX: (x1 + x2) / 2,
+        badgeY: y,
+      };
+    }
+    if (sameRow) {
+      // 2nd+ spouse: parallel line just below the first, straight behind the
+      // intervening cards (edge layer z-index 0, cards z-index 1) to the next
+      // spouse; ∞ in the empty gap right before that spouse's card.
+      const y = (a.cy + b.cy) / 2 + 14 * overflow;
+      const spouseBox = mainId ? (a.id === mainId ? b : a) : rightBox;
+      const badgeX = spouseBox === rightBox
+        ? rightBox.left - COL_GAP / 2
+        : leftBox.right + COL_GAP / 2;
+      return {
+        d: `M ${leftBox.right} ${y} L ${rightBox.left} ${y}`,
+        badgeX,
+        badgeY: y,
+      };
+    }
+    const x1 = leftToRight ? a.right : a.left;
+    const x2 = leftToRight ? b.left : b.right;
+    const bend = Math.min(100, Math.abs(x2 - x1) * 0.35 + 22);
+    const lift = 22;
+    const cx1 = leftToRight ? x1 + bend : x1 - bend;
+    const cx2 = leftToRight ? x2 - bend : x2 + bend;
+    return {
+      d: `M ${x1} ${a.cy} C ${cx1} ${a.cy + lift}, ${cx2} ${b.cy + lift}, ${x2} ${b.cy}`,
+      badgeX: (x1 + x2) / 2,
+      badgeY: (a.cy + b.cy) / 2 + lift * 0.72,
+    };
+  }
+
+  DATA.edges.forEach(e => {
+    if (e.edge_type !== "spouse") return;
+    const a = nodeBoxes[e.source];
+    const b = nodeBoxes[e.target];
+    if (!a || !b) return;
+    const geometry = marriageGeometry(a, b, spouseOverflow[e.id] || 0, spouseEdgeMain(e));
+    layout.geometry.marriages[e.id] = { source: e.source, target: e.target, ...geometry };
+    marriageGeometries[`${e.source}__${e.target}`] = geometry;
+    marriageGeometries[`${e.target}__${e.source}`] = geometry;
+    if (!state.activeStatuses.has(e.status)) return;
+    const g = makeEdgeGroup([e]);
+    g.appendChild(svgEl("path", { class: "edge-hit", d: geometry.d }));
+    g.appendChild(svgEl("path", { class: `edge-path edge-marriage edge-${e.status}`, d: geometry.d }));
+    edgeLayer.appendChild(g);
+    addEdgeBadge([e], geometry.badgeX, geometry.badgeY, "marriage", "∞", 16);
+  });
+
+  // Only a real next-generation edge uses shared family infrastructure.
+  // Topological cycles/jumps get an individual corridor below the cards; they
+  // must never create a bus through a row or an orphaned stem above a badge.
+  const parentEdges = DATA.edges.filter(e => {
+    if (e.edge_type !== "parent_child" || !state.activeStatuses.has(e.status)) return false;
+    return nodeBoxes[e.source] && nodeBoxes[e.target];
+  });
+  const standardParentEdges = [];
+  const exceptionalParentEdges = [];
+  parentEdges.forEach(e => {
+    const parentRow = DATA.persons[e.source].gen_row;
+    const childRow = DATA.persons[e.target].gen_row;
+    if (childRow === parentRow + 1 && nodeBoxes[e.target].top > nodeBoxes[e.source].bottom) {
+      standardParentEdges.push(e);
+    } else {
+      exceptionalParentEdges.push(e);
+    }
+  });
+  const parentEdgesByChild = {};
+  standardParentEdges.forEach(e => {
+    if (!parentEdgesByChild[e.target]) parentEdgesByChild[e.target] = [];
+    parentEdgesByChild[e.target].push(e);
+  });
+
+  const familyGroups = {};
+  standardParentEdges.forEach(e => {
+    const coParents = (parentEdgesByChild[e.target] || []).filter(other =>
+      other.id !== e.id && other.source !== e.source && spouseEdgeByPair[`${e.source}__${other.source}`]
+    ).sort((a, b) => a.source.localeCompare(b.source) || a.id.localeCompare(b.id));
+    let parentIds = [e.source];
+    let key = `single__${e.source}`;
+    if (coParents.length) {
+      parentIds = [e.source, coParents[0].source].sort();
+      key = `couple__${parentIds[0]}__${parentIds[1]}`;
+    }
+    if (!familyGroups[key]) familyGroups[key] = { key, parentIds, edges: [] };
+    familyGroups[key].edges.push(e);
+  });
+
+  // KISS: per family one neutral stem + bus, and exactly one drop per child at
+  // the child's center. Each drop carries that child's own weakest status
+  // (father vs mother), so one uncertain child never colors proven siblings.
+  // Per-parent evidence details stay in the edge tooltip (all edges per group).
+  const FAMILY_STATUS_RANK = { proven_primary: 0, secondary_only: 1, unverified: 2, hypothesis: 3, conflict: 4 };
+  function weakestStatus(edges) {
+    let worst = "proven_primary";
+    let worstRank = -1;
+    edges.forEach(e => {
+      const rank = FAMILY_STATUS_RANK[e.status] !== undefined ? FAMILY_STATUS_RANK[e.status] : 2;
+      if (rank > worstRank) { worstRank = rank; worst = e.status || "unverified"; }
+    });
+    return worst;
+  }
+
+  Object.values(familyGroups).forEach(group => {
+    const parentBoxes = group.parentIds.map(pid => nodeBoxes[pid]).filter(Boolean);
+    if (!parentBoxes.length || !group.edges.length) return;
+    const parentBottom = Math.max(...parentBoxes.map(box => box.bottom));
+    const childTop = Math.min(...group.edges.map(e => nodeBoxes[e.target].top));
+    const busY = (parentBottom + childTop) / 2;
+    let stemX = parentBoxes[0].cx;
+    let stemY = parentBottom;
+    if (parentBoxes.length > 1) {
+      const pa = parentBoxes[0];
+      const pb = parentBoxes[1];
+      if (isAdjacentPair(pa, pb)) {
+        // Adjacent couple: hang the stem from their own ∞ badge in the partner gap.
+        const marriage = marriageGeometries[`${group.parentIds[0]}__${group.parentIds[1]}`]
+          || marriageGeometry(pa, pb, 0, group.parentIds[0]);
+        stemX = marriage.badgeX;
+        stemY = marriage.badgeY + 7.5;
+      } else {
+        // Couple split by another card (e.g. a 2nd+ spouse on an overflow line):
+        // never anchor the family stem on that foreign ∞ badge in someone else's
+        // gap — anchor on the real parent pair's midpoint, from below the cards.
+        stemX = (pa.cx + pb.cx) / 2;
+        stemY = parentBottom;
+      }
     }
 
-    let dPath = "";
-    let midX = 0, midY = 0;
+    // Exactly one drop per child, always at the child's center — never lanes.
+    // Each drop gets the weakest status among that child's own parent edges.
+    const edgesByChild = {};
+    group.edges.forEach(e => {
+      if (!edgesByChild[e.target]) edgesByChild[e.target] = [];
+      edgesByChild[e.target].push(e);
+    });
+    const drops = Object.entries(edgesByChild).map(([childId, childEdges]) => {
+      childEdges.sort((a, b) => a.source.localeCompare(b.source) || a.id.localeCompare(b.id));
+      const childBox = nodeBoxes[childId];
+      return { childId, edges: childEdges, x: childBox.cx, y2: childBox.top, status: weakestStatus(childEdges) };
+    });
 
-    if (fmeta) {
-      const { ox, oy, famKey, parentRowY } = fmeta;
-      const x2 = p2.cx + (fmeta.targetOffsetX || 0);
-      const y2 = p2.y;
-      const busY = familyBusY[`${parentRowY}::${famKey}`];
-      if (e.status === "hypothesis" && (y2 - p1.y) > ROW_H + 1) {
-        // Cross intermediate generation rows via clear horizontal corridors and
-        // a vertical channel that does not intersect any intervening card.
-        const parentBusY = Math.max(
-          p1.y + CARD_H + 12,
-          Math.min(busY, p1.y + ROW_H - 12)
+    const dropXs = drops.map(drop => drop.x);
+    const busMin = Math.min(stemX, ...dropXs);
+    const busMax = Math.max(stemX, ...dropXs);
+
+    // Stem + bus: always one calm neutral line per family, never status-colored.
+    const neutralG = svgEl("g", { class: "family-neutral", "data-family-key": group.key });
+    neutralG.appendChild(svgEl("path", {
+      class: "family-neutral-path",
+      d: `M ${stemX} ${stemY} L ${stemX} ${busY} M ${busMin} ${busY} L ${busMax} ${busY}`,
+    }));
+    edgeLayer.appendChild(neutralG);
+
+    drops.forEach(drop => {
+      // One drop per child in that child's own weakest status.
+      const d = `M ${drop.x} ${busY} L ${drop.x} ${drop.y2}`;
+      const g = makeEdgeGroup(drop.edges, group.key, "shared-leg-group");
+      g.appendChild(svgEl("path", { class: "edge-hit", d }));
+      g.appendChild(svgEl("path", { class: `edge-path edge-${drop.status} shared-leg`, d }));
+      edgeLayer.appendChild(g);
+      if (drop.status === "conflict" || drop.status === "hypothesis") {
+        const conflict = drop.status === "conflict";
+        addEdgeBadge(
+          drop.edges,
+          drop.x,
+          (busY + drop.y2) / 2,
+          drop.status,
+          conflict ? "⚠ Conflict" : "? Hypothese",
+          conflict ? 76 : 68,
+          group.key
         );
-        const childBusY = y2 - 12;
-        const intermediate = Object.entries(layout.nodePos).filter(([pid, pos]) =>
-          pid !== e.source && pid !== e.target && pos.y > p1.y && pos.y < p2.y
-        );
-        const hitsCard = x => intermediate.some(([, pos]) => x > pos.x && x < pos.x + CARD_W);
-        const candidates = [x2, ox];
-        intermediate.forEach(([, pos]) => {
-          candidates.push(pos.x - 6, pos.x + CARD_W + 6, pos.cx);
-        });
-        if (intermediate.length) {
-          const xs = intermediate.flatMap(([, pos]) => [pos.x, pos.x + CARD_W]);
-          candidates.push(Math.min(...xs) - 6, Math.max(...xs) + 6);
-        }
-        const channelX = [...new Set(candidates)]
-          .filter(x => !hitsCard(x))
-          .sort((a, b) => {
-            const scoreA = Math.abs(a - x2) + Math.abs(a - ox) * 0.01;
-            const scoreB = Math.abs(b - x2) + Math.abs(b - ox) * 0.01;
-            return scoreA - scoreB || a - b;
-          })[0] ?? x2;
-        const routePoints = [
-          { x: ox, y: oy },
-          { x: ox, y: parentBusY },
-          { x: channelX, y: parentBusY },
-          { x: channelX, y: childBusY },
-          { x: x2, y: childBusY },
-          { x: x2, y: y2 },
-        ].filter((point, index, points) =>
-          index === 0 || point.x !== points[index - 1].x || point.y !== points[index - 1].y
-        );
-        dPath = routePoints.map((point, index) =>
-          `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`
-        ).join(" ");
-        midX = x2;
-        midY = childBusY;
-      } else if (Math.abs(ox - x2) < 1) {
-        dPath = `M ${ox} ${oy} L ${x2} ${y2}`;
-        midX = x2;
-        midY = (oy + y2) / 2;
-      } else {
-        dPath = `M ${ox} ${oy} L ${ox} ${busY} L ${x2} ${busY} L ${x2} ${y2}`;
-        midX = x2;
-        midY = e.status === "hypothesis" ? busY : (busY + y2) / 2;
       }
-    } else if (e.edge_type === "parent_child" && e.status === "hypothesis") {
-      // Fallback for a hypothesis without family metadata: never route it as a
-      // horizontal sibling/identity link.
-      const x1 = p1.cx;
-      const y1 = p1.y + CARD_H;
-      const x2 = p2.cx + hypothesisTargetOffsetX(e);
-      const y2 = p2.y;
-      const busY = y1 + Math.max(12, (y2 - y1) / 2);
-      if (Math.abs(x1 - x2) < 1) {
-        dPath = `M ${x1} ${y1} L ${x2} ${y2}`;
-        midX = x2;
-        midY = (y1 + y2) / 2;
-      } else {
-        dPath = `M ${x1} ${y1} L ${x1} ${busY} L ${x2} ${busY} L ${x2} ${y2}`;
-        midX = x2;
-        midY = busY;
+    });
+
+    layout.geometry.families[group.key] = {
+      key: group.key,
+      parentIds: group.parentIds,
+      stemX,
+      stemY,
+      busY,
+      busMin,
+      busMax,
+      drops: drops.map(drop => ({
+        edgeIds: drop.edges.map(e => e.id),
+        x: drop.x,
+        y2: drop.y2,
+        status: drop.status,
+      })),
+    };
+  });
+
+  // Generation cycles/jumps use individual orthogonal corridors below the
+  // cards. Their evidence colour stays unchanged; a separate badge makes the
+  // topological conflict explicit without inventing a shared family bus.
+  const exceptionalByChild = {};
+  exceptionalParentEdges.forEach(e => {
+    if (!exceptionalByChild[e.target]) exceptionalByChild[e.target] = [];
+    exceptionalByChild[e.target].push(e);
+  });
+  Object.values(exceptionalByChild).forEach(childEdges => {
+    childEdges.sort((a, b) => a.source.localeCompare(b.source) || a.id.localeCompare(b.id));
+    childEdges.forEach((e, index) => {
+      const a = nodeBoxes[e.source];
+      const b = nodeBoxes[e.target];
+      const startX = a.cx;
+      const endX = b.cx;
+      const routeY = Math.max(a.bottom, b.bottom) + 20 + index * 8;
+      const familyKey = `exception__${e.source}__${e.target}`;
+      const d = `M ${startX} ${a.bottom} L ${startX} ${routeY} L ${endX} ${routeY} L ${endX} ${b.bottom}`;
+      const g = makeEdgeGroup([e], familyKey, "exception-leg-group");
+      g.appendChild(svgEl("path", { class: "edge-hit", d }));
+      g.appendChild(svgEl("path", { class: `edge-path edge-${e.status} exception-leg`, d }));
+      edgeLayer.appendChild(g);
+
+      const generationConflict = Boolean(
+        DATA.persons[e.source].generation_conflict || DATA.persons[e.target].generation_conflict
+      );
+      if (generationConflict) {
+        addEdgeBadge([e], startX, routeY, "conflict", "⚠ Generatie", 92, familyKey);
+      } else if (e.status === "conflict" || e.status === "hypothesis") {
+        const conflict = e.status === "conflict";
+        addEdgeBadge(
+          [e], startX, routeY, e.status,
+          conflict ? "⚠ Conflict" : "? Hypothese", conflict ? 76 : 68, familyKey
+        );
       }
-    } else if (e.edge_type === "parent_child" && (isFocusMode || !e.cross_island)) {
-      const leftToRight = p1.cx <= p2.cx;
-      const x1 = leftToRight ? p1.x + CARD_W : p1.x;
-      const y1 = p1.cy;
-      const x2 = leftToRight ? p2.x : p2.x + CARD_W;
-      const y2 = p2.cy;
-      const midHoriz = (x1 + x2) / 2;
-      dPath = `M ${x1} ${y1} L ${midHoriz} ${y1} L ${midHoriz} ${y2} L ${x2} ${y2}`;
-      midX = midHoriz;
-      midY = y1 - 12;
-    } else if (e.edge_type === "identity") {
-      const x1 = p1.cx;
-      const y1 = p1.y;
-      const x2 = p2.cx;
-      const y2 = p2.y;
-      const archY = Math.min(y1, y2) - 52;
-      dPath = `M ${x1} ${y1} C ${x1} ${archY}, ${x2} ${archY}, ${x2} ${y2}`;
-      midX = (x1 + x2) / 2;
-      midY = archY + 12;
+      layout.geometry.exceptions.push({
+        edgeIds: [e.id],
+        source: e.source,
+        target: e.target,
+        status: e.status,
+        generationConflict,
+        points: [[startX, a.bottom], [startX, routeY], [endX, routeY], [endX, b.bottom]],
+      });
+    });
+  });
+
+  // Identity and other claim edges use the same boxes and top badge layer.
+  DATA.edges.forEach(e => {
+    if ((e.edge_type === "parent_child" || e.edge_type === "spouse") || !state.activeStatuses.has(e.status)) return;
+    const a = nodeBoxes[e.source];
+    const b = nodeBoxes[e.target];
+    if (!a || !b) return;
+    const g = makeEdgeGroup([e]);
+    let d;
+    let badgeX;
+    let badgeY;
+    if (e.edge_type === "identity") {
+      const archY = Math.min(a.top, b.top) - 52;
+      d = `M ${a.cx} ${a.top} C ${a.cx} ${archY}, ${b.cx} ${archY}, ${b.cx} ${b.top}`;
+      badgeX = (a.cx + b.cx) / 2;
+      badgeY = archY + 12;
     } else {
-      const leftToRight = p1.cx <= p2.cx;
-      const x1 = leftToRight ? p1.x + CARD_W : p1.x;
-      const y1 = p1.cy;
-      const x2 = leftToRight ? p2.x : p2.x + CARD_W;
-      const y2 = p2.cy;
+      const leftToRight = a.cx <= b.cx;
+      const x1 = leftToRight ? a.right : a.left;
+      const x2 = leftToRight ? b.left : b.right;
       const bend = Math.min(100, Math.abs(x2 - x1) * 0.35 + 22);
       const lift = 22;
       const cx1 = leftToRight ? x1 + bend : x1 - bend;
       const cx2 = leftToRight ? x2 - bend : x2 + bend;
-      dPath = `M ${x1} ${y1} C ${cx1} ${y1 + lift}, ${cx2} ${y2 + lift}, ${x2} ${y2}`;
-      midX = (x1 + x2) / 2;
-      midY = (y1 + y2) / 2 + lift * 0.72;
+      d = `M ${x1} ${a.cy} C ${cx1} ${a.cy + lift}, ${cx2} ${b.cy + lift}, ${x2} ${b.cy}`;
+      badgeX = (x1 + x2) / 2;
+      badgeY = (a.cy + b.cy) / 2 + lift * 0.72;
     }
-
-    const statusEdgeClass = e.status === "conflict"
-      ? "edge-conflict"
-      : (e.status === "hypothesis" ? "edge-hypothesis" : "");
-
-    g.appendChild(svgEl("path", { class: "edge-hit", d: dPath }));
-    g.appendChild(svgEl("path", {
-      class: `edge-path ${statusEdgeClass}`.trim(),
-      d: dPath,
-    }));
-
-    if (e.status === "conflict") {
-      const lbl = e.edge_type === "identity" ? "⚠ Identiteitsconflict" : "⚠ Conflict";
-      const bw = lbl.length * 5.9 + 14;
-      const bg = svgEl("g", { class: "edge-badge-group" });
-      bg.appendChild(svgEl("rect", { class: "edge-badge-bg", x: midX - bw / 2, y: midY - 9, width: bw, height: 18 }));
-      bg.appendChild(svgEl("text", { class: "edge-badge-text", x: midX, y: midY }, lbl));
-      g.appendChild(bg);
-    } else if (e.status === "hypothesis") {
-      const lbl = "? Hypothese";
-      const bw = 68;
-      const bg = svgEl("g", { class: "edge-badge-group" });
-      bg.appendChild(svgEl("rect", { class: "edge-badge-hyp-bg", x: midX - bw / 2, y: midY - 8.5, width: bw, height: 17 }));
-      bg.appendChild(svgEl("text", { class: "edge-badge-hyp-text", x: midX, y: midY }, lbl));
-      g.appendChild(bg);
-    }
-
-    g.addEventListener("click", ev => {
-      ev.stopPropagation();
-      selectEdge(e.id);
-    });
+    g.appendChild(svgEl("path", { class: "edge-hit", d }));
+    g.appendChild(svgEl("path", { class: `edge-path edge-${e.status}`, d }));
     edgeLayer.appendChild(g);
+    if (e.status === "conflict" || e.status === "hypothesis") {
+      const conflict = e.status === "conflict";
+      const label = conflict
+        ? (e.edge_type === "identity" ? "⚠ Identiteitsconflict" : "⚠ Conflict")
+        : "? Hypothese";
+      addEdgeBadge([e], badgeX, badgeY, e.status, label, conflict ? 112 : 68);
+    }
+  });
+
+  // Node-bound controls also use the same boxes and the top badge layer.
+  function renderNodeControls() {
+    const edgeById = Object.fromEntries(DATA.edges.map(e => [e.id, e]));
+    const familiesByParent = {};
+    Object.values(layout.geometry.families).forEach(family => {
+      family.parentIds.forEach(parentId => {
+        const ownsVisibleChild = family.drops.some(drop => drop.edgeIds.some(edgeId => {
+          const edge = edgeById[edgeId];
+          return edge && edge.source === parentId;
+        }));
+        if (!ownsVisibleChild) return;
+        if (!familiesByParent[parentId]) familiesByParent[parentId] = [];
+        familiesByParent[parentId].push(family);
+      });
+    });
+    Object.values(familiesByParent).forEach(families => families.sort((a, b) => a.key.localeCompare(b.key)));
+
+    // KISS controls: one compact round +/− toggle per family, always in the
+    // fixed white gap below the parent card — never over card text or a
+    // Gen. label. Anchor x = ∞ badge x (also the family stem x) for couples,
+    // otherwise the card center.
+    const TOGGLE_DY = 18; // circle r=8 at bottom+18: 10px clear of card, 6px clear of bus
+    const drawnToggles = new Set();
+    const anchorX = (pid, box) => {
+      const spId = (allSpousesOf[pid] || [])
+        .filter(id => nodeBoxes[id] && marriageGeometries[`${pid}__${id}`])
+        .sort((a, b) => nodeBoxes[a].cx - nodeBoxes[b].cx || a.localeCompare(b))[0];
+      if (!spId) return box.cx;
+      const spBox = nodeBoxes[spId];
+      // Only an adjacent partner's ∞ badge is the couple's own anchor; for a
+      // non-adjacent (2nd+) spouse use the real couple midpoint instead.
+      if (isAdjacentPair(box, spBox)) return marriageGeometries[`${pid}__${spId}`].badgeX;
+      return (box.cx + spBox.cx) / 2;
+    };
+
+    Object.entries(nodeBoxes).forEach(([pid, box]) => {
+      const p = DATA.persons[pid];
+      const opacity = hasSearch && !state.matchedPersonIds.has(pid) ? 0.14 : 1;
+      const control = (className, x, y, title, familyKey = "") => {
+        const g = svgEl("g", {
+          class: className,
+          transform: `translate(${x}, ${y})`,
+          opacity,
+          style: "z-index:2",
+          "data-control-parent": pid,
+          "data-family-key": familyKey,
+        });
+        g.appendChild(svgEl("title", {}, title));
+        badgeLayer.appendChild(g);
+        return g;
+      };
+      const toggleBtn = (x, y, isExpand, title, familyKey, onClick) => {
+        const key = `${Math.round(x)},${Math.round(y)}`;
+        if (drawnToggles.has(key)) return; // one toggle per spot (couple shares one)
+        drawnToggles.add(key);
+        const g = control("fam-toggle-btn", x, y, title, familyKey);
+        g.appendChild(svgEl("circle", { class: "fam-toggle-bg", cx: 0, cy: 0, r: 8 }));
+        g.appendChild(svgEl("text", { class: "fam-toggle-text", x: 0, y: 0.5 }, isExpand ? "+" : "−"));
+        g.addEventListener("click", ev => {
+          ev.stopPropagation();
+          onClick();
+        });
+      };
+
+      const hiddenPars = isFocusMode ? (allParentsByChild[pid] || []).filter(parId => !nodeBoxes[parId]) : [];
+      if (hiddenPars.length) {
+        const title = `${hiddenPars.length} verborgen ${hiddenPars.length === 1 ? "ouder" : "ouders"} — klik om omhoog te focussen`;
+        const g = control("plus-corner-btn", box.left, box.top, title);
+        g.appendChild(svgEl("rect", { class: "plus-corner-bg", x: -6, y: -6, width: 15, height: 15, rx: 3.5 }));
+        g.appendChild(svgEl("text", { class: "plus-corner-txt", x: 1.5, y: 1.8 }, "+"));
+        g.addEventListener("click", ev => {
+          ev.stopPropagation();
+          setFocusPerson(pid, true);
+          selectPerson(pid, true);
+        });
+      }
+
+      if (isFocusMode && !p.is_spouse_node) {
+        const childSet = new Set(allChildrenByParent[pid] || []);
+        (allSpousesOf[pid] || []).forEach(spId => {
+          (allChildrenByParent[spId] || []).forEach(childId => childSet.add(childId));
+        });
+        const hiddenKids = [...childSet].filter(childId => !nodeBoxes[childId]);
+        if (hiddenKids.length) {
+          toggleBtn(
+            anchorX(pid, box),
+            box.bottom + TOGGLE_DY,
+            true,
+            `${hiddenKids.length} verborgen ${hiddenKids.length === 1 ? "kind" : "kinderen"} — klik om op ${p.display_name} te focussen`,
+            "",
+            () => {
+              setFocusPerson(pid, true);
+              selectPerson(pid, true);
+            }
+          );
+        }
+      }
+
+      const directChildren = !isFocusMode && !p.is_spouse_node ? (childrenByParent[pid] || []) : [];
+      if (directChildren.length) {
+        const families = (familiesByParent[pid] || []).filter(f => f.drops.length);
+        const isCollapsed = state.collapsed.has(pid);
+        if (isCollapsed) {
+          const hiddenDescCount = [...getDescendants(pid)].filter(id => !(DATA.persons[id] && DATA.persons[id].is_spouse_node)).length;
+          toggleBtn(
+            anchorX(pid, box),
+            box.bottom + TOGGLE_DY,
+            true,
+            `${directChildren.length} ${directChildren.length === 1 ? "kind" : "kinderen"} (${hiddenDescCount} nakomelingen) — klik om uit te klappen`,
+            families[0] ? families[0].key : "",
+            () => {
+              state.collapsed.delete(pid);
+              renderCanvasView();
+            }
+          );
+        } else {
+          // One − toggle per visible family, spread around the stem anchor so
+          // multiple marriages of the same parent never stack on each other.
+          families.forEach((family, i) => {
+            const n = families.length;
+            const x = (family.stemX || anchorX(pid, box)) + (i - (n - 1) / 2) * 20;
+            toggleBtn(
+              x,
+              box.bottom + TOGGLE_DY,
+              false,
+              `Klap ${directChildren.length} ${directChildren.length === 1 ? "kind" : "kinderen"} in`,
+              family.key,
+              () => {
+                state.collapsed.add(pid);
+                renderCanvasView();
+              }
+            );
+          });
+        }
+      }
+    });
   }
-  vp.appendChild(edgeLayer);
 
   // 4. Geneanet-style Person Cards
-  const nodeLayer = svgEl("g", { class: "layer-nodes" });
+  const nodeLayer = svgEl("g", { id: "layer-nodes", class: "layer-nodes", style: "z-index:1" });
 
-  for (const [pid, pos] of Object.entries(layout.nodePos)) {
+  for (const [pid, pos] of Object.entries(nodeBoxes)) {
     const p = DATA.persons[pid];
-    const isAnchor = pid === "reinhard_springorum_1593";
+    const isAnchor = pid === state.anchorId;
     const isFocusCenter = isFocusMode && pid === layout.focusId;
     const isSpouse = Boolean(p.is_spouse_node);
     const isSelected = state.selectedType === "person" && state.selectedId === pid;
@@ -3797,7 +4207,7 @@ function renderSvgLayout(layout) {
     const isMatch = hasSearch && state.matchedPersonIds.has(pid);
     const isDimmed = hasSearch && !isMatch;
     const isUnlinked = !isSpouse && p.gen_is_estimated && (nonConflictParentsByChild[pid] || []).length === 0 && (childrenByParent[pid] || []).length === 0;
-    const statusColor = (STATUS_META[p.evidence_status] || STATUS_META.secondary_only).color;
+    const statusColor = (STATUS_META[p.evidence_status] || STATUS_META.unverified).color;
 
     const isFemale = String(p.sex || "").trim().toLowerCase() === "female" || String(p.sex || "").trim().toLowerCase() === "f";
     const cardRadius = isFemale ? 14 : 2;
@@ -3821,7 +4231,7 @@ function renderSvgLayout(layout) {
     const tooltipDates = (p.date_summary && (p.date_summary.startsWith("vermeld:") || p.date_summary === "datering onbekend"))
       ? `* ? · † ? (${p.date_summary})`
       : p.date_summary;
-    g.appendChild(svgEl("title", {}, `${p.full_name || p.display_name}\n${tooltipDates} · ${p.gen_label}\nBewijsniveau: ${statusText}\n(* geboren · ~ gedoopt · † overleden · □ begraven · ? onbekend)`));
+    g.appendChild(svgEl("title", {}, `${p.full_name || p.display_name}\n${tooltipDates} · ${p.gen_tooltip_label || p.gen_label}\nBewijsniveau: ${statusText}\n(* geboren · ~ gedoopt · † overleden · □ begraven · ? onbekend)`));
 
     g.appendChild(svgEl("rect", {
       class: "node-card",
@@ -3882,7 +4292,7 @@ function renderSvgLayout(layout) {
     }
 
     // Subtle right-aligned tag at bottom right (★ Gen. 0 or Partner)
-    const metaTag = isAnchor ? "★ Gen. 0" : (isSpouse ? (p.spouse_role_label || "Partner") : p.gen_label);
+    const metaTag = isAnchor ? `★ ${p.gen_label}` : (isSpouse ? (p.spouse_role_label || "Partner") : p.gen_label);
     detailG.appendChild(svgEl("text", {
       class: "node-meta-tag",
       x: isFemale ? CARD_W - 10 : CARD_W - 7,
@@ -3902,107 +4312,6 @@ function renderSvgLayout(layout) {
     }
     g.appendChild(overviewG);
 
-    // Small '+' icon top-left on cards with hidden parents/ancestors (Focus) or collapsed branches (Canvas)
-    const hiddenPars = isFocusMode ? (allParentsByChild[pid] || []).filter(parId => !layout.nodePos[parId]) : [];
-    const isCollapsedBranch = !isFocusMode && !isSpouse && state.collapsed.has(pid) && (childrenByParent[pid] || []).length > 0;
-
-    if (hiddenPars.length > 0 || isCollapsedBranch) {
-      const plusG = svgEl("g", {
-        class: "plus-corner-btn",
-        transform: "translate(0, 0)",
-      });
-      plusG.appendChild(svgEl("title", {}, hiddenPars.length > 0
-        ? `${hiddenPars.length} verborgen ${hiddenPars.length === 1 ? "ouder" : "ouders"} — klik om omhoog te focussen`
-        : `Tak ingeklapt — klik om uit te klappen`));
-      plusG.appendChild(svgEl("rect", {
-        class: "plus-corner-bg",
-        x: -6,
-        y: -6,
-        width: 15,
-        height: 15,
-        rx: 3.5,
-      }));
-      plusG.appendChild(svgEl("text", {
-        class: "plus-corner-txt",
-        x: 1.5,
-        y: 1.8,
-      }, "+"));
-      plusG.addEventListener("click", ev => {
-        ev.stopPropagation();
-        if (hiddenPars.length > 0) {
-          setFocusPerson(pid, true);
-          selectPerson(pid, true);
-        } else {
-          state.collapsed.delete(pid);
-          renderCanvasView();
-        }
-      });
-      g.appendChild(plusG);
-    }
-
-    // Focus mode bottom children indicator when children exist outside the 2-gen window
-    if (isFocusMode && !isSpouse) {
-      const attachedSpouseId = (allSpousesOf[pid] || []).find(spId => layout.coupleMidpoints[`${pid}__${spId}`]);
-      const cMid = attachedSpouseId ? layout.coupleMidpoints[`${pid}__${attachedSpouseId}`] : null;
-      const childSet = new Set(allChildrenByParent[pid] || []);
-      if (attachedSpouseId) (allChildrenByParent[attachedSpouseId] || []).forEach(cid => childSet.add(cid));
-      const hiddenKids = [...childSet].filter(cid => !layout.nodePos[cid]);
-      if (hiddenKids.length > 0) {
-        const lbl = `▾ ${hiddenKids.length} ${hiddenKids.length === 1 ? "kind" : "kinderen"}`;
-        const pw = Math.max(72, lbl.length * 6.2 + 14);
-        const btnTx = cMid ? (cMid.x - pos.x) : (CARD_W / 2);
-        const btnTy = CARD_H + 8;
-        const hintG = svgEl("g", { class: "expand-hint-btn", transform: `translate(${btnTx}, ${btnTy})` });
-        hintG.appendChild(svgEl("title", {}, `${hiddenKids.length} verborgen ${hiddenKids.length === 1 ? "kind" : "kinderen"} — klik om op ${p.display_name} te focussen`));
-        hintG.appendChild(svgEl("rect", { class: "expand-hint-bg", x: -pw / 2, y: -9.5, width: pw, height: 19, rx: 9.5 }));
-        hintG.appendChild(svgEl("text", { class: "expand-hint-text", x: 0, y: 0.5 }, lbl));
-        hintG.addEventListener("click", ev => {
-          ev.stopPropagation();
-          setFocusPerson(pid, true);
-          selectPerson(pid, true);
-        });
-        g.appendChild(hintG);
-      }
-    }
-
-    // Canvas mode collapse / expand controls
-    const directChildren = (!isFocusMode && !isSpouse) ? (childrenByParent[pid] || []) : [];
-    if (directChildren.length > 0) {
-      const isCol = state.collapsed.has(pid);
-      const hiddenDescCount = isCol ? [...getDescendants(pid)].filter(id => !(DATA.persons[id] && DATA.persons[id].is_spouse_node)).length : 0;
-      const attachedSpouseId = (spousesByPrimary[pid] || []).find(spId => layout.coupleMidpoints[`${pid}__${spId}`]);
-      const cMid = attachedSpouseId ? layout.coupleMidpoints[`${pid}__${attachedSpouseId}`] : null;
-      const btnTx = cMid ? (cMid.x - pos.x) : (CARD_W / 2);
-
-      if (isCol) {
-        const lbl = directChildren.length === hiddenDescCount
-          ? `▾ ${directChildren.length} ${directChildren.length === 1 ? "kind" : "kinderen"}`
-          : `▾ ${directChildren.length} (+${hiddenDescCount})`;
-        const pw = Math.max(76, lbl.length * 6.2 + 14);
-        const btnG = svgEl("g", { class: "expand-hint-btn", transform: `translate(${btnTx}, ${CARD_H + 8})` });
-        btnG.appendChild(svgEl("title", {}, `${directChildren.length} kinderen (${hiddenDescCount} nakomelingen) — klik om uit te klappen`));
-        btnG.appendChild(svgEl("rect", { class: "expand-hint-bg", x: -pw / 2, y: -9.5, width: pw, height: 19, rx: 9.5 }));
-        btnG.appendChild(svgEl("text", { class: "expand-hint-text", x: 0, y: 0.5 }, lbl));
-        btnG.addEventListener("click", ev => {
-          ev.stopPropagation();
-          state.collapsed.delete(pid);
-          renderCanvasView();
-        });
-        g.appendChild(btnG);
-      } else {
-        const btnG = svgEl("g", { class: "collapse-btn", transform: `translate(${btnTx}, ${cMid ? (CARD_H / 2 + 21) : CARD_H})` });
-        btnG.appendChild(svgEl("title", {}, `Klap ${directChildren.length} ${directChildren.length === 1 ? "kind" : "kinderen"} in`));
-        btnG.appendChild(svgEl("circle", { class: "collapse-circle", cx: 0, cy: 0, r: 9 }));
-        btnG.appendChild(svgEl("text", { class: "collapse-text", x: 0, y: 0 }, "−"));
-        btnG.addEventListener("click", ev => {
-          ev.stopPropagation();
-          state.collapsed.add(pid);
-          renderCanvasView();
-        });
-        g.appendChild(btnG);
-      }
-    }
-
     // Hover highlights connected orthogonal lines
     g.addEventListener("mouseenter", () => highlightRelatedEdges(pid));
     g.addEventListener("mouseleave", () => highlightRelatedEdges(state.selectedType === "person" ? state.selectedId : null));
@@ -4019,6 +4328,8 @@ function renderSvgLayout(layout) {
     nodeLayer.appendChild(g);
   }
   vp.appendChild(nodeLayer);
+  renderNodeControls();
+  vp.appendChild(badgeLayer);
 
   applyTransform();
 }
@@ -4059,8 +4370,8 @@ function renderListView() {
       return inIslandPars.length === 0;
     });
     roots.sort((a, b) => {
-      if (a.id === "reinhard_springorum_1593") return -1;
-      if (b.id === "reinhard_springorum_1593") return 1;
+      if (a.id === state.anchorId) return -1;
+      if (b.id === state.anchorId) return 1;
       if (a.gen_row !== b.gen_row) return a.gen_row - b.gen_row;
       return comparePersonsChrono(a, b);
     });
@@ -4143,7 +4454,7 @@ function renderListView() {
 
       const nameEl = document.createElement("span");
       nameEl.className = "tree-name";
-      nameEl.innerHTML = (pid === "reinhard_springorum_1593" ? `<span class="tree-anchor-star">★ </span>` : "") + sexBadgeHtml(p.sex) + escapeHtml(p.display_name);
+      nameEl.innerHTML = (pid === state.anchorId ? `<span class="tree-anchor-star">★ </span>` : "") + sexBadgeHtml(p.sex) + escapeHtml(p.display_name);
       row.appendChild(nameEl);
 
       const datesEl = document.createElement("span");
@@ -4188,7 +4499,7 @@ function renderListView() {
 
       const badgeWrap = document.createElement("span");
       badgeWrap.className = "tree-badges";
-      const vitMeta = STATUS_META[p.vital_evidence_status] || STATUS_META.secondary_only;
+      const vitMeta = STATUS_META[p.vital_evidence_status] || STATUS_META.unverified;
       badgeWrap.innerHTML = `<span class="badge badge-${escapeHtml(p.vital_evidence_status)}">${escapeHtml(vitMeta.short)}</span>` +
         (p.has_conflict ? `<span class="badge badge-conflict">conflict</span>` : "");
 
@@ -4255,6 +4566,7 @@ function renderSourceList(sourceRefs) {
           <span class="badge badge-${escapeHtml(stype)}">${escapeHtml(SOURCE_TYPE_LABEL[stype] || stype)}</span>
         </div>
         <div class="source-title">${escapeHtml(src.title || ref.source_id)}</div>
+        ${stype === "legacy_import" ? `<div class="source-legacy-note">Ruwe schets — alleen herkomst-/zoekhint, geen bewijs.</div>` : ""}
         ${ref.location ? `<div class="source-loc">${escapeHtml(ref.location)}</div>` : ""}
         ${src.local_path ? `<div class="source-path">${escapeHtml(src.local_path)}</div>` : ""}
       </div>
@@ -4273,7 +4585,8 @@ function renderClaimCard(cid) {
       <div class="position-ev">
         ${(pos.evidence || []).map(ev => {
           const src = DATA.sources[ev.source_id] || {};
-          return `<div><strong>${escapeHtml(ev.source_id)}</strong>${ev.location ? ` — ${escapeHtml(ev.location)}` : ""}${src.local_path ? `<br><span style="font-family:var(--font-mono);font-size:9px;color:#64748b;">${escapeHtml(src.local_path)}</span>` : ""}</div>`;
+          const legacyHint = src.source_type === "legacy_import";
+          return `<div><strong>${escapeHtml(ev.source_id)}</strong>${legacyHint ? ` <span class="badge badge-legacy_import">alleen hint</span>` : ""}${ev.location ? ` — ${escapeHtml(ev.location)}` : ""}${src.local_path ? `<br><span style="font-family:var(--font-mono);font-size:9px;color:#64748b;">${escapeHtml(src.local_path)}</span>` : ""}</div>`;
         }).join("")}
       </div>
     </div>
@@ -4298,20 +4611,16 @@ function renderClaimCard(cid) {
 function buildIndividualTabHtml(p) {
   const pid = p.id;
 
-  // Generation strip
+  // Generation strip — rendered exclusively from the BFS generation model.
   let genHtml = "";
-  if (p.generation !== null && p.generation !== undefined) {
+  if (p.gen_row !== null && p.gen_row !== undefined) {
+    const anchor = DATA.persons[state.anchorId];
+    const anchorName = anchor ? anchor.display_name : state.anchorId;
+    const relation = p.generation_local ? "lokale component" : `t.o.v. ${anchorName}`;
     genHtml = `
-      <div class="gen-strip ${p.generation === 0 ? "anchor" : ""}">
-        <strong>Vaste generatie: ${p.generation}</strong>${p.generation === 0 ? " ★ — Referentie-anker" : " t.o.v. Reinhard (0)"}
-      </div>
-    `;
-  } else if (p.estimated_generation) {
-    const eg = p.estimated_generation;
-    genHtml = `
-      <div class="gen-strip">
-        <strong>Geschatte generatie: ${eg.value} (±${eg.margin})</strong> t.o.v. Reinhard (0)
-        <div style="margin-top:3px;font-size:11px;">${escapeHtml(eg.basis)}</div>
+      <div class="gen-strip ${p.id === state.anchorId ? "anchor" : ""}">
+        <strong>${escapeHtml(p.gen_tooltip_label || p.gen_label)}</strong> ${p.id === state.anchorId ? "★ — Gekozen anker" : escapeHtml(relation)}
+        <div style="margin-top:3px;font-size:11px;">${escapeHtml(p.generation_basis || "")}</div>
       </div>
     `;
   }
@@ -4874,14 +5183,16 @@ function initControls() {
 }
 
 function init() {
+  rebuildGenerationModel(state.focusId);
   const nPersons = Object.keys(DATA.persons).length;
   const nSources = Object.keys(DATA.sources).length;
   const nConflicts = Object.values(DATA.claims).filter(c => c.status === "conflict").length;
+  const nUnverified = DATA.edges.filter(e => e.status === "unverified").length;
   const privTag = DATA.privacy_mode === "private_local"
     ? " · 🔒 Privé"
     : (DATA.privacy_mode === "public_anonymized" ? " · Geanonimiseerd" : "");
   document.getElementById("meta-summary").textContent =
-    `${nPersons} personen · ${nSources} bronnen · ${nConflicts} conflicten${privTag}`;
+    `${nPersons} personen · ${nSources} bronnen · ${nUnverified} relaties nog te verifiëren · ${nConflicts} conflicten${privTag}`;
 
   renderLegend();
   renderIslandNav();

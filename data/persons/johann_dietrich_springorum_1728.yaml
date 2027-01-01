@@ -27,7 +27,7 @@ parents:
     location: INDI @I0249@ / FAMC @F0120@
 - person_id: gertrud_elisabeth_brenschede_1694
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0249@ / FAMC @F0120@

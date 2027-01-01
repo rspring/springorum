@@ -23,7 +23,7 @@ parents: []
 spouses:
 - name: August Springorum
   person_id: august_springorum_1869
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0182@

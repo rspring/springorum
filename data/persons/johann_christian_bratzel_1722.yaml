@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Elisabeth Margarete Springorum
   person_id: elisabeth_margarete_springorum_1716
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0247@

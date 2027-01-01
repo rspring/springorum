@@ -8,7 +8,7 @@ date:
   date_end: null
   raw_text: 31 DEC 1820
 place: Schwelm, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+status: unverified
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0318@ (CHR)

@@ -5,8 +5,12 @@ names:
   variants: []
 sex: male
 branch: dortmund_kirchende
-generation: 6
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 6
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1817-03-05'
   last_mention: '1889-09-23'
@@ -18,20 +22,20 @@ vital_events:
 parents:
 - person_id: johannes_peter_caspar_springorum_1784
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0283@ / FAMC @F0175@
 - person_id: maria_catharina_christina_hageman_1787
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0283@ / FAMC @F0175@
 spouses:
 - name: Louise Dickhaus
   person_id: louise_dickhaus
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0176@

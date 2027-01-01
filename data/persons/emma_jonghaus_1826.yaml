@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Friedrich Moritz August Springorum
   person_id: friedrich_moritz_august_springorum_1825
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0148@

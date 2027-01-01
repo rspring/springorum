@@ -6,8 +6,12 @@ names:
   variants: []
 sex: male
 branch: dortmund_kirchende
-generation: 8
-estimated_generation: null
+generation: null
+estimated_generation:
+  value: 8
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Werkhypothese op basis van een eerdere GEDCOM-ouderlijn (nu unverified); de keten naar Reinhard (0) is niet onafhankelijk bevestigd. Oorspronkelijke vaste generatie behouden als schatting."
 active_period:
   first_mention: '1892-10-17'
   last_mention: '1973-02-03'
@@ -19,20 +23,20 @@ vital_events:
 parents:
 - person_id: friedrich_johannes_springorum_1858
   role: father
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0290@ / FAMC @F0177@
 - person_id: louise_friederike_henriette_wenker_1858
   role: mother
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0290@ / FAMC @F0177@
 spouses:
 - name: Stefanie Lutterbeck
   person_id: stefanie_lutterbeck
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0178@

@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: August Carl Paul Springorum
   person_id: august_carl_paul_springorum_1863
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0242@

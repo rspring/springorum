@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Thomas Melchior (Melcher) Springorum
   person_id: thomas_melchior_springorum_1736
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0170@

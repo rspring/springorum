@@ -24,7 +24,7 @@ parents: []
 spouses:
 - name: Johanna Wilhelmina Henrietta Springorum
   person_id: johanna_wilhelmina_henrietta_springorum_1768
-  status: secondary_only
+  status: unverified
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0131@
