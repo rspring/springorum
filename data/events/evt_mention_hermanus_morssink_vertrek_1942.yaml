@@ -1,0 +1,20 @@
+id: evt_mention_hermanus_morssink_vertrek_1942
+event_type: mention
+person_ids:
+- hermanus_petrus_maria_morssink_1914
+date:
+  value: '1942-11-05'
+  precision: exact
+  date_end: null
+  raw_text: "Morssink, Hermanus P.M., geboren 22-8-14; Datum v. vertrek 5-11-1942; transportlijst blad 147, regel 110"
+place: Amsterdam, Nederland (vertrek); Duitsland (tewerkstelling)
+status: proven_primary
+sources:
+- source_id: scan_transportliste_morssink_1942
+  location: Transportliste, blad 147, regel 110; Amsterdam 5 nov. 1942
+- source_id: scan_tewerkstelling_morssink_1943
+  location: Gewestelijk Arbeids Bureau Amsterdam, kaart 1943, steunnr. 3351
+notes: >-
+  Primaire transportlijst en individuele tewerkstellingskaart bevestigen het vertrek van Hermanus Petrus
+  Maria Morssink voor tewerkstelling in Duitsland. De kaart uit 1943 bevestigt tevens zijn geboortedatum
+  en burgerlijke staat gehuwd; zij bewijst op zichzelf niet welke persoon zijn echtgenote was.

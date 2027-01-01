@@ -1,0 +1,27 @@
+id: clm_petrus_springorum_1861_voornaam
+claim_type: name
+subject_id: petrus_johannus_springorum_1861
+related_id: null
+statement: >-
+  Voornaam van de in drie patientenregisters met dezelfde geboortedatum, ouders, adres en beroep genoemde
+  Springorum: Petrus Jacobus (twee registers) versus Pieter Johannes (een register). GEDCOM heeft bovendien
+  de secundaire vorm Petrus Johannus; die krijgt geen voorrang boven de primaire scans.
+status: conflict
+backlog_ref: RB-016
+positions:
+- label: Petrus Jacobus — patientenregisters oktober 1881 en januari 1882
+  assertion: Twee afzonderlijke opnames lezen Petrus Jacobus Springorum bij verder identieke persoonsgegevens.
+  evidence:
+  - source_id: scan_patienten_petrus_jacobus_1881
+    location: Patientenregister 1881, krebbing nr. 13, opname 24 okt. 1881
+  - source_id: scan_patienten_petrus_jacobus_1882
+    location: Patientenregister 1882, krebbing nr. 4, opname 19 jan. 1882
+- label: Pieter Johannes — patientenregister april 1881
+  assertion: De vroegste van de drie opnames leest Pieter Johannes Springorum; de bestandsnaam Pieter Johannus is geen letterlijke scanlezing.
+  evidence:
+  - source_id: scan_patienten_pieter_johannes_1881
+    location: Patientenregister 1881, krebbing nr. 17, opname 6 apr. 1881
+resolution_criteria: >-
+  Raadpleeg de primaire geboorteakte van 21 jan. 1861 te Amsterdam of de primaire overlijdensakte van
+  1 dec. 1884 te Baarn om de officiële voornaam vast te stellen. Tot die tijd blijven beide primaire
+  lezingen in deze claim en in names.variants bewaard; de bestaande person_id wordt niet gewijzigd.

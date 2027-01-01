@@ -2,7 +2,9 @@ id: hermanus_petrus_maria_morssink_1914
 names:
   given: Hermanus Petrus Maria
   surname: Morssink
-  variants: []
+  variants:
+  - Hermanus P.M. Morssink
+  - Herman Morssink
 sex: male
 branch: henrichenburg_nl
 generation: null
@@ -14,7 +16,7 @@ estimated_generation:
     geen bloedverwant van Reinhard (0).
 active_period:
   first_mention: '1914-08-22'
-  last_mention: '1942-10-14'
+  last_mention: '1943'
 vital_events:
   birth: evt_birth_hermanus_petrus_maria_morssink_1914
   baptism: null
@@ -33,6 +35,10 @@ spouses:
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_transportliste_morssink_1942
+  location: Transportliste blad 147, regel 110 (vertrek 5 nov. 1942)
+- source_id: scan_tewerkstelling_morssink_1943
+  location: Gewestelijk Arbeids Bureau Amsterdam, kaart 1943, steunnr. 3351
 - source_id: scan_archiefkaart_elisabeth_johanna_1916
   location: Archiefkaart 19-30v (E.J.M. Springorum)
 - source_id: scan_archiefkaart_morssink_1914
@@ -41,5 +47,8 @@ sources:
   location: INDI @I0690@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0690@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
-  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: >-
+  De transportlijst en de kaart van het Gewestelijk Arbeids Bureau bevestigen primair zijn vertrek op
+  5 november 1942 voor tewerkstelling in Duitsland. De kaart uit 1943 noemt E.J.M. Morssink-Springorum als
+  begunstigde; de echtelijke relatie met Elisabeth Johanna Maria Springorum was al via de archiefkaart
+  primair vastgelegd.

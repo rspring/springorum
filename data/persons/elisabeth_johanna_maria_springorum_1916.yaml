@@ -3,7 +3,8 @@ names:
   given: Elisabeth Johanna Maria
   surname: Springorum
   call: Bep
-  variants: []
+  variants:
+  - E.J.M. Morssink-Springorum
 sex: female
 branch: henrichenburg_nl
 generation: null
@@ -15,7 +16,7 @@ estimated_generation:
     op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1916-09-23'
-  last_mention: '1942-10-14'
+  last_mention: '1943'
 vital_events:
   birth: evt_birth_elisabeth_johanna_maria_springorum_1916
   baptism: null
@@ -60,6 +61,8 @@ spouses:
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 sources:
+- source_id: scan_tewerkstelling_morssink_1943
+  location: 'GAB Amsterdam, kaart 1943: begunstigde E.J.M. Morssink-Springorum, Rustenb.str. 288'
 - source_id: scan_geboorte_elisabeth_johanna_1916
   location: BS Geboorten Amsterdam 1916, No. 11095 (23 sept. 1916)
 - source_id: scan_archiefkaart_elisabeth_johanna_1916
@@ -72,5 +75,7 @@ sources:
   location: INDI @I0169@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0169@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
-  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: >-
+  De tewerkstellingskaart uit 1943 vermeldt primair E.J.M. Morssink-Springorum als begunstigde van
+  Hermanus Petrus Maria Morssink, op Rustenburgerstraat 288 te Amsterdam. Het relatieveld bevat alleen een
+  vinkje; het huwelijk blijft daarom op de bestaande primaire archiefkaart steunen en niet op deze scan alleen.

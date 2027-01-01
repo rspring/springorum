@@ -1,0 +1,18 @@
+id: evt_mention_adrianus_krijgsgevangen_1943
+event_type: mention
+person_ids:
+- adrianus_johannes_springorum_1917
+date:
+  value: '1943'
+  precision: year
+  date_end: null
+  raw_text: "Stalag IV B Mühlberg, Gefangenen-Nr. 96583; Ort und Tag der Gefangennahme oder Internierung: 6.?.43 Amersfoort"
+place: Amersfoort, Nederland (gevangenneming/internering); Stalag IV B Mühlberg, Duitsland
+status: proven_primary
+sources:
+- source_id: scan_krijgsgevangen_adrianus_1943
+  location: Personenkaart, Liste Nr. 3861, Seite 1; Gefangenen-Nr. 96583
+notes: >-
+  Primaire registratie van Adrianus Springorum als krijgsgevangene. De identificatie met Adrianus Johannes
+  steunt op geboorte 9 maart 1917 te Amsterdam, vader Petrus en moeder van Munnen. Alleen het jaar 1943 is
+  zeker; dag en maand van de gevangenneming/internering zijn niet eenduidig leesbaar en worden niet gegokt.

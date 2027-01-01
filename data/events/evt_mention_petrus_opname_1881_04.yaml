@@ -1,0 +1,20 @@
+id: evt_mention_petrus_opname_1881_04
+event_type: mention
+person_ids:
+- petrus_johannus_springorum_1861
+date:
+  value: '1881-04-06'
+  precision: between
+  date_end: '1881-06-29'
+  raw_text: "Pieter Johannes Springorum; opname 6 april 1881, ontslag 29 juni 1881 (84 dagen), krebbing nr. 17"
+place: Amsterdam, Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_patienten_pieter_johannes_1881
+  location: Patientenregister 1881, krebbing nr. 17; toegang 5268 (inventarisnummer niet op scan)
+notes: >-
+  Eerste primair bewezen ziekenhuisopname. De koppeling aan het bestaande persoonsrecord steunt op de
+  identieke geboortedatum 21 jan. 1861, geboorteplaats Amsterdam, ouders Gerardus Springorum en Geesje
+  Pronk, adres Westerstraat P.S. 174 en beroep rijtuigschilder in alle drie registers. De naamlezing
+  Pieter Johannes conflicteert met Petrus Jacobus in de twee latere registers; zie de naamclaim. GEDCOM
+  lokaliseert de opnames in het Binnengasthuis, maar die instelling staat niet voluit op de scan.

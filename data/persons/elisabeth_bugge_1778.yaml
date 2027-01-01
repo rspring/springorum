@@ -2,7 +2,8 @@ id: elisabeth_bugge_1778
 names:
   given: Elisabeth
   surname: Bugge
-  variants: []
+  variants:
+  - Elisabeth Bruggen
 sex: female
 branch: henrichenburg_nl
 generation: null
@@ -29,6 +30,8 @@ spouses:
   - source_id: scan_ondertrouw_gerrit_bugge_1807
     location: DTB Ondertrouw Amsterdam, p. 541 (31 juli 1807)
 sources:
+- source_id: scan_militie_gerrit_1836
+  location: Militieregister 1836, oudersvermelding bij zoon Gerrit (Elisabeth Bruggen)
 - source_id: scan_overlijden_gerrit_1813
   location: BS Overlijden Amsterdam 1813, fol. 62 (14 juli 1813, aangifte 15 juli)
 - source_id: scan_huwelijk_kappelhoff_springorum_1834
@@ -47,5 +50,6 @@ sources:
   location: INDI @I0020@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0020@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
-  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: >-
+  Het militieregister uit 1836 van haar zoon Gerrit vermeldt de moeder als Elisabeth Bruggen. Deze spelling
+  is als variant opgenomen naast Bugge/Buggen in de andere primaire akten; er is geen aparte persoon aangemaakt.

@@ -1,8 +1,11 @@
 id: petrus_johannus_springorum_1861
 names:
-  given: Petrus Johannus
+  given: Petrus Jacobus
   surname: Springorum
-  variants: []
+  variants:
+  - Pieter Johannes
+  - Petrus Johannus (GEDCOM/secundair)
+  - Pieter Johannus (alleen bestandsnaam)
 sex: male
 branch: henrichenburg_nl
 generation: null
@@ -23,27 +26,51 @@ vital_events:
 parents:
 - person_id: gerardus_hendricus_springorum_1816
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_patienten_pieter_johannes_1881
+    location: Patientenregister 1881, krebbing nr. 17 (ouders Gerardus Springorum en Geesje Pronk)
+  - source_id: scan_patienten_petrus_jacobus_1881
+    location: Patientenregister 1881, krebbing nr. 13 (ouders Gerardus Springorum en Geesje Pronk)
+  - source_id: scan_patienten_petrus_jacobus_1882
+    location: Patientenregister 1882, krebbing nr. 4 (ouders Gerardus Springorum en Geesje Pronk)
   - source_id: gedcom_springorum_2026
     location: FAM @F0010@ / INDI @I0572@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 - person_id: gezina_pronk_1820
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_patienten_pieter_johannes_1881
+    location: Patientenregister 1881, krebbing nr. 17 (ouders Gerardus Springorum en Geesje Pronk)
+  - source_id: scan_patienten_petrus_jacobus_1881
+    location: Patientenregister 1881, krebbing nr. 13 (ouders Gerardus Springorum en Geesje Pronk)
+  - source_id: scan_patienten_petrus_jacobus_1882
+    location: Patientenregister 1882, krebbing nr. 4 (ouders Gerardus Springorum en Geesje Pronk)
   - source_id: gedcom_springorum_2026
     location: FAM @F0010@ / INDI @I0572@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
 spouses: []
 sources:
+- source_id: scan_patienten_pieter_johannes_1881
+  location: Patientenregister 1881, krebbing nr. 17 (opname 6 apr.–29 juni 1881)
+- source_id: scan_patienten_petrus_jacobus_1881
+  location: Patientenregister 1881, krebbing nr. 13 (opname 24 okt.–30 dec. 1881)
+- source_id: scan_patienten_petrus_jacobus_1882
+  location: Patientenregister 1882, krebbing nr. 4 (opname 19 jan.–12 feb. 1882)
 - source_id: gedcom_springorum_2026
   location: INDI @I0572@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0572@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: >-
+  Drie patientenregisters noemen dezelfde geboortedatum 21 jan. 1861, geboorteplaats Amsterdam, ouders
+  Gerardus Springorum en Geesje Pronk, adres Westerstraat P.S. 174 en beroep rijtuigschilder; daarmee is
+  de identiteit voldoende ondersteund en zijn geboorte en beide ouderrelaties primair bevorderd. Twee
+  registers lezen Petrus Jacobus, één Pieter Johannes; GEDCOM heeft secundair Petrus Johannus en de
+  bestandsnaam Pieter Johannus. Zie clm_petrus_springorum_1861_voornaam. Petrus Jacobus is alleen de
+  weergavevorm op basis van twee primaire registers, geen beslechting van het conflict. De bestaande
+  person_id en event-ID's blijven ongewijzigd. Het overlijden in 1884 blijft secondary_only.

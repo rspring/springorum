@@ -1,0 +1,18 @@
+id: evt_mention_petrus_opname_1882_01
+event_type: mention
+person_ids:
+- petrus_johannus_springorum_1861
+date:
+  value: '1882-01-19'
+  precision: between
+  date_end: '1882-02-12'
+  raw_text: "Petrus Jacobus Springorum; opname 19 januari 1882, ontslag 12 februari 1882 (24 dagen), krebbing nr. 4"
+place: Amsterdam, Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_patienten_petrus_jacobus_1882
+  location: Patientenregister 1882, krebbing nr. 4; toegang 5268 (inventarisnummer niet op scan)
+notes: >-
+  Derde primair bewezen ziekenhuisopname. De registerregel bevestigt opnieuw geboortedatum, ouders, adres
+  en beroep en noemt de moeder overleden. Dit is uitsluitend een vermelding van haar overlijden vóór de
+  opname, geen nieuwe overlijdensdatum. Het open voornaamconflict blijft afzonderlijk vastgelegd.

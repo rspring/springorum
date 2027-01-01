@@ -1,0 +1,18 @@
+id: evt_mention_petrus_opname_1881_10
+event_type: mention
+person_ids:
+- petrus_johannus_springorum_1861
+date:
+  value: '1881-10-24'
+  precision: between
+  date_end: '1881-12-30'
+  raw_text: "Petrus Jacobus Springorum; opname 24 oktober 1881, ontslag 30 december 1881 (67 dagen), krebbing nr. 13"
+place: Amsterdam, Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_patienten_petrus_jacobus_1881
+  location: Patientenregister 1881, krebbing nr. 13; toegang 5268 (inventarisnummer niet op scan)
+notes: >-
+  Tweede primair bewezen ziekenhuisopname. Geboortedatum, geboorteplaats, ouders, adres en beroep komen
+  overeen met de opname van april 1881 en die van januari 1882. De voornaam Petrus Jacobus wordt primair
+  vastgelegd; het conflict met Pieter Johannes blijft open in de naamclaim. Geen overlijdensvermelding.

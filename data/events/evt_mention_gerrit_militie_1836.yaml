@@ -1,0 +1,19 @@
+id: evt_mention_gerrit_militie_1836
+event_type: mention
+person_ids:
+- gerardus_hendricus_springorum_1816
+date:
+  value: '1836'
+  precision: year
+  date_end: null
+  raw_text: "Militieregister 1836: Springorum, Gerrit; geboren Amsterdam 29 October 1816"
+place: Amsterdam, Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_militie_gerrit_1836
+  location: Volgnummer 1446, registerummer 1503; paginamarge 1836
+notes: >-
+  Primaire militia-inschrijving van Gerrit (Gerardus Hendricus) Springorum. Het register bevestigt zijn
+  geboortedatum en -plaats en noemt vader Gerrit en moeder Elisabeth Bruggen. Die laatste spelling wordt als
+  variant van de reeds primair gekoppelde Elisabeth Bugge bewaard. De bestandsnaam 29-10-1816 is geen
+  registratiedatum.

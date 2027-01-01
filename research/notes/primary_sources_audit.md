@@ -1,9 +1,9 @@
 # Inventarisatie en structurele koppeling van lokale primaire bronnen (`resources/primary/`)
 
-- **Laatste bijwerking:** 2027-01-01 (Batch L: dopen_en_getuigen Batch 2 (getuigenscans 1770–1778))
+- **Laatste bijwerking:** 2027-01-01 (Batch M: overige_akten, 8 bestanden)
 - **Totaal gescande bestanden in `resources/primary/` (strikt read-only):** **502**
-- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **197** *(bovenop 4 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`)*
-- **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 6 open bronconflicten**
+- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **204** *(bovenop 4 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`)*
+- **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 7 open bronconflicten**
 
 ## 1. Dekking per submap
 
@@ -24,11 +24,11 @@
 | `kerkboeken_henrichenburg` | 4 | 0 | 3 | 0 | 1 |
 | `kranten` | 53 | 1 | 0 | 47 | 5 |
 | `lav_nrw` | 61 | 0 | 0 | 61 | 0 |
-| `overige_akten` | 8 | 0 | 0 | 8 | 0 |
+| `overige_akten` | 8 | 7 | 0 | 0 | 1 |
 | `overlijden_en_begraven` | 72 | 40 | 2 | 0 | 30 |
 | `verjaardagskalender` | 12 | 0 | 0 | 12 | 0 |
 | `voc` | 6 | 0 | 0 | 0 | 6 |
-| **Totaal** | **502** | **193** | **51** | **186** | **72** |
+| **Totaal** | **502** | **200** | **51** | **178** | **73** |
 
 ## 2. Samenvatting van gekoppelde batches
 
@@ -83,6 +83,13 @@
 - **Datum- en jaarcorrecties:** op p. 75 is **1770 doorgehaald en 1772 in blauw overschreven**. Verder is 19 januari 1776 de geboorte en 22 januari de doop bij Joan Joseph; 13 juni 1777 de geboorte en **14 juni** de doop bij Maria Catharina (15 juni alleen als mindere alternatieve lezing in de notes); 9/10 december 1777 bij Joannes Henricus; 3 mei 1778 bij Anna Maria en 26 september bij Joannes Josephus, niet de bestandsnaam 4/5 mei; en 9/12 december 1778 bij Maria Catharina, niet 22 december.
 - **Identificaties:** Maria Catharina is via primaire records uit 1782 en 1822 aan `anna_maria_catharina_springorum_1756` gekoppeld; Maria Gertrudis Postkämper krijgt een afzonderlijke primaire mention op 10 december 1777; Elis Lutiana Springorum is als losse naamdrager opgenomen. De koppelingen van Joannes Henricus (1777), Johann Joseph (1776 en 1778) en Anna Maria (1778) blijven `hypothesis`. Bernd, An Cath, Elberina/Elbermina en Joan Henr. zijn niet aan een persoonsrecord toegewezen.
 - **Springmüller-voorbehoud:** Issabel (25 december 1772) en Elis (29 juli 1773) hebben alleen `nat:`, geen afzonderlijke doopdatum. De moeder wordt als `an: Cath: Elis:` gelezen en niet zeker als Pils. Dezelfde ogenschijnlijke oudernamen op circa zeven maanden afstand laten zowel een dubbele registratie als twee kinderen toe. Daarom zijn geen persoonsrecords, geboorte-/doopevents of ouderschapsrelaties voor Issabel/Elis aangemaakt.
+
+### Batch M — RB-016 `overige_akten`: 8 bestanden, 7 unieke relevante primaire bronnen
+- **Netto resultaat:** **+7** `primary` bronrecords, **+7** nieuwe `mention`-events (allen `proven_primary`), **+1** nieuwe `conflict`-claim voor een voornaam, **0** nieuwe personen en **1 uitsluiting**. Bij `petrus_johannus_springorum_1861` zijn **1 bestaand geboorteevent en 2 ouderrelaties** naar `proven_primary` gepromoveerd; de bestaande geboorteevents van Adrianus Johannes (1917) en Gerrit (1816) zijn met respectievelijk de krijgsgevangenenkaart en het militieregister aangevuld. Geen personen met `living: true` toegevoegd.
+- **Adrianus Johannes (1917) en Gerrit (1816):** de kaart van Stalag IV B Mühlberg (gevangenen-nr. 96583) bewijst een gevangenneming/internering te Amersfoort in **1943**; `6.?.43` is niet eenduidig leesbaar, dus zijn dag en maand niet ingevuld. Het militieregister is gedateerd **1836**, niet 1816 zoals de geboortedatum in de bestandsnaam; het bevestigt Gerrits geboorte op 29 oktober 1816 en noemt zijn moeder als **Elisabeth Bruggen**, bewaard als spellingvariant van Bugge/Buggen.
+- **Drie patientenregisters (1881–1882):** de opnames 6 apr.–29 juni 1881 (84 dagen), 24 okt.–30 dec. 1881 (67 dagen) en 19 jan.–12 feb. 1882 (24 dagen) zijn afzonderlijke events. Dezelfde geboortedatum, geboorteplaats, ouders, adres en beroep ondersteunen de koppeling aan één bestaande persoon. Twee scans lezen **Petrus Jacobus**, één **Pieter Johannes**; GEDCOM heeft secundair **Petrus Johannus** en de bestandsnaam **Pieter Johannus**. Primaire lezingen krijgen voorrang, maar het primaire naamconflict blijft open in `clm_petrus_springorum_1861_voornaam`; de weergavevorm Petrus Jacobus is geen beslechting. De registers zijn geen geboorte- of overlijdensakten.
+- **Morssink (1942–1943):** transportlijst en GAB-kaart bevestigen Hermanus Petrus Maria Morssinks vertrek op **5 november 1942** voor tewerkstelling in Duitsland. De kaart uit 1943 noemt **E.J.M. Morssink-Springorum** als begunstigde op Rustenburgerstraat 288 te Amsterdam en is afzonderlijk aan Elisabeth Johanna Maria Springorum gekoppeld. Het relatieveld heeft alleen een vinkje; deze scan is geen zelfstandig nieuw huwelijksbewijs.
+- **Uitsluiting:** `Patientenregister - Sprinkhoorn, Hendrik (1818).jpg` betreft **Hendrik Sprinkhoorn uit Hannover**, een andere naam en herkomst. Geen bronrecord, persoon of event aangemaakt; daarmee heeft `overige_akten/` nu **0 open bestanden**.
 
 ## 3. Paleografische en chronologische correcties t.o.v. GEDCOM / bestandsnamen
 
@@ -141,8 +148,8 @@
 
 1. **Open identificaties uit `dopen_en_getuigen` Batch L:** Bernd, An Cath, Elberina/Elbermina en Joan Henr. zijn niet toegewezen; Johann Joseph (1776/1778), Joannes Henricus (1777) en Anna Maria (1778) blijven `hypothesis`. Ook Issabel/Elis (1772/1773) vraagt nader onderzoek. De map zelf heeft **0 open bestanden**.
 2. **Duitse archief- en grafsteendossiers** (`lav_nrw/` 61 scans, `grafstenen_herdecke/` 25 foto's, `archiefregister_1766/` 7 PDF's) + externe inventaris/transcripties van Marienborn D 114u nrs. 73–75 (RB-007).
-3. **Krantenknipsels, bevolkingsregisters, overige akten en verjaardagskalender** (`kranten/` 47 overig, `bevolkingsregister_en_registraties/` 25 overig, `overige_akten/` 8, `verjaardagskalender/` 12).
-4. **Open bronkritische vragen uit Batches I–L:** Strijk 1742 vs. Elisabeth Springori 1758 (`hypothesis`), ‘Jongman’ vs. Eva Kaa, Anna Eva geb. 3 okt./16 okt./3 nov. 1739 (`conflict`), Gertrud geb. 1694 vs. doop 1696, Wüstenfeld-voltrekking en exacte Bernhard-vader, de Marienborn-chronologie/inventaris (RB-007/RB-015), de niet-bevestigde doop-/geboorteplaatsen in 1779/1806/1809, en de niet-geïdentificeerde getuige **J. Springorum** bij de copulatie van 27 juli 1741 (KB001b_3, PDF p. 9/fol. 98).
+3. **Krantenknipsels, bevolkingsregisters en verjaardagskalender** (`kranten/` 47 overig, `bevolkingsregister_en_registraties/` 25 overig, `verjaardagskalender/` 12). `overige_akten/` is met Batch M op 0 open bestanden.
+4. **Open bronkritische vragen uit Batches I–L:** Strijk 1742 vs. Elisabeth Springori 1758 (`hypothesis`), ‘Jongman’ vs. Eva Kaa, Anna Eva geb. 3 okt./16 okt./3 nov. 1739 (`conflict`), Gertrud geb. 1694 vs. doop 1696, Wüstenfeld-voltrekking en exacte Bernhard-vader, de Marienborn-chronologie/inventaris (RB-007/RB-015), de niet-bevestigde doop-/geboorteplaatsen in 1779/1806/1809, en de niet-geïdentificeerde getuige **J. Springorum** bij de copulatie van 27 juli 1741 (KB001b_3, PDF p. 9/fol. 98), en het voornaamconflict **Petrus Jacobus / Pieter Johannes** uit Batch M.
 
 ## 5. Volledige inventarisatie van alle 502 bestanden in `resources/primary/`
 
@@ -625,18 +632,18 @@
 | `resources/primary/lav_nrw/LAV_NRW--Abt_Westfalen--D002--00181/LAV_W_D002_00181_0059.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/lav_nrw/LAV_NRW--Abt_Westfalen--D002--00181/LAV_W_D002_00181_0060.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 
-### `overige_akten/` (8 bestanden — 0 geheel, 0 deels, 8 niet gekoppeld, 0 uitgesloten)
+### `overige_akten/` (8 bestanden — 7 geheel, 0 deels, 0 niet gekoppeld, 1 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
-| `resources/primary/overige_akten/1943 Springorum Adrianus 9-3-1917, Krijgsgevangen.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/overige_akten/Militie - Springorum, Gerrit (29-10-1816).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/overige_akten/Patientenregister - Springorum, Pieter Johannus 21-01-1861.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/overige_akten/Patientenregister - Sprinkhoorn, Hendrik (1818).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/overige_akten/Patientenregisters - Springorum, Petrus Jacobus 21-01-1861 - C.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/overige_akten/Patientenregisters - Springorum, Petrus Jacobus 21-01-1861.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/overige_akten/Tewerkgesteld - Morssink, Herman 1914 B.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/overige_akten/Tewerkgesteld - Morssink, Herman 1914.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/overige_akten/1943 Springorum Adrianus 9-3-1917, Krijgsgevangen.jpg` | `scan_krijgsgevangen_adrianus_1943` | `adrianus_johannes_springorum_1917`; `evt_mention_adrianus_krijgsgevangen_1943`; bestaande geboorte aangevuld. Dag/maand gevangenneming onleesbaar | `geheel gekoppeld` |
+| `resources/primary/overige_akten/Militie - Springorum, Gerrit (29-10-1816).jpg` | `scan_militie_gerrit_1836` | `gerardus_hendricus_springorum_1816` en moedervariant bij `elisabeth_bugge_1778`; `evt_mention_gerrit_militie_1836`; bestaande geboorte aangevuld | `geheel gekoppeld` |
+| `resources/primary/overige_akten/Patientenregister - Springorum, Pieter Johannus 21-01-1861.jpg` | `scan_patienten_pieter_johannes_1881` | `petrus_johannus_springorum_1861`; `evt_mention_petrus_opname_1881_04`; geboorte en ouders primair; scan leest Pieter Johannes | `geheel gekoppeld` |
+| `resources/primary/overige_akten/Patientenregister - Sprinkhoorn, Hendrik (1818).jpg` | *uitgesloten* | Hendrik Sprinkhoorn uit Hannover; andere naam/herkomst, geen Springorum-koppeling | `uitgesloten/geen Springorum` |
+| `resources/primary/overige_akten/Patientenregisters - Springorum, Petrus Jacobus 21-01-1861 - C.jpg` | `scan_patienten_petrus_jacobus_1882` | `petrus_johannus_springorum_1861`; `evt_mention_petrus_opname_1882_01`; geboorte en ouders primair | `geheel gekoppeld` |
+| `resources/primary/overige_akten/Patientenregisters - Springorum, Petrus Jacobus 21-01-1861.jpg` | `scan_patienten_petrus_jacobus_1881` | `petrus_johannus_springorum_1861`; `evt_mention_petrus_opname_1881_10`; geboorte en ouders primair | `geheel gekoppeld` |
+| `resources/primary/overige_akten/Tewerkgesteld - Morssink, Herman 1914 B.jpg` | `scan_tewerkstelling_morssink_1943` | `hermanus_petrus_maria_morssink_1914` en `elisabeth_johanna_maria_springorum_1916`; vertrek en afzonderlijke begunstigde-mention | `geheel gekoppeld` |
+| `resources/primary/overige_akten/Tewerkgesteld - Morssink, Herman 1914.jpg` | `scan_transportliste_morssink_1942` | `hermanus_petrus_maria_morssink_1914`; samen met GAB-kaart gekoppeld aan `evt_mention_hermanus_morssink_vertrek_1942` | `geheel gekoppeld` |
 
 ### `overlijden_en_begraven/` (72 bestanden — 40 geheel, 2 deels, 0 niet gekoppeld, 30 uitgesloten)
 

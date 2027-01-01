@@ -44,6 +44,8 @@ spouses:
   - source_id: scan_huwelijk_gerrit_pronk_1844
     location: BS Huwelijken Amsterdam 1844, No. 130 (29 mei 1844)
 sources:
+- source_id: scan_militie_gerrit_1836
+  location: Militieregister 1836, volgnummer 1446 / registerummer 1503
 - source_id: scan_overlijden_johannes_1913
   location: BS Overlijden Baarn 1913, No. 103 (7 dec. 1913, aangifte 8 dec.)
 - source_id: scan_overlijden_gerardus_fransiscus_1859
@@ -74,5 +76,8 @@ sources:
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
 - source_id: scan_geboorte_index_springorum_1813_1822
   location: "Tienjarentafel BS Geboorten 1813–1822 (akte 30 okt. 1816; geboorte 29 okt. volgens losse akte)"
-notes: Overgenomen uit GEDCOM (@I0017@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
-  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: >-
+  Het militieregister uit 1836 bevestigt primair Gerrit Springorum, geboren 29 oktober 1816 te Amsterdam,
+  en noemt vader Gerrit en moeder Elisabeth Bruggen. Bruggen is als handschriftvariant van Bugge/Buggen
+  bewaard; dit is geen aanwijzing voor een andere moeder. Geboorte, huwelijk en overlijden waren al
+  afzonderlijk primair gekoppeld.

@@ -589,11 +589,16 @@ items:
       - joan_wilhelm_springorum_1744
       - gerardus_springorum_1783
       - gerardus_hendricus_springorum_1816
+      - petrus_johannus_springorum_1861
       - adrianus_johannes_springorum_1854
+      - adrianus_johannes_springorum_1917
       - arnoldus_bernardus_antonius_springorum_1887
       - gerardus_cornelis_henricus_springorum_1884
+      - hermanus_petrus_maria_morssink_1914
+      - elisabeth_johanna_maria_springorum_1916
     related_claims:
       - clm_two_johann_heinrichs_identity
+      - clm_petrus_springorum_1861_voornaam
     summary: >
       De volledige historische nakomelingenlijn (gen. ~2 t/m ~10) vanaf Johann Heinrich Springorum
       (koster Henrichenburg) wordt systematisch primair geverifieerd. Afgerond zijn inmiddels:
@@ -618,8 +623,14 @@ items:
       primaire bronrecords en 8 nieuwe mention-events (4 proven_primary, 4 hypothesis),
       plus 1 losse persoon Elis Lutiana. De map heeft daarna 0 open bestanden; verschillende
       identificaties en de Issabel/Elis-relatie blijven bewust open.
+      Batch M / overige_akten (1 jan. 2027) verwerkt alle 8 bestanden met 7 nieuwe primaire
+      bronrecords en 7 nieuwe mention-events: krijgsgevangenschap Adrianus Johannes in 1943,
+      militia Gerrit in 1836, drie ziekenhuisopnames in 1881–1882 en vertrek/begunstigde bij
+      Hermanus Morssink en Elisabeth Springorum in 1942–1943. Bij Petrus/Pieter zijn 1 geboorteevent
+      en 2 ouderrelaties primair bevorderd. Hendrik Sprinkhoorn uit Hannover is uitgesloten.
+      Het primaire voornaamconflict Petrus Jacobus versus Pieter Johannes blijft open.
     conflicts_or_gaps:
-      - "AFGEROND (Batches A–L incl. archiefkaarten, BS, Henrichenburg-zijtak, maritieme/Didrig/VOC-dossiers, huwelijken/grafstenen/Marienborn, registers en doop-/getuigenscans Batch 1–2): 197 lokale primaire bronrecords gekoppeld in data/sources/."
+      - "AFGEROND (Batches A–M incl. archiefkaarten, BS, Henrichenburg-zijtak, maritieme/Didrig/VOC-dossiers, huwelijken/grafstenen/Marienborn, registers, doop-/getuigenscans Batch 1–2 en overige_akten): 204 lokale primaire bronrecords gekoppeld in data/sources/."
       - "OPEN (gezin Barend): RK-trouwakte sept. 1779, doopakte Maria (< 28 nov. 1785, moeder Willemina nog secondary_only), verdere levensloop & voornamen 'Clara Christina Johanna' (1783), en doop Bevergern + overlijden (> 1791) van Willemina Altmans."
       - "OPEN (discrepantie archiefkaarten 1940): huwelijk Johannes Henricus Joseph Maria Springorum × E.A.P. Fritz staat als '20 Mrt 40' op vaders archiefkaart (BS 3-156v) vs. '20 Nov 40' op eigen 2e ex. archiefkaart (6-71); BS-huwelijksakte 1940 nog te checken."
       - "OPEN (overige lokale bestanden): dopen_en_getuigen is met Batch L op 0 open bestanden; bevolkingsregisters/kranten, Duitse grafstenen/LAV NRW en BS-akten die nog niet lokaal aanwezig zijn (o.a. overlijden Maria Johanna Hendrika 1894, huwelijk Arnoldus 1911 BS-akte)."
@@ -628,6 +639,7 @@ items:
       - "OPEN (Batch L identificaties): Bernd, An Cath, Elberina/Elbermina en Joan Henr. zijn niet toegewezen; Johann Joseph (1776/1778), Joannes Henricus (1777) en Anna Maria (1778) blijven hypothesis. Bij Maria Catharina in juni 1777 is 14 juni de beste dooplezing en 15 juni een mindere alternatieve lezing."
       - "OPEN (Batch L Springmüller): Issabel (25 dec. 1772) en Elis (29 juli 1773) kunnen een dubbele registratie of twee kinderen zijn; de moeder an: Cath: Elis: is niet zeker Pils en uit nat: wordt geen doopdatum afgeleid."
       - "OPEN (Henrichenburg-zijtak overlijdens nog extern): overlijden Maria Gertrud Postkemper (1790), Theodor Henrig (1789), Franciscus Josephus (1792), Joannes Henricus Josephus (23 juli 1800 vs. custos Henrig 29 juli 1800 oud 48 jr.), Joannes Stephanus Henricus (1804), Maria Susanna (1805), Fransiscus Josephus (1812) en huwelijk Franciscus Joseph × Anna Maria Lück (< 1812)."
+      - "OPEN (Batch M voornaam): twee patientenregisters lezen Petrus Jacobus en één Pieter Johannes bij verder identieke persoonsgegevens; GEDCOM Petrus Johannus is secundair. Zie clm_petrus_springorum_1861_voornaam. Bij Adrianus is bovendien alleen 1943 zeker, niet dag/maand van de gevangenneming."
       - "Privacy: levende personen op recente archiefkaarten zijn niet publiek toegevoegd; bekende levende familieleden staan strikt met living: true."
     local_sources_checked:
       - "gedcom_springorum_2026 (data/gedcom/springorum_latest_2026-03-25.ged)"
@@ -640,17 +652,18 @@ items:
       - "Batch J (+7 primary bronrecords): 5 Amsterdamse indexregisters, KB001b_3 en de Herdecke-begrafenis van Johann Henrich Wilhelm 1742; 5 andere bestanden zonder betrouwbare Springorum-treffer uitgesloten"
       - "Batch K / dopen_en_getuigen Batch 1 (+11 primary bronrecords): 12 bestanden uit 1726–1809; 11 unieke scans gekoppeld en 1 detailuitsnede als duplicaat gemarkeerd; 13 events en 14 ouder-kindrelaties gepromoveerd, 1 reeds primaire vaderrelatie aangevuld; 9 getuigenscans blijven voor Batch 2"
       - "Batch L / dopen_en_getuigen Batch 2 (+9 primary bronrecords): alle 9 getuigenscans behandeld; 8 nieuwe mention-events (4 proven_primary, 4 hypothesis), 1 nieuwe losse persoon en 0 gepromoveerde bestaande events; 4 scans geheel en 5 deels gekoppeld vanwege open identificaties/Springmüller-context"
+      - "Batch M / overige_akten (+7 primary bronrecords): alle 8 bestanden behandeld; 7 nieuwe mention-events, 1 nieuwe conflictclaim, 1 bestaand geboorteevent en 2 ouderrelaties gepromoveerd, 2 bestaande geboorteevents aangevuld en 1 Sprinkhoorn-scan uitgesloten"
     external_sources_needed:
       - "Stadsarchief Amsterdam — RK-trouwakte Barend × Willemina Altmans (ca. sept. 1779), doopakte Maria Springorum (1780–1785), BS-huwelijksakte 1940 (J.H.J.M. Springorum × E.A.P. Fritz) en ontbrekende BS-akten (o.a. huwelijk 1911, overlijden 1916)"
       - "Bistumsarchiv Münster / Matricula — Doop Wilhelmina Altmans in St. Marien Bevergern (Münsterland, ca. 1740–1758)"
-      - "OpenArchieven / WieWasWie (Noord-Hollands Archief, Het Utrechts Archief, Nationaal Archief) — o.a. BS Overlijden Baarn 13 jan. 1894 (Maria Johanna Hendrika Springorum)"
+      - "OpenArchieven / WieWasWie (Noord-Hollands Archief, Het Utrechts Archief, Nationaal Archief) — o.a. BS Overlijden Baarn 13 jan. 1894 (Maria Johanna Hendrika Springorum), BS Geboorte Amsterdam 21 jan. 1861 en BS Overlijden Baarn 1 dec. 1884 ter beslechting van de voornaam Petrus Jacobus/Pieter Johannes/Petrus Johannus"
       - "Standesamt / kerkboeken Barmen/Gemarke voor de Duitse zijtak Hermannus (ca. 1743) en Theodorus Henricus (1793–1849) (vgl. RB-009)"
       - "Matricula / St. Lambertus KB001b_2 — ontbrekende p. 74 en aanvullende doop-, trouw- en sterberegisters voor de open getuige-identiteiten en Issabel/Elis uit Batch L"
     next_actions:
-      - "Verwerk als volgende lokale batch de Amsterdamse bevolkingsregisters of de Duitse grafstenen/LAV NRW; dopen_en_getuigen staat na Batch L op 0 open bestanden."
+      - "Verwerk als volgende lokale batch de Amsterdamse bevolkingsregisters of de Duitse grafstenen/LAV NRW; dopen_en_getuigen en overige_akten staan na Batches L–M op 0 open bestanden."
       - "Zoek aanvullende primaire akten voor de open getuige-identiteiten uit Batch L en voor Issabel/Elis; voeg geen merges toe op naamovereenkomst alleen."
       - "Identificeer de getuige 'J. Springorum' van 27 juli 1741 alleen via aanvullende primaire akten; leid geen voornaam of person_id af uit de initiaal."
-      - "Verifieer extern de openstaande BS-akten (o.a. huwelijk 1940 ter beslechting van 20 mrt. vs. 20 nov. 1940, en BS Overlijden Baarn 13 jan. 1894)."
+      - "Verifieer extern de openstaande BS-akten (o.a. huwelijk 1940 ter beslechting van 20 mrt. vs. 20 nov. 1940, BS Overlijden Baarn 13 jan. 1894, en geboorte/overlijden van Petrus/Pieter ter beslechting van het voornaamconflict uit Batch M)."
       - "Haal voor gezin Barend de ontbrekende Amsterdamse DTB-akten (doop Maria, RK-huwelijk 1779, levensloop Joanna 1783, overlijden Willemina) en Bevergern-doop op."
     acceptance_criteria: >
       Elke historische persoon en levensgebeurtenis in de tak henrichenburg_nl (gen. ~2 t/m ~10)

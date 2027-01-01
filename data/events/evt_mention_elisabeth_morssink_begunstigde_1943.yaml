@@ -1,0 +1,19 @@
+id: evt_mention_elisabeth_morssink_begunstigde_1943
+event_type: mention
+person_ids:
+- elisabeth_johanna_maria_springorum_1916
+date:
+  value: '1943'
+  precision: year
+  date_end: null
+  raw_text: "Naam v.d. begunstigde: E.J.M. Morssink-Springorum; Adres: Rustenb.str. 288, Amsterdam"
+place: Amsterdam (Rustenburgerstraat 288), Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_tewerkstelling_morssink_1943
+  location: Gewestelijk Arbeids Bureau Amsterdam, kaart 1943, veld 'Naam v.d. begunstigde'
+notes: >-
+  De initialen E.J.M. en de combinatie Morssink-Springorum wijzen op Elisabeth Johanna Maria Springorum,
+  de reeds primair aan Hermanus Petrus Maria Morssink gekoppelde echtgenote. Zij wordt als begunstigde
+  vermeld. Het relatieveld bevat alleen een vinkje; deze scan wordt daarom niet als zelfstandig huwelijksbewijs
+  gebruikt en er wordt geen nieuwe partnerrelatie afgeleid.

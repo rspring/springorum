@@ -6,13 +6,21 @@ date:
   value: '1861-01-21'
   precision: exact
   date_end: null
-  raw_text: 21 JAN 1861
+  raw_text: 21 Jan. 1861; Amst. (drie patientenregisters)
 place: Amsterdam, Noord-Holland, Nederland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_patienten_pieter_johannes_1881
+  location: Patientenregister 1881, krebbing nr. 17 (geb. 21 jan. 1861, Amst.)
+- source_id: scan_patienten_petrus_jacobus_1881
+  location: Patientenregister 1881, krebbing nr. 13 (geb. 21 jan. 1861, Amst.)
+- source_id: scan_patienten_petrus_jacobus_1882
+  location: Patientenregister 1882, krebbing nr. 4 (geb. 21 jan. 1861, Amst.)
 - source_id: gedcom_springorum_2026
   location: INDI @I0572@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0572@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+notes: >-
+  De drie primaire patientenregisters bevestigen unaniem de opgegeven geboortedatum en -plaats. Dit zijn
+  registers met geboortegegevens, geen geboorteakten. De verschillende voornaamlezingen zijn vastgelegd in
+  clm_petrus_springorum_1861_voornaam en veranderen deze datum niet.
