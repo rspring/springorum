@@ -1,0 +1,44 @@
+id: henricus_springorum_1800
+names:
+  given: Henricus
+  surname: Springorum
+  variants: []
+sex: male
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 5
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
+    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+active_period:
+  first_mention: '1800-02-16'
+  last_mention: '1800-02-16'
+vital_events:
+  birth: evt_birth_henricus_springorum_1800
+  baptism: evt_baptism_henricus_springorum_1800
+  death: null
+  burial: null
+parents:
+- person_id: joannes_henricus_josephus_springorum_1753
+  role: father
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_henricus_1800
+    location: 'St. Lambertus Henrichenburg, Taufregister 1800, pag. 64 (16 feb. 1800): Parentes Henr. Springorum et Angela Springmülen'
+- person_id: angela_springmuller_1768
+  role: mother
+  status: proven_primary
+  claim_id: null
+  sources:
+  - source_id: scan_doop_henricus_1800
+    location: 'St. Lambertus Henrichenburg, Taufregister 1800, pag. 64 (16 feb. 1800): Parentes Henr. Springorum et Angela Springmülen'
+spouses: []
+sources:
+- source_id: scan_doop_henricus_1800
+  location: 'St. Lambertus Henrichenburg, Taufregister 1800, pag. 64 (16 feb. 1800)'
+notes: 'Nieuw toegevoegd uit primaire doopscan van St. Lambertus Henrichenburg (RB-016 Batch 2; ontbrak eerder in GEDCOM):
+  geboren en op dezelfde dag sub conditione herdoopt op 16 februari 1800 als zoon van Henricus Springorum en Angela
+  Springmülen; peters: Henr. Wetterkamp en Elisab. Weinrauters.'

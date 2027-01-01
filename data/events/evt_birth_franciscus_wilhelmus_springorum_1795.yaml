@@ -6,13 +6,14 @@ date:
   value: '1795-01-18'
   precision: exact
   date_end: null
-  raw_text: 18 JAN 1795
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: '18va Jan: Natus et 19na Baptizatus Francisc: Wilhel'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0101@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0101@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_franciscus_wilhelmus_1795
+  location: St. Lambertus Henrichenburg, Taufregister 1795, pag. 49 (18 jan. 1795)
+notes: Geboortedatum (18 jan. 1795) primair geverifieerd uit St. Lambertus Taufregister.

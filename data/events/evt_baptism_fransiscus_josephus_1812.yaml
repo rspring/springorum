@@ -1,0 +1,16 @@
+id: evt_baptism_fransiscus_josephus_1812
+event_type: baptism
+person_ids:
+- fransiscus_josephus_springorum_1812
+date:
+  value: '1812-02-19'
+  precision: exact
+  date_end: null
+  raw_text: '19na febr: Natus, et eadem sub condioe rebaptizatus Francis: Josephus'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
+sources:
+- source_id: scan_doop_fransiscus_josephus_1812
+  location: 'St. Lambertus Henrichenburg, Taufregister 1812, pag. 103 (19 feb. 1812)'
+notes: 'Doop (sub conditione herdoopt op geboortedag 19 feb. 1812) in St. Lambertus Henrichenburg. Ouders: Josephus
+  Springorum & Anna Maria Lück. Peters: R.d. Pastor Kalcher & Angela Springorums.'

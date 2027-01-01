@@ -1,0 +1,16 @@
+id: evt_birth_henricus_springorum_1800
+event_type: birth
+person_ids:
+- henricus_springorum_1800
+date:
+  value: '1800-02-16'
+  precision: exact
+  date_end: null
+  raw_text: '16ta febr: Natus, et eadem sub condioe rebaptizatus Henricus'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
+sources:
+- source_id: scan_doop_henricus_1800
+  location: 'St. Lambertus Henrichenburg, Taufregister 1800, pag. 64 (16 feb. 1800)'
+notes: 'Geboortedatum primair vastgesteld uit het doopregister van St. Lambertus Henrichenburg. Ouders: Henr. Springorum
+  & Angela Springmülen.'

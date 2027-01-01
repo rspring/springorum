@@ -1,0 +1,17 @@
+id: evt_mention_johann_joseph_godfather_1739
+event_type: mention
+person_ids:
+- johann_joseph_springorum_1711
+date:
+  value: '1739-02-05'
+  precision: exact
+  date_end: null
+  raw_text: '1739 d. 5 februarij ... Der erste ist getaufft Johan Joseph. Die gevatteren Johan Joseph Springorum und Anna Gedruth Wetterkamp'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
+sources:
+- source_id: scan_getuige_johann_joseph_1739
+  location: 'St. Lambertus Henrichenburg, Taufregister 1739, p. 16–17 (5 feb. 1739)'
+notes: 'Vroege primaire vermelding van Johann Joseph Springorum (ca. 1711–1795) als doopgetuige (Gevatter) bij Johan
+  Joseph, tweelingzoon van Johan Baumeister en Anna Margareta Hannemans. Verheldert het eerder als ONDUIDELIJK
+  gelabelde bestand Taufregister 5-2-1739.'

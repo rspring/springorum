@@ -11,8 +11,8 @@ estimated_generation:
   value: 5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1793-01-29'
   last_mention: '1849-07-31'
@@ -24,7 +24,7 @@ vital_events:
 parents:
 - person_id: joannes_henricus_josephus_springorum_1753
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
@@ -33,15 +33,19 @@ parents:
     location: /people/johann_heinrich_springorum/
   - source_id: hoefken_1932_vol1
     location: PDF 39 / p. 26 (zoon van onderwijzer/koster Heinrich Springorum)
+  - source_id: scan_doop_theodorus_henricus_1793
+    location: St. Lambertus Taufregister 1793, pag. 44 (29/30 jan. 1793)
 - person_id: angela_springmuller_1768
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0037@ / INDI @I0100@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_theodorus_henricus_1793
+    location: St. Lambertus Taufregister 1793, pag. 44 (29/30 jan. 1793)
 spouses:
 - name: Anna Maria Regina Kebbe
   person_id: anna_maria_regina_kebbe_1795
@@ -59,12 +63,16 @@ sources:
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
 - source_id: hoefken_1932_vol1
-  location: PDF 39 / p. 26 ('Heinrich, geb. 29.1.179[3] in Henrichenburg', Schreiner in Gemarke, † 31 juli 1849 Barmen, ∞ 13 mei 1822)
+  location: PDF 39 / p. 26 ('Heinrich, geb. 29.1.179[3] in Henrichenburg', Schreiner in Gemarke, † 31 juli 1849
+    Barmen, ∞ 13 mei 1822)
 - source_id: hoefken_vol2_1700_1800
-  location: "PDF 67 / gedrukt p. 61 (Anhang II: overgang naar gereformeerde kerk in Gemarke, woonde 'im Werth No. 238', 7 kinderen)"
-notes: 'Overgenomen uit GEDCOM (@I0100@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken I (PDF 39 /
-  p. 26) en Höfken II (Anhang II, PDF 67 / p. 61) trok hij naar Gemarke, ging daar over tot de gereformeerde kerk,
-  oefende het meubelmakers-/schrijnwerkersambacht (Schreinerhandwerk) uit, woonde "im Werth No. 238", huwde op 13 mei
-  1822 Anna Maria Regina Kebbe (ouders Johann Engelbert Kebbe & Maria Elisabeth Plathe zu Rittershausen), kreeg 7
-  kinderen (van wie enkel Friedrich August 1840–1917 de lijn voortzette) en overleed op 31 juli 1849 in Barmen.
-  Primaire verificatie nog vereist (zie RB-016).'
+  location: 'PDF 67 / gedrukt p. 61 (Anhang II: overgang naar gereformeerde kerk in Gemarke, woonde ''im Werth No.
+    238'', 7 kinderen)'
+- source_id: scan_doop_theodorus_henricus_1793
+  location: St. Lambertus Taufregister 1793, pag. 44 (geb. 29 jan., ged. 30 jan. 1793)
+notes: Overgenomen uit GEDCOM (@I0100@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken I
+  (PDF 39 / p. 26) en Höfken II (Anhang II, PDF 67 / p. 61) trok hij naar Gemarke, ging daar over tot de gereformeerde
+  kerk, oefende het meubelmakers-/schrijnwerkersambacht (Schreinerhandwerk) uit, woonde "im Werth No. 238", huwde
+  op 13 mei 1822 Anna Maria Regina Kebbe (ouders Johann Engelbert Kebbe & Maria Elisabeth Plathe zu Rittershausen),
+  kreeg 7 kinderen (van wie enkel Friedrich August 1840–1917 de lijn voortzette) en overleed op 31 juli 1849 in
+  Barmen. Primaire verificatie nog vereist (zie RB-016).

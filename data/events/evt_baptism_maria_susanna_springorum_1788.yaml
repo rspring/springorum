@@ -6,13 +6,16 @@ date:
   value: '1788-07-16'
   precision: exact
   date_end: null
-  raw_text: 16 JUL 1788
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: '15ta Julij: Nata et 16ta baptizata Maria Susanna. Parentes: Henrig: Springorum et Maria Gert: Postkempers.
+    Patrini: Joes Dirich Postkemper et Maria Susanna Metzinghus'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0098@ (BAPTISM)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0098@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_maria_susanna_1788
+  location: St. Lambertus Henrichenburg, Taufregister 1788, pag. 28 (16 juli 1788)
+notes: Doopdatum (16 juli 1788) primair geverifieerd uit St. Lambertus Taufregister; geboorte op 15 juli 1788 apart
+  vastgelegd in evt_birth_maria_susanna_1788.

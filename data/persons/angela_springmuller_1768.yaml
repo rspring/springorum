@@ -5,6 +5,7 @@ names:
   variants:
   - Angela Springorum
   - Angela Springmühle
+  - Engel Springmüllen
 sex: female
 branch: henrichenburg_nl
 generation: null
@@ -16,7 +17,7 @@ estimated_generation:
     geen bloedverwant van Reinhard (0).
 active_period:
   first_mention: '1768-06-28'
-  last_mention: '1791-02-04'
+  last_mention: '1812-02-19'
 vital_events:
   birth: null
   baptism: evt_baptism_angela_springmuller_1768
@@ -26,7 +27,7 @@ parents: []
 spouses:
 - name: Joannes Henricus Josephus Springorum
   person_id: joannes_henricus_josephus_springorum_1753
-  status: secondary_only
+  status: proven_primary
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0037@
@@ -34,6 +35,8 @@ spouses:
     location: /people/johann_heinrich_springorum/
   - source_id: hoefken_1932_vol1
     location: PDF 39 / p. 26
+  - source_id: scan_huwelijk_joannes_henricus_springmuller_1791
+    location: St. Lambertus Trauregister 1791, pag. 16 (huw. 4 feb. 1791)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0094@
@@ -41,6 +44,18 @@ sources:
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
 - source_id: hoefken_1932_vol1
   location: PDF 39 / p. 26 ('Angela Springmühle von dem gleichnamigen Bauernhofe in der Bauerschaft Becklem')
-notes: Overgenomen uit GEDCOM (@I0094@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken I
-  (PDF 39 / p. 26) afkomstig van de boerderij Springmühle in de Bauerschaft Becklem (Henrichenburg). Primaire
-  verificatie nog vereist (zie RB-016).
+- source_id: scan_doop_angela_springmuller_1768
+  location: 'St. Lambertus Taufregister 1768, p. 71 (28 juni 1768: nat. Engel, ouders Gabriel Springmüllen & Cath.
+    Pils)'
+- source_id: scan_huwelijk_joannes_henricus_springmuller_1791
+  location: St. Lambertus Trauregister 1791, pag. 16 (huw. 4 feb. 1791)
+- source_id: scan_begraven_anna_catharina_pils_1798
+  location: St. Lambertus Sterberegister 1798, pag. 26 (begrafenis moeder Anna Cath. Springmülen nata Pils, 14 dec.
+    1798, oud 59 jr.)
+- source_id: scan_doop_fransiscus_josephus_1812
+  location: St. Lambertus Taufregister 1811–1812, pag. 102–103 (meter Angela Springorums op 30 nov. 1811 en 19 feb.
+    1812)
+notes: 'Primair geverifieerd via doop- en trouwregister St. Lambertus Henrichenburg: gedoopt/geboren 28 juni 1768
+  als Engel, dochter van Gabriel Springmüllen en Anna Catharina Pils (begr. 14 dec. 1798, oud 59 jr.); gehuwd 4
+  feb. 1791 met Joannes Henricus Josephus Springorum; moeder van 5 primair geverifieerde kinderen (1791–1800, incl.
+  Henricus 1800); nog in leven als doopmeter op 19 feb. 1812.'

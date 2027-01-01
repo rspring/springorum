@@ -2,7 +2,8 @@ id: anna_maria_leuck_1785
 names:
   given: Anna Maria
   surname: Leuck
-  variants: []
+  variants:
+  - Anna Maria Lück
 sex: female
 branch: henrichenburg_nl
 generation: null
@@ -10,8 +11,8 @@ estimated_generation:
   value: 5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Franciscus Joseph Springorum (generatie ~5 ±1 in tak henrichenburg_nl);
-    geen bloedverwant van Reinhard (0).
+  basis: Aangetrouwde partner van Franciscus Joseph Springorum (generatie ~5 ±1 in tak henrichenburg_nl); geen bloedverwant
+    van Reinhard (0).
 active_period:
   first_mention: '1785'
   last_mention: '1812'
@@ -35,5 +36,8 @@ sources:
   location: INDI @I0403@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0403@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_fransiscus_josephus_1812
+  location: St. Lambertus Taufregister 1812, pag. 103 (moeder Anna Maria Lück, 19 feb. 1812)
+notes: Overgenomen uit GEDCOM (@I0097@) en primair bevestigd als moeder (gespeld Anna Maria Lück) op de doopakte
+  van zoon Franciscus Josephus (19 feb. 1812, St. Lambertus pag. 103). Huwelijks- en geboorteakte nog extern te
+  verifiëren.

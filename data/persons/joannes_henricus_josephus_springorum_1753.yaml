@@ -11,8 +11,8 @@ estimated_generation:
   value: 4
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~4) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~4) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1753-11-08'
   last_mention: '1800-07-23'
@@ -39,15 +39,17 @@ parents:
 spouses:
 - name: Maria Gertrud Postkemper
   person_id: maria_gertrud_postkemper_1754
-  status: secondary_only
+  status: proven_primary
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0036@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_huwelijk_joannes_henricus_postkemper_1779
+    location: St. Lambertus Trauregister 1779, pag. 8 (huw. 23 nov. 1779)
 - name: Angela Springmüller
   person_id: angela_springmuller_1768
-  status: secondary_only
+  status: proven_primary
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0037@
@@ -55,6 +57,8 @@ spouses:
     location: /people/johann_heinrich_springorum/
   - source_id: hoefken_1932_vol1
     location: PDF 39 / p. 26 ('Angela Springmühle von dem gleichnamigen Bauernhofe in der Bauerschaft Becklem')
+  - source_id: scan_huwelijk_joannes_henricus_springmuller_1791
+    location: St. Lambertus Trauregister 1791, pag. 16 (huw. 4 feb. 1791)
 sources:
 - source_id: scan_doop_joannes_henricus_josephus_1753
   location: KB001b_2, p. 45 (8/12 nov. 1753)
@@ -63,8 +67,14 @@ sources:
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
 - source_id: hoefken_1932_vol1
-  location: "PDF 39 / p. 26 (fn. 3: StA Düsseldorf Essen, Akten geistl. Sachen 68 1/2, 1791–1805)"
-notes: Geboren 8 nov. en gedoopt 12 nov. 1753 te Henrichenburg (primair bewezen). Volgens Höfken I (PDF 39 / p. 26)
-  volgde hij na 1795 zijn vader Joseph op als koster en onderwijzer te Henrichenburg en huwde Angela Springmühle uit
-  de Bauerschaft Becklem. Overige data uit GEDCOM (@I0046@) / springorum.nl; primaire verificatie huwelijken en
-  overlijden nog vereist (zie RB-016).
+  location: 'PDF 39 / p. 26 (fn. 3: StA Düsseldorf Essen, Akten geistl. Sachen 68 1/2, 1791–1805)'
+- source_id: scan_huwelijk_joannes_henricus_postkemper_1779
+  location: St. Lambertus Trauregister 1779, pag. 8 (1e huw. 23 nov. 1779; ook getuige 27 okt. 1781 pag. 9)
+- source_id: scan_huwelijk_joannes_henricus_springmuller_1791
+  location: St. Lambertus Trauregister 1791, pag. 16 (2e huw. 4 feb. 1791; ook getuige 29 jan. 1791)
+notes: 'Geboren 8 nov. en gedoopt 12 nov. 1753 te Henrichenburg (primair bewezen). Volgens Höfken I (PDF 39 / p.
+  26) volgde hij na 1795 zijn vader Joseph op als koster en onderwijzer te Henrichenburg en huwde Angela Springmühle
+  uit de Bauerschaft Becklem. Overige data uit GEDCOM (@I0046@) / springorum.nl; primaire verificatie huwelijken
+  en overlijden nog vereist (zie RB-016). RB-016 Batch 2: beide huwelijken (23 nov. 1779 met Maria Gertrud Postkemper
+  en 4 feb. 1791 met Angela Springmüller) en alle 9 kinderen (1780–1800, incl. nieuw gevonden zoon Henricus 16 feb.
+  1800) zijn nu primair geverifieerd via de St. Lambertus-registers.'

@@ -6,13 +6,18 @@ date:
   value: '1780-08-19'
   precision: exact
   date_end: null
-  raw_text: 19 AUG 1780
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: '17ma Aug: Natus et baptizatus 19na Francisc: Joseph: Parentes: Henri: Springorum et Mar: Gerd: Postkempers.
+    Patrini: Rdus Fran: Kalthor Pastor, et Joseph: Springorum custos'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0095@ (BAPTISM)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0095@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_franciscus_joseph_1780
+  location: St. Lambertus Henrichenburg, Taufregister 1780, pag. 3 (19 aug. 1780)
+- source_id: scan_doop_franciscus_joseph_1780_b
+  location: St. Lambertus Henrichenburg, parallel Taufregister 1780, p. 87/88 (19 aug. 1780)
+notes: 'Doopdatum (19 aug. 1780) primair geverifieerd in beide parallelle doopregisters van St. Lambertus Henrichenburg;
+  peters: pastoor Franz Kalthor en grootvader Joseph Springorum (custos).'

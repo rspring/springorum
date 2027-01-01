@@ -553,23 +553,27 @@ items:
       De volledige historische nakomelingenlijn (gen. ~2 t/m ~10) vanaf Johann Heinrich Springorum
       (koster Henrichenburg) wordt systematisch primair geverifieerd. Afgerond zijn inmiddels:
       (1) gezin Barend Springorum (1742–1787, 10 scans), (2) Batches A–E directe lijn 1717–1971
-      (42 kernscans Henrichenburg + Amsterdam DTB/BS), en (3) Batch F (1 jan. 2027): alle 29
+      (42 kernscans Henrichenburg + Amsterdam DTB/BS), (3) Batch F (1 jan. 2027): alle 29
       archiefkaarten (28 gekoppeld, 1 uitgesloten) en alle overige 19e/20e-eeuwse Amsterdamse &
-      Baarnse BS-akten (+64 bronrecords: 63 primary + 1 krantenbericht 1894, +106 events, +70
-      ouder-kindrelaties en +30 partnerparen gepromoveerd naar proven_primary, incl. correcties
-      Gezina Pronk 10-01-1820, Abram Kappelhoff doop 30-10-1808, Gerhardus Hendricus begr.
-      28-07-1811, huwelijk Springorum-Roos 22-06-1922 en overlijden Johannes 07-12-1913).
+      Baarnse BS-akten (+64 bronrecords), en (4) Batch G / RB-016 Batch 2 (1 jan. 2027): de
+      Henrichenburg-zijtak van Joannes Henricus Josephus (1753) (1739–1815, +17 primary bronrecords,
+      +1 nieuw primair bewezen zoon Henricus 1800, +25 proven_primary events, +20 ouder-kindrelaties
+      en +2 huwelijken, incl. oplossing Taufregister 5-2-1739 als doopgetuige Johann Joseph, herstel
+      doop Angela Springmüller 28-6-1768, omzetting begrafenis Franciscus Joseph 28-2-1814 custos en
+      nieuw ontdekte begrafenis Franciscus Wilhelmus 31-7-1815).
     conflicts_or_gaps:
-      - "AFGEROND (gezin Barend + directe lijn Batches A–E + Batch F archiefkaarten & Amsterdamse/Baarnse BS-akten): 131 lokale primaire bronrecords gekoppeld in data/sources/."
+      - "AFGEROND (gezin Barend + directe lijn Batches A–E + Batch F archiefkaarten & BS + Batch G Henrichenburg-zijtak 1739–1815): 149 lokale primaire bronrecords gekoppeld in data/sources/."
       - "OPEN (gezin Barend): RK-trouwakte sept. 1779, doopakte Maria (< 28 nov. 1785, moeder Willemina nog secondary_only), verdere levensloop & voornamen 'Clara Christina Johanna' (1783), en doop Bevergern + overlijden (> 1791) van Willemina Altmans."
       - "OPEN (discrepantie archiefkaarten 1940): huwelijk Johannes Henricus Joseph Maria Springorum × E.A.P. Fritz staat als '20 Mrt 40' op vaders archiefkaart (BS 3-156v) vs. '20 Nov 40' op eigen 2e ex. archiefkaart (6-71); BS-huwelijksakte 1940 nog te checken."
-      - "OPEN (overige lokale bestanden): 18e/19e-eeuwse Henrichenburg-zijtak (Joannes Henricus Josephus 1753 e.v.), maritieme dossiers Barend/Didrig/VOC, bevolkingsregisters/kranten en BS-akten die nog niet lokaal aanwezig zijn (o.a. overlijden Maria Johanna Hendrika 1894, huwelijk Arnoldus 1911 BS-akte)."
+      - "OPEN (overige lokale bestanden): Henrichenburg doopgetuigen 1770–1778, maritieme dossiers Barend/Didrig/VOC, bevolkingsregisters/kranten en BS-akten die nog niet lokaal aanwezig zijn (o.a. overlijden Maria Johanna Hendrika 1894, huwelijk Arnoldus 1911 BS-akte)."
+      - "OPEN (Henrichenburg-zijtak overlijdens nog extern): overlijden Maria Gertrud Postkemper (1790), Theodor Henrig (1789), Franciscus Josephus (1792), Joannes Henricus Josephus (23 juli 1800 vs. custos Henrig 29 juli 1800 oud 48 jr.), Joannes Stephanus Henricus (1804), Maria Susanna (1805), Fransiscus Josephus (1812) en huwelijk Franciscus Joseph × Anna Maria Lück (< 1812)."
       - "Privacy: levende personen op recente archiefkaarten zijn niet publiek toegevoegd; bekende levende familieleden staan strikt met living: true."
     local_sources_checked:
       - "gedcom_springorum_2026 (data/gedcom/springorum_latest_2026-03-25.ged)"
       - "springorum_nl_website (/people/johann_heinrich_springorum/)"
       - "Gezin Barend (10 scans) & directe lijn Batches A–E (42 scans)"
       - "Batch F (64 bronrecords): alle 29 bestanden in resources/primary/archiefkaarten/ (28 gekoppeld, 1 uitgesloten), 19 bestanden in geboorten/, 13 Amsterdamse/Baarnse akten in huwelijken_en_ondertrouw/ en 8 in overlijden_en_begraven/ (zie research/notes/primary_sources_audit.md)"
+      - "Batch G / RB-016 Batch 2 (17 primary bronrecords): Henrichenburg-zijtak Joannes Henricus Josephus (1753) — 13 scans in dopen_en_getuigen/ (1739, 1768, 1780–1812), 2 huwelijken (1779, 1791) en 2 begraafscans (1798, 1814/1815); plus visuele afbakening van vroeg-Amsterdamse begraafakten 1755 & 1758 voor RB-015"
     external_sources_needed:
       - "Stadsarchief Amsterdam — RK-trouwakte Barend × Willemina Altmans (ca. sept. 1779), doopakte Maria Springorum (1780–1785), BS-huwelijksakte 1940 (J.H.J.M. Springorum × E.A.P. Fritz) en ontbrekende BS-akten (o.a. huwelijk 1911, overlijden 1916)"
       - "Bistumsarchiv Münster / Matricula — Doop Wilhelmina Altmans in St. Marien Bevergern (Münsterland, ca. 1740–1758)"
@@ -577,7 +581,7 @@ items:
       - "Matricula Online / St. Lambertus Henrichenburg (KB001a, KB001b_1–3 voor de overige 18e-eeuwse Henrichenburgse kinderen van Joseph, Franz Anton en Johann Henrich jr.)"
       - "Standesamt / kerkboeken Barmen/Gemarke voor de Duitse zijtak Hermannus (ca. 1743) en Theodorus Henricus (1793–1849) (vgl. RB-009)"
     next_actions:
-      - "Verwerk als volgende lokale batch de Henrichenburg-zijtak (Joannes Henricus Josephus 1753, dopen 1780–1812, huwelijken 1779–1791, overlijdens 1755–1814)."
+      - "Verwerk als volgende lokale batch de Henrichenburg-doopgetuigen (1770–1778) en/of de maritieme dossiers van Barend (1763–1787) en Didrig/VOC."
       - "Verifieer extern de openstaande BS-akten (o.a. huwelijk 1940 ter beslechting van 20 mrt. vs. 20 nov. 1940, en BS Overlijden Baarn 13 jan. 1894)."
       - "Haal voor gezin Barend de ontbrekende Amsterdamse DTB-akten (doop Maria, RK-huwelijk 1779, levensloop Joanna 1783, overlijden Willemina) en Bevergern-doop op."
     acceptance_criteria: >

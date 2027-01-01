@@ -10,40 +10,47 @@ estimated_generation:
   value: 6
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~6) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~6) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1812-02-19'
   last_mention: '1812-11-17'
 vital_events:
   birth: evt_birth_fransiscus_josephus_springorum_1812
-  baptism: null
+  baptism: evt_baptism_fransiscus_josephus_1812
   death: evt_death_fransiscus_josephus_springorum_1812
   burial: null
 parents:
 - person_id: franciscus_joseph_springorum_1780
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0059@ / INDI @I0404@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_fransiscus_josephus_1812
+    location: St. Lambertus Taufregister 1812, pag. 103 (19 feb. 1812)
 - person_id: anna_maria_leuck_1785
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0059@ / INDI @I0404@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_fransiscus_josephus_1812
+    location: St. Lambertus Taufregister 1812, pag. 103 (19 feb. 1812)
 spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0404@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0404@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_fransiscus_josephus_1812
+  location: St. Lambertus Taufregister 1812, pag. 103 (geb. & ged. 19 feb. 1812)
+notes: Geboorte en doop (19 feb. 1812, sub conditione) en ouders (Josephus Springorum & Anna Maria Lück) primair
+  geverifieerd via St. Lambertus Henrichenburg (pag. 103; peters pastoor Kalcher & Angela Springorums). Overlijden
+  17 nov. 1812 nog primair te verifiëren.

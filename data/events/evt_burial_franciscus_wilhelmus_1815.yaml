@@ -1,0 +1,17 @@
+id: evt_burial_franciscus_wilhelmus_1815
+event_type: burial
+person_ids:
+- franciscus_wilhelmus_springorum_1795
+date:
+  value: '1815-07-31'
+  precision: exact
+  date_end: null
+  raw_text: '31ma Julij: Sepultus Francisc: Springorum filius Henrig: Springorum et Angelae Springmülen ss: Ecclesiae Sacramentis refectus aetatis, 20. annorum, et 7 mensium'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
+sources:
+- source_id: scan_begraven_franciscus_joseph_1814_franciscus_1815
+  location: 'St. Lambertus Henrichenburg, Sterberegister 1815, pag. 3 (31 juli 1815)'
+notes: 'Nieuw ontdekte primaire begrafenis op rechterpagina (pag. 3) van de 1814/1815-begraafscan: zoon van Henrig.
+  Springorum en Angela Springmülen, begraven op 31 juli 1815 op leeftijd van 20 jaar en 7 maanden (past exact bij geb.
+  18 jan. 1795). Ontbrak eerder in GEDCOM.'

@@ -1,0 +1,16 @@
+id: evt_birth_theodor_henrig_1782
+event_type: birth
+person_ids:
+- theodor_henrig_springorum_1782
+date:
+  value: '1782-10-25'
+  precision: exact
+  date_end: null
+  raw_text: '25ta 8bris [okt. 1782]: Natus et Baptizatus 25ta Theodorus Henri'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
+sources:
+- source_id: scan_doop_theodor_henrig_1782
+  location: 'St. Lambertus Henrichenburg, Taufregister 1782, pag. 8 (25 okt. 1782)'
+notes: 'Geboortedatum primair bevestigd uit het doopregister van St. Lambertus Henrichenburg (25ta 8bris = 25 oktober
+  1782; Natus et Baptizatus 25ta). Ouders: Henri. Springorum & Maria Gerd. Postkempers.'

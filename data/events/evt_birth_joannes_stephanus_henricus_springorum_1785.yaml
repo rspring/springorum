@@ -14,5 +14,8 @@ sources:
   location: INDI @I0097@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0097@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_joannes_stephanus_henricus_1785
+  location: St. Lambertus Taufregister 1785, pag. 17 (geboortedag in rechtermarge/rug afgesneden)
+notes: Overgenomen uit GEDCOM (9 apr. 1785). In scan_doop_joannes_stephanus_henricus_1785 (pag. 17) staat "Natus
+  et 11ma baptizatus", maar het dagcijfer voor "Apr:" in de rugmarge is deels afgesneden; blijft daarom eerlijk
+  secondary_only tot betere margescan.

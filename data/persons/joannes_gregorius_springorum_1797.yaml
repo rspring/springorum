@@ -10,8 +10,8 @@ estimated_generation:
   value: 5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1797-04-06'
   last_mention: '1821-08-28'
@@ -23,22 +23,26 @@ vital_events:
 parents:
 - person_id: joannes_henricus_josephus_springorum_1753
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0037@ / INDI @I0102@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_joannes_gregorius_1797
+    location: St. Lambertus Taufregister 1797, pag. 55 (6/7 apr. 1797)
 - person_id: angela_springmuller_1768
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0037@ / INDI @I0102@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_joannes_gregorius_1797
+    location: St. Lambertus Taufregister 1797, pag. 55 (6/7 apr. 1797)
 spouses: []
 sources:
 - source_id: scan_overlijden_gregorius_1821_anna_maria_catharina_1822
@@ -47,5 +51,7 @@ sources:
   location: INDI @I0102@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+- source_id: scan_doop_joannes_gregorius_1797
+  location: St. Lambertus Taufregister 1797, pag. 55 (geb. 6 apr., ged. 7 apr. 1797)
 notes: Overgenomen uit GEDCOM (@I0102@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
   via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

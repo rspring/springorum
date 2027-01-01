@@ -1,0 +1,18 @@
+id: evt_burial_franciscus_joseph_1814
+event_type: burial
+person_ids:
+- franciscus_joseph_springorum_1780
+date:
+  value: '1814-02-28'
+  precision: exact
+  date_end: null
+  raw_text: '28va febr: Sepultus Francisc: Josephus Springorum Custos ss: Ecclesiae Sacramentis refectus aetatis, 33. annorum'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
+sources:
+- source_id: scan_begraven_franciscus_joseph_1814_franciscus_1815
+  location: 'St. Lambertus Henrichenburg, Sterberegister 1814, pag. 2 (28 feb. 1814)'
+- source_id: gedcom_springorum_2026
+  location: 'INDI @I0091@ (DEAT: 28 FEB 1814 — strikt omgezet naar burial)'
+notes: 'Strikt geregistreerd als begrafenisdatum (Sepultus, 28 feb. 1814), corrigeert GEDCOM DEAT. Koster (Custos) te
+  Henrichenburg, overleden op 33-jarige leeftijd (past exact bij geb. 17 aug. 1780).'

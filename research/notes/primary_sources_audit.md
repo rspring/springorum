@@ -1,9 +1,9 @@
 # Inventarisatie en structurele koppeling van lokale primaire bronnen (`resources/primary/`)
 
-- **Laatste bijwerking:** 2027-01-01 (RB-016 Batch 1: 29 archiefkaarten + overige 19e/20e-eeuwse Amsterdamse & Baarnse BS-akten)
+- **Laatste bijwerking:** 2027-01-01 (RB-016 Batch 2: Henrichenburg-zijtak *Joannes Henricus Josephus 1753*, 1739–1815)
 - **Totaal gescande bestanden in `resources/primary/` (strikt read-only):** **502**
-- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **132** *(bovenop 2 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941` en `knipsel_overlijden_maria_degenkamp_springorum_1894`)*
-- **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 4 open bronconflicten**
+- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **149** *(bovenop 2 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941` en `knipsel_overlijden_maria_degenkamp_springorum_1894`)*
+- **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 3 open bronconflicten**
 
 ## 1. Dekking per submap
 
@@ -14,21 +14,21 @@
 | `barend_springorum` | 34 | 2 | 5 | 27 | 0 |
 | `bevolkingsregister_en_registraties` | 27 | 1 | 0 | 25 | 1 |
 | `didrig_springorum` | 11 | 0 | 0 | 11 | 0 |
-| `dopen_en_getuigen` | 67 | 25 | 2 | 33 | 7 |
+| `dopen_en_getuigen` | 67 | 38 | 2 | 21 | 6 |
 | `familiefotos` | 1 | 0 | 0 | 1 | 0 |
 | `geboorten` | 34 | 23 | 2 | 2 | 7 |
 | `grafstenen_herdecke` | 25 | 0 | 0 | 25 | 0 |
 | `grafstenen_kirchende_herdecke` | 6 | 3 | 0 | 3 | 0 |
-| `huwelijken_en_ondertrouw` | 41 | 20 | 1 | 7 | 13 |
+| `huwelijken_en_ondertrouw` | 41 | 22 | 1 | 5 | 13 |
 | `johannes_springorum` | 4 | 0 | 0 | 4 | 0 |
 | `kerkboeken_henrichenburg` | 4 | 0 | 2 | 2 | 0 |
 | `kranten` | 53 | 1 | 0 | 47 | 5 |
 | `lav_nrw` | 61 | 0 | 0 | 61 | 0 |
 | `overige_akten` | 8 | 0 | 0 | 8 | 0 |
-| `overlijden_en_begraven` | 72 | 30 | 2 | 12 | 28 |
+| `overlijden_en_begraven` | 72 | 32 | 2 | 11 | 27 |
 | `verjaardagskalender` | 12 | 0 | 0 | 12 | 0 |
 | `voc` | 6 | 0 | 0 | 6 | 0 |
-| **Totaal** | **502** | **133** | **14** | **293** | **62** |
+| **Totaal** | **502** | **150** | **14** | **278** | **60** |
 
 ## 2. Samenvatting van gekoppelde batches
 
@@ -45,6 +45,12 @@
 - **Huwelijken & ondertrouw (`huwelijken_en_ondertrouw/`, 13 bestanden):** **12** Amsterdamse/Baarnse akten (1810–1934) volledig gekoppeld + vervolgpagina 2 van Baarn 1893 (`deels gekoppeld`). Overige 7 ongekoppelde bestanden in deze map zijn 17e/18e-eeuwse/Duitse akten (voor vervolgbatches).
 - **Overlijden & begraven (`overlijden_en_begraven/`, 8 bestanden):** **7** Amsterdamse/Baarnse overlijdens-/begraafscans (1811–1934) volledig gekoppeld + bevestiging duplicaatscan Arnoldus 1945 (`deels gekoppeld`). Overige 12 ongekoppelde bestanden zijn de 7 tienjarentafels (`1811–1872`), 3 Duitse/18e-eeuwse akten, 1 Amsterdamsche Courant 1810 (Didrig) en Herdecke 1742.
 - **Netto resultaat Batch F:** **+64** bronrecords (63 `primary`, 1 `secondary`), **+106** gebeurtenissen gepromoveerd naar `proven_primary`, **+70** ouder-kindrelaties en **+30** huwelijks-/partnerparen gepromoveerd naar `proven_primary` over **84** personen.
+
+### Batch G — RB-016 Batch 2: Henrichenburg-zijtak *Joannes Henricus Josephus (1753)* (1739–1815, 17 nieuwe primaire bronrecords)
+- **Dopen & getuigen (`dopen_en_getuigen/`, 13 scans):** alle 11 doopscans uit 1780–1812 (incl. parallel register 1780 B en nieuw gevonden zoon **`henricus_springorum_1800`**, geb. & ged. 16 feb. 1800), plus het eerder als `ONDUIDELIJK` gelabelde `5-2-1739` (blijkt doopgetuige **`johann_joseph_springorum_1711`** op 5 feb. 1739!) en de eerder uitgesloten `Doop - Springmüller, Angel (28-6-1768)` (blijkt **`angela_springmuller_1768`**, 2e echtgenote van Joannes Henricus Josephus 1753, ouders *Gabriel Springmüllen & Catharina Pils*).
+- **Huwelijken (`huwelijken_en_ondertrouw/`, 2 scans):** beide huwelijken van `joannes_henricus_josephus_springorum_1753` (23 nov. 1779 × *Maria Gertrud Postkemper* en 4 feb. 1791 × *Angela Springmüller*) primair gekoppeld.
+- **Overlijdens/begrafenissen (`overlijden_en_begraven/`, 2 scans gekoppeld + 2 vroeg-Amsterdamse akten gescheiden):** `Overlijden - Springorum, Fransiscus Jospeph (28-2-1814)` bevestigt dubbele begrafenis: (1) pag. 2, 28 feb. 1814 koster **`franciscus_joseph_springorum_1780`** (33 jr., strikt `burial` i.p.v. `death`), en (2) pag. 3, 31 juli 1815 nieuw ontdekte begrafenis van **`franciscus_wilhelmus_springorum_1795`** (20 jr. 7 mnd.)! Tevens schoonmoeder *Anna Catharina Springmülen nata Pils* (begr. 14 dec. 1798, 59 jr.) gekoppeld aan `angela_springmuller_1768`. De scans `Maria (16-3-1755)` en `Elisabeth Catharina (1758)` blijken **vroeg-Amsterdamse begraafakten** (niet Henrichenburg) en blijven bewust gescheiden onder **RB-015**.
+- **Netto resultaat Batch G:** **+17** `primary` bronrecords, **+1** nieuw primair bewezen persoon (`henricus_springorum_1800`), **+25** `proven_primary` gebeurtenissen (8 nieuw + 17 gepromoveerd, 1 obsoleet `death`-event vervangen door `burial`), **+20** ouder-kindrelaties en **+2** huwelijken gepromoveerd naar `proven_primary`.
 
 ## 3. Paleografische en chronologische correcties t.o.v. GEDCOM / bestandsnamen
 
@@ -65,16 +71,22 @@
 | `arnolda_springorum_1923` × `godefridus_johannes_gerardus_arts_1932` | Huwelijk `1960` (alleen jaar) | Huwelijk **`1960-09-08`** | Archiefkaart moeder M.W.A. Kattenbelt (`7-7v`) |
 | `johannes_henricus_joseph_maria_springorum_1915` × `elisabeth_anna_paulina_fritz_1915` | Huwelijk `1940-11-20` (2e ex. archiefkaart & GEDCOM) | Open aantekening (`20 nov.` vs. `20 mrt. 1940`) | Vaders archiefkaart (`BS 3-156v`) noteert `20 Mrt 40`; eigen 2e ex. (`6-71`) noteert `20 Nov 40` (BS-akte 1940 te checken) |
 | `1894 Maria Johanna Hendrika Springorum 13 jan 1894.jpg` | Opgeslagen onder `geboorten/` | **Secundair overlijdensbericht** (`1894-01-13`, Baarn) | Familiebericht Wed. G. Degenkamp geb. Springorum; vastgelegd als `source_type: secondary` |
+| `Taufregister - ONDUIDELIJK Johgan Joseph Springorum (5-2-1739).jpeg` | Gelabeld als onduidelijke doop `Johgan Joseph` | **Doopgetuige (`mention`)** `1739-02-05` van `johann_joseph_springorum_1711` | Scan p. 16–17: *Johan Joseph Springorum* was *Gevatter* bij tweelingzoon *Johan Joseph Baumeister* |
+| `Doop - Springmüller, Angel (28-6-1768).jpeg` | Eerder uitgesloten als andere familie | **`angela_springmuller_1768`** (`1768-06-28`, `proven_primary`) | Ouders *Gabriel Springmüllen & Catharina Pils* matchen letterlijk huwelijksakte 4 feb. 1791 |
+| `Doop - Springorum, Henricus (16-2-1800).jpeg` | Ontbrak volledig in GEDCOM | **Nieuw persoon `henricus_springorum_1800`** (geb. & ged. `1800-02-16`) | St. Lambertus pag. 64: zoon van *Henr. Springorum & Angela Springmülen* |
+| `franciscus_joseph_springorum_1780` & `franciscus_wilhelmus_springorum_1795` | `death` `1814-02-28` (GEDCOM) / overlijden onbekend | **`burial` `1814-02-28`** (koster, 33 jr.) & **nieuw `burial` `1815-07-31`** (20 jr. 7 mnd.) | Dubbele begraafscan St. Lambertus pag. 2 (`Sepultus ... Custos`) & pag. 3 (`Sepultus Francisc. Springorum`) |
+| `theodor_henrig_springorum_1782` & `maria_susanna_springorum_1788` | Alleen `baptism` in GEDCOM | **Aparte `birth` + `baptism`** (`1782-10-25`/`25`; `1788-07-15`/`16`) | St. Lambertus pag. 8 & pag. 28 vermelden expliciet *Natus/Nata* én *Baptizatus/Baptizata* |
+| `Overlijden - Springorum, Maria (16-3-1755).jpg` & `Elisabeth Catharina (1758).jpg` | Ongelabeld tussen Henrichenburg-scans | **Vroeg-Amsterdamse begraafakten** (niet Henrichenburg — **RB-015**) | Fol. 72 (16 mrt. 1755 *Johannus Springorum / Johanna Maria*, Kromme Elleboogsteeg) & fol. 23 (12 jan. 1758 *Elisabeth Springori*, vrouw Koert Streijk, Bloemstraat) |
 | Spook- / niet-Springorum-scans | `Benedictus (1742)`, `Hasemkamp (1738)`, `Springmüller`, `Sprinkhoven`, `Springerom`, `Morssink 1902` | **Uitgesloten** (`uitgesloten/geen Springorum`) | Voorkomt vervuiling van `data/persons/` |
 
 ## 4. Resterende prioriteiten voor vervolgbatches
 
-1. **Henrichenburg zijtak *Joannes Henricus Josephus (1753)* & peters/getuigen** (`dopen_en_getuigen/` 1780–1812, `huwelijken_en_ondertrouw/` 1779–1834, `overlijden_en_begraven/` 1755–1814): o.a. *Francis Joseph (1780/1791)*, *Theodorus Henri (1782/1793)*, *Joes Stephanus Henricus (1785)*, *Maria Susanna (1788)*, *Francis Wilhel (1795)*, *Joes Gregor (1797)*, *Henricus (1800)* en *Taufregister ONDUIDELIJK Johgan Joseph (1739)*.
+1. **Resterende Henrichenburg doopgetuigen (1770–1778) & Herdecke/Unna-doopscans (1726–1809)** (`dopen_en_getuigen/` 21 overig, `huwelijken_en_ondertrouw/` 5 overig incl. Wüstenfeld 1779 & Strijk 1742, `overlijden_en_begraven/` 11 overig incl. 7 tienjarentafels en 1755/1758 vroeg-Amsterdam).
 2. **Maritieme dossiers *Barend Springorum (1742–1787)*** (`barend_springorum/` 27 overige bestanden) + `didrig_springorum/` (11 bestanden) + `voc/` (6 bestanden).
 3. **Duitse archief- en grafsteendossiers** (`lav_nrw/` 61 scans, `grafstenen_herdecke/` 25 foto's, `grafstenen_kirchende_herdecke/` 5 overige foto's, `johannes_springorum/` 4 bestanden, `archiefregister_1766/` 7 PDF's, `kerkboeken_henrichenburg/` KB001b_1 & KB001b_3).
 4. **Krantenknipsels, bevolkingsregisters, overige akten en verjaardagskalender** (`kranten/` 47 overig, `bevolkingsregister_en_registraties/` 25 overig, `overige_akten/` 8, `verjaardagskalender/` 12) + tienjarentafels (`geboorten/` 2, `overlijden_en_begraven/` 7).
 
-## 5. Volledige inventarisatie van alle {totals[0]} bestanden in `resources/primary/`
+## 5. Volledige inventarisatie van alle 502 bestanden in `resources/primary/`
 
 ### `archiefkaarten/` (29 bestanden — 28 geheel, 0 deels, 0 niet gekoppeld, 1 uitgesloten)
 
@@ -209,7 +221,7 @@
 | `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) c.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) d.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 
-### `dopen_en_getuigen/` (67 bestanden — 25 geheel, 2 deels, 33 niet gekoppeld, 7 uitgesloten)
+### `dopen_en_getuigen/` (67 bestanden — 38 geheel, 2 deels, 21 niet gekoppeld, 6 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
@@ -218,7 +230,7 @@
 | `resources/primary/dopen_en_getuigen/Doop - Kaa, Eva (11-3-1725).jpg` | *ontbreekt* | Aangetrouwde zijlijn / voorouders van aangetrouwde partner (geen Springorum in kernmodel) | `uitgesloten/geen Springorum` |
 | `resources/primary/dopen_en_getuigen/Doop - Kaa, Johanna (1-6-1721).jpg` | *ontbreekt* | Aangetrouwde zijlijn / voorouders van aangetrouwde partner (geen Springorum in kernmodel) | `uitgesloten/geen Springorum` |
 | `resources/primary/dopen_en_getuigen/Doop - Springerom, Diderick (15-9-1672), Steenbergen.jpg` | *uitgesloten* | Andere familie (Springerom te Steenbergen, Brabant) | `uitgesloten/geen Springorum` |
-| `resources/primary/dopen_en_getuigen/Doop - Springmüller, Angel (28-6-1768).jpeg` | *uitgesloten* | Andere familienaam (Springmüller) | `uitgesloten/geen Springorum` |
+| `resources/primary/dopen_en_getuigen/Doop - Springmüller, Angel (28-6-1768).jpeg` | `scan_doop_angela_springmuller_1768` | **Personen (1):** `angela_springmuller_1768`; **Events (1):** `evt_baptism_angela_springmuller_1768` (28 juni 1768, ouders Gabriel Springmüllen & Cath. Pils) | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springmüller, Anna Maria (24-6-1761).jpeg` | *uitgesloten* | Andere familienaam (Springmüller) | `uitgesloten/geen Springorum` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Anna Catharina Elisabeth (5-10-1736).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Anna Cunigunda (10-4-1734).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
@@ -229,19 +241,19 @@
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Clara Christina Johanna (Joanna) (2-2-1783).jpg` | `scan_doop_joanna_1783` | **Personen (2):** `clara_christina_johanna_springorum_1783`, `wilhelmina_altmans`; **Events (1):** `evt_baptism_clara_christina_johanna_springorum_1783` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Cornelius Gemini & Joseph Willem (7-5-1785).jpg` | `scan_doop_tweeling_willem_1785` | **Personen (2):** `cornelius_gemini_springorum_1785`, `joseph_willem_springorum_1785`; **Events (2):** `evt_baptism_cornelius_gemini_springorum_1785`, `evt_baptism_joseph_willem_springorum_1785` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Else (6-1-1639).jpg` | `scan_doop_else_1639` | **Personen (1):** `else_springorum_1639`; **Events (1):** `evt_baptism_else_1639` | `geheel gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Francis Joseph (15-11-1791).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Francis Joseph (17-8-1780).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Francis Joseph (19-8-1780) B.jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Francis Wilhel (18-1-1795).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Francis Joseph (15-11-1791).jpeg` | `scan_doop_franciscus_josephus_1791` | **Personen (1):** `franciscus_josephus_springorum_1791`; **Events (2):** `evt_birth_franciscus_josephus_springorum_1791`, `evt_baptism_franciscus_josephus_springorum_1791` | `geheel gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Francis Joseph (17-8-1780).jpeg` | `scan_doop_franciscus_joseph_1780` | **Personen (2):** `franciscus_joseph_springorum_1780`, `johann_joseph_springorum_1711`; **Events (2):** `evt_birth_franciscus_joseph_springorum_1780`, `evt_baptism_franciscus_joseph_springorum_1780` | `geheel gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Francis Joseph (19-8-1780) B.jpeg` | `scan_doop_franciscus_joseph_1780_b` | **Personen (1):** `franciscus_joseph_springorum_1780`; **Events (2):** `evt_birth_franciscus_joseph_springorum_1780`, `evt_baptism_franciscus_joseph_springorum_1780` (parallelregister p. 87/88) | `geheel gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Francis Wilhel (18-1-1795).jpeg` | `scan_doop_franciscus_wilhelmus_1795` | **Personen (1):** `franciscus_wilhelmus_springorum_1795`; **Events (2):** `evt_birth_franciscus_wilhelmus_springorum_1795`, `evt_baptism_franciscus_wilhelmus_springorum_1795` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Fransiscus Antonius (25-2-1726).jpg` | `scan_doop_franciscus_antonius_1726` | **Personen (2):** `franciscus_antonius_springorum_1726`, `johann_heinrich_springorum_henrichenburg`; **Events (1):** `evt_baptism_franciscus_antonius_1726` | `geheel gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Fransiscus Josephus (19-2-1812).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Fransiscus Josephus (19-2-1812).jpeg` | `scan_doop_fransiscus_josephus_1812` | **Personen (4):** `fransiscus_josephus_springorum_1812`, `franciscus_joseph_springorum_1780`, `anna_maria_leuck_1785`, `angela_springmuller_1768`; **Events (2):** `evt_birth_fransiscus_josephus_springorum_1812`, `evt_baptism_fransiscus_josephus_1812` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Gerardus (Gerrit) (13-6-1783).jpg` | `scan_doop_gerrit_1783` | **Personen (1):** `gerardus_springorum_1783`; **Events (1):** `evt_baptism_gerardus_springorum_1783` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Gerardus Henricus (24-12-1809).png` | `scan_doop_gerardus_henricus_1809` | **Personen (1):** `gerhardus_hendricus_springorum_1809`; **Events (1):** `evt_baptism_gerhardus_hendricus_springorum_1809` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Göde (24-6-1633).jpg` | `scan_doop_goede_1633` | **Personen (1):** `goede_springorum_1633`; **Events (1):** `evt_baptism_goede_1633` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Helena (29-3-1781).jpg` | `scan_doop_helena_1781` | **Personen (1):** `helena_springorum_1781`; **Events (1):** `evt_baptism_helena_springorum_1781` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Helena Gerdrauth (30-9-1731).jpg` | `abschrift_doop_helena_gerdrauth_1731` | **Personen (2):** `heinrich_johann_springorum_1698`, `helene_elisabeth_springorum_kirchende`; **Events (1):** `evt_mention_helene_elisabeth_1731` *(nb: Volledige register-PDF of los afschrift; geselecteerde inschrijvingen gekoppeld)* *(secundair krantenbericht)* | `deels gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Helena Wilhelmina (10-1-1808).jpg` | `scan_doop_helena_wilhelmina_1808` | **Personen (1):** `helena_wilhelmina_springorum_1808`; **Events (1):** `evt_baptism_helena_wilhelmina_springorum_1808` | `geheel gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Henricus (16-2-1800).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Henricus (16-2-1800).jpeg` | `scan_doop_henricus_1800` | **Personen (1):** `henricus_springorum_1800` *(nieuw!)*; **Events (2):** `evt_birth_henricus_springorum_1800`, `evt_baptism_henricus_springorum_1800` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Henricus Bernardus (10-11-1784).jpg` | `scan_doop_hendricus_bernardus_1784` | **Personen (2):** `hendricus_bernardus_springorum_1784`, `wilhelmina_altmans`; **Events (1):** `evt_baptism_hendricus_bernardus_springorum_1784` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Henricus Josephus (15-8-1751).jpg` | `scan_doop_henricus_josephus_1751` | **Personen (1):** `henricus_josephus_springorum_1751`; **Events (2):** `evt_baptism_henricus_josephus_springorum_1751`, `evt_birth_henricus_josephus_springorum_1751` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Hermann (6-4-1637).jpg` | `scan_doop_hermann_1637` | **Personen (2):** `hermann_springorum_1637`, `reinhard_springorum_1593`; **Events (1):** `evt_baptism_hermann_1637` | `geheel gekoppeld` |
@@ -249,8 +261,8 @@
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Joannes Henricus Josephus (12-11-1753).jpg` | `scan_doop_joannes_henricus_josephus_1753` | **Personen (1):** `joannes_henricus_josephus_springorum_1753`; **Events (2):** `evt_baptism_joannes_henricus_josephus_springorum_1753`, `evt_birth_joannes_henricus_josephus_springorum_1753` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Joannes Hermanus Josephus (7-8-1749).jpg` | `scan_doop_joannes_hermanus_josephus_1749` | **Personen (1):** `joannes_hermanus_josephus_springorum_1749`; **Events (2):** `evt_baptism_joannes_hermanus_josephus_springorum_1749`, `evt_birth_joannes_hermanus_josephus_springorum_1749` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Joannes Hermanus Josephus (8-1749).jpg` | *(bij `scan_doop_joannes_hermanus_josephus_1749`)* | Alternatieve/kortere uitsnede van gekoppelde doopscan 1749 | `deels gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Joes Gregor (7-4-1797).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Joes Stephanus Henricus (11-4-1785).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Joes Gregor (7-4-1797).jpeg` | `scan_doop_joannes_gregorius_1797` | **Personen (1):** `joannes_gregorius_springorum_1797`; **Events (2):** `evt_birth_joannes_gregorius_springorum_1797`, `evt_baptism_joannes_gregorius_springorum_1797` | `geheel gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Joes Stephanus Henricus (11-4-1785).jpeg` | `scan_doop_joannes_stephanus_henricus_1785` | **Personen (1):** `joannes_stephanus_henricus_springorum_1785`; **Events (1):** `evt_baptism_joannes_stephanus_henricus_springorum_1785` (geboortedag in marge afgesneden; peter Stephanus Bisplinghoff) | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Johan Fridrich Carl (23-11-1806).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Johan Heinrich (20-10-1728).jpg` | `scan_doop_johan_hinrich_1728` | **Personen (2):** `johan_hinrich_springorum_1728`, `johann_heinrich_springorum_henrichenburg`; **Events (1):** `evt_baptism_johan_hinrich_1728` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Johann Bernhardt (19-10-1726).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
@@ -262,11 +274,11 @@
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Johannes (15-7-1625).png` | `scan_doop_johannes_1625` | **Personen (3):** `johannes_springorum_1625`, `katharina_vasolt`, `reinhard_springorum_1593`; **Events (2):** `evt_baptism_johannes_1625`, `evt_mention_katharina_vasolt_1625` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Josephus Bernhardus Henricus (Barend) (8-8-1742).png` | `scan_doop_barend_1742` | **Personen (3):** `barend_springorum_1742`, `johann_heinrich_springorum_henrichenburg`, `johann_joseph_springorum_1711`; **Events (2):** `evt_baptism_barend_1742`, `evt_mention_johann_heinrich_henrichenburg_1742` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Maria Catharina Carolina (4-9-1809).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Maria Susanna (16-7-1788).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Maria Susanna (16-7-1788).jpeg` | `scan_doop_maria_susanna_1788` | **Personen (1):** `maria_susanna_springorum_1788`; **Events (2):** `evt_birth_maria_susanna_1788`, `evt_baptism_maria_susanna_springorum_1788` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Maria Susanna Josepha (14-11-1746).jpg` | `scan_doop_maria_susanna_josepha_1746` | **Personen (1):** `maria_susanna_josepha_springorum_1746`; **Events (2):** `evt_baptism_maria_susanna_josepha_springorum_1746`, `evt_birth_maria_susanna_josepha_springorum_1746` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Petronella Dorothea (16-6-1779).jpg` | `scan_doop_petronella_dorothea_1779` | **Personen (1):** `petronella_dorothea_springorum_1779`; **Events (1):** `evt_baptism_petronella_dorothea_springorum_1779` | `geheel gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Theodorus Henri (25-10-1782).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Theodorus Henricus (29-1-1793).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Theodorus Henri (25-10-1782).jpeg` | `scan_doop_theodor_henrig_1782` | **Personen (2):** `theodor_henrig_springorum_1782`, `anna_maria_strotmans_1717`; **Events (2):** `evt_birth_theodor_henrig_1782`, `evt_baptism_theodor_henrig_springorum_1782` | `geheel gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Theodorus Henricus (29-1-1793).jpeg` | `scan_doop_theodorus_henricus_1793` | **Personen (1):** `theodorus_henricus_springorum_1793`; **Events (2):** `evt_birth_theodorus_henricus_springorum_1793`, `evt_baptism_theodorus_henricus_springorum_1793` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Wilhelmus Bernardus (14-10-1786).jpg` | `scan_doop_wilhelmus_bernardus_1786` | **Personen (1):** `wilhelmus_bernardus_springorum_1786`; **Events (1):** `evt_baptism_wilhelmus_bernardus_springorum_1786` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop-Getuige - Springmüller, Elizabeth (29-7-1773) & Springorum, Lutiana (24-2-1773).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop-Getuige - Springmüller, Issabel (25-12-1770) & Springorum, An Cath (14-5-1770).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
@@ -279,7 +291,7 @@
 | `resources/primary/dopen_en_getuigen/Getuige - Springorum, Maria Catharina (22-12-1778).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Getuige Huwelijk - Springorum, Benedictus (1742 Henrichenburg).jpeg` | *uitgesloten* | Spookpersoon: Latijnse zegenwens J. Springorum; Benedicat Deus mislezen als Benedictus | `uitgesloten/geen Springorum` |
 | `resources/primary/dopen_en_getuigen/Taufe - Springorum, Johann Petrus David 15-10-1779.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Taufregister - ONDUIDELIJK Johgan Joseph Springorum (5-2-1739).jpeg` | *ontbreekt* | Handmatige paleografische controle nodig (onduidelijke lezing) | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Taufregister - ONDUIDELIJK Johgan Joseph Springorum (5-2-1739).jpeg` | `scan_getuige_johann_joseph_1739` | **Personen (1):** `johann_joseph_springorum_1711`; **Events (1):** `evt_mention_johann_joseph_godfather_1739` (doopgetuige 5 feb. 1739 bij tweelingzoon Baumeister — lost "ONDUIDELIJK" op) | `geheel gekoppeld` |
 
 ### `familiefotos/` (1 bestanden — 0 geheel, 0 deels, 1 niet gekoppeld, 0 uitgesloten)
 
@@ -367,7 +379,7 @@
 | `resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum, Johann Bernhard 1805.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum, Johannes (Kirchende, 11-2-1694).jpg` | `scan_grabplatte_johannes_1694` | **Personen (1):** `johannes_springorum_1625`; **Events (1):** `evt_death_johannes_1694` | `geheel gekoppeld` |
 
-### `huwelijken_en_ondertrouw/` (41 bestanden — 20 geheel, 1 deels, 7 niet gekoppeld, 13 uitgesloten)
+### `huwelijken_en_ondertrouw/` (41 bestanden — 22 geheel, 1 deels, 5 niet gekoppeld, 13 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
@@ -397,9 +409,9 @@
 | `resources/primary/huwelijken_en_ondertrouw/Huwelijk - Springorum - Goebel (28-10-1828).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/huwelijken_en_ondertrouw/Huwelijk - Springorum - Hasemkamp (28-9-1738).jpeg` | *uitgesloten* | Geen Springorum: akte betreft Jan Dierich Singer (zie RB-002) | `uitgesloten/geen Springorum` |
 | `resources/primary/huwelijken_en_ondertrouw/Huwelijk - Springorum - Holtzheij (30-5-1772).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/huwelijken_en_ondertrouw/Huwelijk - Springorum - Postkemper (23-11-1779).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/huwelijken_en_ondertrouw/Huwelijk - Springorum - Postkemper (23-11-1779).jpeg` | `scan_huwelijk_joannes_henricus_postkemper_1779` | **Personen (4):** `joannes_henricus_josephus_springorum_1753`, `maria_gertrud_postkemper_1754`, `johann_joseph_springorum_1711`, `anna_maria_strotmans_1717`; **Events (1):** `evt_marriage_joannes_henricus_josephu_1779` | `geheel gekoppeld` |
 | `resources/primary/huwelijken_en_ondertrouw/Huwelijk - Springorum - Pronk (29-5-1844).jpg` | `scan_huwelijk_gerrit_pronk_1844` | **Personen (2):** `gerardus_hendricus_springorum_1816`, `gezina_pronk_1820`; **Events (1):** `evt_marriage_gerardus_hendricus_sprin_1844` | `geheel gekoppeld` |
-| `resources/primary/huwelijken_en_ondertrouw/Huwelijk - Springorum - Springmüller (4-2-1791).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/huwelijken_en_ondertrouw/Huwelijk - Springorum - Springmüller (4-2-1791).jpeg` | `scan_huwelijk_joannes_henricus_springmuller_1791` | **Personen (4):** `joannes_henricus_josephus_springorum_1753`, `angela_springmuller_1768`, `johann_joseph_springorum_1711`, `anna_maria_strotmans_1717`; **Events (1):** `evt_marriage_joannes_henricus_josephu_1791` | `geheel gekoppeld` |
 | `resources/primary/huwelijken_en_ondertrouw/Huwelijk - Springorum - Strijk (1742).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/huwelijken_en_ondertrouw/Huwelijk - Springorum - Vloothuis (19-5-1910).jpg` | `scan_huwelijk_gerardus_vloothuis_1910` | **Personen (2):** `gerardus_cornelis_henricus_springorum_1884`, `johanna_maria_helena_vloothuis_1888`; **Events (1):** `evt_marriage_gerardus_cornelis_henric_1910` | `geheel gekoppeld` |
 | `resources/primary/huwelijken_en_ondertrouw/Huwelijk - Springorum - Wüstenfeld (29-5-1779).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
@@ -568,7 +580,7 @@
 | `resources/primary/overige_akten/Tewerkgesteld - Morssink, Herman 1914 B.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/overige_akten/Tewerkgesteld - Morssink, Herman 1914.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 
-### `overlijden_en_begraven/` (72 bestanden — 30 geheel, 2 deels, 12 niet gekoppeld, 28 uitgesloten)
+### `overlijden_en_begraven/` (72 bestanden — 32 geheel, 2 deels, 11 niet gekoppeld, 27 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
@@ -593,15 +605,15 @@
 | `resources/primary/overlijden_en_begraven/Overlijden - Springhoorn, Gerhardus Hendricus (24-7-1811).jpeg` | `scan_overlijden_gerhardus_hendricus_1811` | **Personen (1):** `gerhardus_hendricus_springorum_1809`; **Events (1):** `evt_death_gerhardus_hendricus_springorum_1809` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springhoren, Willem (zv Christiaan) (31-3-1788).jpg` | `scan_begraven_christina_1788` | **Personen (1):** `christina_theodora_springorum_1788`; **Events (1):** `evt_burial_christina_theodora_1788` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springhorum, Willem (zv Cornelis) (14-7-1787).jpg` | `scan_begraven_cornelis_1787` | **Personen (1):** `cornelius_gemini_springorum_1785`; **Events (1):** `evt_burial_cornelius_gemini_1787` | `geheel gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden - Springmüller, Anna Cath (1798) [moeder Angela Springmüller].jpeg` | *uitgesloten* | Andere familienaam (Springmüller) | `uitgesloten/geen Springorum` |
+| `resources/primary/overlijden_en_begraven/Overlijden - Springmüller, Anna Cath (1798) [moeder Angela Springmüller].jpeg` | `scan_begraven_anna_catharina_pils_1798` | **Personen (1):** `angela_springmuller_1768` (begrafenis moeder Anna Cath. Springmülen nata Pils, 14 dec. 1798, oud 59 jr., St. Lambertus pag. 26) | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Arnoldus Bernardus Antonius (12-9-1945).jpeg` | `scan_overlijden_arnoldus_1945` | **Personen (2):** `arnoldus_bernardus_antonius_springorum_1887`, `maria_wilhelmina_antoinette_kattenbelt_1888`; **Events (1):** `evt_death_arnoldus_bernardus_antonius_springorum_1887` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Barend (05-01-1787).jpg` | `scan_begraven_barend_1787` | **Personen (1):** `barend_springorum_1742`; **Events (1):** `evt_burial_barend_1787` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Christopffer (18-8-1637) & Elisabeth (26-8-1637).jpg` | `scan_begraven_kinderen_reinhard_1637` | **Personen (4):** `christoph_springorum_1628`, `elisabeth_springorum_d1637`, `hermann_springorum_1637`, `reinhard_springorum_1593`; **Events (3):** `evt_burial_christoph_1637`, `evt_burial_elisabeth_1637`, `evt_burial_hermann_1637` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Doortje (19-4-1813).jpg` | `scan_overlijden_doortje_1813` | **Personen (1):** `theodora_springorum_1790`; **Events (1):** `evt_death_theodora_springorum_1790` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Doortje (6-3-1789).jpg` | `scan_begraven_doortje_1784` | **Personen (1):** `petronella_dorothea_springorum_1779`; **Events (1):** `evt_burial_petronella_dorothea_springorum_1779` | `geheel gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Elisabeth Catharina (1758).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Elisabeth Catharina (1758).jpg` | *ontbreekt* | Visueel gelezen: Amsterdam DTB Begraven fol. 23, 12 jan. 1758 (*Elisabeth Springori, huijsvrouw van Koert Streijk, Bloemstraat*, graf 331) — vroeg-Amsterdam (niet Henrichenburg), overgedragen naar **RB-015** | `nog niet gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Else (27-11-1644).jpg` | `scan_begraven_else_1644` | **Personen (1):** `else_springorum_1639`; **Events (1):** `evt_burial_else_1644` | `geheel gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Fransiscus Jospeph (28-2-1814).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Fransiscus Jospeph (28-2-1814).jpeg` | `scan_begraven_franciscus_joseph_1814_franciscus_1815` | **Personen (2):** `franciscus_joseph_springorum_1780`, `franciscus_wilhelmus_springorum_1795`; **Events (2):** `evt_burial_franciscus_joseph_1814` (pag. 2, 28 feb. 1814, Custos, 33 jr.), `evt_burial_franciscus_wilhelmus_1815` (pag. 3, 31 juli 1815, 20 jr. 7 mnd.) | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Gerardus (14-11-1823).jpg` | `scan_overlijden_gerardus_1823` | **Personen (1):** `gerardus_springorum_1783`; **Events (1):** `evt_death_gerardus_springorum_1783` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Gerardus Fransiscus (15-2-1859).jpg` | `scan_overlijden_gerardus_fransiscus_1859` | **Personen (3):** `gerardus_fransiscus_springorum_1857`, `gerardus_hendricus_springorum_1816`, `gezina_pronk_1820`; **Events (1):** `evt_death_gerardus_fransiscus_springorum_1857` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Gerrit (14-7-1813).jpeg` | `scan_overlijden_gerrit_1813` | **Personen (3):** `elisabeth_bugge_1778`, `gerardus_springorum_1783`, `gerhardus_springorum_1813`; **Events (1):** `evt_death_gerhardus_springorum_1813` | `geheel gekoppeld` |
@@ -614,7 +626,7 @@
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Johann Heinrich (20-2-1742).jpg` | *ontbreekt* | Herdecke-zijtak (1-jarig kind van raadslid J.B. Springorum sr.; uitgesloten als koster Henrichenburg, zie RB-002) | `nog niet gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Johannes 07-01-1850.jpg` | `scan_overlijden_johannes_1913` | **Personen (5):** `gerardus_hendricus_springorum_1816`, `gezina_pronk_1820`, `johannes_springorum_1850`, `maria_brigitta_bohm_1828`, `maria_theresia_lucia_bohm_1857`; **Events (1):** `evt_death_johannes_springorum_1850` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Joseph (23-9-1795).jpeg` | `scan_begraven_joseph_1795` | **Personen (1):** `johann_joseph_springorum_1711`; **Events (2):** `evt_birth_joseph_1711`, `evt_burial_joseph_1795` | `geheel gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Maria (16-3-1755).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Maria (16-3-1755).jpg` | *ontbreekt* | Visueel gelezen: Amsterdam DTB Begraven fol. 72, zondag 16 mrt. 1755 (*Johannus Springorum / Johanna Maria*, Kromme Elleboogsteeg) — vroeg-Amsterdam (niet Henrichenburg), overgedragen naar **RB-015** | `nog niet gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Maria (28-11-1785) detail.jpg` | *(bij `scan_begraven_maria_1785`)* | Detailuitsnede van gekoppelde begraafscan Maria (1785) | `deels gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Maria (28-11-1785).jpg` | `scan_begraven_maria_1785` | **Personen (1):** `maria_springorum_d1785`; **Events (1):** `evt_burial_maria_springorum_d1785` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Paulina Henriette Anna (30-8-1934).jpeg` | `scan_overlijden_paulina_1934` | **Personen (3):** `arnoldus_bernardus_antonius_springorum_1887`, `maria_wilhelmina_antoinette_kattenbelt_1888`, `paulina_henriette_anna_springorum_1913`; **Events (1):** `evt_death_paulina_henriette_anna_springorum_1913` | `geheel gekoppeld` |

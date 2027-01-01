@@ -7,13 +7,16 @@ date:
   value: '1791-02-04'
   precision: exact
   date_end: null
-  raw_text: 4 FEB 1791
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: '4ta febr: Matrimonio conjunxi Henricum Springorum filium Josephi Springorum et Annae Mariae Strotmans
+    et Angelam Springmülen filiam Gabr: Springmülen et Annae Cath: Pils'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0037@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0037@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_huwelijk_joannes_henricus_springmuller_1791
+  location: St. Lambertus Henrichenburg, Trauregister 1791, pag. 16 (4 feb. 1791)
+notes: Primair geverifieerd uit St. Lambertus Trauregister (4 feb. 1791; getuigen Henri. Wetterkamp dictus Möller,
+  Dirich Wetterkamp dictus Wenber en Maria Springmülen).

@@ -1,0 +1,16 @@
+id: evt_birth_maria_susanna_1788
+event_type: birth
+person_ids:
+- maria_susanna_springorum_1788
+date:
+  value: '1788-07-15'
+  precision: exact
+  date_end: null
+  raw_text: '15ta Julij: Nata et 16ta baptizata Maria Susanna'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
+sources:
+- source_id: scan_doop_maria_susanna_1788
+  location: 'St. Lambertus Henrichenburg, Taufregister 1788, pag. 28 (15/16 juli 1788)'
+notes: 'Geboortedatum (15 juli 1788) primair vastgesteld uit het doopregister van St. Lambertus Henrichenburg (ontbrak
+  eerder in GEDCOM, waar alleen doopdatum 16 juli 1788 stond). Ouders: Henrig. Springorum & Maria Gert. Postkempers.'

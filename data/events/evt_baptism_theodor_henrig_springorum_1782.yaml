@@ -6,14 +6,16 @@ date:
   value: '1782-10-25'
   precision: exact
   date_end: null
-  raw_text: 25 OCT 1782
-place: St. Lambertus (katholisch), Henrichenburg, Vest Recklinghausen, Kurfürstentum Köln, Heiliges Römisches
-  Reich
-status: secondary_only
+  raw_text: '25ta 8bris [okt. 1782]: Natus et Baptizatus 25ta Theodorus Henri: Parentes: Henri: Springorum et Maria
+    Gerd: Postkempers. Patrini: Joes Theod: Postkemper et Anna Maria Springorum'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0096@ (BAPTISM)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0096@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_theodor_henrig_1782
+  location: St. Lambertus Henrichenburg, Taufregister 1782, pag. 8 (25 okt. 1782)
+notes: 'Primair geverifieerd uit St. Lambertus Taufregister (25ta 8bris = 25 okt. 1782); peters: Joes Theod. Postkemper
+  en grootmoeder Anna Maria Springorum.'

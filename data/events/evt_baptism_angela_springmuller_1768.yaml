@@ -6,13 +6,15 @@ date:
   value: '1768-06-28'
   precision: exact
   date_end: null
-  raw_text: 28 JUN 1768
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: '28 Junij nat: Engel: parent: Gabriel Springmüllen et Cath: Pils. patrini: Joes Hempert et Angel Worteler'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0094@ (BAPTISM)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0094@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_angela_springmuller_1768
+  location: St. Lambertus Henrichenburg, Taufregister 1768, p. 71 (28 juni 1768)
+notes: 'Primair geverifieerd uit het doopregister van St. Lambertus Henrichenburg (28 juni 1768: "nat: Engel", ouders
+  Gabriel Springmüllen & Catharina Pils, peters Joes Hempert & Angel Worteler).'

@@ -6,13 +6,14 @@ date:
   value: '1791-11-15'
   precision: exact
   date_end: null
-  raw_text: 15 NOV 1791
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: '15ta 9bris [nov. 1791]: Natus et 16ta sub condioe rebaptizatus Francisc: Joseph'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0099@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0099@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_franciscus_josephus_1791
+  location: St. Lambertus Henrichenburg, Taufregister 1791, pag. 39 (15 nov. 1791)
+notes: Geboortedatum (15 nov. 1791; 15ta 9bris) primair geverifieerd uit St. Lambertus Taufregister.

@@ -10,40 +10,48 @@ estimated_generation:
   value: 5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1795-01-18'
-  last_mention: '1795-01-19'
+  last_mention: '1815-07-31'
 vital_events:
   birth: evt_birth_franciscus_wilhelmus_springorum_1795
   baptism: evt_baptism_franciscus_wilhelmus_springorum_1795
   death: null
-  burial: null
+  burial: evt_burial_franciscus_wilhelmus_1815
 parents:
 - person_id: joannes_henricus_josephus_springorum_1753
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0037@ / INDI @I0101@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_franciscus_wilhelmus_1795
+    location: St. Lambertus Taufregister 1795, pag. 49 (18/19 jan. 1795)
 - person_id: angela_springmuller_1768
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0037@ / INDI @I0101@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_franciscus_wilhelmus_1795
+    location: St. Lambertus Taufregister 1795, pag. 49 (18/19 jan. 1795)
 spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0101@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0101@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_franciscus_wilhelmus_1795
+  location: St. Lambertus Taufregister 1795, pag. 49 (geb. 18 jan., ged. 19 jan. 1795)
+- source_id: scan_begraven_franciscus_joseph_1814_franciscus_1815
+  location: St. Lambertus Sterberegister 1815, pag. 3 (begr. 31 juli 1815, oud 20 jr. en 7 mnd.)
+notes: Geboorte (18 jan. 1795), doop (19 jan. 1795), ouders en nieuw gevonden begrafenis (31 juli 1815, oud 20 jaar
+  en 7 maanden) primair geverifieerd via St. Lambertus Henrichenburg.

@@ -10,35 +10,39 @@ estimated_generation:
   value: 5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1780-08-17'
   last_mention: '1814-02-28'
 vital_events:
   birth: evt_birth_franciscus_joseph_springorum_1780
   baptism: evt_baptism_franciscus_joseph_springorum_1780
-  death: evt_death_franciscus_joseph_springorum_1780
-  burial: null
+  death: null
+  burial: evt_burial_franciscus_joseph_1814
 parents:
 - person_id: joannes_henricus_josephus_springorum_1753
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0036@ / INDI @I0095@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_franciscus_joseph_1780
+    location: St. Lambertus Taufregister 1780, pag. 3 (17/19 aug. 1780)
 - person_id: maria_gertrud_postkemper_1754
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0036@ / INDI @I0095@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_franciscus_joseph_1780
+    location: St. Lambertus Taufregister 1780, pag. 3 (17/19 aug. 1780)
 spouses:
 - name: Anna Maria Leuck
   person_id: anna_maria_leuck_1785
@@ -53,5 +57,14 @@ sources:
   location: INDI @I0095@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0095@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_franciscus_joseph_1780
+  location: St. Lambertus Taufregister 1780, pag. 3 (geb. 17 aug., ged. 19 aug. 1780)
+- source_id: scan_doop_franciscus_joseph_1780_b
+  location: St. Lambertus parallel Taufregister 1780, p. 87/88
+- source_id: scan_doop_fransiscus_josephus_1812
+  location: St. Lambertus Taufregister 1812, pag. 103 (vader Josephus Springorum, 19 feb. 1812)
+- source_id: scan_begraven_franciscus_joseph_1814_franciscus_1815
+  location: St. Lambertus Sterberegister 1814, pag. 2 (begr. 28 feb. 1814, Custos, oud 33 jr.)
+notes: 'Primair geverifieerd via St. Lambertus Henrichenburg: geboren 17 aug., gedoopt 19 aug. 1780 (peters pastoor
+  Franz Kalthor & grootvader Joseph Springorum custos); volgde zijn vader/grootvader op als koster (Custos) te Henrichenburg;
+  begraven 28 feb. 1814 op 33-jarige leeftijd (strikt burial i.p.v. GEDCOM death).'

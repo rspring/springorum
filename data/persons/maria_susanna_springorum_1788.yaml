@@ -10,40 +10,46 @@ estimated_generation:
   value: 5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte
-    aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
+  basis: Nakomeling (generatie ~5) van de Henrichenburgse koster Johann Heinrich Springorum (2 ±1); exacte aansluiting
+    op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
-  first_mention: '1788-07-16'
+  first_mention: '1788-07-15'
   last_mention: '1805-06-29'
 vital_events:
-  birth: null
+  birth: evt_birth_maria_susanna_1788
   baptism: evt_baptism_maria_susanna_springorum_1788
   death: evt_death_maria_susanna_springorum_1788
   burial: null
 parents:
 - person_id: joannes_henricus_josephus_springorum_1753
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0036@ / INDI @I0098@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_maria_susanna_1788
+    location: St. Lambertus Taufregister 1788, pag. 28 (15/16 juli 1788)
 - person_id: maria_gertrud_postkemper_1754
   role: mother
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0036@ / INDI @I0098@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: scan_doop_maria_susanna_1788
+    location: St. Lambertus Taufregister 1788, pag. 28 (15/16 juli 1788)
 spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0098@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0098@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_maria_susanna_1788
+  location: St. Lambertus Taufregister 1788, pag. 28 (geb. 15 juli, ged. 16 juli 1788)
+notes: Geboorte (15 juli 1788), doop (16 juli 1788) en ouders primair geverifieerd via St. Lambertus Henrichenburg
+  (pag. 28; peters Joes Dirich Postkemper & Maria Susanna Metzinghus). Overlijden 29 juni 1805 nog primair te verifiëren.

@@ -6,13 +6,16 @@ date:
   value: '1797-04-07'
   precision: exact
   date_end: null
-  raw_text: 7 APR 1797
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: '6ta Apr: Natus, et 7ma sub condioe rebaptizatus Joes Gregor: Parentes: Henri: Springorum, et Angela
+    Springmülen. Patrini: Greg: Keienhöster, et Isabella Springmülen'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0102@ (BAPTISM)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0102@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_joannes_gregorius_1797
+  location: St. Lambertus Henrichenburg, Taufregister 1797, pag. 55 (7 apr. 1797)
+notes: 'Doopdatum (7 apr. 1797, sub conditione herdoopt) primair geverifieerd uit St. Lambertus Taufregister; peters:
+  Greg. Keienhöster en Isabella Springmülen.'

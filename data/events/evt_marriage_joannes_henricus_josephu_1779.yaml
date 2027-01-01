@@ -7,13 +7,16 @@ date:
   value: '1779-11-23'
   precision: exact
   date_end: null
-  raw_text: 23 NOV 1779
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: '23tia 9bris [nov. 1779]: Joem: Henri: Springorum (filium Joseph Springorum et Mariae Stratmans) et
+    Mariam Gerd: Postkemper (filiam Jois Postkemper et Mariae Geilmans)'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0036@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0036@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_huwelijk_joannes_henricus_postkemper_1779
+  location: St. Lambertus Henrichenburg, Trauregister 1779, pag. 8 (23 nov. 1779)
+notes: Primair geverifieerd uit het trouwregister van St. Lambertus Henrichenburg (23 nov. 1779; getuigen Christop.
+  Hennigfeld & Joes Wetterkamp).

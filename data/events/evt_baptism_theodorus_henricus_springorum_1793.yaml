@@ -6,14 +6,16 @@ date:
   value: '1793-01-30'
   precision: exact
   date_end: null
-  raw_text: 30 JAN 1793
-place: St. Lambertus (katholisch), Henrichenburg, Vest Recklinghausen, Kurfürstentum Köln, Heiliges Römisches
-  Reich
-status: secondary_only
+  raw_text: '29na Jan: Natus et 30ma Baptizatus Theod: Henri: Parentes: Henr: Springorum et Angela Springm[ülen].
+    Patrini: Theod: Wetterkamp dictus Wenber, et Angela Sontags'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0100@ (BAPTISM)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0100@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_theodorus_henricus_1793
+  location: St. Lambertus Henrichenburg, Taufregister 1793, pag. 44 (30 jan. 1793)
+notes: 'Doopdatum (30 jan. 1793) primair geverifieerd uit St. Lambertus Taufregister; peters: Theod. Wetterkamp
+  dictus Wenber en Angela Sontags.'

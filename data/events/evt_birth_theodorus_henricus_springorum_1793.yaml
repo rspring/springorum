@@ -6,9 +6,9 @@ date:
   value: '1793-01-29'
   precision: exact
   date_end: null
-  raw_text: 29 JAN 1793
-place: Henrichenburg, Vest Recklinghausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: '29na Jan: Natus et 30ma Baptizatus Theod: Henri'
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0100@ (BIRTH)
@@ -16,5 +16,6 @@ sources:
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
 - source_id: hoefken_1932_vol1
   location: PDF 39 / p. 26 ('Heinrich, geb. 29.1.179[3] in Henrichenburg', laatste cijfer aan rand weggevallen)
-notes: Overgenomen uit GEDCOM (INDI @I0100@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_doop_theodorus_henricus_1793
+  location: St. Lambertus Henrichenburg, Taufregister 1793, pag. 44 (29 jan. 1793)
+notes: Geboortedatum (29 jan. 1793) primair geverifieerd uit St. Lambertus Taufregister.
