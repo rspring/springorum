@@ -1,0 +1,17 @@
+id: evt_mention_reinhard_witness_1640
+event_type: mention
+person_ids:
+- reinhard_springorum_1593
+date:
+  value: '1640-04-12'
+  precision: exact
+  date_end: null
+  raw_text: 12. April 1640
+place: Dortmund
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 42 / p. 29 (fn. 4: Mallinckrodt, Urkundenbuch II Nr. 1124)"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 10 / p. 5"
+notes: "Reinhard Springorum treedt op 12 apr. 1640 op als oorkondegetuige voor Kaspar von Romberg (geh. met Anna Theodora von Viermundt) bij diens aankoop van een rentebrief van 6 Rtlr. per jaar van de lutherse predikant Wilhelm Baak te Wellinghofen."

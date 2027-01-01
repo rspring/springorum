@@ -1,0 +1,15 @@
+id: evt_office_reinhard_stallmeister_1624_1666
+event_type: office
+person_ids:
+- reinhard_springorum_1593
+date:
+  value: '1624-08-09'
+  precision: between
+  date_end: '1666-09-27'
+  raw_text: "Stallmeister der Stadt Dortmund (nach Begräbnis Hans Saur 9.8.1624; Rentkammerrechnungen 1625–1661; Liquidation 27.7.1660; begraben 27.9.1666)"
+place: Dortmund
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 40–43 / pp. 27–30 (StA Dortmund Akten B VI. 11 Bl. 287)"
+notes: "Stedelijk stalmeester (Stallmeister) van de vrije rijksstad Dortmund op de Ratsstallung aan de Balkenstraße; trad aan na de begrafenis van voorganger Hans Saur (9 aug. 1624, St. Marien). In de Rentkammerrechnungen (1625–1661) wisselend 'Reinolt' of 'Reinhard' genoemd (jaarsalaris 9 Rtlr. + 9½ schilling weekgeld + kleedgeld, totaal 26½ Rtlr. + vrij wonen; niet ingeburgerd). Haverinkoop bij Romberg te Brünninghausen in 1629; officiële salarisafrekening op 27 juli 1660 (120 Rtlr. achterstand 1634–1660, met notaris Detmar Mülher als bijstand; restant 63 Rtlr. 31 Sch. 6 Dt. bij zijn dood in 1666)."

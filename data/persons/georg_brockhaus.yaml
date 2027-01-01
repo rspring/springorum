@@ -27,8 +27,11 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0126@
+  - source_id: hoefken_1932_vol1
+    location: "PDF 45 / p. 32 (1. Aufgebot 23. Sonntag nach Trinitatis 1655)"
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0413@
-notes: Overgenomen uit GEDCOM (@I0413@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_1932_vol1
+  location: "PDF 45 / p. 32 (fn. 2: Jahrb. f. ev. Kirchengesch. 1914 p. 304; Heppe II p. 354)"
+notes: "Luthers predikant (Pastor) te Langendreer: beroepen als vicaris door de lutherse gemeente, op 21 feb. 1650 aangesteld door kerkpatroon Dietrich von Ovelacker auf Nierenhof, op zondag Judica 1655 geordineerd door generaal-inspecteur Pfarrer Davidis te Unna; onder hem werd Langendreer een zelfstandige parochie los van Lütgendortmund (Höfken I PDF 45 / p. 32). Overlijdensjaar 1673 uit GEDCOM (@I0413@); primaire verificatie nog vereist."

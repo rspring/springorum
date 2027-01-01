@@ -1,0 +1,15 @@
+id: evt_mention_reinhard_godfather_1641
+event_type: mention
+person_ids:
+- reinhard_springorum_1593
+date:
+  value: '1641-05'
+  precision: between
+  date_end: '1641-09'
+  raw_text: "Mai 1641 & September 1641 (Taufregister St. Reinoldi Dortmund)"
+place: Dortmund (St. Reinoldi)
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 44 / p. 31"
+notes: "Reinhard Springorum staat in 1641 tweemaal als doopgetuige in het doopregister van St. Reinoldi te Dortmund: in mei 1641 (samen met Dr. Wilhelm von dem Brinck en Christine, echtgenote van magister Hemmer) en in september 1641 (bij Johann Hermann, zoon van burger Hermann aan de Mönchewordt)."

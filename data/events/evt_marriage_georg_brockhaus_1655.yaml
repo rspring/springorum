@@ -7,10 +7,12 @@ date:
   value: '1655'
   precision: year
   date_end: null
-  raw_text: '1655'
+  raw_text: "1655 (1. Aufgebot d. 23. Sonntag nach Trinitatis)"
 place: null
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0126@ (MARR)
-notes: Overgenomen uit GEDCOM (FAM @F0126@); primaire bronverificatie volgt.
+- source_id: hoefken_1932_vol1
+  location: "PDF 45 / p. 32 (1. Aufgebot 23. Sonntag nach Trinitatis 1655)"
+notes: "Huwelijk van Göde Springorum met Pastor Georg Brockhaus te Langendreer; volgens Höfken I (PDF 45 / p. 32) vond het eerste huwelijksgebod plaats op de 23e zondag na Trinitatis 1655. Primaire bronverificatie volgt."

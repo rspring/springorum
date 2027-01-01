@@ -2,6 +2,7 @@ id: evt_mention_katharina_vasolt_1668
 event_type: mention
 person_ids:
 - katharina_vasolt
+- johannes_springorum_1625
 date:
   value: '1668-05-30'
   precision: exact
