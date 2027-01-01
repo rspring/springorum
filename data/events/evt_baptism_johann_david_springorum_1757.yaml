@@ -1,0 +1,16 @@
+id: evt_baptism_johann_david_springorum_1757
+event_type: baptism
+person_ids:
+- johann_david_springorum_1760
+date:
+  value: '1757-06-16'
+  precision: exact
+  date_end: null
+  raw_text: get. 16.6.1757
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 60 & 64 / gedrukt pp. 54 & 58 (Anhang I, zoon VI)
+notes: Doopdatum (get.) volgens Höfken II. Vervangt het GEDCOM-geboortejaar 1760 (evt_birth_johann_david_springorum_1760,
+  verwijderd).

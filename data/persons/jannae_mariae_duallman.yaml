@@ -31,5 +31,6 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0265@
-notes: Overgenomen uit GEDCOM (@I0265@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+notes: 'Overgenomen uit GEDCOM (@I0265@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist. Höfken II p. 55: Anna Maria Düllmann (1742–13.10.1804), moeder van Bernhard
+  Thomas (1767).'

@@ -32,5 +32,6 @@ spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0270@
-notes: Overgenomen uit GEDCOM (@I0270@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+notes: 'Overgenomen uit GEDCOM (@I0270@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist. Höfken II (Batch 5, 2B-3): Johann David (1760) is geen zoon van Bernhard Gottfried
+  maar David Heinrich, zoon van Bernhard Friedrich (1693); koppeling in GEDCOM verwijderd.'

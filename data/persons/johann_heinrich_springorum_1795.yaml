@@ -5,7 +5,7 @@ names:
   variants: []
 sex: male
 branch: dortmund_kirchende
-generation: 5
+generation: 6
 estimated_generation: null
 active_period:
   first_mention: '1795-09-15'
@@ -16,18 +16,24 @@ vital_events:
   death: evt_death_johann_heinrich_springorum_1795_1876
   burial: null
 parents:
-- person_id: thomas_melchior_springorum_1736
+- person_id: bernhard_thomas_springorum_1767
   role: father
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0389@ / FAMC @F0169@
+  - source_id: hoefken_vol2_1700_1800
+    location: 'PDF 61–62 / gedrukt pp. 55–56 (Anhang I: zoon van Bernhard Thomas 1767–1838; GEDCOM koppelde aan
+      grootvader Thomas Melchior)'
 - person_id: marie_kuppers_1770
   role: mother
-  status: secondary_only
+  status: hypothesis
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0389@ / FAMC @F0169@
+  - source_id: hoefken_vol2_1700_1800
+    location: 'Moederschap van Marie Küppers onbewezen: Höfken II noemt geen echtgenote van Bernhard Thomas; GEDCOM
+      FAM @F0169@ koppelde haar aan Thomas Melchior'
 spouses:
 - name: Anna Amalia Renckhoff
   person_id: anna_amalia_renckhoff_1815
@@ -38,5 +44,8 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0389@
-notes: Overgenomen uit GEDCOM (@I0389@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+notes: 'Overgenomen uit GEDCOM (@I0389@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist. HERKOPPELD (Höfken II Batch 5, 2B-2): in GEDCOM @I0389@ zoon van Thomas Melchior
+  (1736) × Marie Küppers (FAM @F0169@); volgens Höfken II pp. 55–56 kleinzoon van Thomas Melchior en zoon van Bernhard
+  Thomas (1767–1838). Moeder-koppeling blijft hypothese; Höfken II geeft afwijkende levensjaren (Friedrich 1800–1854,
+  Wilhelm 1803–1852, Johann Heinrich 1805–1876 vs. GEDCOM-datums).'

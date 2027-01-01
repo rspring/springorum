@@ -16,12 +16,15 @@ vital_events:
   death: evt_death_bernhard_diedrich_wilhelm_springor_1791
   burial: null
 parents:
-- person_id: bernhard_diedrich_springorum_1747
+- person_id: bernhard_diedrich_springorum_1731
   role: father
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0372@ / FAMC @F0188@
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 60 / gedrukt p. 54 (vader = zoon I, Bernhard Diedrich 1731–1797; GEDCOM koppelde aan samengevoegd
+      record 1747)
 - person_id: anna_clara_katharina_bothe_1751
   role: mother
   status: secondary_only
@@ -33,4 +36,5 @@ sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0372@
 notes: Overgenomen uit GEDCOM (@I0372@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+  Primaire verificatie nog vereist. Vader herkoppeld van samengevoegd GEDCOM-record bernhard_diedrich_springorum_1747
+  naar zoon I (bernhard_diedrich_springorum_1731) volgens Höfken II p. 54.

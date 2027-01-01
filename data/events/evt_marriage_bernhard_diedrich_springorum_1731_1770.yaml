@@ -1,0 +1,19 @@
+id: evt_marriage_bernhard_diedrich_springorum_1731_1770
+event_type: marriage
+person_ids:
+- bernhard_diedrich_springorum_1731
+- anna_clara_katharina_bothe_1751
+date:
+  value: '1770-09-30'
+  precision: exact
+  date_end: null
+  raw_text: 30 SEP 1770
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: FAM @F0188@ (MARR)
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 60 / gedrukt p. 54 (Anhang I, zoon I ∞ Clara Catharina Bothe)
+notes: GEDCOM FAM @F0188@; Höfken II p. 54 koppelt het huwelijk met Clara Catharina Bothe aan zoon I (1731–1797)
+  — verplaatst vanuit samengevoegd record 1747.

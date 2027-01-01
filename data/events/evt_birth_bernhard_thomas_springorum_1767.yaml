@@ -1,0 +1,16 @@
+id: evt_birth_bernhard_thomas_springorum_1767
+event_type: birth
+person_ids:
+- bernhard_thomas_springorum_1767
+date:
+  value: '1767-10-03'
+  precision: exact
+  date_end: null
+  raw_text: 3.10.1767
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 61 / gedrukt p. 55 (Anhang I, II.1)
+notes: Geboortedatum volgens Höfken II; plaats Unna is afgeleid uit de familie (niet expliciet bij de datum); primaire
+  verificatie nog vereist.

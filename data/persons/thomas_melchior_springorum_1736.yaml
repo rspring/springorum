@@ -45,5 +45,8 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0264@
-notes: Overgenomen uit GEDCOM (@I0264@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+notes: 'Overgenomen uit GEDCOM (@I0264@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+  Primaire verificatie nog vereist. Höfken II pp. 54–56: echtgenote Anna Maria Düllmann (1742–13.10.1804); oudste
+  zoon Bernhard Thomas (1767–1838) is toegevoegd (bernhard_thomas_springorum_1767). De GEDCOM-kinderen Friedrich
+  1798, Johann Heinrich 1795 en Wilhelm 1803 (FAM @F0169@ × Marie Küppers) zijn volgens Höfken II kleinzonen en
+  zijn herkoppeld naar Bernhard Thomas.'

@@ -1,0 +1,15 @@
+id: evt_birth_bernhard_diedrich_springorum_1731
+event_type: birth
+person_ids:
+- bernhard_diedrich_springorum_1731
+date:
+  value: '1731'
+  precision: year
+  date_end: null
+  raw_text: 'geb. 1731 (Höfken II: 1731–29.7.1797)'
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 60 / gedrukt p. 54 (Anhang I, zoon I)
+notes: Alleen geboortejaar (Höfken II). Geboortedag/-doop onbekend; primaire verificatie Unna nog vereist.

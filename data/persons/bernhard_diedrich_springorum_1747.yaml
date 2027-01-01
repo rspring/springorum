@@ -3,17 +3,18 @@ names:
   given: Bernhard Diedrich
   surname: Springorum
   variants: []
+  call: Bernhard Diedrich (IV)
 sex: male
 branch: dortmund_kirchende
 generation: 4
 estimated_generation: null
 active_period:
   first_mention: 1747-12
-  last_mention: '1797-07-29'
+  last_mention: '1747-12-22'
 vital_events:
   birth: evt_birth_bernhard_diedrich_springorum_1747
   baptism: evt_baptism_bernhard_diedrich_springorum_1747
-  death: evt_death_bernhard_diedrich_springorum_1747_1797
+  death: null
   burial: null
 parents:
 - person_id: bernhard_friedrich_springorum_1693
@@ -22,21 +23,23 @@ parents:
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0319@ / FAMC @F0168@
+  - source_id: hoefken_vol2_1700_1800
+    location: 'PDF 60 / gedrukt p. 54 (Anhang I, zoon IV: Bernhard Diedrich, get. 22.12.1747)'
 - person_id: katharina_elisabeth_wunnemann
   role: mother
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0319@ / FAMC @F0168@
-spouses:
-- name: Anna Clara Katharina Bothe
-  person_id: anna_clara_katharina_bothe_1751
-  status: secondary_only
-  sources:
-  - source_id: gedcom_springorum_2026
-    location: FAM @F0188@
+  - source_id: hoefken_vol2_1700_1800
+    location: 'PDF 60 / gedrukt p. 54 (Anhang I, zoon IV: Bernhard Diedrich, get. 22.12.1747)'
+spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0319@
-notes: Overgenomen uit GEDCOM (@I0319@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 60 / gedrukt p. 54 (Anhang I, zoon IV: get. 22.12.1747, peter Mailand (Springorum) aus Wickede)'
+notes: 'HÖFKEN II-SPLITSING (Batch 5, sectie 2B-1): dit record is nu uitsluitend zoon IV, Bernhard Diedrich, gedoopt
+  22.12.1747 (peter Mailand (Springorum) uit Wickede; Höfken II p. 54 / PDF 60). Overlijden, huwelijk met Clara
+  Catharina Bothe en kinderen uit het eerdere samengevoegde GEDCOM-record (@I0319@) horen bij zoon I (bernhard_diedrich_springorum_1731).
+  Lotgevallen van zoon IV zijn onbekend.'

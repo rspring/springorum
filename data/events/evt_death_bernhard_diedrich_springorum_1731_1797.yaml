@@ -1,0 +1,18 @@
+id: evt_death_bernhard_diedrich_springorum_1731_1797
+event_type: death
+person_ids:
+- bernhard_diedrich_springorum_1731
+date:
+  value: '1797-07-29'
+  precision: exact
+  date_end: null
+  raw_text: 29 JUL 1797
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0319@ (DEAT)
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 60 / gedrukt p. 54 (Anhang I: 1731–29.7.1797)'
+notes: GEDCOM INDI @I0319@; datum 1797-07-29 bevestigd door Höfken II p. 54 voor zoon I (Bernhard Diedrich, ∞ Bothe)
+  — verplaatst vanuit samengevoegd record 1747.

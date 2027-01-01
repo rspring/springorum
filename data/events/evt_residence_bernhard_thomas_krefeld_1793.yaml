@@ -1,0 +1,15 @@
+id: evt_residence_bernhard_thomas_krefeld_1793
+event_type: residence
+person_ids:
+- bernhard_thomas_springorum_1767
+date:
+  value: '1793-06-24'
+  precision: exact
+  date_end: null
+  raw_text: Bürger von Krefeld 24.6.1793
+place: Krefeld, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 61 / gedrukt p. 55 (Anhang I, II.1)
+notes: Burgerrecht van Krefeld op 24 juni 1793 volgens Höfken II.

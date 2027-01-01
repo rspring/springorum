@@ -1,0 +1,54 @@
+active_period:
+  first_mention: '1731'
+  last_mention: '1797-07-29'
+branch: dortmund_kirchende
+estimated_generation: null
+generation: 4
+id: bernhard_diedrich_springorum_1731
+names:
+  given: Bernhard Diedrich
+  surname: Springorum
+  call: Bernhard Diedrich (I)
+  variants: []
+notes: 'HÖFKEN II-SPLITSING (Batch 5, sectie 2B-1): GEDCOM INDI @I0319@ voegde twee zonen van Bernhard Friedrich
+  samen. Volgens Höfken II p. 54 (PDF 60) is zoon I Bernhard Diedrich (1731–29.7.1797) gehuwd met Clara Catharina
+  Bothe; zoon IV (get. 22.12.1747, peter Mailand (Springorum) uit Wickede) is een aparte persoon (bernhard_diedrich_springorum_1747).
+  Dood 1797-07-29, huwelijk 1770-09-30 en de 6 kinderen (1774–1790) uit GEDCOM zijn aan deze zoon I gekoppeld; geboortejaar
+  1731 volgens Höfken II (alleen jaar). Alle data secondary_only; primaire verificatie (Unna) nog vereist.'
+parents:
+- person_id: bernhard_friedrich_springorum_1693
+  role: father
+  sources:
+  - location: INDI @I0319@ / FAMC @F0168@
+    source_id: gedcom_springorum_2026
+  - source_id: hoefken_vol2_1700_1800
+    location: 'PDF 60 / gedrukt p. 54 (Anhang I: I. Bernhard Diedrich 1731–29.7.1797, ∞ Clara Catharina Bothe)'
+  status: secondary_only
+- person_id: katharina_elisabeth_wunnemann
+  role: mother
+  sources:
+  - location: INDI @I0319@ / FAMC @F0168@
+    source_id: gedcom_springorum_2026
+  - source_id: hoefken_vol2_1700_1800
+    location: 'PDF 60 / gedrukt p. 54 (Anhang I: I. Bernhard Diedrich 1731–29.7.1797, ∞ Clara Catharina Bothe)'
+  status: secondary_only
+sex: male
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0319@ (samengevoegd GEDCOM-record I/IV; zie notes)
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 60 / gedrukt p. 54 (Anhang I, zoon I: Bernhard Diedrich 1731–29.7.1797)'
+spouses:
+- name: Anna Clara Katharina Bothe
+  person_id: anna_clara_katharina_bothe_1751
+  sources:
+  - location: FAM @F0188@
+    source_id: gedcom_springorum_2026
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 60 / gedrukt p. 54 (Anhang I)
+  status: secondary_only
+vital_events:
+  birth: evt_birth_bernhard_diedrich_springorum_1731
+  baptism: null
+  death: evt_death_bernhard_diedrich_springorum_1731_1797
+  burial: null

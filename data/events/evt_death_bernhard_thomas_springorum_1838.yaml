@@ -1,0 +1,16 @@
+id: evt_death_bernhard_thomas_springorum_1838
+event_type: death
+person_ids:
+- bernhard_thomas_springorum_1767
+date:
+  value: 1838-05
+  precision: month
+  date_end: null
+  raw_text: Mai 1838
+place: null
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 61–62 / gedrukt pp. 55–56 (Anhang I, II.1)
+notes: Overlijden mei 1838 volgens Höfken II; plaats niet in de gecontroleerde passage; primaire verificatie nog
+  vereist.
