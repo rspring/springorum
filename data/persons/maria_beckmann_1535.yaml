@@ -14,6 +14,12 @@ estimated_generation:
   reference: reinhard_springorum_1593
   basis: Aangetrouwde partner van Johann Springorum (generatie -1 t.o.v. Reinhard = 0); geen bloedverwant van
     Reinhard.
+estimated_birth:
+  earliest: 1528
+  latest: 1545
+  midpoint: 1537
+  basis: >-
+    A1/A4: huwelijk vóór 1568 (20–40 jaar) plus zachte GEDCOM-prior c.1535 ±10 jaar; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1535'
   last_mention: '1586-03-05'

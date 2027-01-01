@@ -11,6 +11,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: Geschat op basis van ouder johann_springorum_i_1534 (gen. ~-2) in tak bochum_early.
+estimated_birth:
+  earliest: 1532
+  latest: 1548
+  midpoint: 1540
+  basis: >-
+    A1/A4: volwassen testatrice in 1568 plus zachte GEDCOM-prior 1542 ±10 jaar; alternatief minderjarigenscenario blijft onbewezen; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1542'
   last_mention: '1568'

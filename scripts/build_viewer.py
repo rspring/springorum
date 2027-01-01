@@ -302,12 +302,32 @@ def build_payload(
 
         is_living = p.get("living") is True
 
+        # Estimated birth is a fallback work hypothesis only. Real birth/baptism
+        # events always take precedence; the estimate never becomes a vital event.
+        estimated_birth = p.get("estimated_birth")
+        if not isinstance(estimated_birth, dict):
+            estimated_birth = None
+        show_estimated_birth = bool(
+            estimated_birth
+            and not vital_resolved["birth"]
+            and not vital_resolved["baptism"]
+            and all(type(estimated_birth.get(field)) is int for field in ("earliest", "latest", "midpoint"))
+        )
+        estimated_birth_label = None
+        if show_estimated_birth:
+            earliest = estimated_birth["earliest"]
+            latest = estimated_birth["latest"]
+            year_range = str(earliest) if earliest == latest else f"{earliest}–{latest}"
+            estimated_birth_label = f"* schatting {year_range}"
+
         # Short lifespan label using standard genealogical symbols (* birth, ~ baptism, † death, □ burial)
         start_lbl = None
         if vital_resolved["birth"]:
             start_lbl = f"* {format_date_short(vital_resolved['birth'])}"
         elif vital_resolved["baptism"]:
             start_lbl = f"~ {format_date_short(vital_resolved['baptism'])}"
+        elif estimated_birth_label:
+            start_lbl = estimated_birth_label
 
         end_lbl = None
         if vital_resolved["death"]:
@@ -428,6 +448,9 @@ def build_payload(
                 "living": True,
                 "generation": p.get("generation"),
                 "estimated_generation": p.get("estimated_generation"),
+                "estimated_birth": None,
+                "show_estimated_birth": False,
+                "estimated_birth_label": None,
                 "gen_row": gen_row,
                 "gen_label": gen_label,
                 "gen_is_estimated": gen_is_estimated,
@@ -471,6 +494,9 @@ def build_payload(
                 "living": is_living,
                 "generation": p.get("generation"),
                 "estimated_generation": p.get("estimated_generation"),
+                "estimated_birth": estimated_birth,
+                "show_estimated_birth": show_estimated_birth,
+                "estimated_birth_label": estimated_birth_label,
                 "gen_row": gen_row,
                 "gen_label": gen_label,
                 "gen_is_estimated": gen_is_estimated,
@@ -1283,6 +1309,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .node-dates-unknown {
     fill: #94a3b8;
   }
+  .date-estimated,
+  .node-dates-estimated {
+    font-style: italic;
+    color: #b91c1c;
+  }
+  .node-dates-estimated {
+    fill: #b91c1c;
+  }
+  .node-group.is-highlighted .node-dates-estimated {
+    fill: #fecaca;
+    color: #fecaca;
+  }
   .node-meta-tag {
     font-size: 8.8px;
     font-weight: 600;
@@ -1812,6 +1850,24 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     background: var(--teal-soft);
     border-color: var(--teal-border);
     color: var(--teal-dark);
+  }
+
+  /* Estimated birth remains visibly separate from structured vital events. */
+  .estimated-birth-panel {
+    padding: 7px 8px;
+    border: 1px solid #fecaca;
+    border-radius: 5px;
+    background: #fff7f7;
+  }
+  .estimated-birth-value {
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .estimated-birth-basis {
+    margin-top: 4px;
+    font-size: 11px;
+    line-height: 1.4;
+    color: var(--text-muted);
   }
 
   /* Geneanet Individual Events List */
@@ -2852,52 +2908,67 @@ function wrapCardNameFull(str, maxLine = 26) {
   return { lines: [s], size: s.length > 31 ? "xs" : "sm" };
 }
 
+function isEstimatedDateText(text) {
+  return String(text || "").trim().startsWith("* schatting ");
+}
+
 function splitCardDatesNoTruncate(rawDates) {
   const s = (rawDates || "").trim();
   if (!s) return [];
   if (s.startsWith("* ? – ")) {
     return [
-      { text: "* ?", unknown: true },
-      { text: s.slice(6), unknown: false },
+      { text: "* ?", unknown: true, estimated: false },
+      { text: s.slice(6), unknown: false, estimated: isEstimatedDateText(s.slice(6)) },
     ];
   }
   if (s.endsWith(" – † ?")) {
+    const start = s.slice(0, -6);
     return [
-      { text: s.slice(0, -6), unknown: false },
-      { text: "† ?", unknown: true },
+      { text: start, unknown: false, estimated: isEstimatedDateText(start) },
+      { text: "† ?", unknown: true, estimated: false },
     ];
   }
   if (s.startsWith("vermeld:")) {
     return [
-      { text: "* ?  † ?", unknown: true },
-      { text: s, unknown: false },
+      { text: "* ?  † ?", unknown: true, estimated: false },
+      { text: s, unknown: false, estimated: false },
     ];
   }
   if (s === "datering onbekend") {
     return [
-      { text: "* ?  † ?", unknown: true },
-      { text: s, unknown: true },
+      { text: "* ?  † ?", unknown: true, estimated: false },
+      { text: s, unknown: true, estimated: false },
     ];
   }
   if (s.includes(" – ") && s.length > 24) {
-    return s.split(" – ").map(t => ({ text: t, unknown: false }));
+    return s.split(" – ").map(t => ({ text: t, unknown: false, estimated: isEstimatedDateText(t) }));
   }
-  return [{ text: s, unknown: false }];
+  return [{ text: s, unknown: false, estimated: isEstimatedDateText(s) }];
+}
+
+function formatEstimatedAwareHtml(text) {
+  const value = String(text ?? "");
+  return isEstimatedDateText(value)
+    ? `<span class="date-estimated">${escapeHtml(value)}</span>`
+    : escapeHtml(value);
 }
 
 function formatDateSummaryHtml(rawDates) {
   const s = (rawDates || "").trim();
   if (!s) return "";
   if (s.startsWith("* ? – ")) {
-    return `<span class="date-unknown">* ?</span> – ${escapeHtml(s.slice(6))}`;
+    return `<span class="date-unknown">* ?</span> – ${formatEstimatedAwareHtml(s.slice(6))}`;
   }
   if (s.endsWith(" – † ?")) {
-    return `${escapeHtml(s.slice(0, -6))} – <span class="date-unknown">† ?</span>`;
+    return `${formatEstimatedAwareHtml(s.slice(0, -6))} – <span class="date-unknown">† ?</span>`;
   }
   if (s === "datering onbekend") {
     return `<span class="date-unknown">${escapeHtml(s)}</span>`;
   }
-  return escapeHtml(s);
+  if (s.includes(" – ")) {
+    return s.split(" – ").map(formatEstimatedAwareHtml).join(" – ");
+  }
+  return formatEstimatedAwareHtml(s);
 }
 
 function formatEventDateFull(ev) {
@@ -3786,7 +3857,11 @@ function renderSvgLayout(layout) {
     const wrapped = wrapCardNameFull(p.display_name, sexMeta.sym ? 26 : 28);
     const nameCls = wrapped.size === "xs" ? "node-name-xs" : (wrapped.size === "sm" ? "node-name-sm" : "node-name");
     const dateLines = splitCardDatesNoTruncate(p.date_summary);
-    const dateCls = dl => dl.unknown ? "node-dates node-dates-unknown" : "node-dates";
+    const dateCls = dl => [
+      "node-dates",
+      dl.unknown ? "node-dates-unknown" : "",
+      dl.estimated ? "node-dates-estimated" : "",
+    ].filter(Boolean).join(" ");
 
     if (wrapped.lines.length === 1 && dateLines.length <= 1) {
       appendCardNameLine(detailG, nameCls, textX, 24, wrapped.lines[0], sexMeta);
@@ -4241,6 +4316,22 @@ function buildIndividualTabHtml(p) {
     `;
   }
 
+  // Estimated birth is deliberately outside the structured vital-event list.
+  const estimatedBirth = p.show_estimated_birth ? p.estimated_birth : null;
+  let estimatedBirthHtml = "";
+  if (estimatedBirth) {
+    const estimatedRange = estimatedBirth.earliest === estimatedBirth.latest
+      ? String(estimatedBirth.earliest)
+      : `${estimatedBirth.earliest}–${estimatedBirth.latest}`;
+    estimatedBirthHtml = `
+      <div class="sb-section estimated-birth-panel">
+        <div class="sb-section-label">Geschatte geboorte — werkhypothese</div>
+        <div class="estimated-birth-value date-estimated">* schatting ${escapeHtml(estimatedRange)} (midden: ${escapeHtml(estimatedBirth.midpoint)})</div>
+        <div class="estimated-birth-basis">${escapeHtml(estimatedBirth.basis || "")}</div>
+      </div>
+    `;
+  }
+
   // Structured events list: Geboorte, Doop, Huwelijk(en), Overlijden, Begrafenis + overige
   const eventRows = [];
 
@@ -4304,6 +4395,7 @@ function buildIndividualTabHtml(p) {
 
   return `
     ${genHtml ? `<div class="sb-section">${genHtml}</div>` : ""}
+    ${estimatedBirthHtml}
 
     <div class="sb-section">
       <div class="sb-section-label">Gebeurtenissen</div>
@@ -4394,7 +4486,7 @@ function buildFamilyTabHtml(p) {
         <div class="fam-info">
           <div class="fam-role">${escapeHtml(spObj.spouse_role_label || "Partner")}</div>
           <div class="fam-name">${sexBadgeHtml(spObj.sex)}${escapeHtml(spObj.display_name)}</div>
-          ${marInfo ? `<div class="fam-sub" title="∞ huwelijk · * geboren · ~ gedoopt · † overleden · □ begraven">${escapeHtml(marInfo)}</div>` : ""}
+          ${marInfo ? `<div class="fam-sub" title="∞ huwelijk · * geboren · ~ gedoopt · † overleden · □ begraven">${matchedMar ? escapeHtml(marInfo) : formatDateSummaryHtml(marInfo)}</div>` : ""}
         </div>
         ${statusBadge(sp.status, true)}
       </button>
@@ -4530,9 +4622,9 @@ function renderEdgeSidebar(edgeId) {
   body.innerHTML = `
     <div class="sb-section">
       <div class="sb-section-label">Verbonden personen</div>
-      ${p1 ? `<button class="fam-card" style="border-left-color:${statusBorderColor(p1.evidence_status)};" data-jump="${escapeHtml(p1.id)}"><div class="fam-info"><div class="fam-name">${sexBadgeHtml(p1.sex)}${escapeHtml(p1.display_name)}</div><div class="fam-sub">${escapeHtml(p1.date_summary)}</div></div></button>` : ""}
-      ${coParent ? `<button class="fam-card" style="border-left-color:${statusBorderColor(coParent.evidence_status)};" data-jump="${escapeHtml(coParent.id)}"><div class="fam-info"><div class="fam-role">Partner</div><div class="fam-name">${sexBadgeHtml(coParent.sex)}${escapeHtml(coParent.display_name)}</div><div class="fam-sub">${escapeHtml(coParent.date_summary)}</div></div></button>` : ""}
-      ${p2 ? `<button class="fam-card" style="border-left-color:${statusBorderColor(p2.evidence_status)};" data-jump="${escapeHtml(p2.id)}"><div class="fam-info"><div class="fam-name">${sexBadgeHtml(p2.sex)}${escapeHtml(p2.display_name)}</div><div class="fam-sub">${escapeHtml(p2.date_summary)}</div></div></button>` : ""}
+      ${p1 ? `<button class="fam-card" style="border-left-color:${statusBorderColor(p1.evidence_status)};" data-jump="${escapeHtml(p1.id)}"><div class="fam-info"><div class="fam-name">${sexBadgeHtml(p1.sex)}${escapeHtml(p1.display_name)}</div><div class="fam-sub">${formatDateSummaryHtml(p1.date_summary)}</div></div></button>` : ""}
+      ${coParent ? `<button class="fam-card" style="border-left-color:${statusBorderColor(coParent.evidence_status)};" data-jump="${escapeHtml(coParent.id)}"><div class="fam-info"><div class="fam-role">Partner</div><div class="fam-name">${sexBadgeHtml(coParent.sex)}${escapeHtml(coParent.display_name)}</div><div class="fam-sub">${formatDateSummaryHtml(coParent.date_summary)}</div></div></button>` : ""}
+      ${p2 ? `<button class="fam-card" style="border-left-color:${statusBorderColor(p2.evidence_status)};" data-jump="${escapeHtml(p2.id)}"><div class="fam-info"><div class="fam-name">${sexBadgeHtml(p2.sex)}${escapeHtml(p2.display_name)}</div><div class="fam-sub">${formatDateSummaryHtml(p2.date_summary)}</div></div></button>` : ""}
     </div>
 
     ${e.claim_id ? `
@@ -4672,7 +4764,7 @@ function initSearch() {
         <div class="search-item" data-pid="${escapeHtml(m.id)}">
           <div>
             <div class="search-item-name">${escapeHtml(m.display_name)}</div>
-            <div class="search-item-meta">${escapeHtml(m.date_summary)} · ${escapeHtml(m.gen_label)}</div>
+            <div class="search-item-meta">${formatDateSummaryHtml(m.date_summary)} · ${escapeHtml(m.gen_label)}</div>
           </div>
           ${statusBadge(m.evidence_status, true)}
         </div>

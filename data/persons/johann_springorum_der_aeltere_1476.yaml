@@ -15,6 +15,12 @@ estimated_generation:
   reference: reinhard_springorum_1593
   basis: Genoemd als kind in 1441; burgemeester Bochum 1476; laatste zekere akte 1478. Keten naar Reinhard niet
     bewezen.
+estimated_birth:
+  earliest: 1436
+  latest: 1441
+  midpoint: 1439
+  basis: >-
+    A2/A1: kind in 1441 (0–20 jaar) en burgemeester in 1476 (20–40 jaar); zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1441-02-14'
   last_mention: '1478-10-26'

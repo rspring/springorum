@@ -13,6 +13,12 @@ estimated_generation:
   reference: reinhard_springorum_1593
   basis: Aangetrouwde partner van Dietrich Springorum (generatie -6 t.o.v. Reinhard = 0); geen bloedverwant van
     Reinhard.
+estimated_birth:
+  earliest: 1396
+  latest: 1405
+  midpoint: 1401
+  basis: >-
+    A1/A4: echtgenote/actor in 1441 plus zachte GEDCOM-prior c.1395 ±10 jaar; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1395'
   last_mention: '1441-02-14'

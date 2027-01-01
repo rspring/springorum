@@ -13,6 +13,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: Dochter van Anna Springorum (gen. ~-1 t.o.v. Reinhard = 0) in tak bochum_early; vermeld als nichtje in testament 6 sept. 1568.
+estimated_birth:
+  earliest: 1538
+  latest: 1568
+  midpoint: 1553
+  basis: >-
+    A2-scenario: dochter/legaat in 1568 op 0–30 jaar; leeftijd en minderjarigheid niet bewezen; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1568-09-06'
   last_mention: '1568-09-06'

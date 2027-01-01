@@ -10,6 +10,12 @@ sex: male
 branch: dortmund_kirchende
 generation: 0
 estimated_generation: null
+estimated_birth:
+  earliest: 1584
+  latest: 1604
+  midpoint: 1594
+  basis: >-
+    Externe vergelijkingsrij; A1: stalmeester 1624 (20–40 jaar) en begrafenis 1666 (max. 90 jaar); 1593 blijft zachte referentie; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1624'
   last_mention: '1666-09-27'

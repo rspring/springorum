@@ -24,7 +24,23 @@ Geboorte (`birth`), doop (`baptism`), overlijden (`death`) en begrafenis (`buria
 - Elk gekoppeld bestand in `events/<event_id>.yaml` moet exact hetzelfde `event_type` hebben (`vital_events.birth` mag uitsluitend naar `event_type: birth` verwijzen, `vital_events.baptism` uitsluitend naar `baptism`, enz.).
 - Een doopdatum wordt dus **nooit** als `birth` ingevoerd en een begrafenisdatum **nooit** als `death`.
 
-### 2. Expliciete zekerheidsstatus per claim, gebeurtenis en relatie
+### 2. Geschatte geboortedatum (`estimated_birth`, werkhypothese)
+Een persoonsrecord mag een optioneel object `estimated_birth` bevatten voor een expliciet als werkhypothese gemarkeerde geboorteschatting. Dit is **geen levensgebeurtenis**: maak geen event in `data/events/` en neem het object niet op in `vital_events`.
+
+```yaml
+estimated_birth:
+  earliest: 1576       # verplicht: geheel jaartal (int)
+  latest: 1601         # verplicht: geheel jaartal (int)
+  midpoint: 1589       # verplicht: geheel jaartal; earliest <= midpoint <= latest
+  basis: "Korte toelichting met verwijzing naar de onderbouwing."
+```
+
+- `earliest`, `latest` en `midpoint` zijn verplichte integers; `basis` is een verplichte, niet-lege toelichting.
+- De validator controleert de datatypes en `earliest <= midpoint <= latest`.
+- De schatting vervangt nooit een echte `birth`- of `baptism`-gebeurtenis en wordt niet als bewezen geboortedatum gebruikt in chronologische validaties.
+- Als geen `birth`- of `baptism`-event bestaat, toont de viewer de band als `* schatting earliest–latest` in cursief en rood (`font-style: italic; color: #b91c1c;`). Het detailpaneel toont ook de `midpoint` en de `basis`. Bij een bestaand `birth`- of `baptism`-event krijgt dat event voorrang en wordt de schatting niet als datumregel getoond.
+
+### 3. Expliciete zekerheidsstatus per claim, gebeurtenis en relatie
 Elke claim, gebeurtenis en ouder-/partnerrelatie heeft een verplichte `status` uit exact vier waarden:
 
 | Status | Betekenis | Vereiste onderbouwing |
@@ -34,7 +50,7 @@ Elke claim, gebeurtenis en ouder-/partnerrelatie heeft een verplichte `status` u
 | `hypothesis` | Werkhypothese of onbewezen schatting (bijv. op basis van DNA, naamsovereenkomst of indirecte aanwijzingen) | Toelichting/bronvermelding gewenst; mag nooit als bewezen worden gepresenteerd |
 | `conflict` | Bronnen spreken elkaar rechtstreeks tegen (bijv. Sibertus vader vs. broer van Reinhard) | Verwijzing naar een claim in `data/claims/` met minstens 2 concurrerende posities (`positions`) |
 
-### 3. Generatie-ankering t.o.v. Reinhard Springorum (`0`)
+### 4. Generatie-ankering t.o.v. Reinhard Springorum (`0`)
 - **Reinhard Springorum** (`reinhard_springorum_1593`) is het vaste referentiepunt met `generation: 0`.
 - Personen met een ononderbroken bewezen/gedocumenteerde ouder-kindketen naar Reinhard krijgen een exact geheel getal `generation` (bijv. Johannes `1`, Johann Heinrich [Kirchende] `2`).
 - **Losse naamdragers zonder bewezen ouders** (of zonder bewezen keten naar Reinhard, zoals Telse, Dietrich, Johann I, Sibertus, de Henrichenburgse koster Johann Heinrich) krijgen géén ongefundeerde vaste `generation`, maar een expliciet blok `estimated_generation`:
@@ -47,7 +63,7 @@ estimated_generation:
   basis: "Korte chronologische onderbouwing van de schatting."
 ```
 
-### 4. Privacy & levende personen (`living: true`)
+### 5. Privacy & levende personen (`living: true`)
 Levende personen kunnen veilig in het datamodel worden vastgelegd met het optionele booleaanse veld `living: true` in het persoonsrecord (standaard `false` wanneer weggelaten):
 
 - **Validatie (`scripts/validate_tree.py`):**

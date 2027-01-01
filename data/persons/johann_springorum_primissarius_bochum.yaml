@@ -15,6 +15,12 @@ estimated_generation:
   margin: 2
   reference: reinhard_springorum_1593
   basis: "Primissarius/vicarius te Bochum; volgens secundaire literatuur benoemd in 1635, maar geboortejaar, ouders en lijn naar Reinhard zijn onbekend."
+estimated_birth:
+  earliest: 1595
+  latest: 1615
+  midpoint: 1605
+  basis: >-
+    A1: secundaire benoeming 1635 (20–40 jaar) en primaire terminus 1682; chronologieconflict blijft open; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1635-02-17'
   last_mention: '1682'

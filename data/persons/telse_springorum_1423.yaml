@@ -13,6 +13,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: Oudst bekende akte 21 dec. 1423 (vermoedelijk weduwe); ca. 6 generaties (±1) vóór Reinhard (begr. 1666).
+estimated_birth:
+  earliest: 1378
+  latest: 1403
+  midpoint: 1391
+  basis: >-
+    A1: volwassen actor bij eigendomstransactie 1423 (20–45 jaar); werkband en midden uit research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1423-12-21'
   last_mention: '1423-12-21'

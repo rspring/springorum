@@ -12,6 +12,12 @@ estimated_generation:
   reference: reinhard_springorum_1593
   basis: Aangetrouwde partner van Johann Schriver genannt Springorum (generatie -3 t.o.v. Reinhard = 0); geen bloedverwant
     van Reinhard.
+estimated_birth:
+  earliest: 1468
+  latest: 1480
+  midpoint: 1474
+  basis: >-
+    A1/A4: partnercontext 1513–1518 plus zachte GEDCOM-prior c.1470; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1470'
   last_mention: '1515'

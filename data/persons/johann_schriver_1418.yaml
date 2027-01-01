@@ -11,6 +11,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: Aangetrouwde partner van Nese Springorum (generatie -4 t.o.v. Reinhard = 0); geen bloedverwant van Reinhard.
+estimated_birth:
+  earliest: 1408
+  latest: 1428
+  midpoint: 1418
+  basis: >-
+    A4: vrijwel uitsluitend zachte GEDCOM-prior c.1418 ±10 jaar; geen onafhankelijk hard geboorteanker; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1418'
   last_mention: '1490'

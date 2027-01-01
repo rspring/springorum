@@ -14,6 +14,12 @@ estimated_generation:
   reference: reinhard_springorum_1593
   basis: Genoemd in Wattenscheider Kaland (via NAP 1965) als vrouw van Johann Schriver; waarschijnlijke maar onbewezen
     dochter van Johann der Ältere.
+estimated_birth:
+  earliest: 1456
+  latest: 1466
+  midpoint: 1461
+  basis: >-
+    A3: relatie-afgeleide werkhypothese uit vader 20–35 en moeder 20–45 jaar; geen eigen datumanker; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: null
   last_mention: null

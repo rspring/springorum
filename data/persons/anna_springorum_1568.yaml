@@ -14,6 +14,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: Zuster van Johann Springorum II, Gerhard en Agnes Springorum; dochter van Johann Springorum I (gen. ~-2) in tak bochum_early.
+estimated_birth:
+  earliest: 1528
+  latest: 1548
+  midpoint: 1538
+  basis: >-
+    A1: huwelijk/akte 1568 als volwassen actor (20–40 jaar); zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1568-01-14'
   last_mention: '1568-09-06'

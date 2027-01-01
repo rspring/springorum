@@ -12,6 +12,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: Geschat op basis van ouder dietrich_springorum_1441 (gen. ~-6) in tak bochum_early.
+estimated_birth:
+  earliest: 1429
+  latest: 1441
+  midpoint: 1435
+  basis: >-
+    A2/A4: kind in 1441 (0–20 jaar) plus zachte GEDCOM-prior c.1439 ±10 jaar; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1439'
   last_mention: '1441-02-14'

@@ -16,6 +16,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: "Stadssecretaris/notaris Bochum 1626–1636, gerichtsschrijver 1631, overleden 1636 aan de pest (Brinkmann p. 40). Volgens NAP 1965 broer van Reinhard (0), volgens website vader (-1); zie RB-001."
+estimated_birth:
+  earliest: 1576
+  latest: 1601
+  midpoint: 1589
+  basis: >-
+    A1: volwassene in 1621 (20–45 jaar), ambt 1626–1631 en overlijden 1636; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1621'
   last_mention: '1636'

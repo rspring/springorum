@@ -14,6 +14,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: Echtgenote van Johann Springorum I (burger 1534, † vóór mrt. 1565).
+estimated_birth:
+  earliest: 1497
+  latest: 1522
+  midpoint: 1510
+  basis: >-
+    A1: gezamenlijke akte 1542 als volwassen actor (20–45 jaar); vermelding in 1568 is als overledene; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1542-06-09'
   last_mention: '1568-01-14'

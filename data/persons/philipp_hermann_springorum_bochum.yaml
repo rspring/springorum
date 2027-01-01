@@ -14,6 +14,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: "Keizerlijk notaris, procurator en advocaat in Bochum; Neubürger 1650 (Darpe II-B p. 295), Gemeinheitsvertreter 1663/1666 (Darpe II-B p. 290), akten 1655–1666. Volgens NAP 1965 (p. 16, zonder voetnoot) zoon van Sibert."
+estimated_birth:
+  earliest: 1610
+  latest: 1630
+  midpoint: 1620
+  basis: >-
+    A1: Neubürger/ambt 1650 (20–40 jaar), met notariële akten tot 1666; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1650'
   last_mention: '1666-12-17'

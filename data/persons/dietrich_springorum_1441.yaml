@@ -14,6 +14,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: Actief in Bochum 1441–1461; vader van burgemeester Johann (1476). Geen bewezen ouders.
+estimated_birth:
+  earliest: 1396
+  latest: 1421
+  midpoint: 1409
+  basis: >-
+    A1: volwassen actor in 1441 (20–45 jaar), met latere akten 1454–1461; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1441-02-14'
   last_mention: '1461'

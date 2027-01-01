@@ -14,6 +14,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: Aangetrouwde partner (zwager) van Anna Springorum (gen. ~-1 t.o.v. Reinhard = 0); geen bloedverwant van Reinhard.
+estimated_birth:
+  earliest: 1528
+  latest: 1548
+  midpoint: 1538
+  basis: >-
+    A1: huwelijk/akte 1568 (20–40 jaar), met latere borgschappen; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1568-01-14'
   last_mention: '1604'

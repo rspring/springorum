@@ -13,6 +13,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: Burgemeester Bochum 1510, 1515, 1516; Werdener leenregister 1513/1518.
+estimated_birth:
+  earliest: 1470
+  latest: 1490
+  midpoint: 1480
+  basis: >-
+    A1: burgemeester in 1510 (20–40 jaar), met latere vermeldingen; datumconflict 1513/1518 blijft open; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1510'
   last_mention: '1518'

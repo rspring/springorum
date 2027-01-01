@@ -15,6 +15,12 @@ estimated_generation:
   reference: reinhard_springorum_1593
   basis: Minderjarig in 1565; stadsecretaris & gerechtsschrijver Bochum 1569–1607. Volgens NAP 1965 vader van
     zowel Sibert als Reinhard (-1).
+estimated_birth:
+  earliest: 1545
+  latest: 1549
+  midpoint: 1547
+  basis: >-
+    A2/A1: minderjarig in 1565 (0–20 jaar) en burger/ambt in 1569 (20–40 jaar); zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1565-03-20'
   last_mention: '1607'

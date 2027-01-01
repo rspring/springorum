@@ -18,6 +18,12 @@ estimated_generation:
   margin: 1
   reference: reinhard_springorum_1593
   basis: Broer van Johann Springorum II en Agnes Springorum; zoon van Johann Springorum I (gen. ~-2) in tak bochum_early.
+estimated_birth:
+  earliest: 1530
+  latest: 1550
+  midpoint: 1540
+  basis: >-
+    A1: burger in 1569/1570 (20–40 jaar), met bronvarianten en latere akten; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1568-01-14'
   last_mention: '1608'

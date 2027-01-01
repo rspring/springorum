@@ -8,6 +8,8 @@ Controleert:
    - Strikte scheiding van birth, baptism, death, burial in vital_events <-> events/*.yaml
    - Verplichte estimated_generation (± marge t.o.v. Reinhard = 0) voor losse naamdragers
      zonder bewezen ouderlijn naar het referentie-anker
+   - Optionele estimated_birth als werkhypothese, met integer-jaren en
+     earliest <= midpoint <= latest; nooit als echt birth/baptism-event
 2. Ontbrekende bronverwijzingen & integriteit:
    - Bestaan van elke source_id, person_id, event_id en claim_id
    - Bestaan van lokale bronbestanden (local_path, transcript_paths) op schijf
@@ -465,6 +467,54 @@ def validate_persons_and_chronology(
                         "Persoon heeft 'living: true', maar vital_events.death of vital_events.burial is ingevuld.",
                     )
                 )
+
+        # Optional estimated birth: a work hypothesis, never a vital event.
+        # Deliberately do not add this band to vital_bounds or chronology checks.
+        if "estimated_birth" in p:
+            estimated_birth = p.get("estimated_birth")
+            if not isinstance(estimated_birth, dict):
+                findings.append(
+                    Finding("ERROR", "schema", f"person:{pid}", "Veld 'estimated_birth' moet een object zijn.")
+                )
+            else:
+                year_values: dict[str, int] = {}
+                for field in ("earliest", "latest", "midpoint"):
+                    value = estimated_birth.get(field)
+                    if type(value) is not int:
+                        findings.append(
+                            Finding(
+                                "ERROR",
+                                "schema",
+                                f"person:{pid}",
+                                f"estimated_birth.{field} moet een geheel jaartal (int) zijn.",
+                            )
+                        )
+                    else:
+                        year_values[field] = value
+                if len(year_values) == 3:
+                    earliest = year_values["earliest"]
+                    latest = year_values["latest"]
+                    midpoint = year_values["midpoint"]
+                    if not earliest <= midpoint <= latest:
+                        findings.append(
+                            Finding(
+                                "ERROR",
+                                "chronology",
+                                f"person:{pid}",
+                                "estimated_birth moet voldoen aan earliest <= midpoint <= latest "
+                                f"(nu {earliest} <= {midpoint} <= {latest}).",
+                            )
+                        )
+                basis = estimated_birth.get("basis")
+                if not isinstance(basis, str) or not basis.strip():
+                    findings.append(
+                        Finding(
+                            "ERROR",
+                            "schema",
+                            f"person:{pid}",
+                            "estimated_birth.basis moet een niet-lege toelichting zijn.",
+                        )
+                    )
 
         # Generation & estimated_generation checks
         gen = p.get("generation")
