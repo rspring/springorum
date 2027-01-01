@@ -1,0 +1,22 @@
+id: evt_mention_johann_joseph_godfather_1778
+event_type: mention
+person_ids:
+- johann_joseph_springorum_1711
+date:
+  value: '1778-09-26'
+  precision: exact
+  date_end: null
+  raw_text: "Natus 23 et Baptizatus 26 Septembris Joannes Theodorus Josephus ... Patrini: Joannes Josephus Springorum et Anna Elisabeth Hennigfeldt"
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: hypothesis
+sources:
+- source_id: scan_getuige_anna_maria_johannes_josephus_1778
+  location: "KB001b_2, rechtsonder p. 85, invoer 23/26 sept. 1778"
+- source_id: scan_doop_franciscus_joseph_1780
+  location: "St. Lambertus Taufregister 1780, p. 3: Joseph Springorum custos als peter"
+notes: >-
+  De scan bewijst een patrinus Joannes Josephus Springorum op 26 september 1778.
+  Johann Joseph (1711) is de beste kandidaat vanwege de naam, plaats en zijn latere
+  vermelding als Joseph Springorum custos. De scan vermeldt echter geen custos of
+  ouders van de getuige en joannes_henricus_josephus_springorum_1753 blijft een
+  alternatief. Daarom hypothesis en niet proven_primary.

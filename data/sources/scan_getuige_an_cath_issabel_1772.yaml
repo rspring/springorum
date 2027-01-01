@@ -1,0 +1,24 @@
+id: scan_getuige_an_cath_issabel_1772
+title: "Doopregisterinvoeren An Cath Springorum en Issabel Springmüller, St. Lambertus Henrichenburg (1772)"
+author: Kath. Kirchengemeinde St. Lambertus Henrichenburg
+year: 1772
+source_type: primary
+archive: Matricula Online / St. Lambertus Henrichenburg
+signature: "KB001b_2, Taufregister p. 75, rechterpagina; jaar 1770 doorgehaald en 1772 overschreven"
+local_path: "resources/primary/dopen_en_getuigen/Doop-Getuige - Springmüller, Issabel (25-12-1770) & Springorum, An Cath (14-5-1770).jpeg"
+transcript_paths: []
+reliability_notes: >-
+  De linkerpagina is blanco; alle leesbare invoeren staan op rechterpagina p. 75.
+  In de jaarkop staat 1770 doorgehaald en daarna 1772 in blauw. Deze correctie en
+  de paginavolgorde p. 73 = 1770 en p. 76 = 1773 maken 1772 de best onderbouwde
+  lezing; het jaar 1770 uit de bestandsnaam wordt niet als gebeurtenisdatum gebruikt.
+  Op 14 mei staat 'nat: An: Cath:' met als tweede getuige 'et an: Cath: Springorum'.
+  De eerste getuige wordt als 'Bernd Alegardt' gelezen (spelling onzeker), dus niet
+  als een tweede Springorum. De identiteit van An Cath Springorum is niet eenduidig
+  en krijgt daarom geen person_id of afzonderlijk mention-event.
+  Op 25 december staat 'nat: Issabel: parent: gabriel Springmüller et an: Cath:
+  Elis:'. Er is geen afzonderlijke baptizat-datum uitgeschreven. De moeder wordt
+  niet zeker als Pils gelezen en wordt niet zonder bewijs aan Anna Catharina Pils
+  gekoppeld. Vergelijking met 'Elis:' op 29 juli 1773 bij ogenschijnlijk dezelfde
+  ouders laat zowel een dubbele registratie als twee verschillende kinderen toe;
+  daarom worden geen persoons- of geboorteevents voor Issabel/Elis aangemaakt.

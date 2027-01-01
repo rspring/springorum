@@ -1,0 +1,20 @@
+id: evt_mention_maria_gertrud_postkemper_1777
+event_type: mention
+person_ids:
+- maria_gertrud_postkemper_1754
+date:
+  value: '1777-12-10'
+  precision: exact
+  date_end: null
+  raw_text: "Natus 9 Decembris et Baptizatus 10 Decemb. Joannes Henricus ... Patrini: Joannes Henricus Springorum et Maria Gertrudis Postkämper"
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
+sources:
+- source_id: scan_getuige_maria_catharina_johannes_henricus_1777
+  location: "KB001b_2, linkerpagina tegenover p. 84, laatste invoer; doop 10 dec. 1777"
+notes: >-
+  Primaire mention van Maria Gertrudis Postkämper als meter op 10 december 1777.
+  Haar exacte naam en het bestaande persoonsrecord maken deze mention afzonderlijk
+  vastlegbaar. De identificatie van de mannelijke mede-getuige Joannes Henricus
+  Springorum blijft afzonderlijk hypothesis; deze mention bewijst geen huwelijk
+  of verlovingsstatus in 1777.

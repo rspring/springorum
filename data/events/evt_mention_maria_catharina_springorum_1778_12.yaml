@@ -1,0 +1,24 @@
+id: evt_mention_maria_catharina_springorum_1778_12
+event_type: mention
+person_ids:
+- anna_maria_catharina_springorum_1756
+date:
+  value: '1778-12-12'
+  precision: exact
+  date_end: null
+  raw_text: "Nata 9na baptizata 12ma Decemb. Maria Catharina ... Patrini: johannes Peter döttelbeck et Maria Catharina Springorum"
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
+sources:
+- source_id: scan_getuige_maria_catharina_1778
+  location: "KB001b_2, linkerpagina tegenover p. 86, tweede invoer; geboorte 9 dec., doop 12 dec. 1778"
+- source_id: scan_doop_theodor_henrig_1782
+  location: "St. Lambertus, p. 8, 15 aug. 1782: Gregor Keienhöster en Maria Cath. Springorum als ouders"
+- source_id: scan_overlijden_gregorius_1821_anna_maria_catharina_1822
+  location: "Sterberegister 1822 No. 15: Maria Catharina Keienhösters, nata Springorum, 66 jaar"
+notes: >-
+  De bestandsnaam 22 december is onjuist; de primaire invoer geeft geboorte op
+  9 december en doop op 12 december 1778. De meter wordt net als in juni 1777
+  geïdentificeerd met anna_maria_catharina_springorum_1756 via de primaire keten
+  met Gregor Keienhöster in 1782 en haar overlijdensnaam in 1822. Deze bronnen
+  bewijzen geen huwelijksvoltrekking en de partnerrelatie blijft secondary_only.

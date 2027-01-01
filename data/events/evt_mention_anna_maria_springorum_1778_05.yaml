@@ -1,0 +1,22 @@
+id: evt_mention_anna_maria_springorum_1778_05
+event_type: mention
+person_ids:
+- anna_maria_strotmans_1717
+date:
+  value: '1778-05-03'
+  precision: exact
+  date_end: null
+  raw_text: "Natus 3 et Baptizatus 3 Maji Joannes Henricus Wilhelmus ... Patrini: Henricus Wilhelmus Kuypers et Anna Maria Springorum"
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: hypothesis
+sources:
+- source_id: scan_getuige_anna_maria_johannes_josephus_1778
+  location: "KB001b_2, linkerpagina, invoer 3 mei 1778"
+- source_id: scan_begraven_anna_maria_strotmans_1793
+  location: "St. Lambertus Sterberegister 1793: Anna Maria Strotmans dicta Springorums"
+notes: >-
+  De primaire scan bewijst een meter Anna Maria Springorum op 3 mei 1778, niet op
+  de bestandsnaamdatum 4/5 mei. Anna Maria Strotmans is de voorkeurskandidaat vanwege
+  haar latere naam 'dicta Springorums' en de familiecontext, maar Anna Maria
+  Catharina Springorum (1756) kan eveneens als Anna Maria zijn afgekort. De
+  person_id-koppeling blijft daarom hypothesis en er wordt geen merge doorgevoerd.

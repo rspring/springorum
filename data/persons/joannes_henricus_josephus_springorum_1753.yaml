@@ -72,9 +72,16 @@ sources:
   location: St. Lambertus Trauregister 1779, pag. 8 (1e huw. 23 nov. 1779; ook getuige 27 okt. 1781 pag. 9)
 - source_id: scan_huwelijk_joannes_henricus_springmuller_1791
   location: St. Lambertus Trauregister 1791, pag. 16 (2e huw. 4 feb. 1791; ook getuige 29 jan. 1791)
+- source_id: scan_getuige_maria_catharina_johannes_henricus_1777
+  location: "HYPOTHESE — Joannes Henricus Springorum als patrinus op 10 dec. 1777, samen met Maria Gertrudis Postkämper"
 notes: 'Geboren 8 nov. en gedoopt 12 nov. 1753 te Henrichenburg (primair bewezen). Volgens Höfken I (PDF 39 / p.
   26) volgde hij na 1795 zijn vader Joseph op als koster en onderwijzer te Henrichenburg en huwde Angela Springmühle
   uit de Bauerschaft Becklem. Overige data uit GEDCOM (@I0046@) / springorum.nl; primaire verificatie huwelijken
   en overlijden nog vereist (zie RB-016). RB-016 Batch 2: beide huwelijken (23 nov. 1779 met Maria Gertrud Postkemper
   en 4 feb. 1791 met Angela Springmüller) en alle 9 kinderen (1780–1800, incl. nieuw gevonden zoon Henricus 16 feb.
-  1800) zijn nu primair geverifieerd via de St. Lambertus-registers.'
+  1800) zijn nu primair geverifieerd via de St. Lambertus-registers. De mention als
+  Joannes Henricus Springorum op 10 december 1777 is slechts hypothesis aan hem
+  gekoppeld: de mede-getuige Maria Gertrudis Postkämper is zijn latere echtgenote,
+  maar de scan vermeldt geen Josephus, leeftijd of ouders van de getuige en sluit
+  oudere naamgenoten niet uit. Er wordt geen huwelijks- of verlovingsstatus in 1777
+  afgeleid.'

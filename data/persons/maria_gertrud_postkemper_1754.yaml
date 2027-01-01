@@ -4,6 +4,7 @@ names:
   surname: Postkemper
   variants:
   - Maria Gertrud Springorum
+  - Maria Gertrudis Postkämper
 sex: female
 branch: henrichenburg_nl
 generation: null
@@ -14,7 +15,7 @@ estimated_generation:
   basis: Aangetrouwde partner van Joannes Henricus Josephus Springorum (generatie ~4 ±1 in tak henrichenburg_nl);
     geen bloedverwant van Reinhard (0).
 active_period:
-  first_mention: '1779-11-23'
+  first_mention: '1777-12-10'
   last_mention: '1790-04-18'
 vital_events:
   birth: null
@@ -40,6 +41,12 @@ sources:
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
 - source_id: scan_huwelijk_joannes_henricus_postkemper_1779
   location: St. Lambertus Trauregister 1779, pag. 8 (filiam Jois Postkemper et Mariae Geilmans)
-notes: 'Primair geverifieerd via huwelijksakte St. Lambertus Henrichenburg (23 nov. 1779, pag. 8): dochter van Joannes
-  Postkemper en Maria Geilmans; moeder van 4 primair geverifieerde kinderen (1780–1788). Overlijden (18 apr. 1790)
-  nog primair te verifiëren.'
+- source_id: scan_getuige_maria_catharina_johannes_henricus_1777
+  location: "KB001b_2, tegenover p. 84, meter Maria Gertrudis Postkämper bij doop 10 dec. 1777"
+notes: >-
+  Primair geverifieerd via huwelijksakte St. Lambertus Henrichenburg (23 nov. 1779,
+  pag. 8): dochter van Joannes Postkemper en Maria Geilmans; moeder van 4 primair
+  geverifieerde kinderen (1780–1788). Overlijden (18 apr. 1790) nog primair te
+  verifiëren. Zij is ook primair vermeld als meter Maria Gertrudis Postkämper op
+  10 december 1777. Die eerdere mention bewijst geen huwelijk of verlovingsstatus;
+  de identificatie van de mannelijke mede-getuige blijft hypothesis.

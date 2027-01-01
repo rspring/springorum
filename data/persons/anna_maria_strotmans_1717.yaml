@@ -43,5 +43,13 @@ sources:
   location: St. Lambertus Taufregister 1782, pag. 8 (meter Anna Maria Springorum 25 okt. 1782)
 - source_id: scan_huwelijk_joannes_henricus_springmuller_1791
   location: St. Lambertus Trauregister 1791, pag. 16 (moeder bruidegom Annae Mariae Strotmans)
-notes: Overgenomen uit GEDCOM (@I0024@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
-  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: scan_getuige_anna_maria_johannes_josephus_1778
+  location: "HYPOTHESE — meter Anna Maria Springorum bij doop 3 mei 1778; dochter Anna Maria Catharina (1756) is alternatief"
+notes: >-
+  Overgenomen uit GEDCOM (@I0024@) en website-inventarisatie voor de tak
+  henrichenburg_nl. Primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016). De meter Anna Maria Springorum van 3 mei 1778 is
+  als hypothesis aan haar gekoppeld vanwege haar latere naam 'dicta Springorums'
+  en de familiecontext. Anna Maria Catharina Springorum (1756) blijft een reëel
+  alternatief; er is geen merge doorgevoerd en de active_period is niet gewijzigd
+  op deze hypothese.

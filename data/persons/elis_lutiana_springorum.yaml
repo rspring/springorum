@@ -1,0 +1,32 @@
+id: elis_lutiana_springorum
+names:
+  given: Elis Lutiana
+  surname: Springorum
+  variants:
+  - Lutiana Springorum
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 4
+  margin: 2
+  reference: reinhard_springorum_1593
+  basis: "Doopmeter in Henrichenburg in 1773; losse naamdrager zonder bewezen ouderlijn of bloedverwantschap. De generatie is uitsluitend chronologisch geschat."
+active_period:
+  first_mention: '1773-02-24'
+  last_mention: '1773-02-24'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses: []
+sources:
+- source_id: scan_getuige_elis_lutiana_1773
+  location: "KB001b_2, p. 76, 24 feb. 1773: 'Elis: Lutiana Springorum' als meter"
+notes: >-
+  Uitsluitend primair vermeld als meter in de doopregisterinvoer van 24 februari
+  1773. De letterlijke naamvorm is 'Elis: Lutiana Springorum'. Dit is geen geboorte-
+  of doopinschrijving van haarzelf en er is geen bewezen familierelatie met een
+  bestaand Springorum-record.

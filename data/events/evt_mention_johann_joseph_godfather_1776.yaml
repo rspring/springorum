@@ -1,0 +1,22 @@
+id: evt_mention_johann_joseph_godfather_1776
+event_type: mention
+person_ids:
+- johann_joseph_springorum_1711
+date:
+  value: '1776-01-22'
+  precision: exact
+  date_end: null
+  raw_text: "Natus Joan Joseph 19 January / Baptiz: 22 ... patrini Joan Joseph Springorum"
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: hypothesis
+sources:
+- source_id: scan_getuige_johann_joseph_1776
+  location: "KB001b_2, linkerpagina tegenover p. 80, eerste invoer; doop 22 jan. 1776"
+- source_id: scan_getuige_johann_joseph_1739
+  location: "St. Lambertus Henrichenburg, p. 16–17, 5 feb. 1739: zelfde naam en getuigerole"
+notes: >-
+  De primaire scan bewijst een patrinus Joan Joseph Springorum op 22 januari 1776;
+  19 januari is de geboorte van het kind. De toewijzing aan johann_joseph_springorum_1711
+  is een hypothese op basis van naam, plaats, chronologie en de eerdere mention uit
+  1739. De scan noemt geen custos of ouders van de getuige en sluit de zoon
+  joannes_henricus_josephus_springorum_1753 niet uit. Daarom niet proven_primary.

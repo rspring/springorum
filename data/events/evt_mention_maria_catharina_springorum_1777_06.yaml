@@ -1,0 +1,26 @@
+id: evt_mention_maria_catharina_springorum_1777_06
+event_type: mention
+person_ids:
+- anna_maria_catharina_springorum_1756
+date:
+  value: '1777-06-14'
+  precision: exact
+  date_end: null
+  raw_text: "Nata 13 Junii et Baptizata 14 Junii Maria Catharina ... Patrini: Jan Henrich Welles Kemp et Maria Catharina Springorum"
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
+sources:
+- source_id: scan_getuige_maria_catharina_johannes_henricus_1777
+  location: "KB001b_2, linkerpagina tegenover p. 84, eerste invoer; geboorte 13 juni, doop 14 juni 1777"
+- source_id: scan_doop_theodor_henrig_1782
+  location: "St. Lambertus, p. 8, 15 aug. 1782: Gregor Keienhöster en Maria Cath. Springorum als ouders"
+- source_id: scan_overlijden_gregorius_1821_anna_maria_catharina_1822
+  location: "Sterberegister 1822 No. 15: Maria Catharina Keienhösters, nata Springorum, 66 jaar"
+notes: >-
+  De meter wordt geïdentificeerd met anna_maria_catharina_springorum_1756 door de
+  combinatie van deze primaire mention, de primaire oudervermelding met Gregor
+  Keienhöster in 1782 en de primaire overlijdensnaam 'Maria Catharina Keienhösters,
+  nata Springorum' in 1822. Haar partnerrelatie wordt niet op grond van deze
+  doopinschrijvingen gepromoveerd. De doopdatum wordt als 14 juni gelezen; 15 juni
+  is een minder waarschijnlijke alternatieve lezing. Het teken voor de geboorte
+  13 juni wordt niet als bewezen correctie van een 8 behandeld.

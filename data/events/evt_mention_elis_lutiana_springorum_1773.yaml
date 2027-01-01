@@ -1,0 +1,19 @@
+id: evt_mention_elis_lutiana_springorum_1773
+event_type: mention
+person_ids:
+- elis_lutiana_springorum
+date:
+  value: '1773-02-24'
+  precision: exact
+  date_end: null
+  raw_text: "24. febr: nat: georg H: [achternaam onleesbaar] ... patr: georg Hen: [onzeker] et Elis: Lutiana Springorum"
+place: Henrichenburg (St. Lambertus), Vest Recklinghausen, Deutschland
+status: proven_primary
+sources:
+- source_id: scan_getuige_elis_lutiana_1773
+  location: "KB001b_2, p. 76, rechterpagina, invoer 24 feb. 1773"
+notes: >-
+  Primaire vermelding van Elis Lutiana Springorum als meter. De datum is die van
+  de registerinvoer en de expliciet genoemde geboorte van het kind; er is geen
+  afzonderlijke baptizat-datum uitgeschreven. Dit event documenteert uitsluitend
+  haar getuigerole en niet een eigen geboorte of doop.

@@ -73,8 +73,18 @@ sources:
   location: St. Lambertus Trauregister 1779, pag. 8 (vader bruidegom 23 nov. 1779)
 - source_id: scan_doop_franciscus_joseph_1780
   location: St. Lambertus Taufregister 1780, pag. 3 (peter Joseph Springorum custos 19 aug. 1780)
+- source_id: scan_getuige_johann_joseph_1776
+  location: "HYPOTHESE — patrinus Joan Joseph Springorum bij doop 22 jan. 1776; geen custos of ouders van de getuige"
+- source_id: scan_getuige_anna_maria_johannes_josephus_1778
+  location: "HYPOTHESE — patrinus Joannes Josephus Springorum bij doop 26 sept. 1778; zoon niet uitgesloten"
 - source_id: scan_huwelijk_joannes_henricus_springmuller_1791
   location: St. Lambertus Trauregister 1791, pag. 16 (vader bruidegom 4 feb. 1791)
-notes: Katholieke koster (custos) en onderwijzer in Henrichenburg (opvolger van zijn vader). 23 september 1795 is
-  strikt de begrafenisdatum; het geboortejaar ca. 1711 is berekend uit de leeftijdsopgave 'ætatis 84 annorum' op
-  pag. 21 (kerkboeken Henrichenburg beginnen pas eind 1725).
+notes: >-
+  Katholieke koster (custos) en onderwijzer in Henrichenburg (opvolger van zijn
+  vader). 23 september 1795 is strikt de begrafenisdatum; het geboortejaar ca. 1711
+  is berekend uit de leeftijdsopgave 'ætatis 84 annorum' op pag. 21 (kerkboeken
+  Henrichenburg beginnen pas eind 1725). De mentions als Joan/Joannes Josephus
+  Springorum op 22 januari 1776 en 26 september 1778 zijn als hypothesis aan hem
+  gekoppeld. Beide scans noemen geen custos of ouders van de getuige en sluiten
+  zijn zoon Joannes Henricus Josephus (1753) niet uit; zijn active_period is daarom
+  niet op deze hypothesen gebaseerd.

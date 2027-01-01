@@ -4,6 +4,8 @@ names:
   surname: Springorum
   variants:
   - Ahausen gnt Keienhoester onbekend
+  - Maria Catharina Springorum
+  - Maria Catharina Keienhösters nata Springorum
 sex: female
 branch: henrichenburg_nl
 generation: null
@@ -50,9 +52,23 @@ sources:
   location: Sterberegister Anno 1822 No. 15 (5/8 mei 1822)
 - source_id: scan_doop_anna_maria_catharina_1756
   location: KB001b_2, p. 53 (9/13 apr. 1756)
+- source_id: scan_doop_theodor_henrig_1782
+  location: "St. Lambertus, p. 8, 15 aug. 1782: Gregor Keienhöster en Maria Cath. Springorum als ouders (identificatie)"
+- source_id: scan_getuige_maria_catharina_johannes_henricus_1777
+  location: "KB001b_2, tegenover p. 84, meter bij doop 14 juni 1777"
+- source_id: scan_getuige_maria_catharina_1778
+  location: "KB001b_2, tegenover p. 86, meter bij doop 12 dec. 1778"
 - source_id: gedcom_springorum_2026
   location: INDI @I0047@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0047@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
-  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+notes: >-
+  Overgenomen uit GEDCOM (@I0047@) en website-inventarisatie voor de tak
+  henrichenburg_nl. Primaire verificatie via OpenArchieven en/of Stadsarchief
+  Amsterdam volgt (zie RB-016). Zij is primair vermeld als meter Maria Catharina
+  Springorum op 14 juni 1777 en 12 december 1778. De identificatie steunt op de
+  primaire oudervermelding met Gregor Keienhöster in 1782 en de overlijdensnaam
+  'Maria Catharina Keienhösters, nata Springorum' in 1822. Haar partnerrelatie
+  blijft secondary_only: deze doopinschrijvingen bewijzen geen huwelijksvoltrekking.
+  De afzonderlijke meter Anna Maria Springorum van 3 mei 1778 is niet aan haar of
+  haar moeder toegewezen.
