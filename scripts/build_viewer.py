@@ -300,6 +300,8 @@ def build_payload(
             eid = ve.get(vk)
             vital_resolved[vk] = events.get(eid) if eid else None
 
+        is_living = p.get("living") is True
+
         # Short lifespan label using standard genealogical symbols (* birth, ~ baptism, † death, □ burial)
         start_lbl = None
         if vital_resolved["birth"]:
@@ -319,13 +321,13 @@ def build_payload(
         if start_lbl and end_lbl:
             date_summary = f"{start_lbl} – {end_lbl}"
         elif start_lbl:
-            date_summary = start_lbl
+            date_summary = start_lbl if is_living else f"{start_lbl} – † ?"
         elif end_lbl:
-            date_summary = end_lbl
+            date_summary = f"* ? – {end_lbl}"
         elif first_year and last_year and first_year != last_year:
-            date_summary = f"vermeld {first_year}–{last_year}"
+            date_summary = f"vermeld: {first_year}–{last_year}"
         elif first_year or last_year:
-            date_summary = f"vermeld {first_year or last_year}"
+            date_summary = f"vermeld: {first_year or last_year}"
         else:
             date_summary = "datering onbekend"
 
@@ -412,7 +414,6 @@ def build_payload(
 
         birth_sort_key = compute_birth_sort_key(pid, p, vital_resolved, other_events)
 
-        is_living = p.get("living") is True
         is_anonymized = is_living and anonymize_living and not include_living
 
         if is_anonymized:
@@ -1242,6 +1243,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .node-group.is-highlighted .node-dates {
     fill: #ccfbf1;
   }
+  .node-group.is-highlighted .node-dates-unknown {
+    fill: #5eead4;
+    opacity: 0.78;
+  }
   .node-group.is-highlighted .node-meta-tag {
     fill: #99f6e4;
   }
@@ -1270,6 +1275,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .node-dates {
     font-size: 9.8px;
     fill: #475569;
+  }
+  .node-dates-unknown {
+    fill: #94a3b8;
   }
   .node-meta-tag {
     font-size: 8.8px;
@@ -1604,6 +1612,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .tree-name { font-size: 12px; font-weight: 700; color: var(--text); }
   .tree-anchor-star { color: var(--teal); font-weight: 800; }
   .tree-dates { font-size: 11px; color: var(--text-muted); }
+  .date-unknown { color: #94a3b8; }
   .tree-gen {
     font-size: 9.5px;
     font-family: var(--font-mono);
@@ -2737,10 +2746,49 @@ function wrapCardNameFull(str, maxLine = 26) {
 function splitCardDatesNoTruncate(rawDates) {
   const s = (rawDates || "").trim();
   if (!s) return [];
-  if (s.includes(" – ") && s.length > 24) {
-    return s.split(" – ");
+  if (s.startsWith("* ? – ")) {
+    return [
+      { text: "* ?", unknown: true },
+      { text: s.slice(6), unknown: false },
+    ];
   }
-  return [s];
+  if (s.endsWith(" – † ?")) {
+    return [
+      { text: s.slice(0, -6), unknown: false },
+      { text: "† ?", unknown: true },
+    ];
+  }
+  if (s.startsWith("vermeld:")) {
+    return [
+      { text: "* ?  † ?", unknown: true },
+      { text: s, unknown: false },
+    ];
+  }
+  if (s === "datering onbekend") {
+    return [
+      { text: "* ?  † ?", unknown: true },
+      { text: s, unknown: true },
+    ];
+  }
+  if (s.includes(" – ") && s.length > 24) {
+    return s.split(" – ").map(t => ({ text: t, unknown: false }));
+  }
+  return [{ text: s, unknown: false }];
+}
+
+function formatDateSummaryHtml(rawDates) {
+  const s = (rawDates || "").trim();
+  if (!s) return "";
+  if (s.startsWith("* ? – ")) {
+    return `<span class="date-unknown">* ?</span> – ${escapeHtml(s.slice(6))}`;
+  }
+  if (s.endsWith(" – † ?")) {
+    return `${escapeHtml(s.slice(0, -6))} – <span class="date-unknown">† ?</span>`;
+  }
+  if (s === "datering onbekend") {
+    return `<span class="date-unknown">${escapeHtml(s)}</span>`;
+  }
+  return escapeHtml(s);
 }
 
 function formatEventDateFull(ev) {
@@ -3466,7 +3514,10 @@ function renderSvgLayout(layout) {
     });
 
     const statusText = (STATUS_META[p.evidence_status] || {}).label || p.evidence_status;
-    g.appendChild(svgEl("title", {}, `${p.full_name || p.display_name}\n${p.date_summary} · ${p.gen_label}\nBewijsniveau: ${statusText}\n(* geboren · ~ gedoopt · † overleden · □ begraven)`));
+    const tooltipDates = (p.date_summary && (p.date_summary.startsWith("vermeld:") || p.date_summary === "datering onbekend"))
+      ? `* ? · † ? (${p.date_summary})`
+      : p.date_summary;
+    g.appendChild(svgEl("title", {}, `${p.full_name || p.display_name}\n${tooltipDates} · ${p.gen_label}\nBewijsniveau: ${statusText}\n(* geboren · ~ gedoopt · † overleden · □ begraven · ? onbekend)`));
 
     g.appendChild(svgEl("rect", {
       class: "node-card",
@@ -3502,23 +3553,24 @@ function renderSvgLayout(layout) {
     const wrapped = wrapCardNameFull(p.display_name, sexMeta.sym ? 26 : 28);
     const nameCls = wrapped.size === "xs" ? "node-name-xs" : (wrapped.size === "sm" ? "node-name-sm" : "node-name");
     const dateLines = splitCardDatesNoTruncate(p.date_summary);
+    const dateCls = dl => dl.unknown ? "node-dates node-dates-unknown" : "node-dates";
 
     if (wrapped.lines.length === 1 && dateLines.length <= 1) {
       appendCardNameLine(detailG, nameCls, textX, 24, wrapped.lines[0], sexMeta);
-      if (dateLines[0]) detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 42 }, dateLines[0]));
+      if (dateLines[0]) detailG.appendChild(svgEl("text", { class: dateCls(dateLines[0]), x: textX, y: 42 }, dateLines[0].text));
     } else if (wrapped.lines.length === 1 && dateLines.length > 1) {
       appendCardNameLine(detailG, nameCls, textX, 19, wrapped.lines[0], sexMeta);
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 35 }, dateLines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 48 }, dateLines[1]));
+      detailG.appendChild(svgEl("text", { class: dateCls(dateLines[0]), x: textX, y: 35 }, dateLines[0].text));
+      detailG.appendChild(svgEl("text", { class: dateCls(dateLines[1]), x: textX, y: 48 }, dateLines[1].text));
     } else if (wrapped.lines.length > 1 && dateLines.length <= 1) {
       appendCardNameLine(detailG, nameCls, textX, 18, wrapped.lines[0], sexMeta);
       detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 31 }, wrapped.lines[1]));
-      if (dateLines[0]) detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 48 }, dateLines[0]));
+      if (dateLines[0]) detailG.appendChild(svgEl("text", { class: dateCls(dateLines[0]), x: textX, y: 48 }, dateLines[0].text));
     } else {
       appendCardNameLine(detailG, nameCls, textX, 16, wrapped.lines[0], sexMeta);
       detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 28 }, wrapped.lines[1]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 43 }, dateLines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 55 }, dateLines[1]));
+      detailG.appendChild(svgEl("text", { class: dateCls(dateLines[0]), x: textX, y: 43 }, dateLines[0].text));
+      detailG.appendChild(svgEl("text", { class: dateCls(dateLines[1]), x: textX, y: 55 }, dateLines[1].text));
     }
 
     // Subtle right-aligned tag at bottom right (★ Gen. 0 or Partner)
@@ -3788,8 +3840,10 @@ function renderListView() {
 
       const datesEl = document.createElement("span");
       datesEl.className = "tree-dates";
-      datesEl.title = "* geboren · ~ gedoopt · † overleden · □ begraven";
-      datesEl.textContent = p.date_summary;
+      datesEl.title = (p.date_summary && (p.date_summary.startsWith("vermeld:") || p.date_summary === "datering onbekend"))
+        ? `* ? · † ? (${p.date_summary}) — * geboren · ~ gedoopt · † overleden · □ begraven · ? onbekend`
+        : "* geboren · ~ gedoopt · † overleden · □ begraven · ? onbekend";
+      datesEl.innerHTML = formatDateSummaryHtml(p.date_summary);
       row.appendChild(datesEl);
 
       const genEl = document.createElement("span");
@@ -4071,7 +4125,7 @@ function buildFamilyTabHtml(p) {
         <div class="fam-info">
           <div class="fam-role">${roleLbl}</div>
           <div class="fam-name">${sexBadgeHtml(parObj.sex)}${escapeHtml(parObj.display_name)}</div>
-          <div class="fam-sub" title="* geboren · ~ gedoopt · † overleden · □ begraven">${escapeHtml(parObj.date_summary)}</div>
+          <div class="fam-sub" title="* geboren · ~ gedoopt · † overleden · □ begraven · ? onbekend">${formatDateSummaryHtml(parObj.date_summary)}</div>
         </div>
         ${statusBadge(par.status, true)}
       </button>
@@ -4126,7 +4180,7 @@ function buildFamilyTabHtml(p) {
       <button class="fam-card" style="border-left-color:${col};" data-jump="${escapeHtml(ch.id)}">
         <div class="fam-info">
           <div class="fam-name">${sexBadgeHtml(ch.sex)}${escapeHtml(ch.display_name)}</div>
-          <div class="fam-sub" title="* geboren · ~ gedoopt · † overleden · □ begraven">${escapeHtml(ch.date_summary)}</div>
+          <div class="fam-sub" title="* geboren · ~ gedoopt · † overleden · □ begraven · ? onbekend">${formatDateSummaryHtml(ch.date_summary)}</div>
         </div>
         ${statusBadge(e.status, true)}
       </button>
