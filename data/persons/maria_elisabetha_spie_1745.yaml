@@ -4,6 +4,7 @@ names:
   surname: Spieß
   variants:
   - Maria Elisabetha Springorum
+  - Maria Elisabeth Spiess
 sex: female
 branch: henrichenburg_nl
 generation: null
@@ -31,10 +32,15 @@ spouses:
     location: FAM @F0338@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: hoefken_1932_vol1
+    location: PDF 39 / p. 26 (huwelijk 1777 te Gemarke)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0721@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0721@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26 ('die reformierte Maria Elisabeth Spiess in Gemarke')
+notes: Overgenomen uit GEDCOM (@I0721@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken I
+  (PDF 39 / p. 26) gereformeerd en in 1777 te Gemarke gehuwd met Hermann Springorum. Primaire verificatie nog vereist
+  (zie RB-016).

@@ -2,7 +2,8 @@ id: theodorus_henricus_springorum_1793
 names:
   given: Theodorus Henricus
   surname: Springorum
-  variants: []
+  variants:
+  - Heinrich Springorum
 sex: male
 branch: henrichenburg_nl
 generation: null
@@ -30,6 +31,8 @@ parents:
     location: FAM @F0037@ / INDI @I0100@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: hoefken_1932_vol1
+    location: PDF 39 / p. 26 (zoon van onderwijzer/koster Heinrich Springorum)
 - person_id: angela_springmuller_1768
   role: mother
   status: secondary_only
@@ -48,10 +51,16 @@ spouses:
     location: FAM @F0402@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: hoefken_1932_vol1
+    location: PDF 39 / p. 26 (gehuwd 13 mei 1822)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0100@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0100@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26 ('Heinrich, geb. 29.1.179[3] in Henrichenburg', Schreiner in Gemarke, † 31 juli 1849 Barmen, ∞ 13 mei 1822)
+notes: Overgenomen uit GEDCOM (@I0100@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken I
+  (PDF 39 / p. 26) trok hij naar Gemarke, oefende daar het meubelmakers-/schrijnwerkersambacht (Schreinerhandwerk)
+  uit, huwde op 13 mei 1822 Anna Maria Regina Kebbe en overleed op 31 juli 1849 in Barmen. Primaire verificatie nog
+  vereist (zie RB-016).

@@ -7,12 +7,14 @@ date:
   precision: exact
   date_end: null
   raw_text: 6 AUG 1856
-place: null
+place: Barmen
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0970@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0970@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26 ('gestorben in Barmen 6.8.1856')
+notes: Overgenomen uit GEDCOM (INDI @I0970@) / springorum.nl; sterfdatum 6 aug. 1856 en plaats Barmen bevestigd door
+  Höfken I (PDF 39 / p. 26). Primaire verificatie nog vereist.

@@ -1,0 +1,17 @@
+id: evt_mention_philipp_hermann_notary_1664_1666
+event_type: mention
+person_ids:
+- philipp_hermann_springorum_bochum
+date:
+  value: '1664-05-02'
+  precision: between
+  date_end: '1666-12-17'
+  raw_text: 2. Mai 1664 (Weitmar) & 17. Dezember 1666 (Eickel)
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 34 / p. 21 (citeert Jahrb. d. Ver. f. d. Evang. Kirchengesch. Westfalens 16 [1914/15], p. 309)
+notes: "Twee originele notariële akten van Philipp Hermann Springorum in de kerkelijke vermogensstrijd: op 2 mei 1664
+  oorkondde hij voor de lutherse gemeente Weitmar een protestschrift, en op 17 dec. 1666 betekende hij als notaris
+  de 'Protestatio Catholicorum der Capellen zu Eickel' aan de lutheranen in Eickel."

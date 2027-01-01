@@ -1,0 +1,20 @@
+id: evt_office_philipp_hermann_1650_1666
+event_type: office
+person_ids:
+- philipp_hermann_springorum_bochum
+date:
+  value: '1650'
+  precision: between
+  date_end: '1666'
+  raw_text: Neubürger 1650; Stadtrechnungen 1658–1660; Gemeinheitsvertreter 1663 & 1666; Kaminsteuerliste 1664
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 34 / p. 21 (citeert Darpe pp. 275, 290; StA Bochum Akten 11,5–7; Schulte 1925 p. 11)
+- source_id: darpe_2b_bochum
+  location: PDF 69 / p. 290 (Gemeinheits-Vertreter 1663/1666) en PDF 74 / p. 295 (Neubürger 1650)
+notes: Keizerlijk notaris en procurator Philipp Hermann Springorum werd in 1650 burger van Bochum, behoorde in 1663
+  en 1666 tot de acht Gemeinheitsvertreter (stadsverordenden), wordt in de stadsrekeningen van 1658–1660 genoemd
+  (o.a. inkwartiering 4 soldaten op 23 mrt. 1658) en bezat volgens de Kaminsteuerliste van 1664 het oude familiegoed
+  aan de Brückstraße met twee schoorstenen ('zwei ausgehende Feuerstätten').

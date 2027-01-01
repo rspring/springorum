@@ -53,6 +53,8 @@ spouses:
     location: FAM @F0037@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: hoefken_1932_vol1
+    location: PDF 39 / p. 26 ('Angela Springmühle von dem gleichnamigen Bauernhofe in der Bauerschaft Becklem')
 sources:
 - source_id: scan_doop_joannes_henricus_josephus_1753
   location: KB001b_2, p. 45 (8/12 nov. 1753)
@@ -60,5 +62,9 @@ sources:
   location: INDI @I0046@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0046@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
-  via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: hoefken_1932_vol1
+  location: "PDF 39 / p. 26 (fn. 3: StA Düsseldorf Essen, Akten geistl. Sachen 68 1/2, 1791–1805)"
+notes: Geboren 8 nov. en gedoopt 12 nov. 1753 te Henrichenburg (primair bewezen). Volgens Höfken I (PDF 39 / p. 26)
+  volgde hij na 1795 zijn vader Joseph op als koster en onderwijzer te Henrichenburg en huwde Angela Springmühle uit
+  de Bauerschaft Becklem. Overige data uit GEDCOM (@I0046@) / springorum.nl; primaire verificatie huwelijken en
+  overlijden nog vereist (zie RB-016).

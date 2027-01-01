@@ -8,12 +8,14 @@ date:
   precision: exact
   date_end: null
   raw_text: 16 NOV 1777
-place: null
+place: Gemarke
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0338@ (MARRIAGE)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (FAM @F0338@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26 (huwelijk 1777 met gereformeerde Maria Elisabeth Spiess in Gemarke)
+notes: Overgenomen uit GEDCOM (FAM @F0338@) / springorum.nl; huwelijksjaar 1777, plaats Gemarke en gereformeerde
+  confessie van bruid Maria Elisabeth Spiess bevestigd door Höfken I (PDF 39 / p. 26). Primaire verificatie nog vereist.

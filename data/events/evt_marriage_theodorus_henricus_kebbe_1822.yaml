@@ -1,0 +1,17 @@
+id: evt_marriage_theodorus_henricus_kebbe_1822
+event_type: marriage
+person_ids:
+- theodorus_henricus_springorum_1793
+- anna_maria_regina_kebbe_1795
+date:
+  value: '1822-05-13'
+  precision: exact
+  date_end: null
+  raw_text: Verheiratet war er seit dem 13. Mai 1822 mit Anna Maria Regina Kebbe
+place: null
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26
+notes: Volgens Höfken I (p. 26 / PDF 39) gehuwd op 13 mei 1822; exacte trouwplaats (Gemarke/Wupperfeld/Barmen) niet
+  expliciet in de tekst genoemd. Primaire verificatie via kerkboek/burgerlijke stand Barmen nog vereist.

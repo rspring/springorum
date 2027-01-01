@@ -30,10 +30,15 @@ spouses:
     location: FAM @F0402@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: hoefken_1932_vol1
+    location: PDF 39 / p. 26 (gehuwd 13 mei 1822)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0970@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0970@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26 (geb. Wupperfeld 26 sept. 1795, † Barmen 6 aug. 1856, ∞ 13 mei 1822)
+notes: Overgenomen uit GEDCOM (@I0970@) en website-inventarisatie voor de tak henrichenburg_nl. Geboorteplaats
+  Wupperfeld (26 sept. 1795), huwelijk (13 mei 1822) en overlijden in Barmen (6 aug. 1856) bevestigd door Höfken I
+  (PDF 39 / p. 26). Primaire verificatie nog vereist (zie RB-016).

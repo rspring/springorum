@@ -30,6 +30,8 @@ parents:
     location: FAM @F0016@ / INDI @I0720@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: hoefken_1932_vol1
+    location: PDF 39 / p. 26 (broer van koster Heinrich, zoon van Johann Josef)
 - person_id: anna_maria_strotmans_1717
   role: mother
   status: secondary_only
@@ -48,6 +50,8 @@ spouses:
     location: FAM @F0338@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: hoefken_1932_vol1
+    location: PDF 39 / p. 26 (huwelijk 1777 met gereformeerde Maria Elisabeth Spiess te Gemarke)
 - name: Maria Catharina Scherer
   person_id: maria_catharina_scherer
   status: secondary_only
@@ -61,5 +65,8 @@ sources:
   location: INDI @I0720@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0720@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26 ('Dessen Bruder Hermann heiratete 1777 die reformierte Maria Elisabeth Spiess in Gemarke und zog dorthin')
+notes: Overgenomen uit GEDCOM (@I0720@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken I
+  (PDF 39 / p. 26) trouwde hij in 1777 met de gereformeerde Maria Elisabeth Spiess in Gemarke en vestigde zich aldaar.
+  Primaire verificatie nog vereist (zie RB-016).

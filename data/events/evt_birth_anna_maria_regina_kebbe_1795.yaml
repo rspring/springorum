@@ -7,12 +7,14 @@ date:
   precision: exact
   date_end: null
   raw_text: 26 SEP 1795
-place: null
+place: Wupperfeld
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0970@ (BIRTH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (INDI @I0970@) / springorum.nl; primaire verificatie via OpenArchieven en/of
-  Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: hoefken_1932_vol1
+  location: PDF 39 / p. 26 ('geb. in Wupperfeld 26.9.1795')
+notes: Overgenomen uit GEDCOM (INDI @I0970@) / springorum.nl; geboortedatum 26 sept. 1795 en plaats Wupperfeld
+  bevestigd door Höfken I (PDF 39 / p. 26). Primaire verificatie nog vereist.
