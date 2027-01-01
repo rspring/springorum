@@ -1,0 +1,16 @@
+id: evt_property_johann_bernhard_sr_doerhof_1729
+event_type: property
+person_ids:
+- johann_bernhard_springorum_1696
+- gertrud_elisabeth_brenschede_1694
+date:
+  value: '1729-10-12'
+  precision: exact
+  date_end: null
+  raw_text: "so geschehen Herdecke 12. 8ber(Oktober) 1729 — Johan Bernhardt Springorum, Gerdruth Elisabeth Brenschede"
+place: Herdecke
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 20–21, 24–26, 70 / gedrukt pp. 14–15, 18–20 (StA Münster, Rep. Stift Herdecke Akten XI.15 & XI.16; facsimile PDF 70)"
+notes: "18-jarig pachtcontract van het Stiftshof 'Dörhof' (ook 'Misterhof', later Hauptstraße 14 te Herdecke) met abdis Johanna Alexandrina Elisabetha von Bodlenberg (Markenrezeptor, nieuwbouw huis voor 1000 Rtlr., pachtverlenging in 1747; bleef tot de veiling van 1824 in de familie). Tevens grond- en hypotheekbeleggingen (1740–1777) in Herdecke, Kückelhausen, Grundschöttel, Volmarstein, Vörde en Silschede."

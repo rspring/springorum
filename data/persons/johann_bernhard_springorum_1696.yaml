@@ -2,7 +2,9 @@ id: johann_bernhard_springorum_1696
 names:
   given: Johann Bernhard
   surname: Springorum
-  variants: []
+  variants:
+  - Johann Bernhardt Maylandt (trouwboek St. Petri 1724/1725)
+  - Johan Bernhardt Springorum (handtekening 12 okt. 1729)
 sex: male
 branch: dortmund_kirchende
 generation: 3
@@ -42,13 +44,12 @@ spouses:
   - source_id: hoefken_1932_vol1
     location: PDF 50 / p. 37
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 15 / gedrukt p. 9 (getrouwd 8 jan. 1725 St. Petri Dortmund)"
+    location: "PDF 15, 19 / gedrukt pp. 9, 13 (getrouwd 8 jan. 1725 St. Petri Dortmund)"
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0183@
 - source_id: hoefken_1932_vol1
   location: PDF 50 / p. 37 (geb. 1696 vermoedelijk Wickede, † 13 sept. 1778 Herdecke; koopman & senator/raadsheer)
 - source_id: hoefken_vol2_1700_1800
-  location: "PDF 15 / gedrukt p. 9 (geb. 19 mei 1696, ∞ 8 jan. 1725 St. Petri Dortmund)"
-notes: Grondlegger van de vooraanstaande koopmans- en raadsheersfamilie Springorum te Herdecke (geb. 1696 vermoedelijk
-  Wickede, † 13 sept. 1778 Herdecke; Höfken I PDF 50 / p. 37 en GEDCOM @I0183@). Primaire verificatie nog vereist.
+  location: "PDF 15–30, 70 / gedrukt pp. 9–24 (Dörhof 1729, Ratsherr 26 mei 1739, gijzelaar 16–18 jan. 1761, † 13 sept. 1778)"
+notes: "Grondlegger van de koopmans- en raadsheersfamilie Springorum te Herdecke (geb. 19 mei 1696 Wickede, † 13 sept. 1778 Herdecke om 05:00 uur, 82 jr. 3 mnd. 24 dg.). Voerde bij zijn huwelijk op 8 jan. 1725 nog de hofnaam 'Maylandt'; pachtte op 12 okt. 1729 het Stiftshof Dörhof/Misterhof (Markenrezeptor), werd op 26 mei 1739 beëdigd als Ratsherr/Senator en Gemeinheitsvorsteher, en werd op 16–18 jan. 1761 (65 jr.) tijdens de Zevenjarige Oorlog door het Franse Fischersche Freikorps als gijzelaar naar Schwelm meegevoerd (Höfken II PDF 15–30 / pp. 9–24). Primaire verificatie nog vereist."

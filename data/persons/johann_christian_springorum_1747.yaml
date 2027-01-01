@@ -11,8 +11,8 @@ active_period:
   first_mention: '1747-05-19'
   last_mention: '1747-05-19'
 vital_events:
-  birth: evt_birth_johann_christian_springorum_1747
-  baptism: null
+  birth: null
+  baptism: evt_baptism_johann_christian_springorum_1747
   death: null
   burial: null
 parents:
@@ -32,5 +32,7 @@ spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0955@
-notes: Overgenomen uit GEDCOM (@I0955@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 14 / gedrukt p. 8
+notes: Overgenomen uit GEDCOM (@I0955@) als Categorie 1 historische kandidaat (zie
+  research/notes/gedcom_diff_audit.md). Primaire verificatie nog vereist.

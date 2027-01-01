@@ -7,9 +7,11 @@ date:
   precision: exact
   date_end: null
   raw_text: 15 JUL 1775
-place: null
+place: Herdecke
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0185@ (DEAT)
-notes: Overgenomen uit GEDCOM (INDI @I0185@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 29 / gedrukt p. 23 (Kirchenbuch Herdecke, Pastor Schütte)"
+notes: "Overleden op 15 juli 1775 te Herdecke 'an der Schwachheit des Alters' (begraven 19 juli 1775), volgens Pastor Schütte op een leeftijd van 80 jaar, 6 maanden en 22 dagen (waaruit GEDCOM vermoedelijk geb. 23 dec. 1694 berekende), na 51 jaar, 8 maanden en 20 dagen huwelijk, met 5 levende gehuwde kinderen (Höfken II p. 23). Primaire bronverificatie volgt."

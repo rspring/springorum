@@ -11,8 +11,8 @@ active_period:
   first_mention: '1742-05-14'
   last_mention: '1742-05-14'
 vital_events:
-  birth: evt_birth_johann_peter_springorum_1742
-  baptism: null
+  birth: null
+  baptism: evt_baptism_johann_peter_springorum_1742
   death: null
   burial: null
 parents:
@@ -32,5 +32,7 @@ spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0965@
-notes: Overgenomen uit GEDCOM (@I0965@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 13 / gedrukt p. 7
+notes: Overgenomen uit GEDCOM (@I0965@) als Categorie 1 historische kandidaat (zie
+  research/notes/gedcom_diff_audit.md). Primaire verificatie nog vereist.

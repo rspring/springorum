@@ -44,5 +44,10 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0182@
-notes: Overgenomen uit GEDCOM (@I0182@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 29–30 / gedrukt pp. 23–24 (get. 19.10.1726 Herdecke, † 2.11.1790,
+    Ratsherr & Kauf- und Handelsherr; ∞1 28.5.1760 Steinhaus, ∞2 9.10.1774 Schmitz)
+notes: 'Kaufmann en Ratsherr te Herdecke (Johann Bernhard jr.). Volgens Höfken II
+  (PDF 29 / p. 23): gedoopt 19 okt. 1726 te Herdecke (GEDCOM voert 19 okt. 1726 dubbel
+  op als birth en baptism), † 2 nov. 1790; uitvoerig behandeld in Höfken II pp. 24–52.
+  Primaire verificatie nog vereist.'

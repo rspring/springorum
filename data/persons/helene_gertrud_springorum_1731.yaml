@@ -11,8 +11,8 @@ active_period:
   first_mention: '1731-09-30'
   last_mention: '1731-09-30'
 vital_events:
-  birth: evt_birth_helene_gertrud_springorum_1731
-  baptism: null
+  birth: null
+  baptism: evt_baptism_helene_gertrud_springorum_1731
   death: null
   burial: null
 parents:
@@ -32,5 +32,9 @@ spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0953@
-notes: Overgenomen uit GEDCOM (@I0953@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 14 / gedrukt p. 8
+- source_id: abschrift_doop_helena_gerdrauth_1731
+  location: Taufregister Herdecke 1731 (Abschrift), p. 154, nr. 30
+notes: Overgenomen uit GEDCOM (@I0953@) als Categorie 1 historische kandidaat (zie
+  research/notes/gedcom_diff_audit.md). Primaire verificatie nog vereist.

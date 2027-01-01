@@ -1,0 +1,15 @@
+id: evt_mention_johann_bernhard_sr_hostage_1761
+event_type: mention
+person_ids:
+- johann_bernhard_springorum_1696
+date:
+  value: '1761-01-16'
+  precision: between
+  date_end: '1761-01-18'
+  raw_text: "16.–18. Januar 1761 (Beckmannsche Kriegschronik, Zeitschr. d. berg. Geschichtsvereins 1890 p. 161)"
+place: Herdecke / Schwelm
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 27–28 / gedrukt pp. 21–22 (incl. fn. 1: GStA Berlin, Gen.Dir. Mark Titel 120, oorlogsleningen 1757–1763)"
+notes: "Tijdens de Zevenjarige Oorlog werd de 65-jarige Johann Bernhard Springorum sr. op de avond van 16 jan. 1761 in Herdecke als gijzelaar opgepakt door een detachement van het Franse Fischersche Freikorps (kolonel von Kühlewein), op 17 jan. meegevoerd naar Schwelm en op zondagochtend 18 jan. 1761 vermoedelijk tegen losgeld vrijgelaten. Hij schoot de stad Herdecke tijdens de oorlog de hoogste burgerlening (348 Rtlr. op 6 mei 1757, naast verdere leningen in 1761–1763) voor."

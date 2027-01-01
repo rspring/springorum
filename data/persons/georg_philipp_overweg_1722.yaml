@@ -28,8 +28,11 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0163@
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 30 / gedrukt p. 24 (gehuwd 30 nov. 1758 te Westhofen)"
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0405@
-notes: Overgenomen uit GEDCOM (@I0405@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 12, 25, 30 / gedrukt pp. 6, 19, 24 (Ratsherr & Gastwirt te Westhofen, grafsteen met familiewapen Hohensyburg)"
+notes: "Raadsheer (Ratsherr) en gastwirt te Westhofen (geb. 7 mrt. 1722, † 5 sept. 1811). Zijn driedelige grafsteen op het oude kerkhof in Hohensyburg droeg het gereconstrueerde Springorum-wapen (vierbladig klaverblad + vogel) boven het graf van zijn 1e vrouw Anna Katharina Elisabeth Springorum († 13 nov. 1777). Hertrouwde met Anna Sibilla Helene Rumpaeus (geb. 6 dec. 1747, dr. van Pastor Johann Wessel Rumpaeus te Hamm; Höfken II pp. 6, 24). Primaire verificatie nog vereist."

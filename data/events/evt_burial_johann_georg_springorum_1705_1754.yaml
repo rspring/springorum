@@ -1,0 +1,20 @@
+id: evt_burial_johann_georg_springorum_1705_1754
+event_type: burial
+person_ids:
+- johann_georg_springorum_1705
+date:
+  value: '1754-03-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 MAR 1754
+place: Wetter
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0947@ (DEAT)
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 13 / gedrukt p. 7 (begr. 24.3.1754 in gezamenlijk graf met 2e vrouw)
+notes: 'Omgezet van GEDCOM death naar burial conform AGENTS.md regel 2: Höfken II
+  (PDF 13 / gedrukt p. 7 (begr. 24.3.1754 in gezamenlijk graf met 2e vrouw)) vermeldt
+  uitdrukkelijk een begrafenisdatum (begr.). Oorspronkelijke GEDCOM-bron behouden;
+  primaire verificatie nog vereist.'

@@ -11,8 +11,8 @@ active_period:
   first_mention: '1749-11-22'
   last_mention: '1812-05-28'
 vital_events:
-  birth: evt_birth_anna_catharina_elisabeth_gerhardi_1749
-  baptism: null
+  birth: null
+  baptism: evt_baptism_anna_catharina_elisabeth_gerhardi_1749
   death: evt_death_anna_catharina_elisabeth_gerhardi_1812
   burial: null
 parents:
@@ -32,5 +32,7 @@ spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0956@
-notes: Overgenomen uit GEDCOM (@I0956@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 14 / gedrukt p. 8
+notes: Overgenomen uit GEDCOM (@I0956@) als Categorie 1 historische kandidaat (zie
+  research/notes/gedcom_diff_audit.md). Primaire verificatie nog vereist.

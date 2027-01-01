@@ -13,4 +13,6 @@ status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0163@ (MARR)
-notes: Overgenomen uit GEDCOM (FAM @F0163@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 30 / gedrukt p. 24 (30 nov. 1758 in Westhofen)"
+notes: "Huwelijk op 30 nov. 1758 te Westhofen tussen raadsheer en gastwirt Georg Philipp Overweg en Anna Katharina Elisabeth Springorum (Höfken II PDF 30 / p. 24 & GEDCOM FAM @F0163@). Primaire bronverificatie volgt."

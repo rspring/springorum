@@ -2,7 +2,9 @@ id: gertrud_elisabeth_brenschede_1694
 names:
   given: Gertrud Elisabeth
   surname: Brenschede
-  variants: []
+  variants:
+  - Gerdruth Elsaben Brenschede (trouwboek 1724/1725)
+  - Gerdruth Elisabeth Brenschede (handtekening 12 okt. 1729)
 sex: female
 branch: dortmund_kirchende
 generation: null
@@ -13,13 +15,13 @@ estimated_generation:
   basis: Aangetrouwde partner van Johann Bernhard Springorum (generatie 3 t.o.v. Reinhard = 0); geen bloedverwant
     van Reinhard.
 active_period:
-  first_mention: '1694-12-23'
-  last_mention: '1775-07-15'
+  first_mention: '1696-01-05'
+  last_mention: '1775-07-19'
 vital_events:
-  birth: evt_birth_gertrud_elisabeth_brenschede_1694
-  baptism: null
+  birth: null
+  baptism: evt_baptism_gertrud_elisabeth_brenschede_1696
   death: evt_death_gertrud_elisabeth_brenschede_1694_1775
-  burial: null
+  burial: evt_burial_gertrud_elisabeth_brenschede_1775
 parents: []
 spouses:
 - name: Johann Bernhard Springorum
@@ -30,9 +32,13 @@ spouses:
     location: FAM @F0120@
   - source_id: hoefken_1932_vol1
     location: PDF 50 / p. 37
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 19, 29 / gedrukt pp. 13, 23 (getrouwd 8 jan. 1725 St. Petri Dortmund)"
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0185@
 - source_id: hoefken_1932_vol1
   location: "PDF 50 / p. 37 ('get. 5. Januar 1696 in Dortmund', ouders Joh. Christoph Brenschede & Anna Gertrud Hackenberg)"
-notes: "Dochter van Joh. Christoph Brenschede en Anna Gertrud Hackenberg (huis I. Kampstraße 105 te Dortmund, v.d. Berken). Let op secundaire datumafwijking: GEDCOM (@I0185@) geeft geboortedatum 23 dec. 1694, terwijl Höfken I (PDF 50 / p. 37) doopdatum 5 jan. 1696 te Dortmund vermeldt (zie hoefken_vol1_audit.md). Primaire verificatie nog vereist."
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 19–21, 29, 70 / gedrukt pp. 13–15, 23 (doop 5 jan. 1696 St. Petri, pachtakte 12 okt. 1729, † 15 juli / begr. 19 juli 1775)"
+notes: "Oudste dochter van Joh. Christoph Brenschede en Anna Katharina/Gertrud Hackenberg (Dortmund; broer Johann Hermann werd secretaris in Wetter, †1751; voorvader predikant Diedrich Brenschede †1614). Verklaring 1694 vs. 1696: GEDCOM-geboortedatum 23 dec. 1694 komt overeen met haar opgegeven sterfleeftijd van 80 jaar, 6 maanden en 22 dagen op 15 juli 1775 (Pastor Schütte, Höfken II p. 23), terwijl het doopregister van St. Petri Dortmund haar doop op 5 jan. 1696 vermeldt (Höfken II p. 13). Begraven 19 juli 1775 te Herdecke. Primaire verificatie nog vereist."

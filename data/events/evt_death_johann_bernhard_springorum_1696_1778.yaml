@@ -12,4 +12,6 @@ status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0183@ (DEAT)
-notes: Overgenomen uit GEDCOM (INDI @I0183@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 29 / gedrukt p. 23 (Kirchenbuch Herdecke)"
+notes: "Overleden op 13 sept. 1778 om 5 uur 's ochtends te Herdecke 'an den Anfällen der Ischarie', volgens het kerkboek op de leeftijd van 82 jaar, 3 maanden en 24 dagen, met achterlating van 4 kinderen en 15 kleinkinderen (Höfken II p. 23). Primaire bronverificatie volgt."

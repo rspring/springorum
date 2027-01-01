@@ -38,5 +38,11 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0251@
-notes: Overgenomen uit GEDCOM (@I0251@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 30 / gedrukt p. 24 (get. 10.4.1734, † 4.3.1786; ∞1 1761 Wengern Hundseiker
+    gen. Reese, ∞2 10.8.1779 Joh. Henrich Oberste Frielinghaus)
+notes: 'Volgens Höfken II (PDF 30 / p. 24): gedoopt 10 apr. 1734, overleden 4 mrt.
+  1786 (GEDCOM heeft 3 apr. 1786 — vermoedelijke MM/DD-omkering; zie hoefken_vol2_audit.md).
+  Gehuwd (1) 1761 in Wengern met Johann Caspar Hundseiker gen. Reese (Bommern) en
+  (2) 10 aug. 1779 met Joh. Henrich Oberste Frielinghaus (1728–1801, hofbezitter te
+  Bommern; nog als kandidaat-partner op auditlijst). Primaire verificatie nog vereist.'

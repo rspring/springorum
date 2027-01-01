@@ -13,8 +13,8 @@ active_period:
 vital_events:
   birth: evt_birth_johann_georg_springorum_1705
   baptism: null
-  death: evt_death_johann_georg_springorum_1705_1754
-  burial: null
+  death: null
+  burial: evt_burial_johann_georg_springorum_1705_1754
 parents:
 - person_id: johann_friedrich_springorum_1672
   role: father
@@ -23,7 +23,7 @@ parents:
   - source_id: gedcom_springorum_2026
     location: INDI @I0947@ / FAMC @F0393@
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 13 / gedrukt p. 7 (waarschijnlijk zoon uit 1e huwelijk)"
+    location: PDF 13 / gedrukt p. 7 (waarschijnlijk zoon uit 1e huwelijk)
 spouses:
 - name: Anna Margaretha Rosendahl
   person_id: anna_margaretha_rosendahl_1686
@@ -32,7 +32,7 @@ spouses:
   - source_id: gedcom_springorum_2026
     location: FAM @F0398@
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 13 / gedrukt p. 7 (gehuwd 11 apr. 1730)"
+    location: PDF 13 / gedrukt p. 7 (gehuwd 11 apr. 1730)
 - name: Christine Gertrud Rosendahl
   person_id: christine_gertrud_rosendahl_1700
   status: secondary_only
@@ -40,10 +40,16 @@ spouses:
   - source_id: gedcom_springorum_2026
     location: FAM @F0399@
   - source_id: hoefken_vol2_1700_1800
-    location: "PDF 13 / gedrukt p. 7 (gehuwd 19 sept. 1732; samen begraven 24 mrt. 1754)"
+    location: PDF 13 / gedrukt p. 7 (gehuwd 19 sept. 1732; samen begraven 24 mrt.
+      1754)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0947@
 - source_id: hoefken_vol2_1700_1800
-  location: "PDF 13 / gedrukt p. 7 (Waffenschmiedemeister in Wetter, geb. 1705, begr. 24 mrt. 1754)"
-notes: "Waffenschmiedemeister te Wetter; volgens Höfken II (PDF 13 / p. 7) waarschijnlijk zoon uit het eerste huwelijk van Johann Friedrich Springorum. Samen met zijn 2e vrouw Christine Gertrud Rosendahl begraven op 24 mrt. 1754 (let op: GEDCOM voerde 24 mrt. 1754 als death op i.p.v. burial; zie hoefken_vol2_audit.md). Primaire verificatie nog vereist."
+  location: PDF 13 / gedrukt p. 7 (Waffenschmiedemeister in Wetter, geb. 1705, begr.
+    24 mrt. 1754)
+notes: 'Waffenschmiedemeister te Wetter; volgens Höfken II (PDF 13 / p. 7) waarschijnlijk
+  zoon uit het eerste huwelijk van Johann Friedrich Springorum. Samen met zijn 2e
+  vrouw Christine Gertrud Rosendahl begraven op 24 mrt. 1754 (let op: GEDCOM voerde
+  24 mrt. 1754 als death op i.p.v. burial; zie hoefken_vol2_audit.md). Primaire verificatie
+  nog vereist.'

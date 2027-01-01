@@ -12,10 +12,10 @@ active_period:
   first_mention: '1710-03-22'
   last_mention: '1713-10-30'
 vital_events:
-  birth: evt_birth_jean_jurgen_jost_springorum_1710
-  baptism: null
-  death: evt_death_jean_jurgen_jost_springorum_1710_1713
-  burial: null
+  birth: null
+  baptism: evt_baptism_jean_jurgen_jost_springorum_1710
+  death: null
+  burial: evt_burial_jean_jurgen_jost_springorum_1710_1713
 parents:
 - person_id: johann_friedrich_springorum_1672
   role: father
@@ -36,6 +36,10 @@ sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0461@
 - source_id: hoefken_1932_vol1
-  location: PDF 49 / p. 36 ('sein Sohn Johann Georg Jobst verbrühte mit drei Jahren in einem Kessel mit heissem Wasser')
-notes: Volgens Höfken I (PDF 49 / p. 36) verbrandde Johann Georg Jobst op driejarige leeftijd dodelijk in een ketel
-  met heet water. Exacte data uit GEDCOM (@I0461@); primaire verificatie nog vereist.
+  location: PDF 49 / p. 36 ('sein Sohn Johann Georg Jobst verbrühte mit drei Jahren
+    in einem Kessel mit heissem Wasser')
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 13 / gedrukt p. 7
+notes: Volgens Höfken I (PDF 49 / p. 36) verbrandde Johann Georg Jobst op driejarige
+  leeftijd dodelijk in een ketel met heet water. Exacte data uit GEDCOM (@I0461@);
+  primaire verificatie nog vereist.

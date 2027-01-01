@@ -32,5 +32,8 @@ spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0253@
-notes: Overgenomen uit GEDCOM (@I0253@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 30 / gedrukt p. 24 (get. 17.1.1741, begr. 20.2.1742)
+notes: 'Volgens Höfken II (PDF 30 / p. 24): gedoopt 17 jan. 1741 en begraven 20 feb.
+  1742 (GEDCOM voerde deze data als birth resp. death op; zie hoefken_vol2_audit.md).
+  Primaire verificatie nog vereist.'

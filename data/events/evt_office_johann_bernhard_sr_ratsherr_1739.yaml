@@ -1,0 +1,15 @@
+id: evt_office_johann_bernhard_sr_ratsherr_1739
+event_type: office
+person_ids:
+- johann_bernhard_springorum_1696
+date:
+  value: '1739-05-26'
+  precision: exact
+  date_end: null
+  raw_text: "26. Mai 1739 durch den Steuerrat Motzfeld vereidet (Duisburger Intelligenzblatt 23. Juni 1739)"
+place: Herdecke
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 21–24, 28 / gedrukt pp. 15–18, 22 (GStA Berlin, Gen.Dir. Mark Titel 119 & 120)"
+notes: "Op 26 mei 1739 beëdigd als Ratsverwandter (Senator / 2e raadsman, 'Feuerherr') en Gemeinheitsvorsteher in het eerste stadsmagistraat van de tot stad verheven Freiheit Herdecke (vergoeding 10 Rtlr./jr.). Vermeld als 'Ganzhüfener' in het Bleichstein-weideconflict (1747–1788) en aanwezig bij het oorlogsschulden-onderzoek voor Finanzrat Roden te Hagen op 26 mrt. 1768."

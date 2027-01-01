@@ -1,0 +1,19 @@
+id: evt_baptism_johann_peter_springorum_1742
+event_type: baptism
+person_ids:
+- johann_peter_springorum_1742
+date:
+  value: '1742-05-14'
+  precision: exact
+  date_end: null
+  raw_text: 14 MAY 1742
+place: Wetter
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0965@ (BIRT)
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 13 / gedrukt p. 7 (get. 14.5.1742)
+notes: 'Omgezet van GEDCOM birth naar baptism conform AGENTS.md regel 2: Höfken II
+  (PDF 13 / gedrukt p. 7 (get. 14.5.1742)) vermeldt uitdrukkelijk een doopdatum (get.).
+  Oorspronkelijke GEDCOM-bron behouden; primaire verificatie nog vereist.'

@@ -44,5 +44,12 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0210@
-notes: Overgenomen uit GEDCOM (@I0210@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 29 / gedrukt p. 23 (get. 16.12.1724 in Wetter, vorehelich geboren;
+    gest. 28.4.1803 in Barmen; ∞1 19.6.1744 Joh. Abraham Eickelkamp, ∞2 24.1.1754
+    Joh. Peter Küchen)
+notes: 'Volgens Höfken II (PDF 29 / p. 23): voorechtelijk geboren, gedoopt 16 dec.
+  1724 te Wetter, overleden 28 apr. 1803 in Barmen (GEDCOM noemt 1801 en birth 1724-12-16;
+  zie hoefken_vol2_audit.md). Gehuwd (1) 19 juni 1744 met Joh. Abraham Eickelkamp
+  (1719–1752) en (2) 24 jan. 1754 met Joh. Peter Küchen (1699–1786). Primaire verificatie
+  nog vereist.'

@@ -32,5 +32,9 @@ spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0249@
-notes: Overgenomen uit GEDCOM (@I0249@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 29 / gedrukt p. 23 (get. 4.9.1728, begr. 24.2.1732)
+notes: 'Volgens Höfken II (PDF 29 / p. 23): gedoopt 4 sept. 1728 (peters o.a. Henrich
+  Johann Springorum en grootmoeder weduwe Brenschede) en begraven 24 feb. 1732 (GEDCOM
+  voert 24 feb. 1732 als death op en 4 sept. 1728 dubbel als birth/baptism; zie hoefken_vol2_audit.md).
+  Primaire verificatie nog vereist.'

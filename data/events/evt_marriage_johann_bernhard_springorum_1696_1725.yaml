@@ -7,10 +7,12 @@ date:
   value: '1725-01-08'
   precision: exact
   date_end: null
-  raw_text: 8 JAN 1725
-place: Dortmund, Nordrhein-Westfalen, Deutschland
+  raw_text: "1724 Dom. p. Nativit. Johann Bernhardt Maylandt, Gerdruth Elsaben Brenschede, cop. 1725 d. 8. jan."
+place: Dortmund (St. Petri)
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0120@ (MARR)
-notes: Overgenomen uit GEDCOM (FAM @F0120@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 15, 19 / gedrukt pp. 9, 13 (Trauregister St. Petri Dortmund)"
+notes: "Op 8 jan. 1725 getrouwd in de Petrikirche te Dortmund (1e afkondiging zondag na Kerstmis 1724), waarbij Johann Bernhard nog de hofnaam 'Maylandt' voerde (Höfken II p. 13). Primaire bronverificatie volgt."

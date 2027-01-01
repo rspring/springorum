@@ -1,0 +1,15 @@
+id: evt_burial_gertrud_elisabeth_brenschede_1775
+event_type: burial
+person_ids:
+- gertrud_elisabeth_brenschede_1694
+date:
+  value: '1775-07-19'
+  precision: exact
+  date_end: null
+  raw_text: "Am 19. Juli [1775] wurde sie zu Grabe getragen (Kirchenbuch Herdecke, Pastor Schütte)"
+place: Herdecke
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 29 / gedrukt p. 23 (Kirchenbuch Herdecke, Pastor Schütte)"
+notes: "Begrafenis op 19 juli 1775 te Herdecke (vier dagen na haar overlijden op 15 juli 1775). Strikt gescheiden van haar overlijdensdatum (death)."

@@ -32,5 +32,9 @@ spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0250@
-notes: Overgenomen uit GEDCOM (@I0250@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 30 / gedrukt p. 24 (get. 20.7.1730, begr. 27.7.1734)
+notes: 'Volgens Höfken II (PDF 30 / p. 24): gedoopt 20 juli 1730 (peters o.a. Johann
+  Hermann Brenschede en Anna Sofie Raths) en begraven 27 juli 1734 (GEDCOM geeft geb.
+  14 juli 1730, ovl. 27 juli 1734 en begr. 1 aug. 1734; zie hoefken_vol2_audit.md).
+  Primaire verificatie nog vereist.'

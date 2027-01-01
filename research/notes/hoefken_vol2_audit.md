@@ -51,20 +51,18 @@
 4. **Voornaam echtgenote Caspar Reinhard (p. 9 / PDF 15):** **`Anna Catharina Mayland`** (Höfken II p. 9, via Pastor Zahns *Familienbuch* 1850) vs. **`Anna Margarete Mailand`** (Höfken I p. 37 & GEDCOM) — nu als variant en RB-012-noot op beide partners vastgelegd.
 5. **Kleine spellingsverschillen in het Nachtrag:** *"die Tocke"* (II p. 1) vs. *"die Tecke"* (I Nachtrag p. 1); **`Silbertus Springorum`** (II p. 3) vs. `Sibertus` (I Nachtrag p. 7).
 
-#### B. Systematische GEDCOM-afwijking `birth`→`baptism` en `death`→`burial` (pp. 7–8 / PDF 13–14, `AGENTS.md` regel 2)
-Bij de onderstaande 9 bestaande GEDCOM-personen (`secondary_only`) heeft GEDCOM de **doopdatum (`get.`)** uit Höfken II als `birth` ingevoerd — en bij 2 van hen de **begrafenisdatum (`begr.`)** als `death`:
-1. `jean_jurgen_jost_springorum_1710`: `1710-03-22` = **`get.`** (`baptism`) en `1713-10-30` = **`begr.`** (`burial`).
-2. `margarete_sibilla_springorum_1713`: `1713-10-22` = **`get.`** (`baptism`).
-3. `elisabeth_margarete_springorum_1716`: `1716-03-05` = **`get.`** (`baptism`).
-4. `johann_georg_springorum_1705`: `1754-03-24` = **`begr.`** (`burial`, in gezamenlijk graf met 2e vrouw).
-5. `heinrich_georg_springorum_1735`: `1735-12-02` = **`get.`** (`baptism`).
-6. `johann_peter_springorum_1742`: `1742-05-14` = **`get.`** (`baptism`).
-7. `helene_gertrud_springorum_1731`: `1731-09-30` = **`get.`** (`baptism`; bovendien lokaal ondersteund door `abschrift_doop_helena_gerdrauth_1731`!).
-8. `anna_elisabeth_springorum_1741`: `1741-06-13` = **`get.`** (`baptism`).
-9. `johann_christian_springorum_1747`: `1747-05-19` = **`get.`** (`baptism`).
-10. `anna_catharina_elisabeth_gerhardi_springorum_1749`: `1749-11-22` = **`get.`** (`baptism`).
-
-*Voorstel:* na goedkeuring kunnen we in één gerichte opschoningsronde deze 11 GEDCOM-events netjes omzetten naar aparte `baptism`- resp. `burial`-events (conform `AGENTS.md` regel 2).
+#### B. [AFGEROND] Systematische GEDCOM-afwijking `birth`→`baptism` en `death`→`burial` (pp. 7–8 / PDF 13–14, `AGENTS.md` regel 2)
+Alle 11 onderstaande GEDCOM-events bij de 10 bestaande personen (`secondary_only`) zijn omgezet naar aparte `baptism`- resp. `burial`-events met behoud van zowel `hoefken_vol2_1700_1800` als de oorspronkelijke GEDCOM-bron (`gedcom_springorum_2026`, en bij `helene_gertrud_springorum_1731` tevens `abschrift_doop_helena_gerdrauth_1731`):
+1. `jean_jurgen_jost_springorum_1710`: `1710-03-22` → **`baptism`** en `1713-10-30` → **`burial`**.
+2. `margarete_sibilla_springorum_1713`: `1713-10-22` → **`baptism`**.
+3. `elisabeth_margarete_springorum_1716`: `1716-03-05` → **`baptism`**.
+4. `johann_georg_springorum_1705`: `1754-03-24` → **`burial`**.
+5. `heinrich_georg_springorum_1735`: `1735-12-02` → **`baptism`**.
+6. `johann_peter_springorum_1742`: `1742-05-14` → **`baptism`**.
+7. `helene_gertrud_springorum_1731`: `1731-09-30` → **`baptism`** (+ `abschrift_doop_helena_gerdrauth_1731`).
+8. `anna_elisabeth_springorum_1741`: `1741-06-13` → **`baptism`**.
+9. `johann_christian_springorum_1747`: `1747-05-19` → **`baptism`**.
+10. `anna_catharina_elisabeth_gerhardi_springorum_1749`: `1749-11-22` → **`baptism`**.
 
 #### C. Nieuwe kandidaat-personen & sporen uit Batch 1 (RB-014)
 1. **Anton Springorum (update kandidaat Höfken I):** ook nog vermeld op **25 okt. 1561** als oorkondegetuige (p. 4 / PDF 9).
@@ -87,3 +85,64 @@ Bij de onderstaande 9 bestaande GEDCOM-personen (`secondary_only`) heeft GEDCOM 
   7. `evt_mention_heinrich_johann_advert_1730` — 29 aug. 1730, schoenmakersadvertentie in *Duisburger Adresse- und Intelligenzzettel* te Herdecke voor `heinrich_johann_springorum_1698` (PDF 14 / p. 8).
 - **Verrijkte bestaande persoonsrecords (8 stuks, `secondary_only`):**
   - `johann_springorum_ii_1569` *(procurator Castrop 1602)*, `philipp_hermann_springorum_bochum` *(Advokat 1664, akten 1655/1656, veiling Brückstraße / Springorum Stätte 1737–1765)*, `johann_georg_springorum_1705` *(Waffenschmiedemeister Wetter)*, `anna_margaretha_mayland_1659` *(+ variant `'Anna Catharina Mayland'`, RB-012)*, `johann_caspar_springorum_1687`, `anna_katharina_springorum_1688`, `anna_sofia_springorum_1693`, `johann_bernhard_springorum_1696`.
+
+---
+
+## Batch 2 — Johann Bernhard Springorum senior & zijn kinderen: boek pp. 10–24 (PDF pp. 16–30)
+
+- **Behandeld bereik:** Hoofdstuk *Johann Bernhard Springorum senior, Kaufmann und Ratsherr in Herdecke* (pp. 10–23 / PDF 16–29: opkomst Herdecke, huwelijk St. Petri Dortmund 1725, pachtcontract *Dörhof* 1729, benoeming *Ratsherr* 1739, *Bleichstein*-weideconflict 1747–1788, grond- & hypotheekbeleggingen 1740–1777, Zevenjarige Oorlog & gijzeling 16–18 jan. 1761, overlijden 1775/1778) en overzicht van zijn **8 kinderen** (pp. 23–24 / PDF 29–30, incl. huwelijk *Georg Philipp Overweg* op p. 24).
+- **Volgende bereik (Batch 3):** **boek pp. 25–39 (PDF pp. 31–45)** — *Johann Bernhard Springorum junior, Kaufmann und Ratsherr in Herdecke* (deel 1: economie, huis, huwelijken, Franse revolutie & reisbeschrijving).
+
+### 1. Vergelijkingstabel Batch 2 (boek pp. 10–24 / PDF pp. 16–30)
+
+| Boek / PDF | Kort citaat / kernfeit (Höfken II) | Persoon (`person_id`) & gebeurtenis | Huidige stand in `data/` vs. Höfken II | Actie |
+|---|---|---|---|---|
+| **pp. 10–13 / PDF 16–19** | Economische context Herdecke (1722/1725, graan- en wolhandel, accijns 1716/1718). **Huwelijk 8 jan. 1725 (St. Petri Dortmund):** *"1724 Dom. p. Nativit. Johann Bernhardt Maylandt, Gerdruth Elsaben Brenschede, cop. 1725 d. 8. jan."* Oudste dochter van Joh. Christoph Brenschede & Anna Katharina Hackenberg; **gedoopt 5 jan. 1696 in de Petrikirche** (peters Elsabeth Gertrud Hackenberg, Frau Prokurator Brügmann, Dr. Mellinghaus). | `johann_bernhard_springorum_1696`, `gertrud_elisabeth_brenschede_1694` · `evt_marriage_johann_bernhard_springorum_1696_1725`, *(nieuw: `evt_baptism_gertrud_elisabeth_brenschede_1696`)* | Huwelijk 1725 bestond uit GEDCOM; nu aangevuld met St. Petri, hofnaam `'Johann Bernhardt Maylandt'` en trouwboekcitaat. Doop 5 jan. 1696 als apart `baptism`-event toegevoegd (lost het 1694 vs. 1696-raadsel op: `1694-12-23` uit GEDCOM is terugberekend uit haar sterfleeftijd op p. 23!). | `aanvullen (secondary_only)` |
+| **pp. 14–15, 18–20 / PDF 20–21, 24–26** | **Pachtcontract Dörhof / Misterhof (12 okt. 1729, StA Münster Stift Herdecke Akten XI.15):** 18-jarige pacht van abdis Johanna Alexandrina Elisabetha von Bodlenberg (*Markenrezeptor*, nieuwbouw huis voor 1000 Rtlr., proces 5 feb. 1732, pachtverlenging 1747; handtekeningen `Johan Bernhardt Springorum` & `Gerdruth Elisabeth Brenschede`, facsimile PDF 70). Aankopen & hypotheken 1740–1777 (o.a. Asbeck Kotten 1767, Althoff-Kotten 1766, lening Wetter 1764, hypotheek Vorberg 19 jan. 1752). | `johann_bernhard_springorum_1696`, `gertrud_elisabeth_brenschede_1694` · *(nieuw: `evt_property_johann_bernhard_sr_doerhof_1729`)* | Ontbrak nog als gestructureerd `property`-event. | `aanvullen (secondary_only)` |
+| **pp. 15–18, 22 / PDF 21–24, 28** | **Ratsherr / Senator & Gemeinheitsvorsteher (26 mei 1739):** beëdigd door Steuerrat Motzfeld (*Duisburger Intelligenzblatt* 23 juni 1739, vergoeding 10 Rtlr./jr., *Feuerherr*); *Ganzhüfener* in *Bleichstein*-weideconflict (1747–1788); aanwezig bij oorlogsschulden-onderzoek voor Finanzrat Roden te Hagen (**26 mrt. 1768**). | `johann_bernhard_springorum_1696` · *(nieuw: `evt_office_johann_bernhard_sr_ratsherr_1739`)* | Ontbrak nog als gestructureerd `office`-event. | `aanvullen (secondary_only)` |
+| **pp. 21–22 / PDF 27–28** | **Gijzeling door Fischersche Freikorps (16–18 jan. 1761):** 65-jarige Johann Bernhard sr. op avond 16 jan. 1761 door Franse patrouille (kolonel von Kühlewein) als gijzelaar uit Herdecke naar Schwelm meegevoerd en op 18 jan. vrijgelaten (Beckmannsche Kriegschronik); schoot hoogste burgerlening aan Herdecke voor (348 Rtlr. op 6 mei 1757 + verdere leningen 1761–1763, GStA Berlin Titel 120). | `johann_bernhard_springorum_1696` · *(nieuw: `evt_mention_johann_bernhard_sr_hostage_1761`)* | Ontbrak nog als event in `data/events/`. | `aanvullen (secondary_only)` |
+| **p. 23 / PDF 29** | **Overlijden & begrafenis Gertrud Elisabeth (15 & 19 juli 1775)** (*"80 Jahre 6 Mon. 22 Tage"*, 51 jr. 8 mnd. 20 dg. gehuwd, 5 levende gehuwde kinderen; Pastor Schütte) en **overlijden Johann Bernhard sr. (13 sept. 1778, 05:00 uur)** (*"82 Jahre 3 Mon. 24 Tage"*, 4 levende kinderen en 15 kleinkinderen). | `gertrud_elisabeth_brenschede_1694`, `johann_bernhard_springorum_1696` · `evt_death_gertrud_elisabeth_brenschede_1694_1775`, `evt_death_johann_bernhard_springorum_1696_1778`, *(nieuw: `evt_burial_gertrud_elisabeth_brenschede_1775`)* | Beide sterfevents bestonden uit GEDCOM; verrijkt met kerkboekcitaten en plaats `Herdecke` bij Gertrud Elisabeth, plus nieuw `burial`-event **19 juli 1775**. | `aanvullen (secondary_only)` |
+| **p. 23 / PDF 29** | **Kind 1 — Helene Gertrud:** **`get. 16.12.1724 in Wetter, vorehelich geboren`**, **`gest. 28.4.1803 in Barmen`**; ∞1 **`19.6.1744`** Joh. Abraham Eickelkamp (`geb. 2.4.1719`, † `11.5.1752`), ∞2 `24.1.1754` Joh. Peter Küchen (`geb. 25.1.1699`, † `6.7.1786` Elberfeld). | `anna_helena_gertrud_springorum_1724` | Persoon verrijkt met `hoefken_vol2_1700_1800`. **GEDCOM-afwijkingen (ter beoordeling):** GEDCOM heeft `birth: 1724-12-16` (i.p.v. `baptism`), `death: 1801` (i.p.v. `1803-04-28`) en huwelijk `1744-06-14` (i.p.v. `1744-06-19`); partnerjaren `1720`/`1705` vs. `1719`/`1699`. | `aanvullen (secondary_only)` *(+ GEDCOM-afwijkingen op beoordelingslijst)* |
+| **p. 23 / PDF 29** | **Kind 2 — Johann Bernhard jr.:** **`get. 19.10.1726 in Herdecke`**, † `2.11.1790`; ∞1 `28.5.1760` Anna Eva Katharina Gertrud Steinhaus (`1739–20.12.1772`), ∞2 `9.10.1774` Adolfine Katharina Christine Wilhelmine Schmitz (`14.1.1748–15.5.1819`). | `johann_bernhard_springorum_1726` | Persoon verrijkt met `hoefken_vol2_1700_1800`. **GEDCOM-dubbeling:** `1726-10-19` staat zowel als `birth` én `baptism` (Höfken noemt alleen `get.`). | `aanvullen (secondary_only)` *(+ dubbeling `birth` op beoordelingslijst)* |
+| **p. 23 / PDF 29** | **Kind 3 — Johann Diedrich (I):** **`get. 4.9.1728`**, **`begr. 24.2.1732`**. | `johann_dietrich_springorum_1728` | Persoon verrijkt met `hoefken_vol2_1700_1800`. **GEDCOM-afwijking:** `1728-09-04` staat dubbel als `birth`/`baptism`, en `1732-02-24` staat als `death` i.p.v. `burial`. | `aanvullen (secondary_only)` *(+ GEDCOM-datumtypes op beoordelingslijst)* |
+| **p. 24 / PDF 30** | **Kind 4 — Johann Peter:** **`get. 20.7.1730`**, **`begr. 27.7.1734`**. | `johann_peter_springorum_1730` | Persoon verrijkt met `hoefken_vol2_1700_1800`. **GEDCOM-afwijking:** GEDCOM geeft `birth: 1730-07-14`, `death: 1734-07-27` en `burial: 1734-08-01` (vs. Höfken `begr. 27.7.1734`). | `aanvullen (secondary_only)` *(+ afwijking 1734 op beoordelingslijst)* |
+| **p. 24 / PDF 30** | **Kind 5 — Johann Diedrich (II):** **`get. 7.5.1732`**, *"lebte noch 1775 beim Tode seiner Mutter, wohnte aber nicht in Herdecke. **Er starb vor seinem Vater.**"* | `joan_diederich_springorum_1732` | **Scherpe bronkritische ontdekking (rekenfout Höfken II!):** in juli 1775 leefden 5 kinderen; in nov. 1777 overleed zus Anna Katharina Elisabeth → in sept. 1778 bleven dus **4** kinderen over **inclusief** Johann Diedrich! Höfken telde zus Overweg ten onrechte niet af. In GEDCOM huwt hij in Weesp (1772) en overlijdt hij in Amsterdam (1810). Tevens `1732-05-07` dubbel als `birth`/`baptism` in GEDCOM. | `aanvullen (secondary_only)` *(rekenfout Höfken gedocumenteerd; GEDCOM-dubbeling op beoordelingslijst)* |
+| **p. 24 / PDF 30** | **Kind 6 — Anna Kunigunde:** **`get. 10.4.1734`**, **`gest. 4.3.1786`**; ∞1 `1761 in Wengern` Johann Caspar Hundseiker gen. Reese (Bommern); **∞2 `10.8.1779` Joh. Henrich Oberste Frielinghaus** (geb. 4.7.1728 Herbede, † 17.12.1801, hofbezitter Bommern). | `anna_cunigunda_springorum_1734` (+ nieuwe kandidaat *Joh. Henrich Oberste Frielinghaus*) | Persoon verrijkt met `hoefken_vol2_1700_1800`. **3 GEDCOM-punten:** (1) `1734-04-10` dubbel als `birth`/`baptism`, (2) `death: 1786-04-03` = vermoedelijke MM/DD-omkering van **`4.3.1786`** (4 mrt.), (3) 2e echtgenoot **Joh. Henrich Oberste Frielinghaus** (1728–1801) ontbreekt in `data/persons/`. | `aanvullen (secondary_only)` *(+ 3 punten op beoordelingslijst & nieuwe kandidaat-partner)* |
+| **p. 24 / PDF 30** | **Kind 7 — Anna Katharina Elisabeth:** **`get. 5.10.1736`**, **`gest. 13.11.1777 in Westhofen`** (letterlijk kerkboekcitaat: *"den 13. Nov. 1777 starb des hiesigen Gastwirts Overweg Ehefrau an Blutfluss oder Verblutung in den Umständen der Schwangerschaft, ihres Alters 41 Jahre"*); ∞ `30.11.1758 in Westhofen` **Georg Philipp Overweg** (geb. 7.3.1722, † 5.9.1811, Ratsherr; ∞2 Anna Sibilla Helene Rumpaeus, geb. 6.12.1747). | `anna_catharina_elisabeth_springorum_1736`, `georg_philipp_overweg_1722` · `evt_marriage_georg_philipp_overweg_1722_1758` | Persoonsrecords & huwelijksevent 1758 verrijkt met `hoefken_vol2_1700_1800`. **Afwijkingen (RB-012 / GEDCOM):** `1736-10-05` dubbel als `birth`/`baptism`; `death` in GEDCOM is `1777-11-12` (en Höfken II p. 6 zei foutief `1778`) vs. kerkboekcitaat **`1777-11-13`**. | `aanvullen (secondary_only)` *(+ datumcorrectie `1777-11-13` op beoordelingslijst)* |
+| **p. 24 / PDF 30** | **Kind 8 — Joh. Heinr. Wilh.:** **`get. 17.1.1741`**, **`begr. 20.2.1742`**. | `johan_heinrich_wilhelm_springorum_1741` | Persoon verrijkt met `hoefken_vol2_1700_1800`. **GEDCOM-afwijking:** `1741-01-17` staat als `birth` (i.p.v. `baptism`) en `1742-02-20` als `death` (i.p.v. `burial`). | `aanvullen (secondary_only)` *(+ GEDCOM-datumtypes op beoordelingslijst)* |
+
+---
+
+### 2. Beoordelingspunten & nieuwe kandidaten uit Batch 2 (nog NIET automatisch gewijzigd)
+
+#### A. GEDCOM-datumtype- & datumcorrecties bij de 8 kinderen van `johann_bernhard_springorum_1696` (pp. 23–24)
+1. **Verkeerde datumtypes (`birth`→`baptism` / `death`→`burial`, 5 events):**
+   - `anna_helena_gertrud_springorum_1724`: `1724-12-16` = **`get.`** (`baptism` te Wetter).
+   - `johann_dietrich_springorum_1728`: `1732-02-24` = **`begr.`** (`burial`).
+   - `johan_heinrich_wilhelm_springorum_1741`: `1741-01-17` = **`get.`** (`baptism`) en `1742-02-20` = **`begr.`** (`burial`).
+2. **Dubbele `birth` = `baptism` (identieke doopdatum ook als `birth` in GEDCOM, 5 personen):**
+   - `johann_bernhard_springorum_1726` (`1726-10-19`), `johann_dietrich_springorum_1728` (`1728-09-04`), `joan_diederich_springorum_1732` (`1732-05-07`), `anna_cunigunda_springorum_1734` (`1734-04-10`), `anna_catharina_elisabeth_springorum_1736` (`1736-10-05`) — Höfken II geeft voor allen uitsluitend de doopdatum (`get.`).
+3. **Concrete datumverschillen (GEDCOM vs. Höfken II kerkboekcitaten):**
+   - `anna_helena_gertrud_springorum_1724`: ovl. `1801` (GEDCOM) vs. **`28 apr. 1803 in Barmen`** (Höfken II p. 23); 1e huwelijk `1744-06-14` vs. **`1744-06-19`**.
+   - `anna_cunigunda_springorum_1734`: ovl. `1786-04-03` (GEDCOM, MM/DD-omkering) vs. **`1786-03-04`** (Höfken II p. 24).
+   - `anna_catharina_elisabeth_springorum_1736`: ovl. `1777-11-12` (GEDCOM) / `1778` (Höfken II p. 6, **RB-012**) vs. letterlijk kerkboekcitaat Westhofen **`1777-11-13`** (Höfken II p. 24 fn. 1).
+4. **Rekenfout van Höfken II bij `joan_diederich_springorum_1732` (p. 24):** Höfken schreef ten onrechte *"Er starb vor seinem Vater"* (1778), omdat hij vergat dat zus Anna Katharina Elisabeth (†13 nov. 1777) het verschil verklaart tussen 5 levende kinderen in 1775 en 4 levende kinderen in 1778.
+
+#### B. Nieuwe kandidaat-personen uit Batch 2 (nog niet aangemaakt)
+1. **Joh. Henrich Oberste Frielinghaus** (geb. 4 juli 1728 in Herbede, † 17 dec. 1801, hofbezitter te Bommern) — **2e echtgenoot** van `anna_cunigunda_springorum_1734` (huwelijk **10 aug. 1779**, p. 24 / PDF 30).
+2. **Anna Sibilla Helene Rumpaeus** (geb. 6 dec. 1747, dr. van Pastor Johann Wessel Rumpaeus in Hamm) — 2e echtgenote van `georg_philipp_overweg_1722` (optioneel, p. 6 & p. 24).
+
+---
+
+### 3. Direct doorgevoerde ondubbelzinnige aanvullingen (`secondary_only`) in Batch 2
+*(Geen enkel `proven_primary`-feit is aangeraakt of overschreven.)*
+- **Afgeronde Deel A-opschoning uit Batch 1:** 11 GEDCOM `birth`/`death`-events bij 10 bestaande personen omgezet naar aparte `baptism`- (9×) en `burial`-events (2×) met bron `hoefken_vol2_1700_1800` + behoud van `gedcom_springorum_2026` (+ `abschrift_doop_helena_gerdrauth_1731` bij `helene_gertrud_springorum_1731`).
+- **Nieuwe gebeurtenissen Batch 2 (`data/events/`, 5 stuks, `secondary_only`):**
+  1. `evt_property_johann_bernhard_sr_doerhof_1729` — 12 okt. 1729, 18-jarig pachtcontract *Dörhof/Misterhof* te Herdecke (PDF 20–21, 24–26, 70 / pp. 14–15, 18–20).
+  2. `evt_office_johann_bernhard_sr_ratsherr_1739` — 26 mei 1739, beëdiging *Ratsherr/Senator* & *Gemeinheitsvorsteher* te Herdecke (PDF 21–24, 28 / pp. 15–18, 22).
+  3. `evt_mention_johann_bernhard_sr_hostage_1761` — 16–18 jan. 1761, gijzeling door het Franse *Fischersche Freikorps* naar Schwelm (PDF 27–28 / pp. 21–22).
+  4. `evt_burial_gertrud_elisabeth_brenschede_1775` — 19 juli 1775, begrafenis Gertrud Elisabeth Brenschede te Herdecke (PDF 29 / p. 23).
+  5. `evt_baptism_gertrud_elisabeth_brenschede_1696` — 5 jan. 1696, doop Gertrud Elisabeth Brenschede in St. Petri Dortmund (PDF 19 / p. 13 & Höfken I PDF 50 / p. 37; vervangt de ongedocumenteerde, uit haar sterfleeftijd terugberekende GEDCOM-geboorteschatting `evt_birth_gertrud_elisabeth_brenschede_1694` van 23 dec. 1694, die een >1 jaar chronologiewaarschuwing gaf en in `notes` bewaard blijft).
+- **Verrijkte bestaande gebeurtenissen & persoonsrecords (`secondary_only`):**
+  - Events: `evt_marriage_johann_bernhard_springorum_1696_1725`, `evt_death_johann_bernhard_springorum_1696_1778`, `evt_death_gertrud_elisabeth_brenschede_1694_1775` (+ `place: Herdecke`), `evt_marriage_georg_philipp_overweg_1722_1758`.
+  - Personen: `johann_bernhard_springorum_1696`, `gertrud_elisabeth_brenschede_1694`, `georg_philipp_overweg_1722` en alle 8 kinderen van Johann Bernhard sr. (`anna_helena_gertrud_springorum_1724` t/m `johan_heinrich_wilhelm_springorum_1741`).

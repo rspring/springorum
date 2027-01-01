@@ -1,0 +1,19 @@
+id: evt_baptism_johann_christian_springorum_1747
+event_type: baptism
+person_ids:
+- johann_christian_springorum_1747
+date:
+  value: '1747-05-19'
+  precision: exact
+  date_end: null
+  raw_text: 19 MAY 1747
+place: null
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0955@ (BIRT)
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 14 / gedrukt p. 8 (get. 19.5.1747)
+notes: 'Omgezet van GEDCOM birth naar baptism conform AGENTS.md regel 2: Höfken II
+  (PDF 14 / gedrukt p. 8 (get. 19.5.1747)) vermeldt uitdrukkelijk een doopdatum (get.).
+  Oorspronkelijke GEDCOM-bron behouden; primaire verificatie nog vereist.'

@@ -45,5 +45,11 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0925@
-notes: Overgenomen uit GEDCOM (@I0925@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 30 / gedrukt p. 24 (get. 7.5.1732; leefde 1775 buiten Herdecke)
+notes: 'Volgens Höfken II (PDF 30 / p. 24): gedoopt 7 mei 1732, leefde in 1775 nog
+  buiten Herdecke. NB bronkritiek: Höfken II p. 24 concludeerde ten onrechte dat hij
+  vóór zijn vader (1778) overleed, door een rekenfout in de aantallen overlevende
+  kinderen (1775: 5 levend; 1777 overleed zus Anna Katharina Elisabeth → 1778 nog
+  4 levend, inclusief Johann Diedrich!). GEDCOM plaatst zijn huwelijk in Weesp (1772)
+  en overlijden te Amsterdam (1810); zie hoefken_vol2_audit.md.'

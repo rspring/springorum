@@ -1,0 +1,19 @@
+id: evt_baptism_gertrud_elisabeth_brenschede_1696
+event_type: baptism
+person_ids:
+- gertrud_elisabeth_brenschede_1694
+date:
+  value: '1696-01-05'
+  precision: exact
+  date_end: null
+  raw_text: "am 5. Januar 1696 in der Petrikirche getaufte Tochter Gertrud Elsabeth"
+place: Dortmund (St. Petri)
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 19 / gedrukt p. 13 (Taufregister St. Petri Dortmund)"
+- source_id: hoefken_1932_vol1
+  location: "PDF 50 / gedrukt p. 37"
+- source_id: gedcom_springorum_2026
+  location: "INDI @I0185@ (NB: GEDCOM gaf berekende geboorte 23 dec. 1694 uit sterfleeftijd 1775)"
+notes: "Gedoopt 5 jan. 1696 in de Petrikirche te Dortmund (peters: Jungfer Elsabeth Gertrud Hackenberg, Frau Prokurator Brügmann, Herr Doktor Mellinghaus). NB: De GEDCOM-geboortedatum 23 dec. 1694 is vermoedelijk berekend uit haar opgegeven sterfleeftijd van 80 jaar, 6 maanden en 22 dagen op 15 juli 1775 (Höfken II p. 23); primaire verificatie in doopregister St. Petri nog vereist."
