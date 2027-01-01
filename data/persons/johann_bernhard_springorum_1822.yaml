@@ -38,5 +38,9 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0233@
-notes: Overgenomen uit GEDCOM (@I0233@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 56 / gedrukt p. 50
+notes: Amtmann van Amt Herdecke (1852–1875; zetel in 1858 naar Wetter verplaatst),
+  verhuisde in 1878 naar Hagen en in 1892 naar Keulen († 15 juli 1894; gehuwd 6 nov.
+  1856 met Ottilie Rosalie Wilhelmine Striegnitz 1831–1882; Höfken II p. 50). Primaire
+  verificatie nog vereist.

@@ -9,11 +9,11 @@ generation: 6
 estimated_generation: null
 active_period:
   first_mention: '1842-01-28'
-  last_mention: '1872-05-08'
+  last_mention: '1923-07-18'
 vital_events:
   birth: evt_birth_anna_gertrud_springorum_1842
   baptism: evt_baptism_anna_gertrud_springorum_1842
-  death: null
+  death: evt_death_anna_gertrud_1923
   burial: null
 parents:
 - person_id: hermann_heinrich_wilhelm_springorum_1790
@@ -38,5 +38,8 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0241@
-notes: Overgenomen uit GEDCOM (@I0241@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 58 / gedrukt p. 52
+notes: Geboren 28 jan. 1842, gehuwd 8 mei 1872 met koopman Karl Anton Valsechi te
+  Elberfeld (1840–1913, begr. Familiengruft Herdecke), overleden 18 juli 1923; één
+  dochter Anna geb. 25 jan. 1875 (Höfken II p. 52). Primaire verificatie nog vereist.

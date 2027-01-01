@@ -1,0 +1,15 @@
+id: evt_death_johanna_elisabeth_philippina_1846
+event_type: death
+person_ids:
+- johanna_elisabeth_philippina_springorum_1771
+date:
+  value: '1846-09-09'
+  precision: exact
+  date_end: null
+  raw_text: "gest. 9.9.1846 in Mülheim a.d.R. ('mit Hinterlassung von vier grossjährigen Kindern')"
+place: Mülheim an der Ruhr
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 54 / gedrukt p. 48"
+notes: "Overleden op 9 sept. 1846 te Mülheim an der Ruhr met achterlating van vier meerderjarige kinderen (Höfken II p. 48). Primaire verificatie nog vereist."

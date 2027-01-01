@@ -50,5 +50,11 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0237@
-notes: Overgenomen uit GEDCOM (@I0237@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 58 / gedrukt p. 52
+notes: Leerlooierijbezitter te Dortmund, later rentenier te Detmold († 16 apr. 1909).
+  Volgens Höfken II p. 52 uitsluitend gehuwd met (1) Pauline Becker (8 mei 1862, 1840–1892)
+  en (2) Theodora Luise Krupp (1895, geb. 1864) met 3 dochters — de GEDCOM-koppeling
+  aan Amalie Friedrike Schuberknecht en de zonen 1852/1857 berust op verwarring met
+  zijn broer Karl Hermann Wilhelm (zie RB-005 in hoefken_vol2_audit.md). Primaire
+  verificatie nog vereist.

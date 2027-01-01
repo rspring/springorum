@@ -10,11 +10,11 @@ generation: 5
 estimated_generation: null
 active_period:
   first_mention: '1787-02-19'
-  last_mention: '1807-09-06'
+  last_mention: '1823'
 vital_events:
   birth: evt_birth_anna_theodore_margarete_springorum_1787
   baptism: evt_baptism_anna_theodore_margarete_springorum_1787
-  death: null
+  death: evt_death_anna_theodore_margarete_before_1823
   burial: null
 parents:
 - person_id: johann_bernhard_springorum_1726
@@ -39,5 +39,8 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0209@
-notes: Overgenomen uit GEDCOM (@I0209@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 55 / gedrukt p. 49
+notes: 'Volgens Höfken II (p. 49): geb. 19 feb. 1787 te Herdecke, gehuwd 6 sept. 1807
+  met koopman Arnold Theodor Reinoldt te Hamm (Westf. Anzeiger 1807 Sp. 1184), overleden
+  te Hamm vóór 1823. Primaire verificatie nog vereist.'

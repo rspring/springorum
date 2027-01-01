@@ -1,0 +1,15 @@
+id: evt_death_elise_therese_sophie_1919
+event_type: death
+person_ids:
+- elise_therese_sophie_springorum_1838
+date:
+  value: '1919'
+  precision: year
+  date_end: null
+  raw_text: "Oberin am Diakonissenhaus Bethlehem in Hamburg, wo sie 1919 im Altersheim dieser Anstalt in Stellingen starb"
+place: Hamburg-Stellingen
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 58 / gedrukt p. 52"
+notes: "Directrice (Oberin) van het Diakonissenhaus Bethlehem te Hamburg; overleden in 1919 in het bejaardenhuis van deze instelling te Stellingen (Höfken II p. 52). Primaire verificatie nog vereist."

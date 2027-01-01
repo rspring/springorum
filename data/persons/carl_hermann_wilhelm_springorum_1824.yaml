@@ -38,5 +38,12 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0234@
-notes: Overgenomen uit GEDCOM (@I0234@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 57 / gedrukt p. 51
+notes: Opgeleid bij lakenfabriek Schnabel te Hückeswagen, werkzaam in Eupen en als
+  directeur in Engeland (Marquis of Normanby); nam in 1849 deel aan de veldtocht naar
+  Baden (ontmoette daar Amalie Philippine Schuberg, ∞ 27 mei 1851); expediteur/verzekeraar
+  Düsseldorf (Bergerallee 1), agentuur Berlijn (1869/1872), rentenier Baden-Baden
+  (1889–†31 mei 1895). Volgens Höfken II p. 51 vader van zowel Karl Wilhelm Georg
+  (1852) als Karl Christian Wilhelm (1857, Zuid-Afrika — zie RB-005 in hoefken_vol2_audit.md).
   Primaire verificatie nog vereist.

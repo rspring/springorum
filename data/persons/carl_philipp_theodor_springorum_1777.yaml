@@ -38,5 +38,10 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0204@
-notes: Overgenomen uit GEDCOM (@I0204@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 31, 46–47, 54 / gedrukt pp. 25, 40–41, 48
+notes: 'Koopman, bouwondernemer (appreturhuis 1804, Volme-brug Hagen 1823), 2e burgemeester
+  (1804), Maire (1811–mei 1812) en Beigeordneter te Herdecke; kocht ca. 1830 met broer
+  Wilhelm de familiegrafkelder te Herdecke (alwaar begraven). Let op datumverschil
+  sterfjaar (zie hoefken_vol2_audit.md): GEDCOM geeft 7 dec. 1839, Höfken II p. 48
+  geeft 7 dec. 1859. Primaire verificatie nog vereist.'

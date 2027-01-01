@@ -9,11 +9,11 @@ generation: 5
 estimated_generation: null
 active_period:
   first_mention: '1765-11-24'
-  last_mention: '1786'
+  last_mention: '1823'
 vital_events:
   birth: evt_birth_johanna_clara_elisabeth_springorum_1765
   baptism: evt_baptism_johanna_clara_elisabeth_springorum_1765
-  death: null
+  death: evt_death_johanna_clara_elisabeth_before_1823
   burial: null
 parents:
 - person_id: johann_bernhard_springorum_1726
@@ -38,5 +38,8 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0199@
-notes: Overgenomen uit GEDCOM (@I0199@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 52 / gedrukt p. 46
+notes: 'Volgens Höfken II (p. 46): gedoopt 3 dec. 1765, gehuwd 1786 met koopman en
+  kruitmolenbezitter Hermann Wönkhaus te Breckerfeld, overleden vóór 1823. Primaire
+  verificatie nog vereist.'

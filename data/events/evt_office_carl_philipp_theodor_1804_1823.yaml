@@ -1,0 +1,15 @@
+id: evt_office_carl_philipp_theodor_1804_1823
+event_type: office
+person_ids:
+- carl_philipp_theodor_springorum_1777
+date:
+  value: '1804'
+  precision: between
+  date_end: '1823'
+  raw_text: "1804 (2.) Bürgermeister & Bauentrepreneur Appreturanstalt; 1811–Mai 1812 Maire; ab 1815 Beigeordneter; 1823 Brückenbau Hagen"
+place: Herdecke
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 31, 46–47, 54 / gedrukt pp. 25, 40–41, 48 (Harkort p. 22; Voye I p. 305; StA Hagen)"
+notes: "Bestuursfuncties en bouwondernemerschap van Karl Philipp Theodor Springorum: in 1804 2e burgemeester van Herdecke en aannemer ('Bauentrepreneur') van het appretuur-/fabriekshuis van de wolweversgilde; in 1811–mei 1812 Maire van de Munizipalität Herdecke; na 1815 Beigeordneter; in 1823 betrokken bij de bouw van de Volme-brug te Hagen; getuigenverhoor 9 feb. 1832."

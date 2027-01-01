@@ -9,11 +9,11 @@ generation: 6
 estimated_generation: null
 active_period:
   first_mention: '1838-09-22'
-  last_mention: '1838-10-25'
+  last_mention: '1919'
 vital_events:
   birth: evt_birth_elise_therese_sophie_springorum_18_1838
   baptism: evt_baptism_elise_therese_sophie_springorum_18_1838
-  death: null
+  death: evt_death_elise_therese_sophie_1919
   burial: null
 parents:
 - person_id: hermann_heinrich_wilhelm_springorum_1790
@@ -32,5 +32,8 @@ spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0240@
-notes: Overgenomen uit GEDCOM (@I0240@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 58 / gedrukt p. 52
+notes: Geboren 22 sept. 1838, Oberin van het Diakonissenhaus Bethlehem te Hamburg,
+  overleden in 1919 in het bejaardenhuis te Stellingen (Höfken II p. 52). Primaire
+  verificatie nog vereist.

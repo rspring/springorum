@@ -1,0 +1,15 @@
+id: evt_office_hermann_heinrich_wilhelm_1814_1851
+event_type: office
+person_ids:
+- hermann_heinrich_wilhelm_springorum_1790
+date:
+  value: '1814'
+  precision: between
+  date_end: '1851'
+  raw_text: "Freiwilliger Jäger Blüchersche Husaren 1814–1815 (Eisernes Kreuz & St.-Georgen-Orden 5. Kl.); Bürgermeister 1.10.1823–1.10.1838; Amtmann 1844–1851"
+place: Herdecke / Wetter
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 47–48, 51, 56 / gedrukt pp. 41–42, 45, 50 (incl. grafsteenopschrift & Harkort 1856 p. 20)"
+notes: "Militaire en bestuurlijke loopbaan van Hermann Heinrich Wilhelm Springorum: nam in 1814–1815 als vrijwillige jager bij Blüchers Pommerse Huzaren deel aan het beleg van Maubeuge (1814), de veldslagen bij Ligny en Belle-Alliance/Waterloo (16–18 juni 1815), Namur (20 juni 1815, nam 2 Franse officieren gevangen), Versailles (1 juli) en de intocht in Parijs (7 juli 1815); onderscheiden met het IJzeren Kruis en de Russische St. Jorisorde 5e klasse. Van 1 okt. 1823 tot 1 okt. 1838 burgemeester van Herdecke-Wetter en van 1844 tot 1851 Amtmann van Amt Wetter-Herdecke."

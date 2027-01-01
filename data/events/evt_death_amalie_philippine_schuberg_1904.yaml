@@ -1,0 +1,15 @@
+id: evt_death_amalie_philippine_schuberg_1904
+event_type: death
+person_ids:
+- amalie_philippine_schuberg_1826
+date:
+  value: '1904-12-22'
+  precision: exact
+  date_end: null
+  raw_text: "Seine Frau starb am 22.12.1904 in Charlottenburg"
+place: Berlin-Charlottenburg
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 57 / gedrukt p. 51"
+notes: "Overleden op 22 dec. 1904 te Charlottenburg (Berlijn), negen jaar na haar echtgenoot Karl Hermann Wilhelm Springorum (Höfken II p. 51). Primaire verificatie nog vereist."

@@ -1,0 +1,15 @@
+id: evt_death_elise_johanna_auguste_1922
+event_type: death
+person_ids:
+- elise_johanna_auguste_springorum_1833
+date:
+  value: '1922-06-09'
+  precision: exact
+  date_end: null
+  raw_text: "gest. 9.6.1922, begraben in der Familiengruft in Herdecke"
+place: Elberfeld
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 58 / gedrukt p. 52 (tevens p. 48 fn. 2a: bijgezet in Familiengruft Herdecke)"
+notes: "Woonde te Elberfeld, overleed op 9 juni 1922 en werd bijgezet in de familiegrafkelder te Herdecke (Höfken II pp. 48, 52). Primaire verificatie nog vereist."

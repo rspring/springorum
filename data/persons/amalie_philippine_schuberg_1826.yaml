@@ -10,15 +10,15 @@ estimated_generation:
   value: 6
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Carl Hermann Wilhelm Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
-    van Reinhard.
+  basis: Aangetrouwde partner van Carl Hermann Wilhelm Springorum (generatie 6 t.o.v.
+    Reinhard = 0); geen bloedverwant van Reinhard.
 active_period:
   first_mention: '1826-03-07'
-  last_mention: '1851-05-27'
+  last_mention: '1904-12-22'
 vital_events:
   birth: evt_birth_amalie_philippine_schuberg_1826
   baptism: null
-  death: null
+  death: evt_death_amalie_philippine_schuberg_1904
   burial: null
 parents: []
 spouses:
@@ -31,5 +31,10 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0476@
-notes: Overgenomen uit GEDCOM (@I0476@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 57 / gedrukt p. 51
+notes: Geboren 7 mrt. 1826 te Karlsruhe, gehuwd 27 mei 1851 met Karl Hermann Wilhelm
+  Springorum (ontmoet tijdens diens inkwartiering in Baden 1849), overleden 22 dec.
+  1904 te Charlottenburg (Höfken II p. 51). Moeder van Karl Wilhelm Georg (1852) en
+  Karl Christian Wilhelm (1857, Zuid-Afrika — zie RB-005). Primaire verificatie nog
+  vereist.

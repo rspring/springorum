@@ -9,11 +9,11 @@ generation: 5
 estimated_generation: null
 active_period:
   first_mention: '1771-02-22'
-  last_mention: '1801-10-08'
+  last_mention: '1846-09-09'
 vital_events:
   birth: evt_birth_johanna_elisabeth_philippina_sprin_1771
   baptism: evt_baptism_johanna_elisabeth_philippina_sprin_1771
-  death: null
+  death: evt_death_johanna_elisabeth_philippina_1846
   burial: null
 parents:
 - person_id: johann_bernhard_springorum_1726
@@ -44,5 +44,9 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0201@
-notes: Overgenomen uit GEDCOM (@I0201@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 54 / gedrukt p. 48
+notes: Overleden op 9 sept. 1846 te Mülheim an der Ruhr (Höfken II p. 48). Gehuwd
+  (1) 24 sept. 1788 met Johann Hermann Meininghaus (gescheiden, 4 kinderen) en (2)
+  1801 in Styrum met Dr. jur. Clemens Marks (5 kinderen). Primaire verificatie nog
+  vereist.

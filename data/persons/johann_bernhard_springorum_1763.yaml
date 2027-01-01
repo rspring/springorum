@@ -38,5 +38,10 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0173@
-notes: Overgenomen uit GEDCOM (@I0173@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 46, 52 / gedrukt pp. 40, 46 (overlijdensbericht 3 dec. 1805 Westf.
+    Anzeiger Nr. 98 Sp. 1568)
+notes: Koopman en Ratsherr te Herdecke; gehuwd 14 dec. 1803 met Christine Natorp (Westf.
+  Anzeiger 1803 Sp. 1599), overleden 2 dec. 1805 om 10:00 uur in zijn 43e levensjaar
+  met achterlating van 9 maanden oude dochter Sofie Wilhelmine (Höfken II pp. 40,
+  46). Primaire verificatie nog vereist.
