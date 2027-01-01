@@ -7,6 +7,13 @@
 2. Zijn **Hermann Springorum** (zoon van Reinhard, ged. 6 apr. 1637) en de Bochumse notaris **Philipp Hermann Springorum** (burger 1650, verm. 1650–1666) één persoon (website) of twee verschillende personen?
 3. Hoe stevig is de secundaire koppeling **stadsschrijver Johann II → Sibertus → Philipp Hermann**?
 
+## Modelstatus na deze update
+
+- `clm_sibertus_reinhard_relation` is omgezet van **`conflict` naar `hypothesis`**. Ook de ouderrelatie in `reinhard_springorum_1593.yaml` staat nu op `hypothesis`; er is geen `proven_primary` of `secondary_only` ouder-kindrelatie tussen Reinhard en Sibertus.
+- Er is **geen nieuwe Sibertus-persoon** aangemaakt. De bestaande records `sibertus_springorum_bochum` (stadssecretaris, †1636) en `sibert_springorum_i_1568` (oudere Sibert uit het testament van Agnes, 1568) blijven strikt gescheiden.
+- Alle lezingen blijven bewaard: **vader-zoon** via `springorum_nl_website` (chronologisch aannemelijk bij circa 25–30 jaar verschil, maar onbewezen), **broer/halfbroer** via `nap_1965_hoefken` ('einen Bruder des Sibert', zonder directe filiatie-akte), en **onbewezen** via `hoefken_1932_vol1` / `hoefken_vol2_1700_1800`.
+- Voor definitief bewijs blijven **Mallinkrodt Bd. 2 nrs. 658/685, 976 en 1124**, **Archiv Brünninghausen** en de **Bochumse stadsrekening 1620** nodig.
+
 ---
 
 ## 1. Bron-voor-bron vergelijking (lokale bronnen in `resources/`)

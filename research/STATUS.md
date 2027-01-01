@@ -1,6 +1,7 @@
 # Project Springorum — Actueel Status- en Onderzoeksoverzicht
 
 - **Peildatum snapshot:** gebaseerd op live bestanden in `data/`, `research/`, `resources/` na RB-016 Batch 1 (`archiefkaarten/` + overige 19e/20e-eeuwse Amsterdamse & Baarnse BS-akten)
+- **Modelupdate RB-001:** `clm_sibertus_reinhard_relation` en de bijbehorende ouderrelatie zijn omgezet van `conflict` naar `hypothesis`; alle lezingen en externe archiefvragen blijven bewaard.
 - **Single Source of Truth:** `data/` (`persons/`, `events/`, `sources/`, `claims/`)
 - **Referentie-anker:** `reinhard_springorum_1593` (`generation: 0`)
 - **Kernprincipes:** zie `AGENTS.md` en `data/SCHEMA.md`
@@ -17,19 +18,19 @@
 | **Gebeurtenissen** (`data/events/`) | **1.175** | **184** `proven_primary` · **989** `secondary_only` · **2** `conflict` |
 | — *Per event-type* | **1.175** | `birth`: 450 · `death`: 313 · `baptism`: 212 · `marriage`: 150 · `burial`: 36 · `mention`: 7 · `property`: 3 · `other`: 2 · `office`: 1 · `will`: 1 |
 | **Bronnen** (`data/sources/`) | **148** | **131** `primary` · **14** `secondary` · **1** `manuscript` (NAP 1965) · **1** `online_database` (springorum.nl) · **1** `dna` (MyHeritage DNA 2025) |
-| **Claims** (`data/claims/`) | **7** | **1** `proven_primary` · **1** `secondary_only` · **3** `hypothesis` · **2** `conflict` |
+| **Claims** (`data/claims/`) | **7** | **1** `proven_primary` · **1** `secondary_only` · **4** `hypothesis` · **1** `conflict` |
 
 ### Relaties per bewijsniveau (`data/persons/`)
 | Relatietype | `proven_primary` | `secondary_only` | `hypothesis` | `conflict` | Totaal |
 |---|---:|---:|---:|---:|---:|
-| **Ouder-kindrelaties** (`parents`) | **134** | **548** | **5** | **1** | **688** |
+| **Ouder-kindrelaties** (`parents`) | **134** | **548** | **6** | **0** | **688** |
 | **Unieke huwelijks-/partnerrelaties** (`spouses`) | **42** | **150** | **0** | **0** | **192** |
 | *(Ruwe `spouses`-vermeldingen aan beide zijden)* | *(79)* | *(298)* | *(0)* | *(0)* | *(377)* |
 
 ### De drie eilanden in de stamboomviewer (`site/stamboom_viewer.html`)
 | Eiland | Branches in `data/` | Aantal personen | Koppeling met Reinhard (0) |
 |---|---|---:|---|
-| **Vroeg- & 17e-eeuws Bochum** (`bochum`) | `bochum_early` (14), `bochum_17c` (2) | **16** | Open bronconflict `RB-001` (`Sibertus` vader vs. broer vs. onbewezen); allen op `estimated_generation` |
+| **Vroeg- & 17e-eeuws Bochum** (`bochum`) | `bochum_early` (14), `bochum_17c` (2) | **16** | Hypothese `RB-001` (`Sibertus` vader/broer/onbewezen); allen op `estimated_generation` |
 | **Dortmund & Kirchende** (`dortmund_kirchende`) | `dortmund_kirchende` | **369** | Ankerlijn vanaf `reinhard_springorum_1593` (`0`), incl. Pastor Johannes, Caspar Reinhard/Herdecke/Didrig, Johann Georg/Bernhard Friedrich, Johann Friedrich, Bernhard Jacob en Heinrich Johann |
 | **Herbern, Henrichenburg & Amsterdam** (`henrichenburg_nl`) | `henrichenburg_nl` | **154** | Hypothese `RB-002` (`clm_two_johann_heinrichs_identity`); allen op `estimated_generation` t.o.v. Reinhard (0) |
 
@@ -79,7 +80,7 @@
 ### Actieve claims: conflicten & hypothesen (`data/claims/`)
 | Claim ID | Status | Backlog | Kern van de kwestie |
 |---|---|---|---|
-| `clm_sibertus_reinhard_relation` | **`conflict`** | `RB-001` | Sibertus (Bochum, †1636) vs. Reinhard (Dortmund, begr. 1666): vader (website) vs. broer (NAP 1965) vs. onbewezen (Höfken I/II). Extern archief nodig (Mallinkrodt Urkundenbuch / Archiv Brünninghausen / Stadtrechnung 1620). |
+| `clm_sibertus_reinhard_relation` | **`hypothesis`** | `RB-001` | Sibertus (Bochum, †1636) vs. Reinhard (Dortmund, begr. 1666): vader-zoon (website; circa 25–30 jaar verschil, maar onbewezen), broer/halfbroer (NAP 1965 zonder directe filiatie-akte) of onbewezen (Höfken I/II). Extern archief blijven nodig (Mallinkrodt Urkundenbuch / Archiv Brünninghausen / Stadtrechnung 1620). |
 | `clm_margarete_maiden_name` | **`conflict`** | `RB-004` | Achternaam van Margarete (vrouw Johann I): `'Margrete, Eluden'` (Eheleute) / `'Margaretha Bluden'` vs. `'Margarete von der Hembecke'`. |
 | `clm_two_johann_heinrichs_identity` | **`hypothesis`** | `RB-002` | Lutherse zoon van Pastor Johannes (∞ Sibylla Vasolt, † `11 dec. 1704`) vs. katholieke koster in Henrichenburg (∞ Helena Herdinck, zoon Joseph ca. `1711`). Overlijden 1704 biedt chronologische ruimte, maar religiewissel/peters/Herbern-kandidaat (1680) vragen externe kerkregisters. |
 | `clm_johannes_spouse_clara_reinermann` | **`hypothesis`** | `RB-006` | Lokaal opgehelderd (`research/notes/RB-006_echtgenote_pastor_johannes.md`): *"Clara Reinermann"* stamt uitsluitend uit MyHeritage Smart Match *Kukuk-Stamer* (`@S500049@`). Höfken I (pp. 35 & 37) en Bauks (nr. 5988) bevestigen dat haar naam niet is overgeleverd († na 8 dec. 1706). |
@@ -108,7 +109,7 @@ Volledige inventarisatie staat in `research/notes/primary_sources_audit.md` (**5
 ### A. Onderzoeksbacklog (`research/research_backlog.yaml` — 16 items)
 | ID | Prio | Status | Onderwerp & eerstvolgende stap |
 |---|---|---|---|
-| **RB-001** | P1 | `in_progress` | Sibertus–Reinhard (vader vs. broer): extern archief opvragen (*Mallinkrodt Urkundenbuch Bd. 2*, *Archiv Brünninghausen*, *Stadtrechnung 1620*). |
+| **RB-001** | P1 | `in_progress` | Sibertus–Reinhard (hypothese: vader/broer/onbewezen): extern archief opvragen (*Mallinkrodt Urkundenbuch Bd. 2*, *Archiv Brünninghausen*, *Stadtrechnung 1620*). |
 | **RB-002** | P1 | `in_progress` | Twee Johann Heinrichs (Kirchende vs. Henrichenburg): externe kerkregisters Henrichenburg (huwelijk ca. 1705–1711), Wickede, Herbern en Kirchende opzoeken. |
 | **RB-003** | P1 | `open` | Nese Springorum & vroege Schriver-lijn (1476–1534; Kaland & Werdener Lehnsregister 1513 vs. 1518). |
 | **RB-004** | P1 | `open` | Margarete (vrouw Johann I): naamconflict `'Eluden'` / `'Bluden'` vs. `'von der Hembecke'` bronkritisch uitzoeken in Darpe/Höfken/NAP. |
@@ -139,11 +140,10 @@ Volledige inventarisatie staat in `research/notes/primary_sources_audit.md` (**5
 === SPRINGORUM DATAVALIDATIE ===
 Projectroot: /home/rudolf/Syncbox/Springorum
 Geladen:     539 personen, 1175 gebeurtenissen, 148 bronnen, 7 claims
-Resultaat:   0 fouten | 0 waarschuwingen | 4 open bronconflicten
+Resultaat:   0 fouten | 0 waarschuwingen | 3 open bronconflicten
 
---- CONFLICT (4) ---
+--- CONFLICT (3) ---
   [status_conflict] event:evt_death_johannes_peter_caspar_springorum_1_1820
   [status_conflict] event:evt_mention_schriver_springorum_1518
   [status_conflict] claim:clm_margarete_maiden_name
-  [status_conflict] claim:clm_sibertus_reinhard_relation
 ```

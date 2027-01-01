@@ -14,8 +14,8 @@ items:
   - id: RB-001
     priority: P1
     status: in_progress
-    category: lineage_conflict
-    title: "Sibertus–Reinhard relatie (vader vs. broer) & verwarring Hermann (1637) vs. Philipp Hermann"
+    category: lineage_hypothesis
+    title: "Sibertus–Reinhard hypothese (vader/broer/onbewezen) & verwarring Hermann (1637) vs. Philipp Hermann"
     local_research_report: "research/notes/RB-001_sibertus_reinhard.md"
     related_persons:
       - sibertus_springorum_bochum
@@ -32,11 +32,14 @@ items:
       PRIMAIR BESLECHT: op de lokale begraafscan St. Nicolai Dortmund Anno 1637 (p. 290) staat
       'Septēb: 2. Herman, des Stalmeisters Jüngstes Kind', terwijl Darpe II-B (p. 295) 'Philips
       Springorumb' in 1650 als Neubürger van Bochum vermeldt. Deelvraag 1 (Sibertus–Reinhard:
-      vader op website vs. broer in NAP 1965 PDF 23/p. 18 vs. onbewezen in Höfken I/II) blijft
-      een OPEN BRONCONFLICT dat alleen via externe archieven kan worden opgelost.
+      vader op website vs. broer in NAP 1965 PDF 23/p. 18 vs. onbewezen in Höfken I/II) is als
+      HYPOTHESE gemodelleerd. Vader-zoon is chronologisch aannemelijk bij circa 25–30 jaar verschil,
+      maar onbewezen; NAP geeft 'einen Bruder des Sibert' zonder directe filiatie-akte en Höfken I/II
+      laat de relatie open. Er is geen bewezen of secondary_only ouder-kindrelatie. Definitief bewijs
+      blijft afhankelijk van externe archieven.
     conflicts_or_gaps:
       - "BESLECHT (primair): Hermann (ged. 6 apr., begr. 2 sept. 1637) ≠ notaris Philipp Hermann (Neubürger Bochum 1650)."
-      - "OPEN CONFLICT: Website familieblok (Sibertus -> Reinhard) botst met NAP 1965 PDF 23/p. 18 ('einen Bruder des Sibert'), maar ook NAP 1965 geeft bij die tussenzin geen primaire filiatie-akte (fn. 32–33 verwijzen naar Archiv Brünninghausen en Mallinkrodt II nrs. 685 [vgl. 658 in Höfken II], 976 en 1124)."
+      - "HYPOTHESE (geen bewezen filiatie): Website familieblok (Sibertus -> Reinhard) is chronologisch aannemelijk bij circa 25–30 jaar verschil, maar onbewezen. NAP 1965 PDF 23/p. 18 geeft de concurrerende lezing 'einen Bruder des Sibert', eveneens zonder primaire filiatie-akte (fn. 32–33 verwijzen naar Archiv Brünninghausen en Mallinkrodt II nrs. 685 [vgl. 658 in Höfken II], 976 en 1124). Höfken I/II laat de relatie onbewezen."
       - "OPEN (secundair): Johann II -> Sibertus steunt op Brinkmann 1936 p. 39 fn. 174 ('Stadtrechnung von 1620'), maar Brinkmann citeert op dezelfde pagina ook Höfken I; de rekening zelf ontbreekt lokaal."
       - "OPEN (secundair): Sibertus -> Philipp Hermann staat uitsluitend in NAP 1965 p. 16 (PDF 20–21, dubbele scan) zonder eigen voetnoot."
       - "Reinhards begraafakte 1666 (St. Nicolai p. 312) noemt geen ouders en geen leeftijd/geboortejaar 1593."

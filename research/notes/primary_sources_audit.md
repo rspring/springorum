@@ -1,9 +1,9 @@
 # Inventarisatie en structurele koppeling van lokale primaire bronnen (`resources/primary/`)
 
-- **Laatste bijwerking:** 2027-01-01 (Batch N: archiefregister_1766, part0002 en indexcontrole)
+- **Laatste bijwerking:** 2027-01-01 (Batch N: archiefregister_1766; daarna modelupdate RB-001)
 - **Totaal gescande bestanden in `resources/primary/` (strikt read-only):** **502**
 - **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **205** *(bovenop 4 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`)*
-- **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 8 open bronconflicten**
+- **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 7 open bronconflicten**
 
 ## 1. Dekking per submap
 

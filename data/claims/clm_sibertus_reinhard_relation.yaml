@@ -2,25 +2,41 @@ id: clm_sibertus_reinhard_relation
 claim_type: parent_child
 subject_id: reinhard_springorum_1593
 related_id: sibertus_springorum_bochum
-statement: "Relatie tussen Sibertus Springorum (stadssecretaris Bochum, †1636) en Reinhard Springorum (Stallmeister Dortmund, begr. 1666): vader (website) vs. broer (NAP 1965) vs. onbewezen (Höfken I/II)."
-status: conflict
+statement: >-
+  Werk hypothese voor de relatie tussen Sibertus Springorum (stadssecretaris Bochum, †1636) en
+  Reinhard Springorum (Stallmeister Dortmund, begr. 1666): vader-zoon volgens springorum_nl_website
+  (chronologisch aannemelijk bij een geschat verschil van circa 25–30 jaar, maar onbewezen),
+  broer/halfbroer volgens NAP 1965 ('einen Bruder des Sibert', zonder directe filiatie-akte), of
+  onbewezen/verdere verwantschap volgens Höfken I/II. Er is geen bewezen ouder-kindrelatie.
+status: hypothesis
 backlog_ref: RB-001
 positions:
-- label: Website springorum.nl (familieblok)
-  assertion: "Sibertus is de vader van Reinhard (in de lopende tekst op /people/sibertus_springorum_c1565/ wel als hypothese benoemd, maar in het familieblok als feit gepresenteerd; geen primaire bron)."
+- label: Website springorum.nl (familieblok) — vader-zoon als hypothese
+  assertion: "Sibertus is de vader van Reinhard (in de lopende tekst op /people/sibertus_springorum_c1565/ wel als hypothese benoemd, maar in het familieblok als feit gepresenteerd; geen primaire bron). Bij de geschatte geboortejaren circa 1565 en 1593 is een leeftijdsverschil van circa 25–30 jaar chronologisch aannemelijk, maar zowel die jaartallen als de filiatie zijn onbewezen."
   evidence:
   - source_id: springorum_nl_website
     location: /people/sibertus_springorum_c1565/ & /people/reinhard_springorum_1593/
-- label: Höfken NAP 1965 (getypt manuscript met handcorrecties)
+- label: Höfken NAP 1965 (getypt manuscript met handcorrecties) — broer/halfbroer
   assertion: "Reinhard ('Reinert') is een broer van Sibertus ('einen Bruder des Sibert'), niet zijn zoon; Sibertus' zoon is notaris Philipp Hermann. Let op: bij '(einen Bruder des Sibert)' ontbreekt een expliciete primaire filiatie-akte; fn. 32/33 verwijzen naar Archiv Brünninghausen en Mallinkrodt Bd. 2 nrs. 685 [vgl. 658 in II], 976 en 1124."
   evidence:
   - source_id: nap_1965_hoefken
     location: PDF 20–21 / getypte p. 16 en PDF 23 / getypte p. 18 (fn. 32–33)
-- label: Höfken Deel I (1932) & Deel II (Nachtrag)
+- label: Höfken Deel I (1932) & Deel II (Nachtrag) — onbewezen
   assertion: "Vader van Reinhard niet vastgesteld; gedeeld netwerk rond Bladenhorst/Brünninghausen en Vasolt maakt Bochumse afkomst waarschijnlijk, maar 'eine genaue genealogische Stammfolge' laat zich wegens bronnenschaarste nog niet opstellen."
   evidence:
   - source_id: hoefken_1932_vol1
     location: PDF 32–33, 43–45 / gedrukt pp. 19–20, 30–32
   - source_id: hoefken_vol2_1700_1800
     location: PDF 8–10 / gedrukt pp. 3–5
+notes: >-
+  Deze claim is van `conflict` naar `hypothesis` omgezet omdat geen van de lezingen door een directe
+  filiatie-akte is bewezen en Höfken I/II de precieze verwantschap open laat. De vader-zoonlezing van
+  springorum_nl_website is chronologisch aannemelijk bij een geschat verschil van circa 25–30 jaar,
+  maar blijft onbewezen. NAP 1965 biedt de concurrerende broer/halfbroerlezing 'einen Bruder des
+  Sibert', eveneens zonder directe filiatie-akte. Höfken I/II beschouwt de relatie als onbewezen.
+  Alle bestaande bronverwijzingen blijven in `positions` bewaard. Er bestaat geen `proven_primary`
+  of `secondary_only` ouder-kindrelatie tussen Reinhard en Sibertus. De bestaande personen
+  `sibertus_springorum_bochum` en `sibert_springorum_i_1568` blijven gescheiden; er is geen nieuwe
+  Sibertus-persoon aangemaakt. Definitief bewijs blijft afhankelijk van Mallinkrodt Bd. 2 nrs. 658/685,
+  976 en 1124, Archiv Brünninghausen en de Bochumse stadsrekening 1620.
 resolution_criteria: "Extern archiefonderzoek in Mallinkrodt Urkundenbuch Bd. 2 (nrs. 658, 685, 976, 1124), Archiv Brünninghausen (LWL-Archivamt / StA Münster) en Bochumse stadsrekening 1620 (zie research/notes/RB-001_sibertus_reinhard.md)."

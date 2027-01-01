@@ -21,7 +21,7 @@ vital_events:
 parents:
 - person_id: sibertus_springorum_bochum
   role: father
-  status: conflict
+  status: hypothesis
   claim_id: clm_sibertus_reinhard_relation
   sources:
   - source_id: springorum_nl_website
@@ -56,4 +56,4 @@ sources:
   location: PDF 8–10 / gedrukt pp. 3–5 (handtekening 'Reinert Springhorum' 8 mrt. 1629; getuige 12 apr. 1640)
 - source_id: nap_1965_hoefken
   location: PDF 23 / getypte p. 18 (fn. 32–33)
-notes: "Referentie-anker (generatie 0). Geboortejaar 1593 is niet primair (ook niet in begraafakte 1666) of door Höfken bewezen. 27 sept. 1666 is strikt de begrafenisdatum. Volgens Höfken I (PDF 40–45 / pp. 27–32): stedelijk stalmeester van Dortmund na begrafenis Hans Saur (9 aug. 1624), woonachtig op de Ratsstallung (Balkenstraße), geen burger van Dortmund, in Rentkammerrechnungen 1625–1661 (afrekening 27 juli 1660, 120 Rtlr. loonachterstand), oorkondegetuige 12 apr. 1640 (Romberg) en tweemaal peter in St. Reinoldi (mei & sept. 1641). Strikt gescheiden van Bochumse notaris Philipp Hermann (zie RB-001)."
+notes: "Referentie-anker (generatie 0). Geboortejaar 1593 is niet primair (ook niet in begraafakte 1666) of door Höfken bewezen. 27 sept. 1666 is strikt de begrafenisdatum. Volgens Höfken I (PDF 40–45 / pp. 27–32): stedelijk stalmeester van Dortmund na begrafenis Hans Saur (9 aug. 1624), woonachtig op de Ratsstallung (Balkenstraße), geen burger van Dortmund, in Rentkammerrechnungen 1625–1661 (afrekening 27 juli 1660, 120 Rtlr. loonachterstand), oorkondegetuige 12 apr. 1640 (Romberg) en tweemaal peter in St. Reinoldi (mei & sept. 1641). Strikt gescheiden van Bochumse notaris Philipp Hermann (zie RB-001). De ouderrelatie met Sibertus is een hypothese (vader-zoon, broer/halfbroer of onbewezen), geen bewezen of secondary_only filiatie; zie clm_sibertus_reinhard_relation."
