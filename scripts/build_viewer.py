@@ -1206,10 +1206,14 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     fill: #f3f4f6;
     stroke: #cbd5e1;
     stroke-width: 1.25;
-    rx: 6;
-    ry: 6;
+    rx: 2;
+    ry: 2;
     filter: drop-shadow(0 1px 2px rgba(15, 23, 42, 0.06));
     transition: stroke 0.14s, fill 0.14s, stroke-width 0.14s;
+  }
+  .node-group.sex-female .node-card {
+    rx: 14;
+    ry: 14;
   }
   .node-group.spouse-node .node-card {
     fill: #ffffff;
@@ -3189,6 +3193,16 @@ function renderSvgLayout(layout) {
   const vp = document.getElementById("viewport");
   vp.innerHTML = "";
 
+  // Shared clip paths so colored status bars follow male (crisp) vs female (rounded) corners
+  const defs = svgEl("defs");
+  const clipRect = svgEl("clipPath", { id: "clip-card-rect" });
+  clipRect.appendChild(svgEl("rect", { x: 0.5, y: 0.5, width: CARD_W - 1, height: CARD_H - 1, rx: 2, ry: 2 }));
+  defs.appendChild(clipRect);
+  const clipFemale = svgEl("clipPath", { id: "clip-card-female" });
+  clipFemale.appendChild(svgEl("rect", { x: 0.5, y: 0.5, width: CARD_W - 1, height: CARD_H - 1, rx: 14, ry: 14 }));
+  defs.appendChild(clipFemale);
+  vp.appendChild(defs);
+
   const isFocusMode = layout.mode === "focus";
   const hasSearch = state.searchQuery.trim().length > 0;
   const baseTopOffset = isFocusMode ? (layout.topOffset || 78) : (26 + ISLAND_PAD_TOP);
@@ -3500,7 +3514,12 @@ function renderSvgLayout(layout) {
     const isUnlinked = !isSpouse && p.gen_is_estimated && (nonConflictParentsByChild[pid] || []).length === 0 && (childrenByParent[pid] || []).length === 0;
     const statusColor = (STATUS_META[p.evidence_status] || STATUS_META.secondary_only).color;
 
+    const isFemale = String(p.sex || "").trim().toLowerCase() === "female" || String(p.sex || "").trim().toLowerCase() === "f";
+    const cardRadius = isFemale ? 14 : 2;
+    const cardClip = isFemale ? "url(#clip-card-female)" : "url(#clip-card-rect)";
+
     const classes = ["node-group"];
+    if (isFemale) classes.push("sex-female");
     if (isAnchor) classes.push("anchor");
     if (isSpouse) classes.push("spouse-node");
     if (isHighlighted) classes.push("is-highlighted");
@@ -3523,28 +3542,28 @@ function renderSvgLayout(layout) {
       class: "node-card",
       width: CARD_W,
       height: CARD_H,
+      rx: cardRadius,
+      ry: cardRadius,
     }));
 
-    // Subtle 4px colored left border indicating evidence status (green/blue/amber/red)
-    g.appendChild(svgEl("rect", {
+    // Status indicators clipped cleanly to card shape (crisp rect for male, rounded rect for female)
+    const accentG = svgEl("g", { "clip-path": cardClip });
+    accentG.appendChild(svgEl("rect", {
       x: 0.5,
       y: 0.5,
-      width: 4,
+      width: 4.5,
       height: CARD_H - 1,
-      rx: 2,
       fill: statusColor,
     }));
-
-    // Colored status strip shown in semantic zoom (< 45%)
-    g.appendChild(svgEl("rect", {
+    accentG.appendChild(svgEl("rect", {
       class: "node-status-strip",
       x: 0,
       y: CARD_H - 9,
       width: CARD_W,
       height: 9,
-      rx: 3,
       fill: statusColor,
     }));
+    g.appendChild(accentG);
 
     // Normal compact detail content (full width without avatar, with subtle ♂/♀ symbol)
     const detailG = svgEl("g", { class: "node-detail-group" });
@@ -3577,7 +3596,7 @@ function renderSvgLayout(layout) {
     const metaTag = isAnchor ? "★ Gen. 0" : (isSpouse ? (p.spouse_role_label || "Partner") : p.gen_label);
     detailG.appendChild(svgEl("text", {
       class: "node-meta-tag",
-      x: CARD_W - 7,
+      x: isFemale ? CARD_W - 10 : CARD_W - 7,
       y: CARD_H - 6,
     }, metaTag));
 
