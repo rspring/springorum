@@ -14,11 +14,11 @@ estimated_generation:
     van Reinhard.
 active_period:
   first_mention: '1787-05-23'
-  last_mention: '1806-09-27'
+  last_mention: '1828-03-23'
 vital_events:
   birth: evt_birth_maria_catharina_christina_hageman_1787
   baptism: evt_baptism_maria_catharina_christina_hageman_1787
-  death: null
+  death: evt_death_maria_catharina_christina_hageman_1828
   burial: null
 parents: []
 spouses:
@@ -28,8 +28,13 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0175@
+  - source_id: hoefken_vol2_1700_1800
+    location: 'PDF 64 / gedrukt p. 58 (Anhang I, nr. VI: huw. 11e zondag na Trin. 1806)'
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0278@
-notes: Overgenomen uit GEDCOM (@I0278@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 64 / gedrukt p. 58 (Anhang I, nr. VI: Maria Katharina Christine Hagemann uit Niederdahlhausen, gest. 23.3.1828)'
+notes: 'Overgenomen uit GEDCOM (@I0278@). Overlijdensdatum 23 maart 1828 aangevuld uit Höfken II (PDF 64 / gedrukt p. 58:
+  "Maria Katharina Christine Hagemann aus dem benachbarten Niederdahlhausen, gest. 23.3.1828"); verklaart tevens de
+  foutieve GEDCOM-overlijdensdatum 23-03-1820 bij haar echtgenoot. Primaire verificatie nog vereist.'

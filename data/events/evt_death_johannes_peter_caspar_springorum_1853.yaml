@@ -1,0 +1,21 @@
+id: evt_death_johannes_peter_caspar_springorum_1853
+event_type: death
+person_ids:
+- johannes_peter_caspar_springorum_1784
+date:
+  value: '1853-03-21'
+  precision: exact
+  date_end: null
+  raw_text: gest. 21.3.1853 ("als er am 21.3.1853 starb, hinterliess er vier grossjährige Kinder aus erster Ehe")
+place: Schwelm, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 64 / gedrukt p. 58 (Anhang I, nr. VI: Peter Kaspar Springorum, gest. 21.3.1853)'
+- source_id: gedcom_springorum_2026
+  location: 'INDI @I0277@ (DEAT: oorspronkelijk foutief 23 MAR 1820 — opgelost)'
+notes: 'Overlijdensdatum vastgesteld op 21 maart 1853 op basis van Höfken II (PDF 64 / gedrukt p. 58). Vervangt het
+  eerdere open GEDCOM-conflict evt_death_johannes_peter_caspar_springorum_1_1820 (23 maart 1820 te Dahlhausen/Schwelm):
+  die datum uit INDI @I0277@ was een cijfer- en persoonsverwisseling met het overlijden van zijn 1e echtgenote Maria
+  Katharina Christine Hagemann op 23 maart 1828 (waarna hij in 1829 hertrouwde met Anna Katharina Voormann). Primaire
+  verificatie in het kerkboek/burgerlijke stand Schwelm volgt.'
