@@ -688,24 +688,24 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .topbar-main {
     display: flex;
     align-items: stretch;
-    gap: 16px;
-    padding: 0 16px;
-    min-height: 48px;
+    gap: 12px;
+    padding: 0 12px;
+    min-height: 42px;
   }
   .brand {
     display: flex;
     align-items: center;
-    gap: 10px;
-    padding: 8px 0;
+    gap: 8px;
+    padding: 5px 0;
     flex-shrink: 0;
   }
   .brand-mark {
-    width: 26px;
-    height: 26px;
-    border-radius: 6px;
+    width: 24px;
+    height: 24px;
+    border-radius: 5px;
     background: var(--teal);
     color: #ffffff;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 800;
     display: flex;
     align-items: center;
@@ -715,16 +715,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .brand-text {
     display: flex;
     flex-direction: column;
-    line-height: 1.15;
+    line-height: 1.12;
   }
   .brand-title {
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 700;
     color: var(--text);
     letter-spacing: -0.01em;
   }
   .brand-sub {
-    font-size: 10.5px;
+    font-size: 10px;
     color: var(--text-light);
     margin-top: 1px;
   }
@@ -733,21 +733,21 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .mode-tabs {
     display: flex;
     align-items: stretch;
-    gap: 4px;
-    margin-left: 4px;
+    gap: 2px;
+    margin-left: 2px;
   }
   .mode-tab {
     position: relative;
     border: none;
     background: transparent;
     color: var(--text-muted);
-    padding: 0 14px;
-    font-size: 13px;
+    padding: 0 12px;
+    font-size: 12.5px;
     font-weight: 600;
     cursor: pointer;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
+    gap: 5px;
     white-space: nowrap;
     border-bottom: 3px solid transparent;
     transition: color 0.15s, border-color 0.15s;
@@ -761,22 +761,22 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .topbar-right {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     margin-left: auto;
-    padding: 7px 0;
+    padding: 5px 0;
   }
 
   /* Search box */
   .search-wrap {
     position: relative;
-    width: 240px;
+    width: 220px;
   }
   .search-input {
     width: 100%;
-    padding: 6px 28px 6px 11px;
+    padding: 5px 26px 5px 9px;
     border: 1px solid var(--border-strong);
     border-radius: 6px;
-    font-size: 12.5px;
+    font-size: 12px;
     background: var(--surface-subtle);
     color: var(--text);
     outline: none;
@@ -835,13 +835,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .details-toggle-btn {
     display: inline-flex;
     align-items: center;
-    gap: 5px;
-    padding: 6px 11px;
+    gap: 4px;
+    padding: 5px 10px;
     border-radius: 6px;
     border: 1px solid var(--border-strong);
     background: var(--surface);
     color: var(--text-muted);
-    font-size: 12px;
+    font-size: 11.5px;
     font-weight: 600;
     cursor: pointer;
     white-space: nowrap;
@@ -862,8 +862,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
-    padding: 5px 16px;
+    gap: 8px;
+    padding: 4px 12px;
     background: var(--surface-subtle);
     border-top: 1px solid #f1f5f9;
     flex-wrap: wrap;
@@ -1008,28 +1008,28 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   /* Vertical Floating Canvas Toolbar (top-left, Geneanet-style) */
   .floating-tools {
     position: absolute;
-    left: 14px;
-    top: 14px;
+    left: 10px;
+    top: 10px;
     display: flex;
     flex-direction: column;
     align-items: center;
     background: var(--surface);
     border: 1px solid var(--border-strong);
-    border-radius: 10px;
+    border-radius: 8px;
     box-shadow: var(--shadow-md);
-    padding: 4px;
-    gap: 2px;
+    padding: 3px;
+    gap: 1px;
     z-index: 20;
-    width: 42px;
+    width: 38px;
   }
   .ftool-btn {
-    width: 32px;
-    height: 30px;
+    width: 30px;
+    height: 27px;
     border: none;
-    border-radius: 6px;
+    border-radius: 5px;
     background: transparent;
     color: var(--text-muted);
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 700;
     cursor: pointer;
     display: flex;
@@ -1046,16 +1046,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     font-weight: 700;
   }
   .ftool-sep {
-    width: 24px;
+    width: 22px;
     height: 1px;
     background: var(--border);
     margin: 2px 0;
   }
   .zoom-readout {
-    font-size: 9.5px;
+    font-size: 9px;
     font-family: var(--font-mono);
     color: var(--text-light);
-    padding: 2px 0;
+    padding: 1px 0;
     text-align: center;
     user-select: none;
   }
@@ -1067,18 +1067,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   /* Focus Breadcrumb Bar (to the right of floating toolbar) */
   .focus-bar {
     position: absolute;
-    left: 68px;
-    top: 14px;
-    right: 34px;
+    left: 58px;
+    top: 10px;
+    right: 28px;
     display: none;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     flex-wrap: wrap;
-    padding: 6px 11px;
+    padding: 4px 9px;
     background: rgba(255, 255, 255, 0.94);
     backdrop-filter: blur(6px);
     border: 1px solid var(--border);
-    border-radius: 8px;
+    border-radius: 7px;
     box-shadow: var(--shadow-sm);
     z-index: 15;
   }
@@ -1220,61 +1220,34 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .node-group.is-highlighted .node-meta-tag {
     fill: #99f6e4;
   }
-  .node-group.is-highlighted .avatar-bg {
-    fill: rgba(255, 255, 255, 0.18);
-    stroke: rgba(255, 255, 255, 0.35);
-  }
-  .node-group.is-highlighted .avatar-glyph {
-    fill: #ffffff;
-  }
-  .node-group.is-highlighted .status-dot-ring {
-    stroke: #0f766e;
-  }
 
   .node-group.dimmed { opacity: 0.22; }
   .node-group.match .node-card {
     stroke: #f59e0b;
-    stroke-width: 2.6;
-  }
-
-  .avatar-bg {
-    fill: #e2e8f0;
-    stroke: #cbd5e1;
-    stroke-width: 1;
-  }
-  .node-group.spouse-node .avatar-bg {
-    fill: #f1f5f9;
-    stroke: #e2e8f0;
-  }
-  .avatar-glyph {
-    fill: #64748b;
-  }
-  .status-dot-ring {
-    stroke: #ffffff;
-    stroke-width: 1.8;
+    stroke-width: 2.4;
   }
 
   .node-name {
-    font-size: 12px;
+    font-size: 11.5px;
     font-weight: 700;
     fill: #0f172a;
   }
   .node-name-sm {
-    font-size: 10.8px;
+    font-size: 10.3px;
     font-weight: 700;
     fill: #0f172a;
   }
   .node-name-xs {
-    font-size: 9.6px;
+    font-size: 9.3px;
     font-weight: 700;
     fill: #0f172a;
   }
   .node-dates {
-    font-size: 10.3px;
+    font-size: 9.8px;
     fill: #475569;
   }
   .node-meta-tag {
-    font-size: 9.2px;
+    font-size: 8.8px;
     font-weight: 600;
     fill: #64748b;
     text-anchor: end;
@@ -1502,13 +1475,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     flex: 1;
     min-width: 0;
     overflow-y: auto;
-    padding: 16px 26px 56px 20px;
+    padding: 12px 24px 40px 14px;
     background: var(--bg);
   }
   .list-container.visible { display: block; }
   .list-toolbar {
-    max-width: 1080px;
-    margin: 0 auto 12px;
+    max-width: 1100px;
+    margin: 0 auto 8px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -1516,15 +1489,15 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .list-toolbar-btns {
     display: flex;
-    gap: 6px;
+    gap: 5px;
   }
   .btn-sm {
     border: 1px solid var(--border-strong);
     background: var(--surface);
     color: var(--text-muted);
-    padding: 4px 10px;
-    border-radius: 6px;
-    font-size: 11.5px;
+    padding: 3px 9px;
+    border-radius: 5px;
+    font-size: 11px;
     font-weight: 600;
     cursor: pointer;
   }
@@ -1534,50 +1507,50 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     background: var(--teal-soft);
   }
   .list-inner {
-    max-width: 1080px;
+    max-width: 1100px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 10px;
   }
   .list-island {
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 8px;
+    border-radius: 7px;
     box-shadow: var(--shadow-sm);
     overflow: hidden;
   }
   .list-island-head {
     display: flex;
     align-items: center;
-    gap: 10px;
-    padding: 10px 14px;
+    gap: 8px;
+    padding: 7px 12px;
     border-bottom: 1px solid var(--border);
     cursor: pointer;
     user-select: none;
   }
-  .list-island-title { font-size: 13.5px; font-weight: 700; color: var(--text); }
-  .list-island-sub { font-size: 11px; color: var(--text-light); }
+  .list-island-title { font-size: 13px; font-weight: 700; color: var(--text); }
+  .list-island-sub { font-size: 10.5px; color: var(--text-light); }
   .list-island-count {
     margin-left: auto;
-    font-size: 11px;
+    font-size: 10.5px;
     font-family: var(--font-mono);
     background: #ffffff;
-    padding: 2px 8px;
+    padding: 1.5px 7px;
     border-radius: 999px;
     border: 1px solid var(--border);
     color: var(--text-muted);
   }
-  .list-island-body { padding: 8px 10px 12px; }
+  .list-island-body { padding: 5px 8px 8px; }
   .list-island-body.collapsed { display: none; }
 
-  .tree-node { margin: 1px 0; }
+  .tree-node { margin: 0; }
   .tree-row {
     display: flex;
     align-items: center;
-    gap: 7px;
-    padding: 5px 8px;
-    border-radius: 6px;
+    gap: 6px;
+    padding: 3px 6px;
+    border-radius: 5px;
     cursor: pointer;
     transition: background 0.12s;
     flex-wrap: wrap;
@@ -1587,43 +1560,43 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .tree-row.match { background: #fef3c7; outline: 1px solid #f59e0b; }
   .tree-row.dimmed { opacity: 0.34; }
   .tree-toggle {
-    width: 18px;
-    height: 18px;
+    width: 16px;
+    height: 16px;
     border: none;
     background: transparent;
     color: var(--text-muted);
-    font-size: 11px;
+    font-size: 10.5px;
     font-weight: 700;
     cursor: pointer;
-    border-radius: 4px;
+    border-radius: 3px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
   }
   .tree-toggle:hover { background: #e2e8f0; color: var(--text); }
-  .tree-leaf-dot { width: 18px; text-align: center; color: #cbd5e1; font-size: 11px; flex-shrink: 0; }
-  .tree-name { font-size: 12.5px; font-weight: 700; color: var(--text); }
+  .tree-leaf-dot { width: 16px; text-align: center; color: #cbd5e1; font-size: 10px; flex-shrink: 0; }
+  .tree-name { font-size: 12px; font-weight: 700; color: var(--text); }
   .tree-anchor-star { color: var(--teal); font-weight: 800; }
-  .tree-dates { font-size: 11.5px; color: var(--text-muted); }
+  .tree-dates { font-size: 11px; color: var(--text-muted); }
   .tree-gen {
-    font-size: 10px;
+    font-size: 9.5px;
     font-family: var(--font-mono);
     color: var(--text-light);
     background: #f1f5f9;
-    padding: 1px 6px;
+    padding: 1px 5px;
     border-radius: 4px;
   }
   .tree-kids-pill {
     display: inline-flex;
     align-items: center;
-    gap: 3px;
-    font-size: 10.5px;
+    gap: 2px;
+    font-size: 10px;
     font-weight: 700;
     color: var(--teal);
     background: var(--teal-soft);
     border: 1px solid var(--teal-border);
-    padding: 1px 7px;
+    padding: 0.5px 6px;
     border-radius: 999px;
     cursor: pointer;
   }
@@ -1631,13 +1604,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .tree-spouse-chip {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
-    font-size: 11px;
+    gap: 3px;
+    font-size: 10.5px;
     font-weight: 600;
     color: var(--text-muted);
     background: #ffffff;
     border: 1px solid var(--border-strong);
-    padding: 1px 7px;
+    padding: 0.5px 6px;
     border-radius: 999px;
     cursor: pointer;
   }
@@ -1647,24 +1620,24 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     border: 1px solid var(--border);
     background: #ffffff;
     color: var(--text-muted);
-    font-size: 10.5px;
+    font-size: 10px;
     font-weight: 600;
-    padding: 2px 7px;
-    border-radius: 5px;
+    padding: 1.5px 6px;
+    border-radius: 4px;
     cursor: pointer;
   }
   .tree-focus-btn:hover { border-color: var(--teal); color: var(--teal); background: var(--teal-soft); }
   .tree-children {
-    margin-left: 18px;
-    padding-left: 10px;
+    margin-left: 15px;
+    padding-left: 8px;
     border-left: 1px solid #e2e8f0;
   }
   .tree-children.collapsed { display: none; }
 
-  /* ===== Side-by-Side Collapsible Right Sidebar (340px, Geneanet-style) ===== */
+  /* ===== Side-by-Side Collapsible Right Sidebar (320px, Geneanet-style) ===== */
   .sidebar {
-    width: 340px;
-    flex: 0 0 340px;
+    width: 320px;
+    flex: 0 0 320px;
     background: var(--surface);
     border-left: 1px solid var(--border);
     display: flex;
@@ -1680,7 +1653,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
 
   .sidebar-header {
-    padding: 14px 16px 12px;
+    padding: 10px 12px 9px;
     border-bottom: 1px solid var(--border);
     background: #ffffff;
     flex-shrink: 0;
@@ -1689,18 +1662,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
-    gap: 8px;
+    gap: 6px;
   }
   .sidebar-title {
     margin: 0;
-    font-size: 15.5px;
+    font-size: 14.5px;
     font-weight: 700;
-    line-height: 1.25;
+    line-height: 1.22;
     color: var(--text);
   }
   .sidebar-subtitle {
-    margin-top: 3px;
-    font-size: 11px;
+    margin-top: 2px;
+    font-size: 10.5px;
     color: var(--text-light);
     font-family: var(--font-mono);
     word-break: break-all;
@@ -1708,23 +1681,23 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .sidebar-meta-row {
     display: flex;
     align-items: center;
-    gap: 5px;
+    gap: 4px;
     flex-wrap: wrap;
-    margin-top: 8px;
+    margin-top: 6px;
   }
   .sidebar-actions {
     display: flex;
-    gap: 6px;
-    margin-top: 9px;
+    gap: 5px;
+    margin-top: 7px;
   }
   .sidebar-action-btn {
     flex: 1;
     border: 1px solid var(--border-strong);
     background: var(--surface-subtle);
     color: var(--text-muted);
-    padding: 4px 8px;
+    padding: 3.5px 6px;
     border-radius: 5px;
-    font-size: 11px;
+    font-size: 10.8px;
     font-weight: 600;
     cursor: pointer;
     text-align: center;
@@ -1743,7 +1716,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .sidebar-body {
     flex: 1;
     overflow-y: auto;
-    padding: 12px 15px 18px;
+    padding: 9px 12px 14px;
   }
 
   /* Bottom Geneanet two-tab footer: Individual | Family */
@@ -1757,8 +1730,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     flex: 1;
     border: none;
     background: transparent;
-    padding: 10px 8px;
-    font-size: 12.5px;
+    padding: 8px 6px;
+    font-size: 12px;
     font-weight: 700;
     color: var(--text-muted);
     cursor: pointer;
@@ -1777,24 +1750,24 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .sidebar-footer.hidden { display: none; }
 
   /* Sidebar content components */
-  .sb-section { margin-bottom: 14px; }
+  .sb-section { margin-bottom: 10px; }
   .sb-section-label {
-    font-size: 10.5px;
+    font-size: 10px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     color: var(--text-light);
-    margin: 0 0 7px;
+    margin: 0 0 5px;
   }
 
   /* Generation strip */
   .gen-strip {
-    padding: 7px 10px;
-    border-radius: 6px;
+    padding: 6px 8px;
+    border-radius: 5px;
     background: var(--surface-subtle);
     border: 1px solid var(--border);
-    font-size: 11.5px;
-    line-height: 1.4;
+    font-size: 11px;
+    line-height: 1.35;
     color: var(--text-muted);
   }
   .gen-strip.anchor {
@@ -1810,23 +1783,23 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     border-top: 1px solid #f1f5f9;
   }
   .ev-row {
-    padding: 8px 0;
+    padding: 5px 0;
     border-bottom: 1px solid #f1f5f9;
   }
   .ev-row-head {
     display: flex;
     align-items: baseline;
     justify-content: space-between;
-    gap: 8px;
+    gap: 6px;
   }
   .ev-type-lbl {
-    font-size: 12px;
+    font-size: 11.5px;
     font-weight: 700;
     color: var(--teal);
     flex-shrink: 0;
   }
   .ev-date-val {
-    font-size: 12px;
+    font-size: 11.5px;
     font-weight: 700;
     color: var(--text);
     text-align: right;
@@ -1837,27 +1810,27 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     color: #94a3b8;
   }
   .ev-place {
-    font-size: 11.5px;
+    font-size: 11px;
     color: var(--text-muted);
-    margin-top: 2px;
+    margin-top: 1px;
   }
   .ev-raw {
-    font-size: 10.5px;
+    font-size: 10px;
     color: var(--text-light);
     font-style: italic;
-    margin-top: 2px;
-    line-height: 1.35;
+    margin-top: 1.5px;
+    line-height: 1.3;
   }
   .ev-meta {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 6px;
-    margin-top: 4px;
+    gap: 5px;
+    margin-top: 3px;
     flex-wrap: wrap;
   }
   .ev-src-short {
-    font-size: 9.8px;
+    font-size: 9.5px;
     font-family: var(--font-mono);
     color: var(--text-light);
     word-break: break-word;
@@ -1873,8 +1846,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .notes-panel-header {
     background: var(--teal);
     color: #ffffff;
-    padding: 7px 11px;
-    font-size: 12px;
+    padding: 5px 9px;
+    font-size: 11.5px;
     font-weight: 700;
     letter-spacing: 0.01em;
     display: flex;
@@ -1882,44 +1855,45 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     justify-content: space-between;
   }
   .notes-panel-body {
-    padding: 10px 11px;
-    font-size: 11.8px;
-    line-height: 1.48;
+    padding: 8px 9px;
+    font-size: 11.3px;
+    line-height: 1.42;
     color: var(--text-muted);
   }
   .notes-text {
-    margin-bottom: 10px;
+    margin-bottom: 8px;
     white-space: pre-wrap;
   }
   .notes-variants {
-    font-size: 11px;
+    font-size: 10.5px;
     color: var(--text-muted);
     background: var(--surface-subtle);
-    padding: 6px 8px;
-    border-radius: 5px;
-    margin-bottom: 10px;
+    padding: 5px 7px;
+    border-radius: 4px;
+    margin-bottom: 8px;
     border: 1px solid var(--border);
   }
   .notes-sources-title {
-    font-size: 10.5px;
+    font-size: 10px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     color: var(--teal);
-    margin: 6px 0 6px;
+    margin: 4px 0 5px;
   }
 
-  /* Family mini-cards */
+  /* Compact Family mini-cards (no avatars, subtle colored left status bar) */
   .fam-card {
     display: flex;
     align-items: center;
-    gap: 9px;
+    gap: 7px;
     width: 100%;
     text-align: left;
-    padding: 8px 9px;
-    margin-bottom: 6px;
+    padding: 5px 8px;
+    margin-bottom: 4px;
     border: 1px solid var(--border);
-    border-radius: 6px;
+    border-left-width: 3px;
+    border-radius: 5px;
     background: var(--surface-subtle);
     cursor: pointer;
     transition: border-color 0.12s, background 0.12s;
@@ -1928,37 +1902,27 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     border-color: var(--teal);
     background: var(--teal-soft);
   }
-  .fam-card.static {
-    cursor: default;
-  }
-  .fam-card.static:hover {
-    border-color: var(--border);
-    background: var(--surface-subtle);
-  }
-  .fam-avatar {
-    width: 30px;
-    height: 30px;
-    flex-shrink: 0;
-  }
+  .fam-card.static { cursor: default; }
+  .fam-card.static:hover { border-color: var(--border); background: var(--surface-subtle); }
   .fam-info {
     flex: 1;
     min-width: 0;
   }
   .fam-role {
-    font-size: 10px;
+    font-size: 9.5px;
     font-weight: 700;
     text-transform: uppercase;
     color: var(--teal);
     letter-spacing: 0.03em;
   }
   .fam-name {
-    font-size: 12.2px;
+    font-size: 11.8px;
     font-weight: 700;
     color: var(--text);
-    line-height: 1.25;
+    line-height: 1.22;
   }
   .fam-sub {
-    font-size: 11px;
+    font-size: 10.5px;
     color: var(--text-muted);
     margin-top: 1px;
   }
@@ -1968,9 +1932,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     display: inline-flex;
     align-items: center;
     gap: 3px;
-    padding: 1.5px 7px;
+    padding: 1px 6px;
     border-radius: 999px;
-    font-size: 10px;
+    font-size: 9.8px;
     font-weight: 600;
     white-space: nowrap;
   }
@@ -1988,11 +1952,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   /* Source cards inside Notities */
   .source-item {
     border: 1px solid var(--border);
-    border-radius: 6px;
-    padding: 7px 9px;
-    margin-bottom: 6px;
+    border-radius: 5px;
+    padding: 5px 7px;
+    margin-bottom: 4px;
     background: #ffffff;
-    font-size: 11.2px;
+    font-size: 10.8px;
   }
   .source-head {
     display: flex;
@@ -2360,17 +2324,17 @@ function getHiddenPersons() {
   return hidden;
 }
 
-// ===== Compact Geneanet Card Geometry =====
-const CARD_W = 266;
-const CARD_H = 82;
-const COL_GAP = 46;
-const SPOUSE_GAP = 38;
-const ROW_H = 152;
-const ISLAND_PAD_X = 34;
-const ISLAND_PAD_TOP = 60;
-const ISLAND_PAD_BOT = 34;
-const ISLAND_GAP = 120;
-const LEFT_AXIS_W = 94;
+// ===== Compact Geneanet Card Geometry (no avatars, dense & airy) =====
+const CARD_W = 216;
+const CARD_H = 68;
+const COL_GAP = 26;
+const SPOUSE_GAP = 26;
+const ROW_H = 114;
+const ISLAND_PAD_X = 22;
+const ISLAND_PAD_TOP = 48;
+const ISLAND_PAD_BOT = 24;
+const ISLAND_GAP = 72;
+const LEFT_AXIS_W = 76;
 
 function computeLayout() {
   const hidden = getHiddenPersons();
@@ -2609,9 +2573,9 @@ function computeFocusLayout(focusId) {
     rowWidths[r] = units.reduce((acc, u) => acc + u.width, 0) + Math.max(0, units.length - 1) * COL_GAP;
   });
 
-  const innerW = Math.max(...rows.map(r => rowWidths[r]), 540);
-  const topOffset = 78;
-  const baseLeft = LEFT_AXIS_W + 44;
+  const innerW = Math.max(...rows.map(r => rowWidths[r]), 420);
+  const topOffset = 58;
+  const baseLeft = LEFT_AXIS_W + 24;
 
   const nodePos = {};
   const coupleMidpoints = {};
@@ -2676,8 +2640,8 @@ function computeFocusLayout(focusId) {
     islandBoxes: [],
     minRow,
     maxRow,
-    totalW: baseLeft + innerW + 80,
-    totalH: (maxRow - minRow + 1) * ROW_H + topOffset + 66,
+    totalW: baseLeft + innerW + 52,
+    totalH: (maxRow - minRow + 1) * ROW_H + topOffset + 48,
     topOffset,
   };
 }
@@ -2763,71 +2727,8 @@ function formatEventDateFull(ev) {
   return `${prefix}${d.value}`;
 }
 
-// Inline SVG silhouette icon for cards (34x34 at x,y) + bottom-right status dot
-function appendSilhouetteAvatar(parentG, sex, statusColor, x, y) {
-  const avG = svgEl("g", { transform: `translate(${x}, ${y})` });
-  avG.appendChild(svgEl("rect", {
-    class: "avatar-bg",
-    x: 0,
-    y: 0,
-    width: 34,
-    height: 34,
-    rx: 17,
-    ry: 17,
-  }));
-
-  if (sex === "female") {
-    // Clean female head/hair + shoulders silhouette
-    avG.appendChild(svgEl("path", {
-      class: "avatar-glyph",
-      d: "M17 7.5c-3.1 0-5.4 2.3-5.4 5.6 0 1.4.4 2.7 1.1 3.5l-.9 1.7c.9.3 1.8.4 2.6.2.8.5 1.7.8 2.6.8s1.8-.3 2.6-.8c.8.2 1.7.1 2.6-.2l-.9-1.7c.7-.8 1.1-2.1 1.1-3.5 0-3.3-2.3-5.6-5.4-5.6zm0 13.1c-4.5 0-8.1 2.3-8.9 5.5 2.2 2.1 5.4 3.4 8.9 3.4s6.7-1.3 8.9-3.4c-.8-3.2-4.4-5.5-8.9-5.5z",
-    }));
-  } else if (sex === "male") {
-    // Clean male head + broad shoulders silhouette
-    avG.appendChild(svgEl("path", {
-      class: "avatar-glyph",
-      d: "M17 7.8a4.6 4.6 0 1 0 0 9.2 4.6 4.6 0 0 0 0-9.2zm0 11.4c-4.8 0-8.6 2.5-9.2 6.2 2.3 2.2 5.6 3.6 9.2 3.6s6.9-1.4 9.2-3.6c-.6-3.7-4.4-6.2-9.2-6.2z",
-    }));
-  } else {
-    // Neutral unknown silhouette
-    avG.appendChild(svgEl("circle", {
-      class: "avatar-glyph",
-      cx: 17,
-      cy: 13,
-      r: 4.1,
-    }));
-    avG.appendChild(svgEl("path", {
-      class: "avatar-glyph",
-      d: "M9.5 25.5c1.1-3.3 3.9-5.1 7.5-5.1s6.4 1.8 7.5 5.1c-2.1 1.9-4.7 3-7.5 3s-5.4-1.1-7.5-3z",
-      opacity: 0.78,
-    }));
-  }
-
-  // Colored evidence status dot bottom-right on the silhouette icon
-  avG.appendChild(svgEl("circle", {
-    class: "status-dot-ring",
-    cx: 30,
-    cy: 30,
-    r: 5.2,
-    fill: statusColor,
-  }));
-
-  parentG.appendChild(avG);
-}
-
-// Inline HTML SVG mini-silhouette for sidebar Family cards
-function miniAvatarHtml(sex, status) {
-  const color = (STATUS_META[status] || STATUS_META.secondary_only).color;
-  const glyph = sex === "female"
-    ? `<path fill="#64748b" d="M15 6.4c-2.7 0-4.7 2-4.7 4.9 0 1.2.3 2.3.9 3l-.8 1.5c.8.3 1.6.3 2.3.2.7.4 1.5.7 2.3.7s1.6-.3 2.3-.7c.7.1 1.5.1 2.3-.2l-.8-1.5c.6-.7.9-1.8.9-3 0-2.9-2-4.9-4.7-4.9zm0 11.4c-3.9 0-7 2-7.8 4.8 1.9 1.8 4.7 2.9 7.8 2.9s5.9-1.1 7.8-2.9c-.8-2.8-3.9-4.8-7.8-4.8z"/>`
-    : `<path fill="#64748b" d="M15 6.6a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm0 9.9c-4.2 0-7.5 2.2-8 5.4 2 1.9 4.9 3.1 8 3.1s6-1.2 8-3.1c-.5-3.2-3.8-5.4-8-5.4z"/>`;
-  return `
-    <svg class="fam-avatar" viewBox="0 0 32 32" aria-hidden="true">
-      <rect x="1" y="1" width="28" height="28" rx="14" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
-      ${glyph}
-      <circle cx="25.5" cy="25.5" r="4.6" fill="${color}" stroke="#ffffff" stroke-width="1.6"/>
-    </svg>
-  `;
+function statusBorderColor(status) {
+  return (STATUS_META[status] || STATUS_META.secondary_only).color;
 }
 
 // ===== Topbar / Subbar Rendering =====
@@ -2918,10 +2819,10 @@ function applyTransform() {
 function fitToView(maxScale = 1.02, minScale = 0.25) {
   if (!state.layout) return;
   const container = document.getElementById("canvas-container");
-  const cw = container.clientWidth || (window.innerWidth - (state.sidebarOpen ? 340 : 0));
-  const ch = container.clientHeight || (window.innerHeight - 96);
+  const cw = container.clientWidth || (window.innerWidth - (state.sidebarOpen ? 320 : 0));
+  const ch = container.clientHeight || (window.innerHeight - 84);
   const { totalW, totalH } = state.layout;
-  const pad = 28;
+  const pad = 20;
   const k = Math.min((cw - pad * 2) / totalW, (ch - pad * 2) / totalH, maxScale);
   const clampedK = Math.max(minScale, k);
   state.transform = {
@@ -2940,9 +2841,9 @@ function fitToIsland(islandId) {
     return;
   }
   const container = document.getElementById("canvas-container");
-  const cw = container.clientWidth || (window.innerWidth - (state.sidebarOpen ? 340 : 0));
-  const ch = container.clientHeight || (window.innerHeight - 96);
-  const pad = 34;
+  const cw = container.clientWidth || (window.innerWidth - (state.sidebarOpen ? 320 : 0));
+  const ch = container.clientHeight || (window.innerHeight - 84);
+  const pad = 24;
   const k = Math.min((cw - pad * 2) / box.w, (ch - pad * 2) / box.h, 0.96);
   const clampedK = Math.max(0.32, k);
   state.transform = {
@@ -3264,7 +3165,7 @@ function renderSvgLayout(layout) {
         coupleChildSkipEdges.add(spouseEdge.id);
         coupleChildOrigin[primaryEdge.id] = {
           x: mid.x,
-          y: mid.y + 9,
+          y: mid.y + 7.5,
           primaryId: mid.primaryId,
           spouseId: mid.spouseId,
           partnerEdge: spouseEdge,
@@ -3294,7 +3195,7 @@ function renderSvgLayout(layout) {
       ? `couple__${coupleOrig.primaryId}__${coupleOrig.spouseId}`
       : `single__${e.source}`;
     const ox = coupleOrig ? coupleOrig.x : p1.cx;
-    const oy = coupleOrig ? (coupleOrig.y + 12) : (p1.y + CARD_H);
+    const oy = coupleOrig ? (coupleOrig.y + 9) : (p1.y + CARD_H);
     const parentRowY = Math.round(p1.y);
 
     edgeFamilyMeta[e.id] = { ox, oy, famKey, parentRowY, coParentId: coupleOrig ? coupleOrig.spouseId : "" };
@@ -3312,9 +3213,9 @@ function renderSvgLayout(layout) {
     const fams = Object.values(famMap).sort((a, b) => a.ox - b.ox);
     const count = fams.length;
     fams.forEach((f, idx) => {
-      const corridorTop = parentRowY + CARD_H + 18;
-      const corridorBot = Math.max(corridorTop + 8, f.minChildY - 16);
-      const span = Math.min(32, corridorBot - corridorTop);
+      const corridorTop = parentRowY + CARD_H + 12;
+      const corridorBot = Math.max(corridorTop + 6, f.minChildY - 12);
+      const span = Math.min(20, corridorBot - corridorTop);
       let busY;
       if (count <= 1) {
         busY = (corridorTop + corridorBot) / 2;
@@ -3372,9 +3273,9 @@ function renderSvgLayout(layout) {
         g.appendChild(svgEl("line", {
           class: "couple-stem",
           x1: mx,
-          y1: y + 9,
+          y1: y + 7.5,
           x2: mx,
-          y2: y + 21,
+          y2: y + 16.5,
         }));
       }
 
@@ -3382,7 +3283,7 @@ function renderSvgLayout(layout) {
         class: "marriage-badge-bg",
         cx: mx,
         cy: y,
-        r: 9,
+        r: 7.5,
       }));
       g.appendChild(svgEl("text", {
         class: "marriage-badge-text",
@@ -3520,62 +3421,70 @@ function renderSvgLayout(layout) {
       height: CARD_H,
     }));
 
+    // Subtle 4px colored left border indicating evidence status (green/blue/amber/red)
+    g.appendChild(svgEl("rect", {
+      x: 0.5,
+      y: 0.5,
+      width: 4,
+      height: CARD_H - 1,
+      rx: 2,
+      fill: statusColor,
+    }));
+
     // Colored status strip shown in semantic zoom (< 45%)
     g.appendChild(svgEl("rect", {
       class: "node-status-strip",
       x: 0,
-      y: CARD_H - 10,
+      y: CARD_H - 9,
       width: CARD_W,
-      height: 10,
+      height: 9,
       rx: 3,
       fill: statusColor,
     }));
 
-    // Normal detail content
+    // Normal compact detail content (full width without avatar!)
     const detailG = svgEl("g", { class: "node-detail-group" });
-    appendSilhouetteAvatar(detailG, p.sex, statusColor, 11, Math.round((CARD_H - 34) / 2));
-
-    const textX = 54;
-    const wrapped = wrapCardNameFull(p.display_name, 26);
+    const textX = 12;
+    const wrapped = wrapCardNameFull(p.display_name, 28);
     const nameCls = wrapped.size === "xs" ? "node-name-xs" : (wrapped.size === "sm" ? "node-name-sm" : "node-name");
     const dateLines = splitCardDatesNoTruncate(p.date_summary);
 
     if (wrapped.lines.length === 1 && dateLines.length <= 1) {
-      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 31 }, wrapped.lines[0]));
-      if (dateLines[0]) detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 51 }, dateLines[0]));
-    } else if (wrapped.lines.length === 1 && dateLines.length > 1) {
       detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 24 }, wrapped.lines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 44 }, dateLines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 59 }, dateLines[1]));
+      if (dateLines[0]) detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 42 }, dateLines[0]));
+    } else if (wrapped.lines.length === 1 && dateLines.length > 1) {
+      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 19 }, wrapped.lines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 35 }, dateLines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 48 }, dateLines[1]));
     } else if (wrapped.lines.length > 1 && dateLines.length <= 1) {
-      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 23 }, wrapped.lines[0]));
-      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 38 }, wrapped.lines[1]));
-      if (dateLines[0]) detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 58 }, dateLines[0]));
+      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 18 }, wrapped.lines[0]));
+      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 31 }, wrapped.lines[1]));
+      if (dateLines[0]) detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 48 }, dateLines[0]));
     } else {
-      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 20 }, wrapped.lines[0]));
-      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 34 }, wrapped.lines[1]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 52 }, dateLines[0]));
-      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 66 }, dateLines[1]));
+      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 16 }, wrapped.lines[0]));
+      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 28 }, wrapped.lines[1]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 43 }, dateLines[0]));
+      detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 55 }, dateLines[1]));
     }
 
     // Subtle right-aligned tag at bottom right (★ Gen. 0 or Partner)
     const metaTag = isAnchor ? "★ Gen. 0" : (isSpouse ? (p.spouse_role_label || "Partner") : p.gen_label);
     detailG.appendChild(svgEl("text", {
       class: "node-meta-tag",
-      x: CARD_W - 8,
-      y: CARD_H - 7,
+      x: CARD_W - 7,
+      y: CARD_H - 6,
     }, metaTag));
 
     g.appendChild(detailG);
 
     // Semantic zoom overview content (< 45%)
     const overviewG = svgEl("g", { class: "node-overview-group" });
-    const ovWrapped = wrapCardNameFull(p.display_name, 19);
+    const ovWrapped = wrapCardNameFull(p.display_name, 17);
     if (ovWrapped.lines.length === 1) {
-      overviewG.appendChild(svgEl("text", { class: "node-overview-name", x: CARD_W / 2, y: 38 }, ovWrapped.lines[0]));
+      overviewG.appendChild(svgEl("text", { class: "node-overview-name", x: CARD_W / 2, y: 31 }, ovWrapped.lines[0]));
     } else {
-      overviewG.appendChild(svgEl("text", { class: "node-overview-name", x: CARD_W / 2, y: 26 }, ovWrapped.lines[0]));
-      overviewG.appendChild(svgEl("text", { class: "node-overview-name", x: CARD_W / 2, y: 47 }, ovWrapped.lines[1]));
+      overviewG.appendChild(svgEl("text", { class: "node-overview-name", x: CARD_W / 2, y: 21 }, ovWrapped.lines[0]));
+      overviewG.appendChild(svgEl("text", { class: "node-overview-name", x: CARD_W / 2, y: 39 }, ovWrapped.lines[1]));
     }
     g.appendChild(overviewG);
 
@@ -3593,11 +3502,11 @@ function renderSvgLayout(layout) {
         : `Tak ingeklapt — klik om uit te klappen`));
       plusG.appendChild(svgEl("rect", {
         class: "plus-corner-bg",
-        x: -7,
-        y: -7,
-        width: 17,
-        height: 17,
-        rx: 4,
+        x: -6,
+        y: -6,
+        width: 15,
+        height: 15,
+        rx: 3.5,
       }));
       plusG.appendChild(svgEl("text", {
         class: "plus-corner-txt",
@@ -4089,10 +3998,10 @@ function buildFamilyTabHtml(p) {
   const parentsHtml = (p.parents || []).map(par => {
     const parObj = DATA.persons[par.person_id];
     const roleLbl = par.role === "father" ? "Vader" : (par.role === "mother" ? "Moeder" : "Ouder");
+    const col = statusBorderColor(par.status);
     if (!parObj) {
       return `
-        <div class="fam-card static">
-          ${miniAvatarHtml("unknown", par.status)}
+        <div class="fam-card static" style="border-left-color:${col};">
           <div class="fam-info">
             <div class="fam-role">${roleLbl}</div>
             <div class="fam-name">${escapeHtml(par.person_id)}</div>
@@ -4102,8 +4011,7 @@ function buildFamilyTabHtml(p) {
       `;
     }
     return `
-      <button class="fam-card" data-jump="${escapeHtml(parObj.id)}">
-        ${miniAvatarHtml(parObj.sex, par.status)}
+      <button class="fam-card" style="border-left-color:${col};" data-jump="${escapeHtml(parObj.id)}">
         <div class="fam-info">
           <div class="fam-role">${roleLbl}</div>
           <div class="fam-name">${escapeHtml(parObj.display_name)}</div>
@@ -4124,11 +4032,11 @@ function buildFamilyTabHtml(p) {
     const marInfo = matchedMar
       ? `∞ ${formatEventDateFull(matchedMar)}${matchedMar.place ? ` · ${matchedMar.place}` : ""}`
       : (spObj ? spObj.date_summary : "");
+    const col = statusBorderColor(sp.status);
 
     if (!spObj) {
       return `
-        <div class="fam-card static">
-          ${miniAvatarHtml("unknown", sp.status)}
+        <div class="fam-card static" style="border-left-color:${col};">
           <div class="fam-info">
             <div class="fam-role">Partner</div>
             <div class="fam-name">${escapeHtml(sp.name || "Onbekend")}</div>
@@ -4139,8 +4047,7 @@ function buildFamilyTabHtml(p) {
       `;
     }
     return `
-      <button class="fam-card" data-jump="${escapeHtml(spObj.id)}">
-        ${miniAvatarHtml(spObj.sex, sp.status)}
+      <button class="fam-card" style="border-left-color:${col};" data-jump="${escapeHtml(spObj.id)}">
         <div class="fam-info">
           <div class="fam-role">${escapeHtml(spObj.spouse_role_label || "Partner")}</div>
           <div class="fam-name">${escapeHtml(spObj.display_name)}</div>
@@ -4158,9 +4065,9 @@ function buildFamilyTabHtml(p) {
   const childrenHtml = childrenEdges.map(e => {
     const ch = DATA.persons[e.target];
     if (!ch) return "";
+    const col = statusBorderColor(e.status);
     return `
-      <button class="fam-card" data-jump="${escapeHtml(ch.id)}">
-        ${miniAvatarHtml(ch.sex, e.status)}
+      <button class="fam-card" style="border-left-color:${col};" data-jump="${escapeHtml(ch.id)}">
         <div class="fam-info">
           <div class="fam-name">${escapeHtml(ch.display_name)}</div>
           <div class="fam-sub">${escapeHtml(ch.date_summary)}</div>
@@ -4280,9 +4187,9 @@ function renderEdgeSidebar(edgeId) {
   body.innerHTML = `
     <div class="sb-section">
       <div class="sb-section-label">Verbonden personen</div>
-      ${p1 ? `<button class="fam-card" data-jump="${escapeHtml(p1.id)}">${miniAvatarHtml(p1.sex, p1.evidence_status)}<div class="fam-info"><div class="fam-name">${escapeHtml(p1.display_name)}</div><div class="fam-sub">${escapeHtml(p1.date_summary)}</div></div></button>` : ""}
-      ${coParent ? `<button class="fam-card" data-jump="${escapeHtml(coParent.id)}">${miniAvatarHtml(coParent.sex, coParent.evidence_status)}<div class="fam-info"><div class="fam-role">Partner</div><div class="fam-name">${escapeHtml(coParent.display_name)}</div><div class="fam-sub">${escapeHtml(coParent.date_summary)}</div></div></button>` : ""}
-      ${p2 ? `<button class="fam-card" data-jump="${escapeHtml(p2.id)}">${miniAvatarHtml(p2.sex, p2.evidence_status)}<div class="fam-info"><div class="fam-name">${escapeHtml(p2.display_name)}</div><div class="fam-sub">${escapeHtml(p2.date_summary)}</div></div></button>` : ""}
+      ${p1 ? `<button class="fam-card" style="border-left-color:${statusBorderColor(p1.evidence_status)};" data-jump="${escapeHtml(p1.id)}"><div class="fam-info"><div class="fam-name">${escapeHtml(p1.display_name)}</div><div class="fam-sub">${escapeHtml(p1.date_summary)}</div></div></button>` : ""}
+      ${coParent ? `<button class="fam-card" style="border-left-color:${statusBorderColor(coParent.evidence_status)};" data-jump="${escapeHtml(coParent.id)}"><div class="fam-info"><div class="fam-role">Partner</div><div class="fam-name">${escapeHtml(coParent.display_name)}</div><div class="fam-sub">${escapeHtml(coParent.date_summary)}</div></div></button>` : ""}
+      ${p2 ? `<button class="fam-card" style="border-left-color:${statusBorderColor(p2.evidence_status)};" data-jump="${escapeHtml(p2.id)}"><div class="fam-info"><div class="fam-name">${escapeHtml(p2.display_name)}</div><div class="fam-sub">${escapeHtml(p2.date_summary)}</div></div></button>` : ""}
     </div>
 
     ${e.claim_id ? `
