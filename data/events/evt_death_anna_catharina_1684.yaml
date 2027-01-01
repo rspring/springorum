@@ -6,10 +6,12 @@ date:
   value: '1684-07-14'
   precision: exact
   date_end: null
-  raw_text: "gest. 14. Juli 1684"
-place: Kirchende
-status: secondary_only
+  raw_text: "ANNO 1684 DEN 14 JULY IST ANNA CATARINA SPRINGORVM ... AN D[er] HAVPTKRANCKHEIT IN GOTT SELIG ENTSCHLAFFEN ALTERS IM 17 JAHR"
+place: Kirchende (Herdecke-Ende)
+status: proven_primary
 sources:
+- source_id: scan_grabplatte_anna_catharina_1684
+  location: "Grafschrift Ev. Dorfkirche Kirchende (foto + grafische transcriptie '... text.jpg')"
 - source_id: hoefken_1932_vol1
   location: "PDF 49 / gedrukt p. 36"
-notes: "Overlijdensdatum volgens Höfken I."
+notes: "Overlijdensdatum (14 juli 1684), plaats (Kirchende), doodsoorzaak ('Hauptkrankheit', vermoedelijk vlektyfus/tyfus) en leeftijd ('im 17. Jahr') primair bevestigd door de grafplaat aan de Ev. Dorfkirche Kirchende; eveneens vermeld in Höfken I."

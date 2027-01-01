@@ -2,7 +2,7 @@
 
 - **Laatste bijwerking:** 2027-01-01 (RB-016 Batch 1: 29 archiefkaarten + overige 19e/20e-eeuwse Amsterdamse & Baarnse BS-akten)
 - **Totaal gescande bestanden in `resources/primary/` (strikt read-only):** **502**
-- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **131** *(bovenop 2 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941` en `knipsel_overlijden_maria_degenkamp_springorum_1894`)*
+- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **132** *(bovenop 2 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941` en `knipsel_overlijden_maria_degenkamp_springorum_1894`)*
 - **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 4 open bronconflicten**
 
 ## 1. Dekking per submap
@@ -18,7 +18,7 @@
 | `familiefotos` | 1 | 0 | 0 | 1 | 0 |
 | `geboorten` | 34 | 23 | 2 | 2 | 7 |
 | `grafstenen_herdecke` | 25 | 0 | 0 | 25 | 0 |
-| `grafstenen_kirchende_herdecke` | 6 | 1 | 0 | 5 | 0 |
+| `grafstenen_kirchende_herdecke` | 6 | 3 | 0 | 3 | 0 |
 | `huwelijken_en_ondertrouw` | 41 | 20 | 1 | 7 | 13 |
 | `johannes_springorum` | 4 | 0 | 0 | 4 | 0 |
 | `kerkboeken_henrichenburg` | 4 | 0 | 2 | 2 | 0 |
@@ -28,7 +28,7 @@
 | `overlijden_en_begraven` | 72 | 30 | 2 | 12 | 28 |
 | `verjaardagskalender` | 12 | 0 | 0 | 12 | 0 |
 | `voc` | 6 | 0 | 0 | 6 | 0 |
-| **Totaal** | **502** | **131** | **14** | **295** | **62** |
+| **Totaal** | **502** | **133** | **14** | **293** | **62** |
 
 ## 2. Samenvatting van gekoppelde batches
 
@@ -356,14 +356,14 @@
 | `resources/primary/grafstenen_herdecke/PXL_20241227_104449277.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/grafstenen_herdecke/PXL_20241227_104512960.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 
-### `grafstenen_kirchende_herdecke/` (6 bestanden — 1 geheel, 0 deels, 5 niet gekoppeld, 0 uitgesloten)
+### `grafstenen_kirchende_herdecke/` (6 bestanden — 3 geheel, 0 deels, 3 niet gekoppeld, 0 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
 | `resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum - Steinhaus 1726-1790.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum Brenscheidt 1694-1778.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum, Anna Catharina (Kirchende, 14-7-1684) text.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum, Anna Catharina (Kirchende, 14-7-1684).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum, Anna Catharina (Kirchende, 14-7-1684) text.jpg` | `scan_grabplatte_anna_catharina_1684` | Grafische transcriptie bij grafplaat (`transcript_paths`); **Personen (1):** `anna_catharina_springorum_1667`; **Events (2):** `evt_death_anna_catharina_1684`, `evt_birth_anna_catharina_1667` | `geheel gekoppeld` |
+| `resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum, Anna Catharina (Kirchende, 14-7-1684).jpg` | `scan_grabplatte_anna_catharina_1684` | **Personen (1):** `anna_catharina_springorum_1667`; **Events (2):** `evt_death_anna_catharina_1684` (`proven_primary`), `evt_birth_anna_catharina_1667` (leeftijdsindicatie) | `geheel gekoppeld` |
 | `resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum, Johann Bernhard 1805.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum, Johannes (Kirchende, 11-2-1694).jpg` | `scan_grabplatte_johannes_1694` | **Personen (1):** `johannes_springorum_1625`; **Events (1):** `evt_death_johannes_1694` | `geheel gekoppeld` |
 

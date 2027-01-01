@@ -12,4 +12,6 @@ status: secondary_only
 sources:
 - source_id: hoefken_1932_vol1
   location: "PDF 49 / gedrukt p. 36"
-notes: "Geboortejaar volgens Höfken I; nog niet primair geverifieerd."
+- source_id: scan_grabplatte_anna_catharina_1684
+  location: "Grafschrift Ev. Dorfkirche Kirchende ('ALTERS IM 17 JAHR' op 14 juli 1684 — indirecte leeftijdsindicatie)"
+notes: "Geboortejaar 1667 volgens Höfken I (waarschijnlijk afgeleid van de grafplaat: 'ALTERS IM 17 JAHR' op 14 juli 1684). Letterlijk betekent 'in haar 17e levensjaar' geboren tussen 15 juli 1667 en 14 juli 1668; blijft 'secondary_only' bij gebrek aan een primaire geboorte- of doopinschrijving."

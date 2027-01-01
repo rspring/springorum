@@ -3,7 +3,8 @@ names:
   given: Anna Catharina
   surname: Springorum
   call: Anna Catharina
-  variants: []
+  variants:
+  - Anna Catarina Springorum
 sex: female
 branch: dortmund_kirchende
 generation: 2
@@ -19,13 +20,17 @@ vital_events:
 parents:
 - person_id: johannes_springorum_1625
   role: father
-  status: secondary_only
+  status: proven_primary
   claim_id: null
   sources:
+  - source_id: scan_grabplatte_anna_catharina_1684
+    location: "Grafschrift Ev. Dorfkirche Kirchende ('ANNA CATARINA SPRINGORVM ZEITLICHEN PAST[or] [toch]TER ALHIE'; verwijst naar de toenmalige pastoor te Kirchende, Johannes Springorum, 1660/1661–1694; hoek rechtsonder beschadigd)"
   - source_id: hoefken_1932_vol1
     location: "PDF 49 / gedrukt p. 36 (hs. gecorrigeerd als 4e kind)"
 spouses: []
 sources:
+- source_id: scan_grabplatte_anna_catharina_1684
+  location: "Grafschrift Ev. Dorfkirche Kirchende (14 juli 1684; foto + grafische transcriptie)"
 - source_id: hoefken_1932_vol1
   location: "PDF 49 / gedrukt p. 36"
-notes: "Dochter van Pastor Johannes; op 17-jarige leeftijd overleden op 14 juli 1684 (Höfken I p. 36)."
+notes: "Dochter van Pastor Johannes Springorum te Kirchende. Overleden op 14 juli 1684 te Kirchende aan 'Hauptkrankheit' (tyfus/vlektyfus), 'alters im 17. Jahr', primair bevestigd door haar bewaard gebleven grafplaat aan de Ev. Dorfkirche Kirchende (met Psalm 73). Geboortejaar 1667 (Höfken I p. 36) is afgeleid van de leeftijdsaanduiding op de grafplaat ('im 17. Jahr' = geb. ca. 1667/1668)."
