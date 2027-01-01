@@ -21,6 +21,10 @@ Datagedreven, bronkritisch genealogisch project voor de familienaam **Springorum
 4. **Geen onbewezen samenvoegingen van naamgenoten:** Voeg nooit twee naamgenoten samen zonder sluitend primair bewijs (bijv. **Johann Heinrich** in Kirchende vs. de katholieke koster in Henrichenburg; **Hermann (1637)** vs. Bochumse notaris **Philipp Hermann**; Sibertus I/II/Iserlohn).
 5. **Exacte bronverwijzingen:** Citeer altijd `source_id`, bestand/archiefnummer, PDF-pagina én gedrukte pagina (waar van toepassing). Maak strikt onderscheid tussen **Höfken I (1932)**, **Höfken II (1700–1800)**, **NAP 1965** (later getypt manuscript met handcorrecties) en **primaire aktes**. Gebruikersstambomen op Geneanet/MyHeritage/FamilySearch zijn géén bewijs.
 6. **Generatie-anker (`reinhard_springorum_1593` = `0`):** Reinhard Springorum (begr. 1666; "1593–1666") is het vaste referentiepunt (`generation: 0`). Gebruik een vaste `generation` uitsluitend bij een gedocumenteerde ouderlijn naar Reinhard. Losse naamdragers zonder bewezen ouderlijn krijgen verplicht `estimated_generation` met `value`, `margin`, `reference: reinhard_springorum_1593` en `basis`.
+7. **Eenmalig transcriberen, daarna hergebruiken:** Voer OCR of visuele transcriptie van een scan/PDF slechts één keer grondig uit. Sla de transcriptie direct op bij de bron:
+   - Korte akten/scans: in het `transcription:`-veld (of `notes:` als het schema dat vereist) in `data/sources/<id>.yaml`.
+   - Grote PDF's/boeken (zoals Höfken I/II, NAP 1965, Stammtafel 1901): in `research/transcriptions/<source_id>.md` met paginanummers.
+   **Standaard werkwijze:** Lees bij elk vervolgonderzoek eerst de opgeslagen transcriptie/notities. Open de originele scan of PDF-pagina in `resources/` niet opnieuw voor OCR, behalve bij gerichte verificatie van een concreet twijfelgeval (zoals een onleesbaar cijfer, naamvariant of tegenspraak).
 
 ---
 
