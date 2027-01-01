@@ -18,6 +18,7 @@ Controleert:
    - Onrealistische levensduur (> 110 jaar) of grote doop-/begraafintervallen
    - Ouder geboren/gedoopt na kind, onrealistische ouderleeftijd (< 14 of > 80/52 jr),
      ouder overleden vóór geboorte kind (> 1 jr voor vader, > 0 d voor moeder)
+   - estimated_generation van een kind moet gelijk zijn aan oudergeneratie + 1
    - active_period (first_mention > last_mention) en gebeurtenissen vóór geboorte
    - Cykeldetectie in de ouder-kindgraaf
 4. Status-conflicten & consistentie:
@@ -313,6 +314,48 @@ def compute_anchored_generations(persons: dict[str, dict[str, Any]]) -> dict[str
                     anchored[child] = anchored[cur] + 1
                     queue.append(child)
     return anchored
+
+
+def validate_parent_generation_consistency(
+    persons: dict[str, dict[str, Any]],
+    findings: list[Finding],
+) -> None:
+    """Waarschuw als een geschatte kindgeneratie niet oudergeneratie + 1 is."""
+    for pid, person in persons.items():
+        estimated = person.get("estimated_generation")
+        if not isinstance(estimated, dict) or not isinstance(estimated.get("value"), int):
+            continue
+        child_generation = estimated["value"]
+
+        for parent_ref in person.get("parents") or []:
+            parent_id = parent_ref.get("person_id")
+            if parent_id not in persons:
+                continue
+            parent = persons[parent_id]
+            parent_generation = parent.get("generation")
+            parent_field = "generation"
+            if parent_generation is None:
+                parent_estimated = parent.get("estimated_generation")
+                if not isinstance(parent_estimated, dict):
+                    continue
+                parent_generation = parent_estimated.get("value")
+                parent_field = "estimated_generation.value"
+            if not isinstance(parent_generation, int):
+                continue
+
+            expected_generation = parent_generation + 1
+            if child_generation == expected_generation:
+                continue
+            findings.append(
+                Finding(
+                    "WARNING",
+                    "chronology",
+                    f"person:{pid}",
+                    f"Kind '{pid}' (estimated_generation.value={child_generation}) heeft ouder "
+                    f"'{parent_id}' ({parent_field}={parent_generation}); verwacht "
+                    f"{expected_generation} (= ouder + 1), relatie status='{parent_ref.get('status')}'.",
+                )
+            )
 
 
 def detect_parent_cycles(persons: dict[str, dict[str, Any]], findings: list[Finding]) -> None:
@@ -631,6 +674,7 @@ def validate_persons_and_chronology(
                         Finding("ERROR", "chronology", f"person:{pid}", f"Ouder '{par_id}' ({role}) overleed/werd begraven ({par_death[1]}) vóór geboorte/doop van '{pid}' ({child_start[0]}).")
                     )
 
+    validate_parent_generation_consistency(persons, findings)
     detect_parent_cycles(persons, findings)
 
 

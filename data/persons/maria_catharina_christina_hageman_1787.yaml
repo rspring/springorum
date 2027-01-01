@@ -8,10 +8,10 @@ sex: female
 branch: dortmund_kirchende
 generation: null
 estimated_generation:
-  value: 6
+  value: 5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Johannes Peter Caspar Springorum (generatie 6 t.o.v. Reinhard = 0); geen bloedverwant
+  basis: Aangetrouwde partner van Johannes Peter Caspar Springorum (generatie 5 t.o.v. Reinhard = 0); geen bloedverwant
     van Reinhard.
 active_period:
   first_mention: '1787-05-23'

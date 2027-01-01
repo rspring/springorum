@@ -8,10 +8,10 @@ sex: female
 branch: bochum_early
 generation: null
 estimated_generation:
-  value: -4
+  value: -5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Geschat op basis van ouder dietrich_springorum_1441 (gen. ~-5) in tak bochum_early.
+  basis: Geschat op basis van ouder dietrich_springorum_1441 (gen. ~-6) in tak bochum_early.
 active_period:
   first_mention: '1439'
   last_mention: '1441-02-14'

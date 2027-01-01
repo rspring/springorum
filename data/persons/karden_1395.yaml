@@ -8,10 +8,10 @@ sex: female
 branch: bochum_early
 generation: null
 estimated_generation:
-  value: -5
+  value: -6
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Dietrich Springorum (generatie -5 t.o.v. Reinhard = 0); geen bloedverwant van
+  basis: Aangetrouwde partner van Dietrich Springorum (generatie -6 t.o.v. Reinhard = 0); geen bloedverwant van
     Reinhard.
 active_period:
   first_mention: '1395'

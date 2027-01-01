@@ -7,10 +7,10 @@ sex: male
 branch: bochum_early
 generation: null
 estimated_generation:
-  value: -3
+  value: -4
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Nese Springorum (generatie -3 t.o.v. Reinhard = 0); geen bloedverwant van Reinhard.
+  basis: Aangetrouwde partner van Nese Springorum (generatie -4 t.o.v. Reinhard = 0); geen bloedverwant van Reinhard.
 active_period:
   first_mention: '1418'
   last_mention: '1490'

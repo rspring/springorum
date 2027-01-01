@@ -7,10 +7,10 @@ sex: male
 branch: dortmund_kirchende
 generation: null
 estimated_generation:
-  value: 7
+  value: 6
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Vermoedelijke zoon van Johannes Peter Caspar Springorum (gen. 6) in FAM @F0175@, maar op hypothesis wegens
+  basis: Vermoedelijke zoon van Johannes Peter Caspar Springorum (gen. 5) in FAM @F0175@, maar op hypothesis wegens
     GEDCOM-conflict rond sterfdatum vader (1820 vs. 1822/1827).
 active_period:
   first_mention: '1822-11-09'
