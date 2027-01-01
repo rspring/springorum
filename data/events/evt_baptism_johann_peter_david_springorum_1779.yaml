@@ -6,10 +6,18 @@ date:
   value: '1779-08-15'
   precision: exact
   date_end: null
-  raw_text: 15 AUG 1779
-place: Elberfeld, Wuppertal, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: "Dito nach 'Aug. 15.': Ist getauft Joh: Pet: David ehel: Sohn des Joh. Dav. Springorum und Mar: Cathar: Wüsterfeld"
+place: null
+status: proven_primary
 sources:
+- source_id: scan_doop_johann_peter_david_1779
+  location: "Register p. 81, invoer Joh. Pet. David ('Dito' na 'Aug. 15.')"
 - source_id: gedcom_springorum_2026
   location: INDI @I0735@ (CHR)
-notes: Overgenomen uit GEDCOM (INDI @I0735@); primaire bronverificatie volgt.
+notes: >-
+  'Dito' verwijst naar 15 augustus 1779; de bestandsnaam 15-10-1779 is dus
+  misleidend. De doop en beide ouder-kindrelaties zijn primair bewezen. De scan
+  vermeldt uitdrukkelijk 'wohnhaft in der Pfarre zu Wupperfeld' als woonparochie,
+  niet noodzakelijk als doopplaats. Daarom is place null gezet; de eerdere
+  GEDCOM-plaats Elberfeld blijft hier als niet-bevestigde secundaire lezing
+  bewaard. Uit de doopdatum wordt geen geboortedatum afgeleid.

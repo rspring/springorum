@@ -6,14 +6,17 @@ date:
   value: '1734-04-10'
   precision: exact
   date_end: null
-  raw_text: 10 APR 1734
+  raw_text: "Den 10.t. Aprilis ist Johann Bernhardt Springorum sein Töchterlein Anna Cunigunda, getaufft"
 place: Herdecke, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_doop_anna_cunigunda_1734
+  location: "Taufregister Herdecke, beeld p. 164, invoer 8"
 - source_id: gedcom_springorum_2026
   location: INDI @I0251@ (CHR)
 - source_id: hoefken_vol2_1700_1800
   location: PDF 30 / gedrukt p. 24 (get. 10.4.1734)
-notes: Doopdatum bevestigd door Höfken II (PDF 30 / gedrukt p. 24 (get. 10.4.1734));
-  dubbele GEDCOM-geboortedatum verwijderd conform AGENTS.md regel 2. Primaire bronverificatie
-  nog vereist.
+notes: >-
+  De primaire registerweergave bevestigt de doop op 10 april 1734 en het
+  vaderschap van Johann Bernhardt Springorum. De moeder wordt niet genoemd en
+  blijft secondary_only. Uit de doopdatum wordt geen geboortedatum afgeleid.

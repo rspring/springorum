@@ -6,10 +6,16 @@ date:
   value: '1809-08-30'
   precision: exact
   date_end: null
-  raw_text: 30 AUG 1809
+  raw_text: "30 Aug. Abends 7 uhr"
 place: null
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_doop_maria_catharina_carolina_1809
+  location: "Handschriftelijk blad 173, rij 136, geboortekolom"
 - source_id: gedcom_springorum_2026
   location: INDI @I0280@ (BIRT)
-notes: Overgenomen uit GEDCOM (INDI @I0280@); primaire bronverificatie volgt.
+notes: >-
+  De afzonderlijke geboortekolom van de primaire tabel bewijst 30 augustus 1809
+  om 19:00 uur en beide ouder-kindrelaties. De tabel vermeldt Nieder-Dahlhausen
+  als woonplaats maar geen afzonderlijke geboorteplaats; place blijft null.
+  De doop op 4 september 1809 is een afzonderlijk event.

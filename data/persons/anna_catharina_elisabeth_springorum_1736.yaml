@@ -18,8 +18,10 @@ vital_events:
 parents:
 - person_id: johann_bernhard_springorum_1696
   role: father
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_anna_catharina_elisabeth_1736
+    location: "Beeld p. 175, invoer 21: Johann Bernhard Springorum sein Töchterlein"
   - source_id: gedcom_springorum_2026
     location: INDI @I0252@ / FAMC @F0120@
 - person_id: gertrud_elisabeth_brenschede_1694
@@ -41,8 +43,10 @@ sources:
 - source_id: hoefken_vol2_1700_1800
   location: PDF 12, 30 / gedrukt pp. 6, 24 (get. 5.10.1736, † 13.11.1777 Westhofen
     volgens kerkboek; ∞ 30.11.1758 Georg Philipp Overweg)
+- source_id: scan_doop_anna_catharina_elisabeth_1736
+  location: "Beeld p. 175, invoer 21 (doop 5 okt. 1736)"
 notes: 'Volgens Höfken II (PDF 30 / p. 24, kerkboek Westhofen): gedoopt 5 okt. 1736,
   gehuwd 30 nov. 1758 te Westhofen met raadsheer/gastwirt Georg Philipp Overweg, overleden
   13 nov. 1777 aan bloedverlies tijdens zwangerschap (41 jaar; GEDCOM noemt 12 nov.
   1777 en Höfken II p. 6 noemde foutief 1778 — RB-012). Haar grafsteen in Hohensyburg
-  droeg het Springorum-wapen. Primaire verificatie nog vereist.'
+  droeg het Springorum-wapen. Doop en vaderschap zijn primair bevestigd door scan_doop_anna_catharina_elisabeth_1736; moederrelatie en overige niet in de scan genoemde levensgegevens blijven secondary_only.'

@@ -18,8 +18,10 @@ vital_events:
 parents:
 - person_id: heinrich_johann_springorum_1698
   role: father
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_anna_elisabeth_1741
+    location: "Invoer 13 juni 1741: H. Henrich Johann Springorum sein Töchterlein"
   - source_id: gedcom_springorum_2026
     location: INDI @I0954@ / FAMC @F0395@
 - person_id: anna_buhren
@@ -34,5 +36,11 @@ sources:
   location: INDI @I0954@
 - source_id: hoefken_vol2_1700_1800
   location: PDF 14 / gedrukt p. 8
-notes: Overgenomen uit GEDCOM (@I0954@) als Categorie 1 historische kandidaat (zie
-  research/notes/gedcom_diff_audit.md). Primaire verificatie nog vereist.
+- source_id: scan_doop_anna_elisabeth_1741
+  location: "Invoer 13 juni 1741 (doop Anna Elisabeth)"
+notes: >-
+  De primaire scan bevestigt de doop op 13 juni 1741 en het vaderschap van
+  Henrich Johann Springorum (heinrich_johann_springorum_1698), in combinatie met
+  de Herdeckse context en Höfken II. Moeder Anna Bühren wordt niet genoemd en
+  blijft secondary_only. Uit de doopdatum wordt geen geboortedatum afgeleid.
+  Anna Elisabeth Rateler is een ander record en wordt niet samengevoegd.

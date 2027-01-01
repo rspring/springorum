@@ -6,14 +6,18 @@ date:
   value: '1736-10-05'
   precision: exact
   date_end: null
-  raw_text: 5 OCT 1736
+  raw_text: "dito ist Johann Bernhard Springorum sein Töchterlein Anna Catharina Elisabeth getaufft"
 place: Herdecke, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_doop_anna_catharina_elisabeth_1736
+  location: "Taufregister Herdecke, beeld p. 175, invoer 21 ('dito' na invoer 20 van 5 oktober)"
 - source_id: gedcom_springorum_2026
   location: INDI @I0252@ (CHR)
 - source_id: hoefken_vol2_1700_1800
   location: PDF 30 / gedrukt p. 24 (get. 5.10.1736)
-notes: Doopdatum bevestigd door Höfken II (PDF 30 / gedrukt p. 24 (get. 5.10.1736));
-  dubbele GEDCOM-geboortedatum verwijderd conform AGENTS.md regel 2. Primaire bronverificatie
-  nog vereist.
+notes: >-
+  De primaire registerweergave bevestigt via 'dito' na invoer 20 de doop op
+  5 oktober 1736 en het vaderschap van Johann Bernhard Springorum. De moeder
+  wordt niet genoemd en blijft secondary_only. Uit de doopdatum wordt geen
+  geboortedatum afgeleid.

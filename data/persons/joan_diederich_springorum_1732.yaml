@@ -5,6 +5,7 @@ names:
   call: Didrig
   variants:
   - Johan Diderich Springorum
+  - Johann Dietherich Springorum
   - Johan Diederik Springorum
   - Joan Didrig Springorum
   - J.D. Springorum
@@ -25,6 +26,8 @@ parents:
   role: father
   status: proven_primary
   sources:
+  - source_id: scan_doop_johann_dietherich_1732
+    location: "Beeld p. 156, invoer 11: Johann Bernhardt Springorum sein Söhnlein"
   - source_id: scan_proclamatie_joan_diederich_holtzheij_1772
     location: "Weesp, 30 mei 1772 ('met behoorlijck Consent van synen vader J:B: Springorum')"
   - source_id: gedcom_springorum_2026
@@ -41,6 +44,8 @@ spouses:
   status: conflict
   claim_id: clm_joan_diederich_jongman_vs_eva_kaa
   sources:
+  - source_id: scan_doop_johanna_maria_1754
+    location: "Invoer 78 (20 okt. 1754): M: Eva Kaa; bewijst moederschap, geen huwelijksvoltrekking"
   - source_id: scan_proclamatie_joan_diederich_holtzheij_1772
     location: "Weesp, 30 mei 1772 ('Jongman')"
   - source_id: gedcom_springorum_2026
@@ -68,10 +73,14 @@ sources:
   location: 'Notaris Jelmer de Bruijn, Amsterdam, No. 1391, 15 mei 1761 (Johan Diederik Springorum, Nieuwstraat)'
 - source_id: krant_overlijden_joan_didrig_1810
   location: 'Amsterdamsche Courant, 6 aug. 1810 (familiebericht weduwe Anna Catharina Holtzhey)'
-notes: "Volgens Höfken II (PDF 30 / p. 24): gedoopt 7 mei 1732 te Herdecke. De primaire consentakte
+- source_id: scan_doop_johann_dietherich_1732
+  location: "Beeld p. 156, invoer 11 (doop 7 mei 1732)"
+- source_id: scan_doop_johanna_maria_1754
+  location: "Invoer 78 (20 okt. 1754): v: Johan Diderik Springorum"
+notes: "De doop op 7 mei 1732 te Herdecke is primair bevestigd door scan_doop_johann_dietherich_1732; Höfken II (PDF 30 / p. 24) geeft dezelfde datum. De primaire consentakte
   te Weesp van 30 mei 1772 vermeldt Joan Diderik Springorum als 'Jongman van Herdecke en woonende
   tot Amsterdam', 40 jaar, met consent van zijn vader J.B. Springorum. Hiermee is de identificatie met
   de Amsterdamse koopman uit de notariële akten 1755–1761 primair onderbouwd. De akte bewijst geen
   proclamaties of huwelijksvoltrekking; de relatie met Anna Catharina blijft secondary_only. De term
-  'Jongman' conflicteert met de secundaire relatie met Eva Kaa en dochter Johanna Maria (1754); zie
+  'Jongman' conflicteert met de primair bewezen ouderrelaties met Eva Kaa en dochter Johanna Maria (1754); de partnerrelatie blijft conflict; zie
   clm_joan_diederich_jongman_vs_eva_kaa. Die concurrerende gegevens zijn niet verwijderd."

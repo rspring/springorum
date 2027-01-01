@@ -6,10 +6,18 @@ date:
   value: '1806-11-23'
   precision: exact
   date_end: null
-  raw_text: 23 NOV 1806
-place: Luttringhausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: "23 Novembr Morgens 5 uhr"
+place: null
+status: proven_primary
 sources:
+- source_id: scan_doop_johann_fridrich_carl_1806
+  location: "LE 220, handschriftelijk blad 215, rij 196, geboortekolom"
 - source_id: gedcom_springorum_2026
   location: INDI @I0279@ (BIRT)
-notes: Overgenomen uit GEDCOM (INDI @I0279@); primaire bronverificatie volgt.
+notes: >-
+  De afzonderlijke geboortekolom van de primaire tabel bewijst 23 november 1806
+  om 05:00 uur en beide ouder-kindrelaties. De tabel vermeldt Nieder-Dahlhausen
+  No. 4 als woonplaats maar geen afzonderlijke geboorteplaats; place blijft
+  daarom null. De eerdere GEDCOM-plaats Luttringhausen is niet bevestigd en
+  blijft hier als secundaire lezing bewaard. De doop op 30 november is een
+  afzonderlijk event.

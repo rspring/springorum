@@ -2,7 +2,8 @@ id: johann_bernhard_springorum_1726
 names:
   given: Johann Bernhard
   surname: Springorum
-  variants: []
+  variants:
+  - Johann Bernhardt Springorum
 sex: male
 branch: dortmund_kirchende
 generation: 4
@@ -18,8 +19,10 @@ vital_events:
 parents:
 - person_id: johann_bernhard_springorum_1696
   role: father
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_johann_bernhardt_1726
+    location: "Beeld p. 131 / gedrukt (24), invoer 21: Johann Bernhardt Springorum sein Söhnlein"
   - source_id: gedcom_springorum_2026
     location: INDI @I0182@ / FAMC @F0120@
 - person_id: gertrud_elisabeth_brenschede_1694
@@ -53,9 +56,12 @@ sources:
 - source_id: hoefken_vol2_1700_1800
   location: PDF 29–39, 69 / gedrukt pp. 23–33 (get. 19.10.1726, Provisor 1768, Haus
     Nr. 8 am Markt 1774, Bau-Deputatus 1782, † 2.11. / begr. 5.11.1790)
+- source_id: scan_doop_johann_bernhardt_1726
+  location: "Beeld p. 131 / gedrukt (24), invoer 21 (doop 19 okt. 1726)"
 notes: "Kaufmann (graan-/wolhandel) en Ratsherr te Herdecke (Johann Bernhard jr.). De grafplaat
   bewijst primair geboorte op 19 oktober 1726 en overlijden op 2 november 1790. De doop op dezelfde
-  datum blijft een afzonderlijk secondary_only baptism-event. Höfken II geeft als secundaire details
+  datum is nu afzonderlijk primair bewezen via scan_doop_johann_bernhardt_1726; het
+  geboorteevent blijft op de grafplaat gebaseerd. Höfken II geeft als secundaire details
   kerkprovisor (1768), Bau-Deputatus (1782), Markenrezeptor (1783), overlijden aan koliekaanvallen
   en begrafenis op 5 november 1790; die begrafenis is niet op de grafplaat gedateerd en blijft
   secondary_only. De gezamenlijke steen met Anna Eva Steinhaus is niet als bewijs van een exacte

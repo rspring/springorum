@@ -18,8 +18,10 @@ vital_events:
 parents:
 - person_id: johann_bernhard_springorum_1696
   role: father
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_johann_peter_1730
+    location: "Beeld p. 148, invoer 13: Johann Bernhardt Springorum sein Söhnlein"
   - source_id: gedcom_springorum_2026
     location: INDI @I0250@ / FAMC @F0120@
 - person_id: gertrud_elisabeth_brenschede_1694
@@ -34,7 +36,9 @@ sources:
   location: INDI @I0250@
 - source_id: hoefken_vol2_1700_1800
   location: PDF 30 / gedrukt p. 24 (get. 20.7.1730, begr. 27.7.1734)
+- source_id: scan_doop_johann_peter_1730
+  location: "Beeld p. 148, invoer 13 (doop 20 juli 1730)"
 notes: 'Volgens Höfken II (PDF 30 / p. 24): gedoopt 20 juli 1730 (peters o.a. Johann
   Hermann Brenschede en Anna Sofie Raths) en begraven 27 juli 1734 (GEDCOM geeft geb.
   14 juli 1730, ovl. 27 juli 1734 en begr. 1 aug. 1734; zie hoefken_vol2_audit.md).
-  Primaire verificatie nog vereist.'
+  Doop en vaderschap zijn primair bevestigd door scan_doop_johann_peter_1730; de GEDCOM-geboortedatum 14 juli 1730 en de moederrelatie blijven secondary_only.'

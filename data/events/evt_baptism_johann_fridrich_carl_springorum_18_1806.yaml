@@ -6,10 +6,17 @@ date:
   value: '1806-11-30'
   precision: exact
   date_end: null
-  raw_text: 30 NOV 1806
-place: Luttringhausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: "30 Novembr zu Dahlhs; Pfarrer Elbers"
+place: Dahlhausen, Nordrhein-Westfalen, Deutschland
+status: proven_primary
 sources:
+- source_id: scan_doop_johann_fridrich_carl_1806
+  location: "LE 220, handschriftelijk blad 215, rij 196"
 - source_id: gedcom_springorum_2026
   location: INDI @I0279@ (CHR)
-notes: Overgenomen uit GEDCOM (INDI @I0279@); primaire bronverificatie volgt.
+notes: >-
+  De primaire tabel bewijst de doop op 30 november 1806 en beide
+  ouder-kindrelaties. Woonplaats is Nieder-Dahlhausen No. 4 en de doopkolom
+  wijst naar Dahlhausen met predikant Elbers. De eerdere GEDCOM-plaats
+  Luttringhausen wordt niet bevestigd en blijft hier als secundaire lezing
+  bewaard. Het geboorteevent op 23 november is afzonderlijk gedocumenteerd.

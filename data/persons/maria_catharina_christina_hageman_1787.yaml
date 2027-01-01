@@ -2,7 +2,8 @@ id: maria_catharina_christina_hageman_1787
 names:
   given: Maria Catharina Christina
   surname: Hageman
-  variants: []
+  variants:
+  - Maria Christina Hagemann
 sex: female
 branch: dortmund_kirchende
 generation: null
@@ -35,6 +36,10 @@ sources:
   location: INDI @I0278@
 - source_id: hoefken_vol2_1700_1800
   location: 'PDF 64 / gedrukt p. 58 (Anhang I, nr. VI: Maria Katharina Christine Hagemann uit Niederdahlhausen, gest. 23.3.1828)'
+- source_id: scan_doop_johann_fridrich_carl_1806
+  location: "LE 220, blad 215, rij 196 (Maria Christina Hagemann als moeder)"
+- source_id: scan_doop_maria_catharina_carolina_1809
+  location: "Blad 173, rij 136 (Maria Christina Hagemann als moeder)"
 notes: 'Overgenomen uit GEDCOM (@I0278@). Overlijdensdatum 23 maart 1828 aangevuld uit Höfken II (PDF 64 / gedrukt p. 58:
   "Maria Katharina Christine Hagemann aus dem benachbarten Niederdahlhausen, gest. 23.3.1828"); verklaart tevens de
-  foutieve GEDCOM-overlijdensdatum 23-03-1820 bij haar echtgenoot. Primaire verificatie nog vereist.'
+  foutieve GEDCOM-overlijdensdatum 23-03-1820 bij haar echtgenoot. De tabellen van 1806 en 1809 bevestigen primair het ouderschap over Johann Fridrich Carl en Maria Catharina Carolina. De partnerrelatie blijft secondary_only omdat deze tabellen geen huwelijksvoltrekking bewijzen; haar eigen vitale data blijven eveneens secondary_only.'

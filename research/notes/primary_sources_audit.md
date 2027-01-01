@@ -1,8 +1,8 @@
 # Inventarisatie en structurele koppeling van lokale primaire bronnen (`resources/primary/`)
 
-- **Laatste bijwerking:** 2027-01-01 (Batch J: geboorte-/overlijdensregisters, kerkboeken Henrichenburg en Herdecke 1742)
+- **Laatste bijwerking:** 2027-01-01 (Batch K: dopen_en_getuigen Batch 1 (1726–1809))
 - **Totaal gescande bestanden in `resources/primary/` (strikt read-only):** **502**
-- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **177** *(bovenop 4 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`)*
+- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **188** *(bovenop 4 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`)*
 - **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 6 open bronconflicten**
 
 ## 1. Dekking per submap
@@ -14,7 +14,7 @@
 | `barend_springorum` | 34 | 9 | 25 | 0 | 0 |
 | `bevolkingsregister_en_registraties` | 27 | 1 | 0 | 25 | 1 |
 | `didrig_springorum` | 11 | 3 | 8 | 0 | 0 |
-| `dopen_en_getuigen` | 67 | 38 | 2 | 21 | 6 |
+| `dopen_en_getuigen` | 67 | 49 | 3 | 9 | 6 |
 | `familiefotos` | 1 | 0 | 0 | 1 | 0 |
 | `geboorten` | 34 | 24 | 2 | 0 | 8 |
 | `grafstenen_herdecke` | 25 | 0 | 0 | 25 | 0 |
@@ -28,7 +28,7 @@
 | `overlijden_en_begraven` | 72 | 40 | 2 | 0 | 30 |
 | `verjaardagskalender` | 12 | 0 | 0 | 12 | 0 |
 | `voc` | 6 | 0 | 0 | 0 | 6 |
-| **Totaal** | **502** | **178** | **45** | **207** | **72** |
+| **Totaal** | **502** | **189** | **46** | **195** | **72** |
 
 ## 2. Samenvatting van gekoppelde batches
 
@@ -71,6 +71,13 @@
 - **Overlijden & begraven (`overlijden_en_begraven/`, 8 open bestanden):** de Herdecke-scan bewijst de begrafenis van het eenjarige kind Johann Henrich Wilhelm op 20 feb. 1742 en het vaderschap van Johann Bernhard sr.; het bestaande `burial`-event en de vaderrelatie zijn gepromoveerd, zonder `death`-event of moederrelatie. Vier registers (1811–1812, 1813–1822, 1823–1832 en 1853–1862) bevatten zes relevante indexregels en zijn als afzonderlijke indexbronnen aan bestaande overlijdensevents toegevoegd. De registers 1833–1842, 1843–1852 en 1863–1872 bevatten geen Springorum-treffer en zijn uitgesloten.
 - **Netto resultaat Batch J:** **+7** `primary` bronrecords, **0** nieuwe personen en **0** nieuwe events, **9** bestaande events met een afzonderlijke indexbron aangevuld (hun status was al `proven_primary`), **+1** bestaand event en **+1** bestaande vaderrelatie gepromoveerd naar `proven_primary`, en **5 uitsluitingen**. KB001b_3 blijft als één deels gekoppelde PDF zichtbaar. Geen personen met `living: true` toegevoegd.
 
+### Batch K — RB-016 `dopen_en_getuigen` Batch 1: 12 bestanden, 11 unieke doopbronnen (1726–1809)
+- **Herdecke 1726–1741 (7 scans):** zeven bestaande doopevents en zes vaderrelaties zijn naar `proven_primary` gepromoveerd; de vaderrelatie van Joan Diederich (1732) was al primair bewezen en is met deze scan aangevuld. De registers noemen bij deze zeven kinderen geen moeder; bestaande moederrelaties blijven daarom `secondary_only`. Bij 1728 bewijst `Den 4.ten 7bris` de doop op **4 september**, zonder de bestandsnaam `7-9-1728` als datumbewijs te gebruiken. Bij 1736 volgt de datum uit `dito` na de invoer van 5 oktober. De paginering van de scan uit 1741 is onzeker en wordt niet verzonnen.
+- **Amsterdam 1754 (2 bestanden, 1 unieke bron):** de volledige scan bewijst de doop van Johanna Maria op 20 oktober en beide ouder-kindrelaties met Johan Diderik Springorum en Eva Kaa. Het detailbestand is technisch bevestigd als duplicaatuitsnede (templatematch **0,9997838139533997**, positie **x=41, y=56**) en krijgt geen eigen bronrecord. De doop bewijst geen huwelijksvoltrekking; het ‘Jongman’-conflict uit 1772 blijft open in RB-015.
+- **Johann Peter David 1779 (1 scan):** `Dito` na `Aug. 15.` bewijst **15 augustus 1779**, niet de oktoberdatum uit de bestandsnaam. Beide ouderrelaties zijn primair gekoppeld. `Wupperfeld` is alleen de expliciet genoemde woonparochie; de doopplaats blijft `null` en het eerdere GEDCOM-Elberfeld is als niet-bevestigde secundaire lezing bewaard.
+- **Tabellen 1806 en 1809 (2 scans):** afzonderlijke geboorte- en doopkolommen bewijzen vier events en vier ouder-kindrelaties. Johann Fridrich Carl is geboren op 23 november 1806 om 05:00 en gedoopt op 30 november; Maria Catharina Carolina op 30 augustus 1809 om 19:00 respectievelijk 4 september. De doopkolommen wijzen naar **Dahlhausen**. Nieder-Dahlhausen is woonplaats, geen afzonderlijke bewezen geboorteplaats; die geboorteplaatsen blijven `null` en Luttringhausen blijft alleen als secundaire lezing in de notes bewaard.
+- **Netto resultaat Batch K:** **+11** `primary` bronrecords, **0** nieuwe personen, events of claims, **13** bestaande events gepromoveerd (**11 doop + 2 geboorte**), **14** bestaande ouder-kindrelaties nieuw gepromoveerd en **1** reeds primaire vaderrelatie aangevuld. Daarnaast **1 duplicaatauitsnede** als `deels gekoppeld` geregistreerd. De **9 `Getuige`/`Doop-Getuige`-bestanden uit 1770–1778 blijven bewust open voor Batch 2**. Geen personen met `living: true` toegevoegd.
+
 ## 3. Paleografische en chronologische correcties t.o.v. GEDCOM / bestandsnamen
 
 | Persoon | Oude waarde (GEDCOM / bestandsnaam) | Gecorrigeerde primaire waarde | Reden / scan |
@@ -109,14 +116,19 @@
 | `Overlijden - Springorum, Johann Heinrich (20-2-1742).jpg` | Kandidaat-overlijden van een volwassen Johann Heinrich | **`burial` van `johan_heinrich_wilhelm_springorum_1741` op `1742-02-20`**, vaderrelatie `proven_primary`; geen `death` en moeder blijft `secondary_only` | Herdecke p. 264: `sein Söhnlein Johann Henrich Wilhelm beerdiget alt 1 Jahr 6 Woch`; geen volwassen naamgenoot samengevoegd |
 | KB001b_3, PDF p. 9 / fol. 98 | Eerdere notitie ‘Benedictus Springorum’ | **Getuige `J. Springorum` + afzonderlijke zegenwens `Benedicat Deus`**; geen persoonsidentificatie | Copulatie 27 juli 1741; initiaal alleen is onvoldoende voor een merge |
 | KB001b_1 en Springman-passage’s in KB001b_3 | Mogelijke Springorum-naamgenoten | **Geen merge**: Anna Catharina Schreibers?, Anna Maria Springmoll, Surman/Strotman?, Springman en Springmüller blijven onderscheiden | Visuele controle van alle 29 PDF-pagina’s; geen onbewezen familierelaties afgeleid |
+| `johann_dietrich_springorum_1728` | Bestandsnaam `7-9-1728` | Doop **`1728-09-04`** (`proven_primary`) | Herdecke beeld p. 140, invoer 21: `Den 4.ten 7bris`; de bestandsnaam is geen datumbewijs |
+| `johanna_maria_springorum_1754` | Alleen secundaire GEDCOM-ouderrelaties; partnerconflict met ‘Jongman’ | Doop **`1754-10-20`** en beide ouder-kindrelaties **`proven_primary`**; partnerrelatie blijft **`conflict`** | DTB-invoer 78 noemt `v: Johan Diderik Springorum / M: Eva Kaa`; ouderschap zonder bewezen huwelijksvoltrekking |
+| `johann_peter_david_springorum_1779` | Bestandsnaam `15-10-1779`; GEDCOM-plaats Elberfeld | Doop **`1779-08-15`**; doopplaats **`null`** | Register p. 81: `Dito` na `Aug. 15.`; Wupperfeld is woonparochie, niet noodzakelijk doopplaats |
+| `johann_fridrich_carl_springorum_1806` | Bestandsnaam/GEDCOM `23-11-1806`; plaats Luttringhausen | Geboorte **`1806-11-23` 05:00**, doop **`1806-11-30` Dahlhausen**; geboorteplaats **`null`** | LE 220 blad 215 rij 196 heeft afzonderlijke kolommen; Nieder-Dahlhausen No. 4 is woonplaats |
+| `maria_catharina_carolina_springorum_1809` | Bestandsnaam/GEDCOM `4-9-1809`; plaats Luttringhausen | Geboorte **`1809-08-30` 19:00**, doop **`1809-09-04` Dahlhausen**; geboorteplaats **`null`** | Blad 173 rij 136 heeft afzonderlijke kolommen; Nieder-Dahlhausen is woonplaats |
 | Spook- / niet-Springorum-scans | `Benedictus (1742)`, `Hasemkamp (1738)`, `Springmüller`, `Sprinkhoven`, `Springerom`, `Morssink 1902` | **Uitgesloten** (`uitgesloten/geen Springorum`) | Voorkomt vervuiling van `data/persons/` |
 
 ## 4. Resterende prioriteiten voor vervolgbatches
 
-1. **Resterende Henrichenburg doopgetuigen (1770–1778) & Herdecke/Unna-doopscans (1726–1809)** (`dopen_en_getuigen/` 21 overig).
+1. **Resterende Henrichenburg doopgetuigen (1770–1778)** (`dopen_en_getuigen/` **9 open**, gereserveerd voor Batch 2); de Herdecke/Unna-doopscans 1726–1809 uit Batch 1 zijn verwerkt.
 2. **Duitse archief- en grafsteendossiers** (`lav_nrw/` 61 scans, `grafstenen_herdecke/` 25 foto's, `archiefregister_1766/` 7 PDF's) + externe inventaris/transcripties van Marienborn D 114u nrs. 73–75 (RB-007).
 3. **Krantenknipsels, bevolkingsregisters, overige akten en verjaardagskalender** (`kranten/` 47 overig, `bevolkingsregister_en_registraties/` 25 overig, `overige_akten/` 8, `verjaardagskalender/` 12).
-4. **Open bronkritische vragen uit Batches I–J:** Strijk 1742 vs. Elisabeth Springori 1758 (`hypothesis`), ‘Jongman’ vs. Eva Kaa, Anna Eva geb. 3 okt./16 okt./3 nov. 1739 (`conflict`), Gertrud geb. 1694 vs. doop 1696, Wüstenfeld-voltrekking en exacte Bernhard-vader, de Marienborn-chronologie/inventaris (RB-007/RB-015), en de niet-geïdentificeerde getuige **J. Springorum** bij de copulatie van 27 juli 1741 (KB001b_3, PDF p. 9/fol. 98).
+4. **Open bronkritische vragen uit Batches I–K:** Strijk 1742 vs. Elisabeth Springori 1758 (`hypothesis`), ‘Jongman’ vs. Eva Kaa, Anna Eva geb. 3 okt./16 okt./3 nov. 1739 (`conflict`), Gertrud geb. 1694 vs. doop 1696, Wüstenfeld-voltrekking en exacte Bernhard-vader, de Marienborn-chronologie/inventaris (RB-007/RB-015), de niet-bevestigde doop-/geboorteplaatsen in 1779/1806/1809, en de niet-geïdentificeerde getuige **J. Springorum** bij de copulatie van 27 juli 1741 (KB001b_3, PDF p. 9/fol. 98).
 
 ## 5. Volledige inventarisatie van alle 502 bestanden in `resources/primary/`
 
@@ -253,7 +265,7 @@
 | `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) c.jpg` | *(bij `scan_scheepsverklaring_didrig_1755`)* | Vervolgpagina c van scheepsverklaring 11 juli 1755 | `deels gekoppeld` |
 | `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) d.jpg` | *(bij `scan_scheepsverklaring_didrig_1755`)* | Vervolgpagina d van scheepsverklaring 11 juli 1755 | `deels gekoppeld` |
 
-### `dopen_en_getuigen/` (67 bestanden — 38 geheel, 2 deels, 21 niet gekoppeld, 6 uitgesloten)
+### `dopen_en_getuigen/` (67 bestanden — 49 geheel, 3 deels, 9 niet gekoppeld, 6 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
@@ -264,9 +276,9 @@
 | `resources/primary/dopen_en_getuigen/Doop - Springerom, Diderick (15-9-1672), Steenbergen.jpg` | *uitgesloten* | Andere familie (Springerom te Steenbergen, Brabant) | `uitgesloten/geen Springorum` |
 | `resources/primary/dopen_en_getuigen/Doop - Springmüller, Angel (28-6-1768).jpeg` | `scan_doop_angela_springmuller_1768` | **Personen (1):** `angela_springmuller_1768`; **Events (1):** `evt_baptism_angela_springmuller_1768` (28 juni 1768, ouders Gabriel Springmüllen & Cath. Pils) | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springmüller, Anna Maria (24-6-1761).jpeg` | *uitgesloten* | Andere familienaam (Springmüller) | `uitgesloten/geen Springorum` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Anna Catharina Elisabeth (5-10-1736).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Anna Cunigunda (10-4-1734).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Anna Elisabeth (13-6-1741).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Anna Catharina Elisabeth (5-10-1736).jpg` | `scan_doop_anna_catharina_elisabeth_1736` | **Personen (2):** `anna_catharina_elisabeth_springorum_1736`, `johann_bernhard_springorum_1696`; **Events (1):** `evt_baptism_anna_catharina_elisabeth_springoru_1736` (5 okt. 1736 via `dito`; moeder niet genoemd) | `geheel gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Anna Cunigunda (10-4-1734).jpg` | `scan_doop_anna_cunigunda_1734` | **Personen (2):** `anna_cunigunda_springorum_1734`, `johann_bernhard_springorum_1696`; **Events (1):** `evt_baptism_anna_cunigunda_springorum_1734` (10 apr. 1734; moeder niet genoemd) | `geheel gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Anna Elisabeth (13-6-1741).jpg` | `scan_doop_anna_elisabeth_1741` | **Personen (2):** `anna_elisabeth_springorum_1741`, `heinrich_johann_springorum_1698`; **Events (1):** `evt_baptism_anna_elisabeth_springorum_1741` (13 juni 1741; moeder niet genoemd; paginering onzeker) | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Anna Maria Catharina (9-4-1756).jpg` | `scan_doop_anna_maria_catharina_1756` | **Personen (1):** `anna_maria_catharina_springorum_1756`; **Events (2):** `evt_baptism_anna_maria_catharina_springorum_1756`, `evt_birth_anna_maria_catharina_springorum_1756` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Christina Theodora (14-1-1788).jpg` | `scan_doop_christina_theodora_1788` | **Personen (1):** `christina_theodora_springorum_1788`; **Events (1):** `evt_baptism_christina_theodora_springorum_1788` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Christopher (22-1-1628).jpg` | `scan_doop_christoph_1628` | **Personen (1):** `christoph_springorum_1628`; **Events (1):** `evt_baptism_christoph_1628` | `geheel gekoppeld` |
@@ -295,17 +307,17 @@
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Joannes Hermanus Josephus (8-1749).jpg` | *(bij `scan_doop_joannes_hermanus_josephus_1749`)* | Alternatieve/kortere uitsnede van gekoppelde doopscan 1749 | `deels gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Joes Gregor (7-4-1797).jpeg` | `scan_doop_joannes_gregorius_1797` | **Personen (1):** `joannes_gregorius_springorum_1797`; **Events (2):** `evt_birth_joannes_gregorius_springorum_1797`, `evt_baptism_joannes_gregorius_springorum_1797` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Joes Stephanus Henricus (11-4-1785).jpeg` | `scan_doop_joannes_stephanus_henricus_1785` | **Personen (1):** `joannes_stephanus_henricus_springorum_1785`; **Events (1):** `evt_baptism_joannes_stephanus_henricus_springorum_1785` (geboortedag in marge afgesneden; peter Stephanus Bisplinghoff) | `geheel gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johan Fridrich Carl (23-11-1806).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johan Fridrich Carl (23-11-1806).jpg` | `scan_doop_johann_fridrich_carl_1806` | **Personen (3):** `johann_fridrich_carl_springorum_1806` en beide ouders; **Events (2):** geboorte 23 nov. 1806 05:00 en doop 30 nov. 1806 Dahlhausen; geboorteplaats `null` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Johan Heinrich (20-10-1728).jpg` | `scan_doop_johan_hinrich_1728` | **Personen (2):** `johan_hinrich_springorum_1728`, `johann_heinrich_springorum_henrichenburg`; **Events (1):** `evt_baptism_johan_hinrich_1728` | `geheel gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johann Bernhardt (19-10-1726).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johann Dietherich (7-5-1732).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johann Dietherich (7-9-1728).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johann Peter (20-7-1730).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johanna Maria (20-10-1754) - detail.jpg` | *ontbreekt* | Detailuitsnede bij Doop Johanna Maria (20-10-1754) | `nog niet gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johanna Maria (20-10-1754).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johann Bernhardt (19-10-1726).jpg` | `scan_doop_johann_bernhardt_1726` | **Personen (2):** `johann_bernhard_springorum_1726`, `johann_bernhard_springorum_1696`; **Events (1):** `evt_baptism_johann_bernhard_springorum_1726` (19 okt. 1726; geboorte blijft afzonderlijk op grafplaat gebaseerd) | `geheel gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johann Dietherich (7-5-1732).jpg` | `scan_doop_johann_dietherich_1732` | **Personen (2):** `joan_diederich_springorum_1732`, `johann_bernhard_springorum_1696`; **Events (1):** `evt_baptism_joan_diederich_springorum_1732` (7 mei 1732); reeds primaire vaderrelatie aangevuld | `geheel gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johann Dietherich (7-9-1728).jpg` | `scan_doop_johann_dietherich_1728` | **Personen (2):** `johann_dietrich_springorum_1728`, `johann_bernhard_springorum_1696`; **Events (1):** `evt_baptism_johann_dietrich_springorum_1728` (**4 sept. 1728**, niet afgeleid uit bestandsnaam; grootmoeder niet toegewezen) | `geheel gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johann Peter (20-7-1730).jpg` | `scan_doop_johann_peter_1730` | **Personen (2):** `johann_peter_springorum_1730`, `johann_bernhard_springorum_1696`; **Events (1):** `evt_baptism_johann_peter_springorum_1730` (20 juli 1730; GEDCOM-geboorte 14 juli blijft `secondary_only`) | `geheel gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johanna Maria (20-10-1754) - detail.jpg` | *(bij `scan_doop_johanna_maria_1754`)* | Technisch bevestigde duplicaatuitsnede van dezelfde invoer (templatematch 0,9997838139533997 op x=41, y=56); geen onafhankelijke bron of tweede bronrecord | `deels gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Johanna Maria (20-10-1754).jpg` | `scan_doop_johanna_maria_1754` | **Personen (3):** `johanna_maria_springorum_1754`, `joan_diederich_springorum_1732`, `eva_kaa_1725`; **Events (1):** `evt_baptism_johanna_maria_springorum_1754`; beide ouderrelaties primair, huwelijksconflict blijft open | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Johannes (15-7-1625).png` | `scan_doop_johannes_1625` | **Personen (3):** `johannes_springorum_1625`, `katharina_vasolt`, `reinhard_springorum_1593`; **Events (2):** `evt_baptism_johannes_1625`, `evt_mention_katharina_vasolt_1625` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Josephus Bernhardus Henricus (Barend) (8-8-1742).png` | `scan_doop_barend_1742` | **Personen (3):** `barend_springorum_1742`, `johann_heinrich_springorum_henrichenburg`, `johann_joseph_springorum_1711`; **Events (2):** `evt_baptism_barend_1742`, `evt_mention_johann_heinrich_henrichenburg_1742` | `geheel gekoppeld` |
-| `resources/primary/dopen_en_getuigen/Doop - Springorum, Maria Catharina Carolina (4-9-1809).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Doop - Springorum, Maria Catharina Carolina (4-9-1809).jpg` | `scan_doop_maria_catharina_carolina_1809` | **Personen (3):** `maria_catharina_carolina_springorum_1809` en beide ouders; **Events (2):** geboorte 30 aug. 1809 19:00 en doop 4 sept. 1809 Dahlhausen; geboorteplaats `null` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Maria Susanna (16-7-1788).jpeg` | `scan_doop_maria_susanna_1788` | **Personen (1):** `maria_susanna_springorum_1788`; **Events (2):** `evt_birth_maria_susanna_1788`, `evt_baptism_maria_susanna_springorum_1788` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Maria Susanna Josepha (14-11-1746).jpg` | `scan_doop_maria_susanna_josepha_1746` | **Personen (1):** `maria_susanna_josepha_springorum_1746`; **Events (2):** `evt_baptism_maria_susanna_josepha_springorum_1746`, `evt_birth_maria_susanna_josepha_springorum_1746` | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Doop - Springorum, Petronella Dorothea (16-6-1779).jpg` | `scan_doop_petronella_dorothea_1779` | **Personen (1):** `petronella_dorothea_springorum_1779`; **Events (1):** `evt_baptism_petronella_dorothea_springorum_1779` | `geheel gekoppeld` |
@@ -322,7 +334,7 @@
 | `resources/primary/dopen_en_getuigen/Getuige - Springorum, Maria Catharina & Johannes Henricus (13-6-1777).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Getuige - Springorum, Maria Catharina (22-12-1778).jpeg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Getuige Huwelijk - Springorum, Benedictus (1742 Henrichenburg).jpeg` | *uitgesloten* | Spookpersoon: Latijnse zegenwens J. Springorum; Benedicat Deus mislezen als Benedictus | `uitgesloten/geen Springorum` |
-| `resources/primary/dopen_en_getuigen/Taufe - Springorum, Johann Petrus David 15-10-1779.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/dopen_en_getuigen/Taufe - Springorum, Johann Petrus David 15-10-1779.jpg` | `scan_doop_johann_peter_david_1779` | **Personen (3):** `johann_peter_david_springorum_1779`, `johann_david_springorum_1760`, `maria_catharina_wuesterfeld`; **Events (1):** `evt_baptism_johann_peter_david_springorum_1779` (**15 aug. 1779** via `Dito`; doopplaats `null`, Wupperfeld = woonparochie) | `geheel gekoppeld` |
 | `resources/primary/dopen_en_getuigen/Taufregister - ONDUIDELIJK Johgan Joseph Springorum (5-2-1739).jpeg` | `scan_getuige_johann_joseph_1739` | **Personen (1):** `johann_joseph_springorum_1711`; **Events (1):** `evt_mention_johann_joseph_godfather_1739` (doopgetuige 5 feb. 1739 bij tweelingzoon Baumeister — lost "ONDUIDELIJK" op) | `geheel gekoppeld` |
 
 ### `familiefotos/` (1 bestanden — 0 geheel, 0 deels, 1 niet gekoppeld, 0 uitgesloten)

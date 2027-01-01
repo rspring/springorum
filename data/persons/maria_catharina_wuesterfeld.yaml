@@ -16,7 +16,7 @@ estimated_generation:
     Reinhard.
 active_period:
   first_mention: '1779-05-29'
-  last_mention: '1779-05-29'
+  last_mention: '1779-08-15'
 vital_events:
   birth: null
   baptism: null
@@ -41,7 +41,12 @@ sources:
   location: INDI @I0273@
 - source_id: scan_proclamatie_johann_david_wuesterfeld_1779
   location: "Derde proclamatie, 29 mei 1779 ('Mar: Cath: Wüstenfeld')"
-notes: "Primair bewezen in de derde proclamatie van 29 mei 1779, met Pet. Joh. Wüstenfeld als vader.
-  Alleen die proclamatie en de vaderrelatie zijn proven_primary; de partnerrelatie met Johann David,
-  de eigenlijke huwelijksvoltrekking en plaats blijven secondary_only. 'Auf Kitt:' bij de vader is
-  niet zonder nader onderzoek geëxpliciteerd."
+- source_id: scan_doop_johann_peter_david_1779
+  location: "Register p. 81 (15 aug. 1779): Mar. Cathar. Wüsterfeld als moeder"
+notes: >-
+  Primair bewezen in de derde proclamatie van 29 mei 1779, met Pet. Joh.
+  Wüstenfeld als vader. Die proclamatie en de vaderrelatie zijn proven_primary.
+  De doop van Johann Peter David op 15 augustus 1779 bevestigt ook het ouderschap
+  met Johann David; de partnerrelatie en eigenlijke huwelijksvoltrekking blijven
+  secondary_only. Wupperfeld is woonparochie, niet noodzakelijk doopplaats.
+  'Auf Kitt:' bij de vader is niet zonder nader onderzoek geëxpliciteerd.

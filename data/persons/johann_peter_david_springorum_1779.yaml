@@ -18,19 +18,33 @@ vital_events:
 parents:
 - person_id: johann_david_springorum_1760
   role: father
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_johann_peter_david_1779
+    location: "Register p. 81: Joh. Dav. Springorum als vader"
   - source_id: gedcom_springorum_2026
     location: INDI @I0735@ / FAMC @F0174@
 - person_id: maria_catharina_wuesterfeld
   role: mother
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_johann_peter_david_1779
+    location: "Register p. 81: Mar. Cathar. Wüsterfeld als moeder"
   - source_id: gedcom_springorum_2026
     location: INDI @I0735@ / FAMC @F0174@
 spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0735@
-notes: Overgenomen uit GEDCOM (@I0735@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: scan_doop_johann_peter_david_1779
+  location: "Register p. 81 (doop 15 aug. 1779)"
+notes: >-
+  De primaire scan bevestigt de doop op 15 augustus 1779 en beide
+  ouder-kindrelaties met Johann David Springorum en Maria Catharina Wüsterfeld.
+  'Dito' verwijst naar 'Aug. 15.'; de bestandsnaam 15-10-1779 is misleidend.
+  Wupperfeld is de expliciete woonparochie, niet noodzakelijk de doopplaats.
+  De eerdere GEDCOM-plaats Elberfeld is niet bevestigd en blijft alleen in de
+  eventnotes als secundaire lezing bewaard. Het geboortejaar 1779 blijft
+  secondary_only; uit de doopdatum wordt geen geboortedatum afgeleid. De
+  secundaire vadernaam David Heinrich Springorum blijft bij
+  johann_david_springorum_1760 bewaard.

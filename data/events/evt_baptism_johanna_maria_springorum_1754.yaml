@@ -6,10 +6,18 @@ date:
   value: '1754-10-20'
   precision: exact
   date_end: null
-  raw_text: 20 OCT 1754
+  raw_text: "78 Johanna Maria / v: Johan Diderik Springorum / M: Eva Kaa"
 place: Lutherse Kerk, Amsterdam, North Holland, Netherlands
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_doop_johanna_maria_1754
+  location: "DTB-register 1754, invoer 78, linkerkolom 'Den 20 October D. Klipperbein'"
 - source_id: gedcom_springorum_2026
   location: INDI @I0710@ (CHR)
-notes: Overgenomen uit GEDCOM (INDI @I0710@); primaire bronverificatie volgt.
+notes: >-
+  De primaire doopinschrijving bewijst de doop op 20 oktober 1754 en beide
+  ouder-kindrelaties: Johan Diderik Springorum en Eva Kaa. Zij bewijst geen
+  huwelijksvoltrekking; het partnerconflict met de vermelding 'Jongman' in 1772
+  blijft daarom open in clm_joan_diederich_jongman_vs_eva_kaa. De plaatsaanduiding
+  Lutherse Kerk Amsterdam komt uit GEDCOM/registercontext; 'D. Klipperbein' is
+  niet afzonderlijk geïdentificeerd. De detailuitsnede is geen onafhankelijke bron.

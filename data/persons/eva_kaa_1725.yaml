@@ -27,6 +27,8 @@ spouses:
   status: conflict
   claim_id: clm_joan_diederich_jongman_vs_eva_kaa
   sources:
+  - source_id: scan_doop_johanna_maria_1754
+    location: "Invoer 78 (20 okt. 1754): M: Eva Kaa; bewijst moederschap, geen huwelijksvoltrekking"
   - source_id: scan_proclamatie_joan_diederich_holtzheij_1772
     location: "Weesp, 30 mei 1772 ('Jongman')"
   - source_id: gedcom_springorum_2026
@@ -36,6 +38,12 @@ sources:
   location: INDI @I0709@
 - source_id: scan_proclamatie_joan_diederich_holtzheij_1772
   location: "Weesp, 30 mei 1772 (conflicterende vermelding 'Jongman')"
-notes: "De secundaire GEDCOM-relatie met Joan Diederich is behouden maar staat op conflict sinds de
-  primaire consentakte van 30 mei 1772 hem 'Jongman' noemt. Zie clm_joan_diederich_jongman_vs_eva_kaa.
-  Er is geen primaire huwelijksakte met Eva Kaa gevonden; haar eigen secundaire vitale data zijn ongewijzigd."
+- source_id: scan_doop_johanna_maria_1754
+  location: "Invoer 78 (20 okt. 1754): M: Eva Kaa als moeder van Johanna Maria"
+notes: >-
+  De primaire doopinschrijving van 20 oktober 1754 bevestigt Eva Kaa als moeder
+  van Johanna Maria. Zij bewijst geen huwelijksvoltrekking met Joan Diederich.
+  De partnerrelatie blijft daarom conflict vanwege de primaire vermelding
+  'Jongman' in 1772; zie clm_joan_diederich_jongman_vs_eva_kaa. Er is geen
+  primaire huwelijksakte met Eva Kaa gevonden en haar eigen secundaire vitale
+  data zijn ongewijzigd.

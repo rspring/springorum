@@ -18,19 +18,30 @@ vital_events:
 parents:
 - person_id: johannes_peter_caspar_springorum_1784
   role: father
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_johann_fridrich_carl_1806
+    location: "LE 220, blad 215, rij 196: Johann Caspar Springorum als vader"
   - source_id: gedcom_springorum_2026
     location: INDI @I0279@ / FAMC @F0175@
 - person_id: maria_catharina_christina_hageman_1787
   role: mother
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_johann_fridrich_carl_1806
+    location: "LE 220, blad 215, rij 196: Maria Christina Hagemann als moeder"
   - source_id: gedcom_springorum_2026
     location: INDI @I0279@ / FAMC @F0175@
 spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0279@
-notes: Overgenomen uit GEDCOM (@I0279@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: scan_doop_johann_fridrich_carl_1806
+  location: "LE 220, blad 215, rij 196 (geboorte 23 nov. en doop 30 nov. 1806)"
+notes: >-
+  De primaire tabel bevestigt afzonderlijk de geboorte op 23 november 1806 om
+  05:00 uur en de doop op 30 november 1806, met Johann Caspar Springorum en Maria
+  Christina Hagemann als ouders. De geboorteplaats blijft null omdat de tabel alleen
+  Nieder-Dahlhausen No. 4 als woonplaats geeft. De doopkolom wijst naar Dahlhausen
+  met predikant Elbers. De eerdere GEDCOM-plaats Luttringhausen is niet bevestigd
+  en blijft alleen in de eventnotes als secundaire lezing bewaard.

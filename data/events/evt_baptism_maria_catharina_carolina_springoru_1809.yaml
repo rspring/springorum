@@ -6,10 +6,18 @@ date:
   value: '1809-09-04'
   precision: exact
   date_end: null
-  raw_text: 4 SEP 1809
-place: Luttringhausen, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: "4 September zu Dahlhs; Pfarrer Elbers"
+place: Dahlhausen, Nordrhein-Westfalen, Deutschland
+status: proven_primary
 sources:
+- source_id: scan_doop_maria_catharina_carolina_1809
+  location: "Handschriftelijk blad 173, rij 136"
 - source_id: gedcom_springorum_2026
   location: INDI @I0280@ (CHR)
-notes: Overgenomen uit GEDCOM (INDI @I0280@); primaire bronverificatie volgt.
+notes: >-
+  De primaire tabel bewijst de doop op 4 september 1809 en beide
+  ouder-kindrelaties. Woonplaats is Nieder-Dahlhausen (huisnummer onzeker) en
+  de doopkolom wijst naar Dahlhausen met predikant Elbers. De eerdere
+  GEDCOM-plaats Luttringhausen wordt niet bevestigd en blijft hier als
+  secundaire lezing bewaard. Het geboorteevent op 30 augustus is afzonderlijk
+  gedocumenteerd.

@@ -2,7 +2,7 @@ id: clm_joan_diederich_jongman_vs_eva_kaa
 claim_type: spouse
 subject_id: joan_diederich_springorum_1732
 related_id: eva_kaa_1725
-statement: "De primaire consentakte van 30 mei 1772 noemt Joan Diederik Springorum 'Jongman', terwijl GEDCOM een eerdere echtgenote Eva Kaa en dochter Johanna Maria (1754) geeft."
+statement: "De primaire consentakte van 30 mei 1772 noemt Joan Diederik Springorum 'Jongman', terwijl de primaire doopinschrijving van Johanna Maria uit 1754 Johan Diderik Springorum en Eva Kaa als ouders noemt."
 status: conflict
 backlog_ref: RB-015
 positions:
@@ -11,11 +11,13 @@ positions:
   evidence:
   - source_id: scan_proclamatie_joan_diederich_holtzheij_1772
     location: "Weesp, 30 mei 1772 ('Jongman van Herdecke en woonende tot Amsterdam oud 40 Jaaren')"
-- label: "GEDCOM — eerdere relatie met Eva Kaa en dochter Johanna Maria"
-  assertion: "GEDCOM legt een gezin Joan Diederich × Eva Kaa vast met Johanna Maria (gedoopt 1754); de begraafakte van Johanna Maria in 1755 noemt bovendien een Johannus Springorum als vader/aangever."
+- label: "Primaire doop 1754 + GEDCOM — Eva Kaa als moeder van Johanna Maria"
+  assertion: "De doopinschrijving van 20 oktober 1754 noemt uitdrukkelijk 'v: Johan Diderik Springorum' en 'M: Eva Kaa' en bewijst daarmee beide ouder-kindrelaties. De begraafakte van Johanna Maria in 1755 noemt bovendien een Johannus Springorum als vader/aangever. Deze bronnen bewijzen geen huwelijksvoltrekking en lossen het conflict met 'Jongman' in 1772 niet op."
   evidence:
+  - source_id: scan_doop_johanna_maria_1754
+    location: "DTB-register 1754, invoer 78 (20 okt. 1754: v: Johan Diderik Springorum / M: Eva Kaa)"
   - source_id: gedcom_springorum_2026
     location: "INDI @I0925@ / FAM @F0336@ en INDI @I0710@ / FAMC @F0336@"
   - source_id: scan_begraven_johanna_maria_springorum_1755
     location: "DTB Begraven Amsterdam, fol. 72, 16 mrt. 1755 (Johannus Springorum / Johanna Maria)"
-resolution_criteria: "Primaire doop- en huwelijksakten van Johanna Maria (1754) en Joan Diederich × Eva Kaa, of een primaire bron die de term 'Jongman' in 1772 verklaart zonder de bestaande gezinsrelaties te weerleggen."
+resolution_criteria: "Een primaire huwelijksakte van Joan Diederich en Eva Kaa, of een primaire bron die de term 'Jongman' in 1772 verklaart zonder de bestaande gezinsrelaties te weerleggen. De doop van 1754 is inmiddels gevonden en bewijst het ouderschap, maar niet het huwelijk."

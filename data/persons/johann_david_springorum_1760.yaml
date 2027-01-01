@@ -41,10 +41,12 @@ sources:
   location: "Derde proclamatie, 29 mei 1779 ('Joh: Dav: Springorum' en 'Bernh: Springorum in Unna als Vater')"
 - source_id: hoefken_vol2_1700_1800
   location: 'PDF 60 & 64 / gedrukt pp. 54 & 58 (Anhang I, zoon VI: David Heinrich, get. 16.6.1757, † 26.10.1806)'
+- source_id: scan_doop_johann_peter_david_1779
+  location: "Register p. 81 (15 aug. 1779): Joh. Dav. Springorum en Mar. Cathar. Wüsterfeld als ouders"
 notes: "HERKOPPELD (Höfken II Batch 5, 2B-3): GEDCOM INDI @I0271@ noemde 'Johann David' (geb. 1760)
   als zoon van Bernhard Gottfried (1740); Höfken II pp. 54, 58 geeft David Heinrich, get. 16.6.1757,
   † 26.10.1806, zesde zoon van Bernhard Friedrich Springorum (1693–1788). De id-suffix 1760 blijft
   behouden. De primaire scan van 29 mei 1779 bewijst de derde proclamatie met Maria Catharina
   Wüstenfeld en noemt 'Bernh: Springorum in Unna als Vater', maar identificeert niet eenduidig de
   bestaande vader-ID; die relatie blijft daarom secondary_only. Höfken vermeldt 29 maart 1779 en
-  GEDCOM Wipperfeld; de eigenlijke huwelijksvoltrekking is nog niet primair bewezen."
+  GEDCOM Wipperfeld; de eigenlijke huwelijksvoltrekking blijft secondary_only. De doopscan van 15 augustus 1779 bevestigt vervolgens het ouderschap met Maria Catharina Wüsterfeld over Johann Peter David; Wupperfeld is woonparochie, niet noodzakelijk doopplaats."

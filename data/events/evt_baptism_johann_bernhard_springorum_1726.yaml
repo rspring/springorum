@@ -6,14 +6,18 @@ date:
   value: '1726-10-19'
   precision: exact
   date_end: null
-  raw_text: 19 OCT 1726
+  raw_text: "Den 19.8br. ist Johann Bernhardt Springorum sein Söhnlein, Johann Bernhardt, getaufft"
 place: Herdecke, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_doop_johann_bernhardt_1726
+  location: "Taufregister Herdecke, beeld p. 131 / gedrukt (24), invoer 21"
 - source_id: gedcom_springorum_2026
   location: INDI @I0182@ (CHR)
 - source_id: hoefken_vol2_1700_1800
   location: PDF 29 / gedrukt p. 23 (get. 19.10.1726 in Herdecke)
-notes: Doopdatum bevestigd door Höfken II (PDF 29 / gedrukt p. 23 (get. 19.10.1726
-  in Herdecke)); dubbele GEDCOM-geboortedatum verwijderd conform AGENTS.md regel 2.
-  Primaire bronverificatie nog vereist.
+notes: >-
+  De primaire registerweergave bevestigt de doop op 19 oktober 1726 en het
+  vaderschap van Johann Bernhardt Springorum. De moeder wordt niet genoemd en
+  blijft secondary_only. Het afzonderlijke geboorteevent blijft op de grafplaat
+  gebaseerd; uit deze doopinschrijving wordt geen geboortedatum afgeleid.

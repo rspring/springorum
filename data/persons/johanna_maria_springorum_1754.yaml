@@ -18,16 +18,20 @@ vital_events:
 parents:
 - person_id: joan_diederich_springorum_1732
   role: father
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_johanna_maria_1754
+    location: "Invoer 78 (20 okt. 1754): v: Johan Diderik Springorum"
   - source_id: gedcom_springorum_2026
     location: INDI @I0710@ / FAMC @F0336@
   - source_id: scan_begraven_johanna_maria_springorum_1755
     location: 'DTB Begraven Amsterdam, fol. 72 (16 mrt. 1755: vader/aangever Johannus Springorum)'
 - person_id: eva_kaa_1725
   role: mother
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_johanna_maria_1754
+    location: "Invoer 78 (20 okt. 1754): M: Eva Kaa"
   - source_id: gedcom_springorum_2026
     location: INDI @I0710@ / FAMC @F0336@
 spouses: []
@@ -36,7 +40,12 @@ sources:
   location: INDI @I0710@
 - source_id: scan_begraven_johanna_maria_springorum_1755
   location: 'DTB Begraven Amsterdam, fol. 72 (zondag 16 mrt. 1755: Johannus Springorum / Johanna Maria, Kromme Elleboogsteeg)'
-notes: 'Begrafenis op 16 maart 1755 primair geverifieerd via DTB Begraven Amsterdam fol. 72 (strikt burial i.p.v. GEDCOM
-  death; vermeldt Johannus Springorum en Johanna Maria aan de Kromme Elleboogsteeg). Doopscan 20 okt. 1754 nog te
-  verifiëren voor primaire bevestiging van ouders. De ouderrelaties blijven secondary_only en moeten worden
-  herbeoordeeld in het open conflict clm_joan_diederich_jongman_vs_eva_kaa (primaire vermelding "Jongman" in 1772).'
+- source_id: scan_doop_johanna_maria_1754
+  location: "Invoer 78 (20 okt. 1754): Johanna Maria, v: Johan Diderik Springorum, M: Eva Kaa"
+notes: >-
+  De primaire doopinschrijving van 20 oktober 1754 bevestigt Johanna Maria en
+  beide ouder-kindrelaties met Joan Diederich Springorum en Eva Kaa. De begrafenis
+  op 16 maart 1755 was al primair geverifieerd via DTB Begraven Amsterdam fol. 72.
+  De doop bewijst geen huwelijksvoltrekking; het partnerconflict over 'Jongman' in
+  1772 blijft open in clm_joan_diederich_jongman_vs_eva_kaa. De detailuitsnede van
+  de doopscan is een duplicaat en geen onafhankelijke bron.

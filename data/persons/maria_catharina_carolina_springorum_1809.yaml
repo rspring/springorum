@@ -18,19 +18,30 @@ vital_events:
 parents:
 - person_id: johannes_peter_caspar_springorum_1784
   role: father
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_maria_catharina_carolina_1809
+    location: "Blad 173, rij 136: Johann Caspar Springorum als vader"
   - source_id: gedcom_springorum_2026
     location: INDI @I0280@ / FAMC @F0175@
 - person_id: maria_catharina_christina_hageman_1787
   role: mother
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_doop_maria_catharina_carolina_1809
+    location: "Blad 173, rij 136: Maria Christina Hagemann als moeder"
   - source_id: gedcom_springorum_2026
     location: INDI @I0280@ / FAMC @F0175@
 spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0280@
-notes: Overgenomen uit GEDCOM (@I0280@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: scan_doop_maria_catharina_carolina_1809
+  location: "Blad 173, rij 136 (geboorte 30 aug. en doop 4 sept. 1809)"
+notes: >-
+  De primaire tabel bevestigt afzonderlijk de geboorte op 30 augustus 1809 om
+  19:00 uur en de doop op 4 september 1809, met Johann Caspar Springorum en Maria
+  Christina Hagemann als ouders. De geboorteplaats blijft null omdat de tabel alleen
+  Nieder-Dahlhausen als woonplaats geeft. De doopkolom wijst naar Dahlhausen met
+  predikant Elbers. De eerdere GEDCOM-plaats Luttringhausen is niet bevestigd en
+  blijft alleen in de eventnotes als secundaire lezing bewaard.
