@@ -12,4 +12,6 @@ status: proven_primary
 sources:
 - source_id: scan_geboorte_gerrit_1816
   location: BS Geboorten Amsterdam 1816, fol. 89 (29 okt. 1816)
+- source_id: scan_geboorte_index_springorum_1813_1822
+  location: "Tienjarentafel 1813–1822 (alleen index; akte 30 okt. 1816, niet de geboortedatum)"
 notes: Primair bewezen geboorteakte (aangifte 30 okt. 1816; op de akte staat letterlijk voornaam 'Gerrit').

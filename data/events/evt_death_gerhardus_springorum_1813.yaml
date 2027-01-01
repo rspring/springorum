@@ -16,5 +16,7 @@ sources:
   location: INDI @I0923@ (DEATH)
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+- source_id: scan_overlijden_index_springorum_1813_1822
+  location: "Tienjarentafel 1813–1822 (alleen index; akte 15 juli 1813, niet de sterfdatum)"
 notes: Overgenomen uit GEDCOM (INDI @I0923@) / springorum.nl; primaire verificatie via OpenArchieven en/of Stadsarchief
   Amsterdam volgt (zie RB-016).

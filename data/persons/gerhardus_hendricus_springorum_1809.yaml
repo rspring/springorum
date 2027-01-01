@@ -2,7 +2,9 @@ id: gerhardus_hendricus_springorum_1809
 names:
   given: Gerhardus Hendricus
   surname: Springorum
-  variants: []
+  variants:
+  - Gerhardus Hendricus Springhoorn
+  - Gerhardus Hendricus Springhoven
 sex: male
 branch: henrichenburg_nl
 generation: null
@@ -47,5 +49,7 @@ sources:
   location: INDI @I0924@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+- source_id: scan_overlijden_index_springorum_1811_1812
+  location: "Tienjarentafel BS Overlijden 1811–1812 (Springhoven; akte 25 juli 1811)"
 notes: Overgenomen uit GEDCOM (@I0924@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
   via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

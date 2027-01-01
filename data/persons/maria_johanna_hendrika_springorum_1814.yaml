@@ -61,5 +61,7 @@ sources:
   location: INDI @I0054@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+- source_id: scan_geboorte_index_springorum_1813_1822
+  location: "Tienjarentafel BS Geboorten 1813–1822 (akte 14 juli 1814; geboorte 13 juli volgens losse akte)"
 notes: Overgenomen uit GEDCOM (@I0054@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
   via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

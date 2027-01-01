@@ -13,4 +13,6 @@ status: proven_primary
 sources:
 - source_id: scan_overlijden_gerardus_1823
   location: BS Overlijden Amsterdam 1823, fol. 152v (14 nov. 1823)
+- source_id: scan_overlijden_index_springorum_1823_1832
+  location: "Tienjarentafel 1823–1832 (alleen index; akte 17 nov. 1823, niet de sterfdatum)"
 notes: Primair bewezen overlijdensakte (aangifte 17 nov. 1823).

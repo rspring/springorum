@@ -64,5 +64,7 @@ sources:
   location: INDI @I0053@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+- source_id: scan_overlijden_index_springorum_1853_1862
+  location: "Tienjarentafel BS Overlijden 1853–1862 (akte 30 sept. 1854; overlijden 29 sept. volgens losse akte)"
 notes: Overgenomen uit GEDCOM (@I0053@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
   via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

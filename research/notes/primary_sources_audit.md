@@ -1,8 +1,8 @@
 # Inventarisatie en structurele koppeling van lokale primaire bronnen (`resources/primary/`)
 
-- **Laatste bijwerking:** 2027-01-01 (Batch 4: huwelijken/proclamaties, grafschriften Kirchende en Marienborn 1670/1671–1682)
+- **Laatste bijwerking:** 2027-01-01 (Batch J: geboorte-/overlijdensregisters, kerkboeken Henrichenburg en Herdecke 1742)
 - **Totaal gescande bestanden in `resources/primary/` (strikt read-only):** **502**
-- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **170** *(bovenop 4 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`)*
+- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **177** *(bovenop 4 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`)*
 - **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 6 open bronconflicten**
 
 ## 1. Dekking per submap
@@ -16,19 +16,19 @@
 | `didrig_springorum` | 11 | 3 | 8 | 0 | 0 |
 | `dopen_en_getuigen` | 67 | 38 | 2 | 21 | 6 |
 | `familiefotos` | 1 | 0 | 0 | 1 | 0 |
-| `geboorten` | 34 | 23 | 2 | 2 | 7 |
+| `geboorten` | 34 | 24 | 2 | 0 | 8 |
 | `grafstenen_herdecke` | 25 | 0 | 0 | 25 | 0 |
 | `grafstenen_kirchende_herdecke` | 6 | 5 | 1 | 0 | 0 |
 | `huwelijken_en_ondertrouw` | 41 | 26 | 1 | 0 | 14 |
 | `johannes_springorum` | 4 | 3 | 1 | 0 | 0 |
-| `kerkboeken_henrichenburg` | 4 | 0 | 2 | 2 | 0 |
+| `kerkboeken_henrichenburg` | 4 | 0 | 3 | 0 | 1 |
 | `kranten` | 53 | 1 | 0 | 47 | 5 |
 | `lav_nrw` | 61 | 0 | 0 | 61 | 0 |
 | `overige_akten` | 8 | 0 | 0 | 8 | 0 |
-| `overlijden_en_begraven` | 72 | 35 | 2 | 8 | 27 |
+| `overlijden_en_begraven` | 72 | 40 | 2 | 0 | 30 |
 | `verjaardagskalender` | 12 | 0 | 0 | 12 | 0 |
 | `voc` | 6 | 0 | 0 | 0 | 6 |
-| **Totaal** | **502** | **172** | **44** | **219** | **67** |
+| **Totaal** | **502** | **178** | **45** | **207** | **72** |
 
 ## 2. Samenvatting van gekoppelde batches
 
@@ -41,9 +41,9 @@
 
 ### Batch F — RB-016: 29 archiefkaarten + overige 19e/20e-eeuwse Amsterdamse & Baarnse BS-akten (64 nieuwe bronrecords)
 - **Archiefkaarten (`archiefkaarten/`, 29 bestanden):** **28** archief- en gezinskaarten visueel gelezen en gekoppeld (van *A.J. Springorum 1854* t/m *J.M.A. Springorum 1945* en aangetrouwde partners); **1** niet-Springorum kaart (*Petrus Hermanus Marie Morssink 1902*) uitgesloten. Levende kinderen op recente archiefkaarten zijn uit privacyoverwegingen niet publiek aangemaakt.
-- **Geboorten (`geboorten/`, 19 bestanden):** **16** primaire scans gekoppeld (BS Amsterdam/Zandvoort/Baarn/'s-Gravenhage + Bevolkingsregister Kattenbelt 1888), **1** krantenknipsel (*Wed. G. Degenkamp geb. Springorum*, Baarn 13 jan. 1894) correct als `source_type: secondary` opgenomen, en **2** zwart-wit duplicaatscans (*Gezina Pronk 1820*, *Gerrit 1816*) als `deels gekoppeld` gemarkeerd. Alleen de 2 tienjarentafels (`1811–1812`, `1813–1822`) blijven als overzichtsindex open.
+- **Geboorten (`geboorten/`, 19 bestanden):** **16** primaire scans gekoppeld (BS Amsterdam/Zandvoort/Baarn/'s-Gravenhage + Bevolkingsregister Kattenbelt 1888), **1** krantenknipsel (*Wed. G. Degenkamp geb. Springorum*, Baarn 13 jan. 1894) correct als `source_type: secondary` opgenomen, en **2** zwart-wit duplicaatscans (*Gezina Pronk 1820*, *Gerrit 1816*) als `deels gekoppeld` gemarkeerd. De 2 tienjarentafels (`1811–1812`, `1813–1822`) zijn in Batch J verwerkt: één zonder Springorum-treffer uitgesloten en één als overzichtsindex gekoppeld.
 - **Huwelijken & ondertrouw (`huwelijken_en_ondertrouw/`, 13 bestanden):** **12** Amsterdamse/Baarnse akten (1810–1934) volledig gekoppeld + vervolgpagina 2 van Baarn 1893 (`deels gekoppeld`). Overige 7 ongekoppelde bestanden in deze map zijn 17e/18e-eeuwse/Duitse akten (voor vervolgbatches).
-- **Overlijden & begraven (`overlijden_en_begraven/`, 8 bestanden):** **7** Amsterdamse/Baarnse overlijdens-/begraafscans (1811–1934) volledig gekoppeld + bevestiging duplicaatscan Arnoldus 1945 (`deels gekoppeld`). Overige 12 ongekoppelde bestanden zijn de 7 tienjarentafels (`1811–1872`), 3 Duitse/18e-eeuwse akten, 1 Amsterdamsche Courant 1810 (Didrig) en Herdecke 1742.
+- **Overlijden & begraven (`overlijden_en_begraven/`, 8 bestanden):** **7** Amsterdamse/Baarnse overlijdens-/begraafscans (1811–1934) volledig gekoppeld + bevestiging duplicaatscan Arnoldus 1945 (`deels gekoppeld`). De 7 tienjarentafels (`1811–1872`) en Herdecke 1742 zijn in Batch J verwerkt; de overige bestanden uit deze batch waren reeds in batches H–I behandeld.
 - **Netto resultaat Batch F:** **+64** bronrecords (63 `primary`, 1 `secondary`), **+106** gebeurtenissen gepromoveerd naar `proven_primary`, **+70** ouder-kindrelaties en **+30** huwelijks-/partnerparen gepromoveerd naar `proven_primary` over **84** personen.
 
 ### Batch G — RB-016 Batch 2: Henrichenburg-zijtak *Joannes Henricus Josephus (1753)* (1739–1815, 17 nieuwe primaire bronrecords)
@@ -64,6 +64,12 @@
 - **Grafschriften Kirchende (`grafstenen_kirchende_herdecke/`, 3 open bestanden verwerkt):** drie grafische grafschriftregistraties zijn op expliciete opdracht als `primary` geregistreerd, met hun transcriptiekarakter vermeld in `reliability_notes`. Duidelijke gegevens zijn gestructureerd; Gertruds geboortelezing 23 dec. 1694 is niet gepromoveerd vanwege de secundaire doop van 5 jan. 1696 en Anna Eva’s lezingen 3 okt./16 okt./3 nov. 1739 vormen een open datumconflict. De bestaande Anna Catharina-`text.jpg` was al via `transcript_paths` geregistreerd; er is geen niet-standaard tweede `local_path` toegevoegd.
 - **Marienborn (`johannes_springorum/`, 4 bestanden):** drie unieke instrumenten gekoppeld en één alternatieve bewerking als duplicaat gemarkeerd. Een nieuwe losse persoon `johann_springorum_primissarius_bochum` is aangemaakt; geen merge met Pastor Johannes (1625). De lehnbrief/revers uit 1670/1671 hebben onzekere jaartallen en de akte van 1682 bewijst uitsluitend overlijden vóór uitreiking van die akte, niet vóór het hele jaar 1682. De chronologie met Höfken I/Darpe II-B blijft een open conflict (RB-007).
 - **Netto resultaat Batch I:** **+10** `primary` bronrecords, **+4** personen, **+9** nieuwe events (8 `proven_primary`, 1 `secondary_only`), **+6** bestaande events gepromoveerd naar `proven_primary`, **+4** bestaande unieke relaties gepromoveerd, **+1** nieuwe primair bewezen relatie en **+1** nieuwe relatie op `hypothesis`. Daarnaast **+4 claims** (1 `hypothesis`, 3 `conflict`), **1 duplicaat** en **1 uitsluiting**.
+
+### Batch J — Geboorte-/overlijdensregisters, kerkboeken Henrichenburg en Herdecke 1742 (+7 primaire bronrecords)
+- **Geboorten (`geboorten/`, 2 open bestanden):** 1811–1812 bevat geen Springorum-treffer en is uitgesloten. 1813–1822 is als primaire overzichtsindex geregistreerd met drie regels (Gerrit, Maria Johanna en Petronella Hendrica). De indexbronnen zijn afzonderlijk aan de bestaande geboorteevents toegevoegd; hun data zijn aktedata en geen nieuwe geboortedata.
+- **Kerkboeken Henrichenburg (2 PDF’s):** alle 16 pagina’s van KB001b_1 zijn gelezen; zonder bevestigde Springorum-treffer is dit bestand uitgesloten (Anna Maria Springmoll en het onzekere Surman/Strotman zijn niet samengevoegd). KB001b_3 is als primaire bron geregistreerd en blijft `deels gekoppeld`: PDF p. 9/rechts/fol. 98 noemt een getuige **J. Springorum** bij de copulatie van 27 juli 1741, gevolgd door de afzonderlijke zegenwens **Benedicat Deus**. Er is geen Benedictus Springorum en de initiaal wordt niet aan een bestaande persoon toegewezen. Springman en Springmüller worden evenmin zonder bewijs samengevoegd.
+- **Overlijden & begraven (`overlijden_en_begraven/`, 8 open bestanden):** de Herdecke-scan bewijst de begrafenis van het eenjarige kind Johann Henrich Wilhelm op 20 feb. 1742 en het vaderschap van Johann Bernhard sr.; het bestaande `burial`-event en de vaderrelatie zijn gepromoveerd, zonder `death`-event of moederrelatie. Vier registers (1811–1812, 1813–1822, 1823–1832 en 1853–1862) bevatten zes relevante indexregels en zijn als afzonderlijke indexbronnen aan bestaande overlijdensevents toegevoegd. De registers 1833–1842, 1843–1852 en 1863–1872 bevatten geen Springorum-treffer en zijn uitgesloten.
+- **Netto resultaat Batch J:** **+7** `primary` bronrecords, **0** nieuwe personen en **0** nieuwe events, **9** bestaande events met een afzonderlijke indexbron aangevuld (hun status was al `proven_primary`), **+1** bestaand event en **+1** bestaande vaderrelatie gepromoveerd naar `proven_primary`, en **5 uitsluitingen**. KB001b_3 blijft als één deels gekoppelde PDF zichtbaar. Geen personen met `living: true` toegevoegd.
 
 ## 3. Paleografische en chronologische correcties t.o.v. GEDCOM / bestandsnamen
 
@@ -99,14 +105,18 @@
 | `johann_david_springorum_1760` | GEDCOM huwelijk 29 mei/Wipperfeld; Höfken-notitie 29 mrt. 1779 | Alleen **derde proclamatie `1779-05-29`** primair; echte voltrekking blijft `secondary_only` | Proclamatieregister nr. 29; ‘Bernh: Springorum in Unna’ identificeert de vader-ID niet eenduidig |
 | Marienborn-akten 1670/1682 | Bestandsnaam `1670`; secundaire chronologie Johann †1668/Jodocus 1671–1678 | Lehnbrief/revers **1670/1671 onzekere datum**; overlijden uitsluitend **vóór uitreiking van de akte uit `1682`** | Slot lijkt november 1671; datum `unknown`; overlijden eerder in 1682 is niet uitgesloten; open conflict RB-007 |
 | `Ondertrouw - Le Feber - Sprinkhoorn, Catlijntje (18-4-1671).jpg` | Kandidaat-Springorum op bestandsnaam | **Uitgesloten uit de Springorum-stamboom** | Catlijntje Sprinkhoorn van Antwerpen, 18 jaar; geen bewezen koppeling, maar ook geen bewezen niet-verwantschap |
+| Amsterdamse tienjarentafels | Bestandsnamen konden als losse geboorte-/overlijdensakten worden gelezen | **Aparte indexbronnen bij bestaande events**; geen nieuwe levensdata of zelfstandige indexevents | Kolom `Datum der akten`: bijv. Gerrit geb. 29 okt. 1816/index 30 okt.; Gerrit overl. 14 juli 1813/index 15 juli; Helena overl. 29 sept. 1854/index 30 sept. |
+| `Overlijden - Springorum, Johann Heinrich (20-2-1742).jpg` | Kandidaat-overlijden van een volwassen Johann Heinrich | **`burial` van `johan_heinrich_wilhelm_springorum_1741` op `1742-02-20`**, vaderrelatie `proven_primary`; geen `death` en moeder blijft `secondary_only` | Herdecke p. 264: `sein Söhnlein Johann Henrich Wilhelm beerdiget alt 1 Jahr 6 Woch`; geen volwassen naamgenoot samengevoegd |
+| KB001b_3, PDF p. 9 / fol. 98 | Eerdere notitie ‘Benedictus Springorum’ | **Getuige `J. Springorum` + afzonderlijke zegenwens `Benedicat Deus`**; geen persoonsidentificatie | Copulatie 27 juli 1741; initiaal alleen is onvoldoende voor een merge |
+| KB001b_1 en Springman-passage’s in KB001b_3 | Mogelijke Springorum-naamgenoten | **Geen merge**: Anna Catharina Schreibers?, Anna Maria Springmoll, Surman/Strotman?, Springman en Springmüller blijven onderscheiden | Visuele controle van alle 29 PDF-pagina’s; geen onbewezen familierelaties afgeleid |
 | Spook- / niet-Springorum-scans | `Benedictus (1742)`, `Hasemkamp (1738)`, `Springmüller`, `Sprinkhoven`, `Springerom`, `Morssink 1902` | **Uitgesloten** (`uitgesloten/geen Springorum`) | Voorkomt vervuiling van `data/persons/` |
 
 ## 4. Resterende prioriteiten voor vervolgbatches
 
-1. **Resterende Henrichenburg doopgetuigen (1770–1778) & Herdecke/Unna-doopscans (1726–1809)** (`dopen_en_getuigen/` 21 overig, `overlijden_en_begraven/` 8 overig incl. 7 tienjarentafels).
-2. **Duitse archief- en grafsteendossiers** (`lav_nrw/` 61 scans, `grafstenen_herdecke/` 25 foto's, `archiefregister_1766/` 7 PDF's, `kerkboeken_henrichenburg/` KB001b_1 & KB001b_3) + externe inventaris/transcripties van Marienborn D 114u nrs. 73–75 (RB-007).
-3. **Krantenknipsels, bevolkingsregisters, overige akten en verjaardagskalender** (`kranten/` 47 overig, `bevolkingsregister_en_registraties/` 25 overig, `overige_akten/` 8, `verjaardagskalender/` 12) + tienjarentafels (`geboorten/` 2, `overlijden_en_begraven/` 7).
-4. **Open bronkritische vragen uit Batch I:** Strijk 1742 vs. Elisabeth Springori 1758 (`hypothesis`), ‘Jongman’ vs. Eva Kaa, Anna Eva geb. 3 okt./16 okt./3 nov. 1739 (`conflict`), Gertrud geb. 1694 vs. doop 1696, Wüstenfeld-voltrekking en exacte Bernhard-vader, en de Marienborn-chronologie/inventaris (RB-007/RB-015).
+1. **Resterende Henrichenburg doopgetuigen (1770–1778) & Herdecke/Unna-doopscans (1726–1809)** (`dopen_en_getuigen/` 21 overig).
+2. **Duitse archief- en grafsteendossiers** (`lav_nrw/` 61 scans, `grafstenen_herdecke/` 25 foto's, `archiefregister_1766/` 7 PDF's) + externe inventaris/transcripties van Marienborn D 114u nrs. 73–75 (RB-007).
+3. **Krantenknipsels, bevolkingsregisters, overige akten en verjaardagskalender** (`kranten/` 47 overig, `bevolkingsregister_en_registraties/` 25 overig, `overige_akten/` 8, `verjaardagskalender/` 12).
+4. **Open bronkritische vragen uit Batches I–J:** Strijk 1742 vs. Elisabeth Springori 1758 (`hypothesis`), ‘Jongman’ vs. Eva Kaa, Anna Eva geb. 3 okt./16 okt./3 nov. 1739 (`conflict`), Gertrud geb. 1694 vs. doop 1696, Wüstenfeld-voltrekking en exacte Bernhard-vader, de Marienborn-chronologie/inventaris (RB-007/RB-015), en de niet-geïdentificeerde getuige **J. Springorum** bij de copulatie van 27 juli 1741 (KB001b_3, PDF p. 9/fol. 98).
 
 ## 5. Volledige inventarisatie van alle 502 bestanden in `resources/primary/`
 
@@ -321,7 +331,7 @@
 |---|---|---|---|
 | `resources/primary/familiefotos/Springorum - Familiefoto.png` | *ontbreekt* | — | `nog niet gekoppeld` |
 
-### `geboorten/` (34 bestanden — 23 geheel, 2 deels, 2 niet gekoppeld, 7 uitgesloten)
+### `geboorten/` (34 bestanden — 24 geheel, 2 deels, 0 niet gekoppeld, 8 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
@@ -357,8 +367,8 @@
 | `resources/primary/geboorten/Geboorte - Springorum, Paulina Henriëtte Anna (Pien) (3-1-1913).jpeg` | `scan_geboorte_paulina_1913` | **Personen (3):** `arnoldus_bernardus_antonius_springorum_1887`, `maria_wilhelmina_antoinette_kattenbelt_1888`, `paulina_henriette_anna_springorum_1913`; **Events (1):** `evt_birth_paulina_henriette_anna_springorum_1913` | `geheel gekoppeld` |
 | `resources/primary/geboorten/Geboorte - Springorum, Petronella Hendrica 17-04-1819.jpg` | `scan_geboorte_petronella_hendrica_1819` | **Personen (3):** `elisabeth_bugge_1778`, `gerardus_springorum_1783`, `petronella_hendrica_springorum_1819`; **Events (1):** `evt_birth_petronella_hendrica_springorum_1819` | `geheel gekoppeld` |
 | `resources/primary/geboorten/Geboorte - Springorum, Petrus Gijsbertus (20-2-1915).jpeg` | `scan_geboorte_petrus_gijsbertus_1915` | **Personen (1):** `petrus_gijsbertus_springorum_1915`; **Events (1):** `evt_birth_petrus_gijsbertus_springorum_1915` | `geheel gekoppeld` |
-| `resources/primary/geboorten/Geboorte register - Springorum (1811-1812).jpeg` | *ontbreekt* | Tienjarentafel / indexregister BS Geboorten Amsterdam 1811–1812 (overzichtsindex) | `nog niet gekoppeld` |
-| `resources/primary/geboorten/Geboorte register - Springorum (1813-1822).jpeg` | *ontbreekt* | Tienjarentafel / indexregister BS Geboorten Amsterdam 1813–1822 (overzichtsindex) | `nog niet gekoppeld` |
+| `resources/primary/geboorten/Geboorte register - Springorum (1811-1812).jpeg` | *uitgesloten* | Beide beeldzijden gelezen; geen Springorum-treffer (o.a. Springer/Springvett zijn andere namen); geen bronrecord aangemaakt | `uitgesloten/geen Springorum` |
+| `resources/primary/geboorten/Geboorte register - Springorum (1813-1822).jpeg` | `scan_geboorte_index_springorum_1813_1822` | **Personen (3):** `gerardus_hendricus_springorum_1816`, `maria_johanna_hendrika_springorum_1814`, `petronella_hendrica_springorum_1819`; **Events (3):** bestaande geboorteevents met aparte indexbron. Aktedata 30 okt. 1816/14 juli 1814/19 apr. 1819, geen nieuwe geboortedata | `geheel gekoppeld` |
 
 ### `grafstenen_herdecke/` (25 bestanden — 0 geheel, 0 deels, 25 niet gekoppeld, 0 uitgesloten)
 
@@ -456,14 +466,14 @@
 | `resources/primary/johannes_springorum/W_Kloster_Marienborn_Urk_075_3599x2291.jpg` | `scan_lehnbrief_mersche_melchior_1682` | **Personen (1):** `johann_springorum_primissarius_bochum`; **Event (1):** `evt_death_johann_primissarius_before_deed_1682` (`proven_primary`, datum unknown; alleen overlijden vóór uitreiking van de akte uit 1682); Melchior niet geïdentificeerd en niet met Jodocus gelijkgesteld | `geheel gekoppeld` |
 | `resources/primary/johannes_springorum/w-kloster-marienborn-urk-075-3599x2291_orig.png` | *(bij `scan_lehnbrief_mersche_melchior_1682`)* | Alternatieve bewerking van dezelfde lehnbrief van 1682 (zelfde tekst, vouwen, ondertekening en zegelstrip); geen onafhankelijke bron | `deels gekoppeld` |
 
-### `kerkboeken_henrichenburg/` (4 bestanden — 0 geheel, 2 deels, 2 niet gekoppeld, 0 uitgesloten)
+### `kerkboeken_henrichenburg/` (4 bestanden — 0 geheel, 3 deels, 0 niet gekoppeld, 1 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
 | `resources/primary/kerkboeken_henrichenburg/Henrichenburg, St. Lambertus KB001a (Taufen 1725-1737).pdf` | `matricula_henrichenburg_kb001a` | **Personen (3):** `franciscus_antonius_springorum_1726`, `johan_hinrich_springorum_1728`, `johann_heinrich_springorum_henrichenburg`; **Events (2):** `evt_baptism_franciscus_antonius_1726`, `evt_baptism_johan_hinrich_1728` *(nb: Volledige register-PDF of los afschrift; geselecteerde inschrijvingen gekoppeld)* | `deels gekoppeld` |
-| `resources/primary/kerkboeken_henrichenburg/Henrichenburg, St. Lambertus KB001b_1 (Sterbefälle 1730-1743).pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/kerkboeken_henrichenburg/Henrichenburg, St. Lambertus KB001b_1 (Sterbefälle 1730-1743).pdf` | *uitgesloten* | Alle 16 PDF-pagina’s gelezen; geen bevestigde Springorum-treffer. PDF p. 3: Anna Catharina Schreibers? (onzekere slotletters); PDF p. 15/rechts/fol. 13: Anna Maria Springmoll (overl. 28/begr. 30 okt. 1742); PDF p. 16: onzekere Surman/Strotman? Geen merge en geen bronrecord | `uitgesloten/geen Springorum` |
 | `resources/primary/kerkboeken_henrichenburg/Henrichenburg, St. Lambertus KB001b_2 (Taufen 1737-1781).pdf` | `matricula_henrichenburg_kb001b2` | **Events (4):** `evt_baptism_barend_1742`, `evt_baptism_willem_1744`, `evt_birth_willem_1744`, `evt_mention_johann_heinrich_henrichenburg_1742` *(nb: Volledige register-PDF of los afschrift; geselecteerde inschrijvingen gekoppeld)* | `deels gekoppeld` |
-| `resources/primary/kerkboeken_henrichenburg/Henrichenburg, St. Lambertus KB001b_3 (Heiraten 1733-1743).pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/kerkboeken_henrichenburg/Henrichenburg, St. Lambertus KB001b_3 (Heiraten 1733-1743).pdf` | `matricula_henrichenburg_kb001b3` | PDF p. 9/rechts/fol. 98: getuige **J. Springorum** bij copulatie 27 juli 1741; daarna afzonderlijk **Benedicat Deus**, geen Benedictus. Initiaal niet toegewezen; Springman/Springmüller niet gemerged | `deels gekoppeld` |
 
 ### `kranten/` (53 bestanden — 1 geheel, 0 deels, 47 niet gekoppeld, 5 uitgesloten)
 
@@ -602,7 +612,7 @@
 | `resources/primary/overige_akten/Tewerkgesteld - Morssink, Herman 1914 B.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/overige_akten/Tewerkgesteld - Morssink, Herman 1914.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 
-### `overlijden_en_begraven/` (72 bestanden — 35 geheel, 2 deels, 8 niet gekoppeld, 27 uitgesloten)
+### `overlijden_en_begraven/` (72 bestanden — 40 geheel, 2 deels, 0 niet gekoppeld, 30 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
@@ -645,7 +655,7 @@
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Hendricus Bern. 1785.jpg` | `scan_begraven_hendricus_bernardus_1785` | **Personen (1):** `hendricus_bernardus_springorum_1784`; **Events (1):** `evt_burial_hendricus_bernardus_1785` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Henrig (29-7-1800).jpeg` | `scan_begraven_henrig_custos_1800` | **Personen (1):** `henricus_josephus_springorum_1751`; **Events (1):** `evt_burial_henricus_josephus_1800` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Joan Didrig 6-8-1810 - Amsterdamsche Courant.jpg` | `krant_overlijden_joan_didrig_1810` | **Personen (1):** `joan_diederich_springorum_1732`; **Events (1):** `evt_death_joan_diederich_springorum_1732_1810` *(secundair krantenbericht weduwe A.C. Holtzhey)* | `geheel gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Johann Heinrich (20-2-1742).jpg` | *ontbreekt* | Herdecke-zijtak (1-jarig kind van raadslid J.B. Springorum sr.; uitgesloten als koster Henrichenburg, zie RB-002) | `nog niet gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Johann Heinrich (20-2-1742).jpg` | `scan_begraven_johan_heinrich_wilhelm_1742` | **Personen (2):** `johan_heinrich_wilhelm_springorum_1741`, `johann_bernhard_springorum_1696`; **Event (1):** `evt_burial_johan_heinrich_wilhelm_springorum_1742` gepromoveerd. Vaderrelatie `proven_primary`; doop/moeder `secondary_only`; geen `death` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Johannes 07-01-1850.jpg` | `scan_overlijden_johannes_1913` | **Personen (5):** `gerardus_hendricus_springorum_1816`, `gezina_pronk_1820`, `johannes_springorum_1850`, `maria_brigitta_bohm_1828`, `maria_theresia_lucia_bohm_1857`; **Events (1):** `evt_death_johannes_springorum_1850` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Joseph (23-9-1795).jpeg` | `scan_begraven_joseph_1795` | **Personen (1):** `johann_joseph_springorum_1711`; **Events (2):** `evt_birth_joseph_1711`, `evt_burial_joseph_1795` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Maria (16-3-1755).jpg` | `scan_begraven_johanna_maria_springorum_1755` | **Personen (1):** `johanna_maria_springorum_1754`; **Events (1):** `evt_burial_johanna_maria_springorum_1755` (DTB fol. 72, 16 mrt. 1755, *Johannus Springorum / Johanna Maria*, Kromme Elleboogsteeg) | `geheel gekoppeld` |
@@ -661,13 +671,13 @@
 | `resources/primary/overlijden_en_begraven/Overlijden register - Pronk (1873-1882) b.jpeg` | *ontbreekt* | Indexregister aangetrouwde familie (Pronk/Swaan) | `uitgesloten/geen Springorum` |
 | `resources/primary/overlijden_en_begraven/Overlijden register - Pronk (1883-1892) a.jpeg` | *ontbreekt* | Indexregister aangetrouwde familie (Pronk/Swaan) | `uitgesloten/geen Springorum` |
 | `resources/primary/overlijden_en_begraven/Overlijden register - Pronk (1883-1892) b.jpeg` | *ontbreekt* | Indexregister aangetrouwde familie (Pronk/Swaan) | `uitgesloten/geen Springorum` |
-| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1811-1812).jpeg` | *ontbreekt* | Tienjarentafel / indexregister BS Overlijden Amsterdam (overzichtsindex) | `nog niet gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1813-1822).jpeg` | *ontbreekt* | Tienjarentafel / indexregister BS Overlijden Amsterdam (overzichtsindex) | `nog niet gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1823-1832).jpeg` | *ontbreekt* | Tienjarentafel / indexregister BS Overlijden Amsterdam (overzichtsindex) | `nog niet gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1833-1842).jpg` | *ontbreekt* | Tienjarentafel / indexregister BS Overlijden Amsterdam (overzichtsindex) | `nog niet gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1843-1852).jpg` | *ontbreekt* | Tienjarentafel / indexregister BS Overlijden Amsterdam (overzichtsindex) | `nog niet gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1853-1862).jpg` | *ontbreekt* | Tienjarentafel / indexregister BS Overlijden Amsterdam (overzichtsindex) | `nog niet gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1863-1872).jpg` | *ontbreekt* | Tienjarentafel / indexregister BS Overlijden Amsterdam (overzichtsindex) | `nog niet gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1811-1812).jpeg` | `scan_overlijden_index_springorum_1811_1812` | **Person (1):** `gerhardus_hendricus_springorum_1809`; **Event (1):** bestaand death-event met aparte indexbron. Variant Springhoven; akte 25 juli 1811, overlijden 24 juli volgens losse akte | `geheel gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1813-1822).jpeg` | `scan_overlijden_index_springorum_1813_1822` | **Personen (2):** `gerhardus_springorum_1813`, `theodora_springorum_1790`; **Events (2):** bestaande death-events met aparte indexbron. Aktedata 15 juli/21 apr. 1813; sterfdata 14 juli/19 apr. volgens losse akten; variant Sprinkhoorn | `geheel gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1823-1832).jpeg` | `scan_overlijden_index_springorum_1823_1832` | **Person (1):** `gerardus_springorum_1783`; **Event (1):** bestaand death-event met aparte indexbron. Akte 17 nov. 1823, overlijden 14 nov. volgens losse akte | `geheel gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1833-1842).jpg` | *uitgesloten* | Beide beeldzijden gelezen; geen Springorum-treffer (andere namen zoals Springer/Springmayer); geen bronrecord aangemaakt | `uitgesloten/geen Springorum` |
+| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1843-1852).jpg` | *uitgesloten* | Beide beeldzijden gelezen; geen Springorum-treffer; geen bronrecord aangemaakt | `uitgesloten/geen Springorum` |
+| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1853-1862).jpg` | `scan_overlijden_index_springorum_1853_1862` | **Personen (2):** `helena_wilhelmina_springorum_1808`, `gerardus_fransiscus_springorum_1857`; **Events (2):** bestaande death-events met aparte indexbron. Aktedata 30 sept. 1854/16 feb. 1859; sterfdata 29 sept./15 feb. volgens losse akten | `geheel gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1863-1872).jpg` | *uitgesloten* | Beide beeldzijden gelezen; geen Springorum-treffer; geen bronrecord aangemaakt | `uitgesloten/geen Springorum` |
 | `resources/primary/overlijden_en_begraven/Overlijden register - Swaan (1823-1832) a.jpeg` | *ontbreekt* | Indexregister aangetrouwde familie (Pronk/Swaan) | `uitgesloten/geen Springorum` |
 | `resources/primary/overlijden_en_begraven/Overlijden register - Swaan (1823-1832) b.jpeg` | *ontbreekt* | Indexregister aangetrouwde familie (Pronk/Swaan) | `uitgesloten/geen Springorum` |
 | `resources/primary/overlijden_en_begraven/Overlijden register - Swaan (1833-1842) a.jpeg` | *ontbreekt* | Indexregister aangetrouwde familie (Pronk/Swaan) | `uitgesloten/geen Springorum` |

@@ -3,7 +3,8 @@ names:
   given: Theodora
   surname: Springorum
   call: Doortje
-  variants: []
+  variants:
+  - Doortje Sprinkhoorn
 sex: female
 branch: henrichenburg_nl
 generation: null
@@ -44,5 +45,7 @@ sources:
   location: INDI @I0704@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
+- source_id: scan_overlijden_index_springorum_1813_1822
+  location: "Tienjarentafel BS Overlijden 1813–1822 (Sprinkhoorn / Doortje; akte 21 apr. 1813)"
 notes: Overgenomen uit GEDCOM (@I0704@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire verificatie
   via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).

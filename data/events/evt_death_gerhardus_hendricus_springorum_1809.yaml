@@ -14,4 +14,6 @@ sources:
   location: DTB Begraafregister Amsterdam 1811, fol. 242 ('overl. 24 Julij')
 - source_id: scan_overlijden_gerhardus_hendricus_1811
   location: BS Overlijden Amsterdam 1811, fol. 35v (24 juli 1811)
+- source_id: scan_overlijden_index_springorum_1811_1812
+  location: "Tienjarentafel 1811–1812 (alleen index; Springhoven, akte 25 juli 1811, niet de sterfdatum)"
 notes: Primair bewezen overlijdensakte (aangifte 25 juli 1811).

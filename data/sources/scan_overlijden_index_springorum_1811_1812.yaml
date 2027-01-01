@@ -1,0 +1,16 @@
+id: scan_overlijden_index_springorum_1811_1812
+title: "Tienjarentafel BS Overlijden Amsterdam 1811–1812 (Springhoven)"
+author: Burgerlijke Stand Amsterdam
+year: 1811
+source_type: primary
+archive: Stadsarchief Amsterdam
+signature: "BS Overlijden Amsterdam, tienjarentafel 1811–1812; kolommen 'Namen en voornamen der overledenen' en 'Datum der akten'"
+local_path: "resources/primary/overlijden_en_begraven/Overlijden register - Springorum (1811-1812).jpeg"
+transcript_paths: []
+reliability_notes: >-
+  Primaire overzichtsindex, geen losse overlijdensakte. Eén relevante regel:
+  'Springhoven / Gerhardus Hendricus — 25 July 1811'. De naamvariant Springhoven
+  wordt letterlijk bewaard. De matching met gerhardus_hendricus_springorum_1809
+  rust op de afzonderlijke akte scan_overlijden_gerhardus_hendricus_1811
+  (overleden 24 juli, aangifte 25 juli 1811) en de begraafscan. De indexdatum is
+  de aktedatum en geen nieuwe sterfdatum.

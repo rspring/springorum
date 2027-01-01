@@ -74,6 +74,8 @@ items:
       - johannes_springorum_1625
       - johann_heinrich_springorum_kirchende
       - johann_heinrich_springorum_henrichenburg
+      - johan_heinrich_wilhelm_springorum_1741
+      - johann_bernhard_springorum_1696
       - johann_joseph_springorum_1711
       - franciscus_antonius_springorum_1726
       - johan_hinrich_springorum_1728
@@ -90,9 +92,10 @@ items:
       primaire scans bevestigden twee jongere kinderen (Franciscus Antonius 25 feb. 1726; Johan
       Hinrich '20 xber' = 20 dec. 1728, paleografische correctie t.o.v. oktober), maakten duidelijk
       dat Josephs geboortejaar 1711 een schatting is uit 'ætatis 84 annorum' (23 sept. 1795), en
-      sloten de Herdecke-begraafscan van 20 feb. 1742 uit (betreft 1-jarig zoontje van Johann
-      Bernhard sr.). Beide mannen blijven strikt gescheiden (status: conflict) totdat externe
-      archiefbronnen uitsluitsel geven.
+      koppelden de Herdecke-begraafscan van 20 feb. 1742 primair aan
+      johan_heinrich_wilhelm_springorum_1741 (oud 1 jaar en 6 weken, zoon van Johann Bernhard sr.)
+      en sloten deze scan uit voor beide volwassen naamgenoten. Beide mannen blijven strikt
+      gescheiden (status: conflict) totdat externe archiefbronnen uitsluitsel geven.
     conflicts_or_gaps:
       - "OPEN CONFLICT: Website springorum.nl & GEDCOM voegen beide mannen samen zonder primaire huwelijks- of herkomstakte (GEDCOM @N0022@ bevat bovendien interne fout 'c. 1650–1719' terwijl koster in 1742 nog leefde)."
       - "Höfken I (p. 36) & II (pp. 7–8) melden expliciet dat geboortejaar (ook geen 1665), beroep en sterfdatum van Pastor Johannes' zoon onbekend zijn; geen tweede huwelijk en geen link naar Henrichenburg."
@@ -100,14 +103,14 @@ items:
       - "Concurrerende kandidaat: Höfken I (p. 26 fn. 4 via Barich) wijst op Johann Springorum × Katharina Melckes in katholiek Herbern (1680) met zoon Johann Heinrich."
       - "Josephs '1711' is geen directe doopdatum maar berekend uit 'ætatis 84 annorum' (begrafenis 23 sept. 1795); Henrichenburg-kerkboeken beginnen pas eind 1725."
       - "MyHeritage DNA-match (2025) ondersteunt biologische verwantschap, maar eigen notitie (2025_dna_match.nl.txt) erkent ontbreken papieren bewijs én opvallend sterke match (mogelijk mede via andere onbekende voorouder)."
-      - "UITGESLOTEN lokale scan: Overlijden - Springorum, Johann Heinrich (20-2-1742).jpg (Herdecke p. 264) betreft 1-jarig zoontje Johann Henrich Wilhelm van Johann Bernhard sr."
+      - "GEKOPPELD ALS ZIJTAK: scan_begraven_johan_heinrich_wilhelm_1742 (Herdecke p. 264) bewijst de begrafenis van het kind Johann Henrich Wilhelm, oud 1 jaar en 6 weken, en het vaderschap van Johann Bernhard sr.; niet de volwassen naamgenoten."
     local_sources_checked:
       - "scan_doop_franciscus_antonius_1726 (KB001a p. 1, 25 feb. 1726 — primaire verificatie; corrigeert tikfout '1925' in losse notitie)"
       - "scan_doop_johan_hinrich_1728 (KB001a p. 10, '20 xber' = 20 dec. 1728 — paleografische correctie t.o.v. bestandsnaam 20-10-1728)"
       - "scan_doop_barend_1742 & matricula_henrichenburg_kb001b2 (p. 25/26, 8 aug. 1742)"
       - "scan_begraven_joseph_1795 (St. Lambertus pag. 21, 23 sept. 1795: 'ætatis 84 annorum')"
       - "scan_huwelijk_heinrich_johann_1730 (Herdecke p. 374, 30 nov. 1730)"
-      - "Overlijden - Springorum, Johann Heinrich (20-2-1742).jpg (Herdecke p. 264 — uitgesloten: 1-jarig kind)"
+      - "scan_begraven_johan_heinrich_wilhelm_1742 (Herdecke p. 264 / Anno 1742: 'sein Söhnlein Johann Henrich Wilhelm beerdiget alt 1 Jahr 6 Woch'; begrafenis en vader primair, geen moeder of sterfdatum)"
       - "hoefken_1932_vol1 (PDF 39 / p. 26 visueel op scan incl. hs. doorhaling & fn. 4 Herbern 1680; PDF 49 / p. 36)"
       - "hoefken_vol2_1700_1800 (PDF 13–14, 67–68 / pp. 7–8, 61–62)"
       - "bauks_1980_pfarrer (PDF 511 / p. 483 nrs. 5988–5989) & nap_1965_hoefken (geen vermelding)"
@@ -601,10 +604,11 @@ items:
       Hamburg/Elmshorn Springhorn) en vroeg-Amsterdamse begraafakten 1755 (Johanna Maria) & 1758
       (Elisabeth Springori).
     conflicts_or_gaps:
-      - "AFGEROND (Batches A–H incl. archiefkaarten, BS, Henrichenburg-zijtak en maritieme/Didrig/VOC-dossiers): 160 lokale primaire bronrecords gekoppeld in data/sources/."
+      - "AFGEROND (Batches A–J incl. archiefkaarten, BS, Henrichenburg-zijtak, maritieme/Didrig/VOC-dossiers, huwelijken/grafstenen/Marienborn en registers): 177 lokale primaire bronrecords gekoppeld in data/sources/."
       - "OPEN (gezin Barend): RK-trouwakte sept. 1779, doopakte Maria (< 28 nov. 1785, moeder Willemina nog secondary_only), verdere levensloop & voornamen 'Clara Christina Johanna' (1783), en doop Bevergern + overlijden (> 1791) van Willemina Altmans."
       - "OPEN (discrepantie archiefkaarten 1940): huwelijk Johannes Henricus Joseph Maria Springorum × E.A.P. Fritz staat als '20 Mrt 40' op vaders archiefkaart (BS 3-156v) vs. '20 Nov 40' op eigen 2e ex. archiefkaart (6-71); BS-huwelijksakte 1940 nog te checken."
       - "OPEN (overige lokale bestanden): Henrichenburg doopgetuigen 1770–1778, bevolkingsregisters/kranten, Duitse grafstenen/LAV NRW en BS-akten die nog niet lokaal aanwezig zijn (o.a. overlijden Maria Johanna Hendrika 1894, huwelijk Arnoldus 1911 BS-akte)."
+      - "OPEN (Batch J): de getuige 'J. Springorum' bij de copulatie van 27 juli 1741 (KB001b_3, PDF p. 9/fol. 98) is met alleen een initiaal niet aan een bestaande persoon toe te wijzen; 'Benedicat Deus' is geen persoonsnaam."
       - "OPEN (Henrichenburg-zijtak overlijdens nog extern): overlijden Maria Gertrud Postkemper (1790), Theodor Henrig (1789), Franciscus Josephus (1792), Joannes Henricus Josephus (23 juli 1800 vs. custos Henrig 29 juli 1800 oud 48 jr.), Joannes Stephanus Henricus (1804), Maria Susanna (1805), Fransiscus Josephus (1812) en huwelijk Franciscus Joseph × Anna Maria Lück (< 1812)."
       - "Privacy: levende personen op recente archiefkaarten zijn niet publiek toegevoegd; bekende levende familieleden staan strikt met living: true."
     local_sources_checked:
@@ -614,14 +618,16 @@ items:
       - "Batch F (64 bronrecords): alle 29 bestanden in resources/primary/archiefkaarten/ (28 gekoppeld, 1 uitgesloten), 19 bestanden in geboorten/, 13 Amsterdamse/Baarnse akten in huwelijken_en_ondertrouw/ en 8 in overlijden_en_begraven/ (zie research/notes/primary_sources_audit.md)"
       - "Batch G / RB-016 Batch 2 (17 primary bronrecords): Henrichenburg-zijtak Joannes Henricus Josephus (1753) — 13 scans in dopen_en_getuigen/ (1739, 1768, 1780–1812), 2 huwelijken (1779, 1791) en 2 begraafscans (1798, 1814/1815); plus visuele afbakening van vroeg-Amsterdamse begraafakten 1755 & 1758 voor RB-015"
       - "Batch H / RB-016 Batch 3 (+11 primary & +2 secondary bronrecords): alle 34 bestanden in barend_springorum/, alle 11 in didrig_springorum/, alle 6 in voc/ (uitgesloten als Hamburg/Elmshorn Springhorn) en 3 akten in overlijden_en_begraven/ (1755, 1758, 1810)"
+      - "Batch I (+10 primary bronrecords): huwelijken/proclamaties, grafschriften Kirchende en Marienborn 1670/1671–1682"
+      - "Batch J (+7 primary bronrecords): 5 Amsterdamse indexregisters, KB001b_3 en de Herdecke-begrafenis van Johann Henrich Wilhelm 1742; 5 andere bestanden zonder betrouwbare Springorum-treffer uitgesloten"
     external_sources_needed:
       - "Stadsarchief Amsterdam — RK-trouwakte Barend × Willemina Altmans (ca. sept. 1779), doopakte Maria Springorum (1780–1785), BS-huwelijksakte 1940 (J.H.J.M. Springorum × E.A.P. Fritz) en ontbrekende BS-akten (o.a. huwelijk 1911, overlijden 1916)"
       - "Bistumsarchiv Münster / Matricula — Doop Wilhelmina Altmans in St. Marien Bevergern (Münsterland, ca. 1740–1758)"
       - "OpenArchieven / WieWasWie (Noord-Hollands Archief, Het Utrechts Archief, Nationaal Archief) — o.a. BS Overlijden Baarn 13 jan. 1894 (Maria Johanna Hendrika Springorum)"
-      - "Matricula Online / St. Lambertus Henrichenburg (KB001a, KB001b_1–3 voor de overige 18e-eeuwse Henrichenburgse kinderen van Joseph, Franz Anton en Johann Henrich jr.)"
       - "Standesamt / kerkboeken Barmen/Gemarke voor de Duitse zijtak Hermannus (ca. 1743) en Theodorus Henricus (1793–1849) (vgl. RB-009)"
     next_actions:
       - "Verwerk als volgende lokale batch de Henrichenburg-doopgetuigen (1770–1778), de Herdecke/Unna-doopscans (1726–1809) en/of de Amsterdamse bevolkingsregisters."
+      - "Identificeer de getuige 'J. Springorum' van 27 juli 1741 alleen via aanvullende primaire akten; leid geen voornaam of person_id af uit de initiaal."
       - "Verifieer extern de openstaande BS-akten (o.a. huwelijk 1940 ter beslechting van 20 mrt. vs. 20 nov. 1940, en BS Overlijden Baarn 13 jan. 1894)."
       - "Haal voor gezin Barend de ontbrekende Amsterdamse DTB-akten (doop Maria, RK-huwelijk 1779, levensloop Joanna 1783, overlijden Willemina) en Bevergern-doop op."
     acceptance_criteria: >
