@@ -314,16 +314,18 @@ def build_payload(
             end_lbl = f"□ {format_date_short(vital_resolved['burial'])}"
 
         ap = p.get("active_period") or {}
+        first_year = extract_year(ap.get("first_mention")) if ap.get("first_mention") else None
+        last_year = extract_year(ap.get("last_mention")) if ap.get("last_mention") else None
         if start_lbl and end_lbl:
             date_summary = f"{start_lbl} – {end_lbl}"
         elif start_lbl:
             date_summary = start_lbl
         elif end_lbl:
             date_summary = end_lbl
-        elif ap.get("first_mention") and ap.get("last_mention") and ap["first_mention"] != ap["last_mention"]:
-            date_summary = f"verm. {extract_year(ap['first_mention'])}–{extract_year(ap['last_mention'])}"
-        elif ap.get("first_mention"):
-            date_summary = f"verm. {extract_year(ap['first_mention'])}"
+        elif first_year and last_year and first_year != last_year:
+            date_summary = f"vermeld {first_year}–{last_year}"
+        elif first_year or last_year:
+            date_summary = f"vermeld {first_year or last_year}"
         else:
             date_summary = "datering onbekend"
 

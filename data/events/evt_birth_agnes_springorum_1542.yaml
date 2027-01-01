@@ -4,12 +4,12 @@ person_ids:
 - agnes_springorum_1542
 date:
   value: '1542'
-  precision: year
+  precision: circa
   date_end: null
   raw_text: '1542'
 place: null
-status: secondary_only
+status: hypothesis
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0994@ (BIRT)
-notes: Overgenomen uit GEDCOM (INDI @I0994@); primaire bronverificatie volgt.
+notes: "Uitsluitend ongedocumenteerde GEDCOM-schatting (@I0994@); komt niet voor in Darpe UB Nr. 235 of Höfken I (pp. 10–12) en schuurt met haar minderjarigheid in 1565/1568 (realistisch ca. 1542–1548)."
