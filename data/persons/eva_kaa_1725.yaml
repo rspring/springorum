@@ -24,12 +24,18 @@ parents: []
 spouses:
 - name: Joan Diederich (Didrig) Springorum
   person_id: joan_diederich_springorum_1732
-  status: secondary_only
+  status: conflict
+  claim_id: clm_joan_diederich_jongman_vs_eva_kaa
   sources:
+  - source_id: scan_proclamatie_joan_diederich_holtzheij_1772
+    location: "Weesp, 30 mei 1772 ('Jongman')"
   - source_id: gedcom_springorum_2026
     location: FAM @F0336@
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0709@
-notes: Overgenomen uit GEDCOM (@I0709@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: scan_proclamatie_joan_diederich_holtzheij_1772
+  location: "Weesp, 30 mei 1772 (conflicterende vermelding 'Jongman')"
+notes: "De secundaire GEDCOM-relatie met Joan Diederich is behouden maar staat op conflict sinds de
+  primaire consentakte van 30 mei 1772 hem 'Jongman' noemt. Zie clm_joan_diederich_jongman_vs_eva_kaa.
+  Er is geen primaire huwelijksakte met Eva Kaa gevonden; haar eigen secundaire vitale data zijn ongewijzigd."

@@ -19,25 +19,35 @@ vital_events:
 parents:
 - person_id: johann_bernhard_springorum_1763
   role: father
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_caspar_goebel_sophia_springorum_1828
+    location: "Huwelijksregister 1828 ('weis: Joh. Bern. Springorum')"
   - source_id: gedcom_springorum_2026
     location: INDI @I0197@ / FAMC @F0115@
 - person_id: clara_christine_johanna_catharina_natrop_1782
   role: mother
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_caspar_goebel_sophia_springorum_1828
+    location: "Huwelijksregister 1828 ('Christina Natrop — Herdecke')"
   - source_id: gedcom_springorum_2026
     location: INDI @I0197@ / FAMC @F0115@
 spouses:
 - name: Caspar Daniel Theodor Goebel
   person_id: caspar_daniel_theodor_goebel_1803
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_caspar_goebel_sophia_springorum_1828
+    location: "Huwelijksregister 1828, 28 okt. 1828 ('Sophie Springorum', 23 jaar)"
   - source_id: gedcom_springorum_2026
     location: FAM @F0128@
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0197@
-notes: Overgenomen uit GEDCOM (@I0197@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: scan_huwelijk_caspar_goebel_sophia_springorum_1828
+  location: "Huwelijksregister 1828, 28 okt. 1828; ouders Joh. Bern. Springorum en Christina Natrop"
+notes: "Haar huwelijk met Caspar Daniel Theodor Goebel op 28 oktober 1828 en haar ouders Johann
+  Bernhard Springorum (1763) en Christina/Clara Natrop zijn primair bewezen door de huwelijksinschrijving.
+  De genoemde leeftijd 23 jaar past bij de secundaire geboortedatum 19 februari 1805, maar bewijst
+  geen geboorte of doop. Haar eigen vitale events en het overlijden in 1829 blijven ongewijzigd."

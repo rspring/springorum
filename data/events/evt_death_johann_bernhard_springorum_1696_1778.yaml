@@ -6,12 +6,17 @@ date:
   value: '1778-09-13'
   precision: exact
   date_end: null
-  raw_text: 13 SEP 1778
-place: Herdecke, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: "YOHAN BERNHARD SPRINGORUM ... GESTORBEN 1778 D 13 SEPTB"
+place: null
+status: proven_primary
 sources:
+- source_id: scan_grabplatte_brenschede_springorum_1778
+  location: "Gezamenlijk grafschrift Springorum–Brenschede, sterfdatumveld Johann Bernhard"
 - source_id: gedcom_springorum_2026
   location: INDI @I0183@ (DEAT)
 - source_id: hoefken_vol2_1700_1800
   location: "PDF 29 / gedrukt p. 23 (Kirchenbuch Herdecke)"
-notes: "Overleden op 13 sept. 1778 om 5 uur 's ochtends te Herdecke 'an den Anfällen der Ischarie', volgens het kerkboek op de leeftijd van 82 jaar, 3 maanden en 24 dagen, met achterlating van 4 kinderen en 15 kleinkinderen (Höfken II p. 23). Primaire bronverificatie volgt."
+notes: "De grafplaat bewijst primair de sterfdatum 13 september 1778. De secundaire kerkboeklezing
+  van Höfken II blijft bewaard: overlijden te Herdecke om 05:00 uur 'an den Anfällen der Ischarie',
+  oud 82 jaar/3 maanden/24 dagen, met vier kinderen en vijftien kleinkinderen. De leeftijdsregel op
+  de kleine grafische steenweergave is niet eenduidig leesbaar en is niet voor correctie gebruikt."

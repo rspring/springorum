@@ -1,0 +1,18 @@
+id: evt_death_johann_primissarius_before_deed_1682
+event_type: death
+person_ids:
+- johann_springorum_primissarius_bochum
+date:
+  value: null
+  precision: unknown
+  date_end: null
+  raw_text: "nach absterben ... Johannis Springorum Primissarii zu Bochum ... in een lehnbrief uit 1682"
+place: null
+status: proven_primary
+sources:
+- source_id: scan_lehnbrief_mersche_melchior_1682
+  location: "Lehnbrief van 1682 met posthume vermelding van Johann Springorum, primissarius te Bochum"
+notes: "Uitsluitend een terminus ante quem: Johann was overleden vóór de uitreiking van deze lehnbrief
+  uit 1682. Een overlijden eerder in 1682 zelf is niet uitgesloten. Omdat dag en maand van uitreiking
+  niet betrouwbaar leesbaar zijn, is de gestructureerde datum unknown en niet 'before 1682'. Er is
+  geen exacte sterfdatum en geen burial-event."

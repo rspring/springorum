@@ -1,0 +1,18 @@
+id: evt_mention_johann_primissarius_revers_1670_1671
+event_type: mention
+person_ids:
+- johann_springorum_primissarius_bochum
+date:
+  value: null
+  precision: unknown
+  date_end: null
+  raw_text: "Ich Johannes Springorum vicarius zu Bochum ... meines reversall brieff ... den 19. Novembris ... Johannes Springorum Vicarius Bochum"
+place: null
+status: proven_primary
+sources:
+- source_id: scan_revers_johann_primissarius_mersche_1670_1671
+  location: "Eigen revers met datum 19 november; jaartal niet betrouwbaar leesbaar"
+notes: "Primair bewezen eigen revers van Johannes Springorum als vicarius te Bochum, gedateerd op
+  19 november maar zonder betrouwbaar zichtbaar jaartal. Het document lijkt bij het transactiecomplex
+  van de lehnbrief van 1670/1671 te horen; die koppeling is waarschijnlijk maar niet afzonderlijk
+  bewezen. De bestandscode R_AA_0544_02846_0001_r is niet als archiefsignatuur geverifieerd."

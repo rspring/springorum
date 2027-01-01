@@ -10,7 +10,7 @@ branch: dortmund_kirchende
 generation: 3
 estimated_generation: null
 active_period:
-  first_mention: '1696-05-19'
+  first_mention: '1695-02-04'
   last_mention: '1778-09-13'
 vital_events:
   birth: evt_birth_johann_bernhard_springorum_1696
@@ -48,8 +48,16 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0183@
+- source_id: scan_grabplatte_brenschede_springorum_1778
+  location: "Gezamenlijk grafschrift ('gebohrn 1695 den 4 Febe' en 'gestorben 1778 d 13 Septb')"
 - source_id: hoefken_1932_vol1
-  location: PDF 50 / p. 37 (geb. 1696 vermoedelijk Wickede, † 13 sept. 1778 Herdecke; koopman & senator/raadsheer)
+  location: PDF 50 / p. 37 (secundaire lezing geb. 1696 vermoedelijk Wickede, † 13 sept. 1778 Herdecke)
 - source_id: hoefken_vol2_1700_1800
   location: "PDF 15–30, 70 / gedrukt pp. 9–24 (Dörhof 1729, Ratsherr 26 mei 1739, gijzelaar 16–18 jan. 1761, † 13 sept. 1778)"
-notes: "Grondlegger van de koopmans- en raadsheersfamilie Springorum te Herdecke (geb. 19 mei 1696 Wickede, † 13 sept. 1778 Herdecke om 05:00 uur, 82 jr. 3 mnd. 24 dg.). Voerde bij zijn huwelijk op 8 jan. 1725 nog de hofnaam 'Maylandt'; pachtte op 12 okt. 1729 het Stiftshof Dörhof/Misterhof (Markenrezeptor), werd op 26 mei 1739 beëdigd als Ratsherr/Senator en Gemeinheitsvorsteher, en werd op 16–18 jan. 1761 (65 jr.) tijdens de Zevenjarige Oorlog door het Franse Fischersche Freikorps als gijzelaar naar Schwelm meegevoerd (Höfken II PDF 15–30 / pp. 9–24). Primaire verificatie nog vereist."
+notes: "Grondlegger van de koopmans- en raadsheersfamilie Springorum te Herdecke. De primaire
+  grafschriftregistratie geeft geboorte op 4 februari 1695 en overlijden op 13 september 1778;
+  daarmee wint de steen van de secundaire geboortelezing 19 mei 1696 uit GEDCOM/Höfken, die in het
+  event bewaard blijft. De id-suffix 1696 is historisch behouden. Höfken II geeft verder als
+  secundaire details het huwelijk op 8 januari 1725, pacht van het Stiftshof Dörhof (1729), raadsheer
+  (1739), gijzeling (1761) en overlijden te Herdecke om 05:00 uur op 82 jr./3 mnd./24 dg. De exacte
+  leeftijdsregel op de kleine steenweergave is niet voor een extra correctie gebruikt."

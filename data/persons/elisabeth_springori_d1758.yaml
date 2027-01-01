@@ -34,5 +34,7 @@ sources:
 - source_id: scan_begraven_elisabeth_springori_1758
   location: 'DTB Begraven Amsterdam, fol. 23, graf 331 (12 jan. 1758)'
 notes: 'Nieuw opgenomen uit primaire DTB-begraafscan Amsterdam (RB-015): begraven 12 jan. 1758 als "Elisabeth Springori,
-  huijsvrouw van Koert Streijk, in de Bloemstraat, gk [graf 331]". Vgl. nog te koppelen huwelijksscan Springorum–Strijk
-  (1742) in huwelijken_en_ondertrouw/. Bloedverwantschap met de Henrichenburg- of Herdecke-takken is onbewezen.'
+  huijsvrouw van Koert Streijk, in de Bloemstraat, gk [graf 331]". De ondertrouwscan Springorum–Strijk (1742) is
+  afzonderlijk verwerkt als elisabet_catharina_springorum_1742 en koert_strijk_1742. Een mogelijke identiteit is
+  vastgelegd in clm_strijk_springorum_1742_springori_1758_identity (hypothesis); er is geen merge doorgevoerd.
+  Bloedverwantschap met de Henrichenburg- of Herdecke-takken is onbewezen.'

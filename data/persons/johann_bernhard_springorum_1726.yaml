@@ -11,7 +11,7 @@ active_period:
   first_mention: '1726-10-19'
   last_mention: '1790-11-05'
 vital_events:
-  birth: null
+  birth: evt_birth_johann_bernhard_springorum_1726
   baptism: evt_baptism_johann_bernhard_springorum_1726
   death: evt_death_johann_bernhard_springorum_1726_1790
   burial: evt_burial_johann_bernhard_springorum_1790
@@ -48,14 +48,15 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0182@
+- source_id: scan_grabplatte_steinhaus_springorum_1790
+  location: "Grafschrift Springorum–Steinhaus ('ist gebohren d 19 Oct 1726' en 'gestorben 1790 d 2 Novb')"
 - source_id: hoefken_vol2_1700_1800
   location: PDF 29–39, 69 / gedrukt pp. 23–33 (get. 19.10.1726, Provisor 1768, Haus
     Nr. 8 am Markt 1774, Bau-Deputatus 1782, † 2.11. / begr. 5.11.1790)
-notes: Kaufmann (graan-/wolhandel) en Ratsherr te Herdecke (Johann Bernhard jr.).
-  Gedoopt 19 okt. 1726 te Herdecke (dubbele GEDCOM-geboortedatum verwijderd); kerkprovisor
-  (1768), Bau-Deputatus (1782), Markenrezeptor (Dörhof-pacht 1783), mede-eigenaar
-  mijnen Mit Gott gewagt, Senksbank en St. Peter und Paul (Silschede). Kocht 25 nov.
-  1773 Haus Nr. 15 en 27 okt. 1774 het familiewoonhuis Haus Nr. 8 am Markt (Hauptstraße
-  3, later altes Rathaus). Begroette 9 juni 1788 koning Friedrich Wilhelm II. Overleden
-  2 nov. 1790 aan pijnlijke koliekaanvallen en begraven 5 nov. 1790 te Herdecke (Höfken
-  II pp. 23–33). Primaire verificatie nog vereist.
+notes: "Kaufmann (graan-/wolhandel) en Ratsherr te Herdecke (Johann Bernhard jr.). De grafplaat
+  bewijst primair geboorte op 19 oktober 1726 en overlijden op 2 november 1790. De doop op dezelfde
+  datum blijft een afzonderlijk secondary_only baptism-event. Höfken II geeft als secundaire details
+  kerkprovisor (1768), Bau-Deputatus (1782), Markenrezeptor (1783), overlijden aan koliekaanvallen
+  en begrafenis op 5 november 1790; die begrafenis is niet op de grafplaat gedateerd en blijft
+  secondary_only. De gezamenlijke steen met Anna Eva Steinhaus is niet als bewijs van een exacte
+  huwelijksdatum gebruikt."

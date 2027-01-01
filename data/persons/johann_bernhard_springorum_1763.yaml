@@ -38,10 +38,17 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0173@
+- source_id: scan_grabplatte_johann_bernhard_1805
+  location: "Grafschrift 1805 ('gewesenen Rathmanns deser Stadt', † 2 dec. 1805, 42 jr./2 mnd./22 dg.)"
+- source_id: scan_huwelijk_caspar_goebel_sophia_springorum_1828
+  location: "Huwelijksregister 1828 ('weis: Joh. Bern. Springorum', vader van Sophie Springorum)"
 - source_id: hoefken_vol2_1700_1800
   location: PDF 46, 52 / gedrukt pp. 40, 46 (overlijdensbericht 3 dec. 1805 Westf.
     Anzeiger Nr. 98 Sp. 1568)
-notes: Koopman en Ratsherr te Herdecke; gehuwd 14 dec. 1803 met Christine Natorp (Westf.
-  Anzeiger 1803 Sp. 1599), overleden 2 dec. 1805 om 10:00 uur in zijn 43e levensjaar
-  met achterlating van 9 maanden oude dochter Sofie Wilhelmine (Höfken II pp. 40,
-  46). Primaire verificatie nog vereist.
+notes: "Koopman en voormalig ratsherr te Herdecke volgens secundaire literatuur; het raadsambt op het
+  overlijdensmoment is primair bewezen door de grafplaat van 2 december 1805. Die steen bewijst ook
+  de sterfdatum en leeftijd 42 jr./2 mnd./22 dg. en een huwelijk van 1 jr./11 mnd./18 dg. De secundaire
+  Höfken-gegevens (huwelijk 14 dec. 1803, overlijden om 10:00 uur, negen maanden oude dochter Sofie)
+  blijven in de events bewaard; het huwelijk is niet op de steen gedateerd en blijft secondary_only.
+  De huwelijksinschrijving van 28 oktober 1828 bewijst primair dat hij en Christina Natrop de ouders
+  van Sophia Wilhelmina Springorum waren. Geboorte en doop blijven secondary_only."

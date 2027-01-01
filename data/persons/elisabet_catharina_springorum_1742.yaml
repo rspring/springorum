@@ -1,0 +1,38 @@
+id: elisabet_catharina_springorum_1742
+names:
+  given: Elisabet Catharina
+  surname: Springorum
+  variants:
+  - Elisabeth Catharina Springorum
+sex: female
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "40 jaar bij ondertrouw in 1742 en herkomst 'van Ende'; geen bewezen ouders of lijn naar Reinhard."
+active_period:
+  first_mention: '1742-04-26'
+  last_mention: '1742-04-26'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Koert Strijk
+  person_id: koert_strijk_1742
+  status: hypothesis
+  sources:
+  - source_id: scan_ondertrouw_strijk_springorum_1742
+    location: "DTB Ondertrouw Amsterdam, 26 apr. 1742 (Elisabet Catharina Springorum van Ende, 40 jaar)"
+sources:
+- source_id: scan_ondertrouw_strijk_springorum_1742
+  location: "DTB Ondertrouw Amsterdam, 26 apr. 1742 ('van Ende', 40 jaar)"
+notes: "Afzonderlijk opgenomen uit de primaire ondertrouw van 1742; geassisteerd met Claas Swaan.
+  De partnerrelatie met Koert Strijk staat op hypothesis omdat een huwelijksvoltrekking ontbreekt.
+  Geen ouders of geboortedatum afgeleid. De mogelijke identiteit met elisabeth_springori_d1758 is
+  vastgelegd als hypothesis in clm_strijk_springorum_1742_springori_1758_identity; geen merge.
+  Ook geen onbewezen vaderrelatie naar Johann Friedrich Springorum (1672) gelegd op basis van 'Ende'."

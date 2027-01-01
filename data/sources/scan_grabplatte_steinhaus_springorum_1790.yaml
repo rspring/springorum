@@ -1,0 +1,19 @@
+id: scan_grabplatte_steinhaus_springorum_1790
+title: "Grafschrift Johann Bernhard Springorum (1726–1790) en Anna Eva Catharina Gertrud Steinhaus, Kirchende"
+author: "Ev. Kirche Kirchende (Herdecke-Ende); grafische transcriptie in het bronbestand"
+year: 1790
+source_type: primary
+archive: "Ev. Dorfkirche Kirchende"
+signature: "Grabplatte Springorum–Steinhaus 1726–1790, grafische weergave van het grafschrift"
+local_path: "resources/primary/grafstenen_kirchende_herdecke/Grabplatte - Springorum - Steinhaus 1726-1790.jpg"
+transcript_paths: []
+reliability_notes: >-
+  Primaire grafschriftregistratie in een grafische transcriptie, geen kerkboekakte. Centraal staat
+  duidelijk: 'JOHANN BERNHARD SPRINGORUM IST GEBOHREN D 19 OCT 1726 UND GESTORBEN 1790 D 2 NOVB'.
+  Rechts staat 'FRAU ANNA EVA CATHARINA GERDRUD STEINHAUS D 3 NOV 1739 UND ENTSCHL IM HRN'.
+  Deze datum heeft geen expliciet woord 'gebohrn' en wordt daarom niet als bewezen geboortedatum
+  gebruikt; de drie lezingen zijn vastgelegd in clm_anna_eva_steinhaus_geboortedatum (conflict).
+  De verticale leeftijdsregel '33 JAHR 1 MONAT UND 17 TAGE' sluit aan bij de secundaire sterfleeftijd
+  van Anna Eva op 20 dec. 1772, maar de layout/toewijzing is niet volledig eenduidig. Daarom worden
+  geen afzonderlijke sterf- of begraafdata uit die regel afgeleid. De secundaire begrafenis van
+  Johann Bernhard op 5 nov. 1790 staat niet in deze transcriptie en blijft afzonderlijk secondary_only.

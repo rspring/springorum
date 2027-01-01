@@ -2,7 +2,9 @@ id: maria_catharina_wuesterfeld
 names:
   given: Maria Catharina
   surname: Wuesterfeld
-  variants: []
+  variants:
+  - Mar. Cath. Wüstenfeld
+  - Maria Catharina Wüstenfeld
 sex: female
 branch: dortmund_kirchende
 generation: null
@@ -10,7 +12,7 @@ estimated_generation:
   value: 5
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Johann David Springorum (generatie 5 t.o.v. Reinhard = 0); geen bloedverwant van
+  basis: Aangetrouwde partner van Johann David Springorum (generatie 4 t.o.v. Reinhard = 0); geen bloedverwant van
     Reinhard.
 active_period:
   first_mention: '1779-05-29'
@@ -20,7 +22,13 @@ vital_events:
   baptism: null
   death: null
   burial: null
-parents: []
+parents:
+- person_id: pet_joh_wuesterfeld
+  role: father
+  status: proven_primary
+  sources:
+  - source_id: scan_proclamatie_johann_david_wuesterfeld_1779
+    location: "Derde proclamatie, 29 mei 1779 ('Pet: Joh: Wüstenfeld, auf Kitt: als Vater')"
 spouses:
 - name: Johann David Springorum
   person_id: johann_david_springorum_1760
@@ -31,5 +39,9 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0273@
-notes: Overgenomen uit GEDCOM (@I0273@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: scan_proclamatie_johann_david_wuesterfeld_1779
+  location: "Derde proclamatie, 29 mei 1779 ('Mar: Cath: Wüstenfeld')"
+notes: "Primair bewezen in de derde proclamatie van 29 mei 1779, met Pet. Joh. Wüstenfeld als vader.
+  Alleen die proclamatie en de vaderrelatie zijn proven_primary; de partnerrelatie met Johann David,
+  de eigenlijke huwelijksvoltrekking en plaats blijven secondary_only. 'Auf Kitt:' bij de vader is
+  niet zonder nader onderzoek geëxpliciteerd."

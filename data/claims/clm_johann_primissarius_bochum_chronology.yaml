@@ -1,0 +1,25 @@
+id: clm_johann_primissarius_bochum_chronology
+claim_type: vital_event
+subject_id: johann_springorum_primissarius_bochum
+related_id: null
+statement: "Chronologie van de Bochumer primissarius Johann: secundair 1635–1668 gevolgd door Jodocus (1671–1678), tegenover primaire vermeldingen in november 1670/1671 en een posthume vermelding in een akte uit 1682."
+status: conflict
+backlog_ref: RB-007
+positions:
+- label: "Höfken I + Darpe II-B — Johann 1635–1668; Jodocus 1671–1678"
+  assertion: "De secundaire primissariuslijsten laten Johann in 1668 eindigen en noemen Jodocus als opvolger in 1671–1678."
+  evidence:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 33–35 / gedrukt pp. 20–22"
+  - source_id: darpe_2b_bochum
+    location: "PDF 54 / gedrukt p. 275"
+- label: "Primaire Marienborn-instrumenten — Johann nog in 1670/1671 en overleden vóór uitreiking van de akte uit 1682"
+  assertion: "De lehnbrief en het revers noemen Johannem/Johannes Springorum als primissarius/vicarius te Bochum in november 1670/1671; de lehnbrief van 1682 noemt hem posthuum. Jodocus wordt niet betrouwbaar genoemd en 'Melchior ...' is niet geïdentificeerd."
+  evidence:
+  - source_id: scan_lehnbrief_johann_primissarius_mersche_1670_1671
+    location: "Lehnbrief aan Johannem Springorum Primissarium zu Bochum, november 1670/1671"
+  - source_id: scan_revers_johann_primissarius_mersche_1670_1671
+    location: "Revers van Johannes Springorum vicarius zu Bochum, 19 november, jaar onzeker"
+  - source_id: scan_lehnbrief_mersche_melchior_1682
+    location: "Posthume vermelding in lehnbrief van 1682"
+resolution_criteria: "Volledige transcripties en archiefinventaris van LAV NRW Abt. Westfalen, D 114u (Kloster Marienborn), nrs. 73–75, inclusief betrouwbare jaartallen en de identiteit van de opvolger(s)."

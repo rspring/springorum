@@ -2,7 +2,8 @@ id: anna_catharina_holtzhey_1738
 names:
   given: Anna Catharina
   surname: Holtzhey
-  variants: []
+  variants:
+  - Anna Catharina Holtzheij
 sex: female
 branch: dortmund_kirchende
 generation: null
@@ -28,8 +29,17 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0332@
+  - source_id: krant_overlijden_joan_didrig_1810
+    location: "Amsterdamsche Courant, 6 aug. 1810 (Anna Catharina Holtzhey als weduwe van Joan Didrig)"
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0706@
-notes: Overgenomen uit GEDCOM (@I0706@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: scan_proclamatie_joan_diederich_holtzheij_1772
+  location: "Weesp, 30 mei 1772 ('anna Catharina Holtzheij Weduwe ... en woonende alhier'; handtekening A:C:Holtzheij)"
+- source_id: krant_overlijden_joan_didrig_1810
+  location: "Amsterdamsche Courant, 6 aug. 1810 (familiebericht als weduwe van Joan Didrig)"
+notes: "De primaire consentakte te Weesp van 30 mei 1772 bewijst haar vermelding als weduwe en het
+  verzoek om proclamaties, niet de huwelijksvoltrekking. Haar relatie met Joan Diederich blijft
+  secondary_only op basis van GEDCOM en het secundaire overlijdensbericht van 1810. De naam en
+  gegevens van haar eerste echtgenoot zijn niet betrouwbaar leesbaar. Haar secundaire geboorte- en
+  sterfdata zijn niet door de consentakte bewezen."

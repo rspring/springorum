@@ -1,0 +1,21 @@
+id: evt_mention_johann_david_wuesterfeld_proclamatie_1779
+event_type: mention
+person_ids:
+- johann_david_springorum_1760
+- maria_catharina_wuesterfeld
+- pet_joh_wuesterfeld
+date:
+  value: '1779-05-29'
+  precision: exact
+  date_end: null
+  raw_text: "3ten Proclamation — 1779 Maij 29 — Joh: Dav: Springorum ... Bernh: Springorum in Unna als Vater ... Mar: Cath: Wüstenfeld ... Pet: Joh: Wüstenfeld ... als Vater"
+place: null
+status: proven_primary
+sources:
+- source_id: scan_proclamatie_johann_david_wuesterfeld_1779
+  location: "Derde proclamatie, inschrijvingsnr. 29, 29 mei 1779"
+notes: "Primair bewezen derde proclamatie van Joh. Dav. Springorum en Mar. Cath. Wüstenfeld, met
+  Bernh. Springorum in Unna als vader van de bruidegom en Pet. Joh. Wüstenfeld als vader van de
+  bruid. Dit is geen bewezen huwelijksvoltrekking en geen eenduidige identificatie van de bestaande
+  vader-ID bernhard_friedrich_springorum_1693. Getuige 'Ab: Richet' is alleen in de bronnotitie
+  bewaard vanwege de onvolledige naamlezing."

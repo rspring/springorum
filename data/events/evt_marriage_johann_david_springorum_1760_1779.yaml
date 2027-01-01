@@ -13,4 +13,8 @@ status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0174@ (MARR)
-notes: Overgenomen uit GEDCOM (FAM @F0174@); primaire bronverificatie volgt.
+notes: "Datum en plaats komen uit GEDCOM en zijn niet als huwelijksvoltrekking primair bewezen.
+  De nieuwe primaire bron scan_proclamatie_johann_david_wuesterfeld_1779 bewijst uitsluitend de
+  derde proclamatie op 29 mei 1779 (vastgelegd in evt_mention_johann_david_wuesterfeld_proclamatie_1779),
+  met onbekende registerplaats. Höfken II vermeldt in de persoonsnotitie bovendien 29 maart 1779.
+  De eigenlijke trouwinschrijving blijft daarom secondary_only."

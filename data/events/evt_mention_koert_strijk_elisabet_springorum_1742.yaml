@@ -1,0 +1,19 @@
+id: evt_mention_koert_strijk_elisabet_springorum_1742
+event_type: mention
+person_ids:
+- koert_strijk_1742
+- elisabet_catharina_springorum_1742
+date:
+  value: '1742-04-26'
+  precision: exact
+  date_end: null
+  raw_text: "Den 26 April 1742: Koert Strijk van A:m oud 42 jaar ... & Elisabet Catharina Springorum van Ende oud 40 jaar"
+place: Amsterdam, Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_ondertrouw_strijk_springorum_1742
+  location: "DTB Ondertrouw Amsterdam, 26 apr. 1742, rechterpagina onderaan"
+notes: "Primair bewezen ondertrouwvermelding en verzoek om drie zondagse afkondigingen tussen Koert
+  Strijk en Elisabet Catharina Springorum. Dit is geen bewezen huwelijksvoltrekking. Tomas Bosman en
+  Claas Swaan worden als geassisteerden genoemd, niet als bewezen huwelijksgetuigen. De partnerrelatie
+  wordt daarom afzonderlijk als hypothesis gemodelleerd."

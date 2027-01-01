@@ -23,8 +23,10 @@ vital_events:
 parents:
 - person_id: johann_bernhard_springorum_1696
   role: father
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_proclamatie_joan_diederich_holtzheij_1772
+    location: "Weesp, 30 mei 1772 ('met behoorlijck Consent van synen vader J:B: Springorum')"
   - source_id: gedcom_springorum_2026
     location: INDI @I0925@ / FAMC @F0120@
 - person_id: gertrud_elisabeth_brenschede_1694
@@ -36,8 +38,11 @@ parents:
 spouses:
 - name: Eva Kaa
   person_id: eva_kaa_1725
-  status: secondary_only
+  status: conflict
+  claim_id: clm_joan_diederich_jongman_vs_eva_kaa
   sources:
+  - source_id: scan_proclamatie_joan_diederich_holtzheij_1772
+    location: "Weesp, 30 mei 1772 ('Jongman')"
   - source_id: gedcom_springorum_2026
     location: FAM @F0336@
 - name: Anna Catharina Holtzhey
@@ -46,9 +51,13 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0332@
+  - source_id: krant_overlijden_joan_didrig_1810
+    location: "Amsterdamsche Courant, 6 aug. 1810 (Anna Catharina Holtzhey als weduwe van Joan Didrig)"
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0925@
+- source_id: scan_proclamatie_joan_diederich_holtzheij_1772
+  location: "Weesp, 30 mei 1772 (van Herdecke, Amsterdam, 40 jaar; vader J.B. Springorum)"
 - source_id: hoefken_vol2_1700_1800
   location: PDF 30 / gedrukt p. 24 (get. 7.5.1732; leefde 1775 buiten Herdecke)
 - source_id: scan_scheepsverklaring_didrig_1755
@@ -59,9 +68,10 @@ sources:
   location: 'Notaris Jelmer de Bruijn, Amsterdam, No. 1391, 15 mei 1761 (Johan Diederik Springorum, Nieuwstraat)'
 - source_id: krant_overlijden_joan_didrig_1810
   location: 'Amsterdamsche Courant, 6 aug. 1810 (familiebericht weduwe Anna Catharina Holtzhey)'
-notes: 'Volgens Höfken II (PDF 30 / p. 24): gedoopt 7 mei 1732 te Herdecke, leefde in 1775 nog buiten Herdecke (Höfkens
-  conclusie dat hij vóór 1778 stierf berustte op een rekenfout). Drie Amsterdamse notariële akten (1755–1761) bewijzen
-  primair een koopman Johan Diderich/Diederik Springorum in Amsterdam (verfhout- en Bremen/Hamburg-handel, woonachtig/
-  logerend Nieuwstraat in 1761); overlijdensbericht Amsterdamsche Courant 6 aug. 1810 noemt hem Joan Didrig Springorum,
-  echtgenoot van Anna Catharina Holtzhey. Bronkritiek (RB-015): de identificatie van de Amsterdamse koopman met Johann
-  Diedrich (ged. 1732 Herdecke) blijft nog extern primair te staven via huwelijks-/poorterakte met herkomstvermelding.'
+notes: "Volgens Höfken II (PDF 30 / p. 24): gedoopt 7 mei 1732 te Herdecke. De primaire consentakte
+  te Weesp van 30 mei 1772 vermeldt Joan Diderik Springorum als 'Jongman van Herdecke en woonende
+  tot Amsterdam', 40 jaar, met consent van zijn vader J.B. Springorum. Hiermee is de identificatie met
+  de Amsterdamse koopman uit de notariële akten 1755–1761 primair onderbouwd. De akte bewijst geen
+  proclamaties of huwelijksvoltrekking; de relatie met Anna Catharina blijft secondary_only. De term
+  'Jongman' conflicteert met de secundaire relatie met Eva Kaa en dochter Johanna Maria (1754); zie
+  clm_joan_diederich_jongman_vs_eva_kaa. Die concurrerende gegevens zijn niet verwijderd."

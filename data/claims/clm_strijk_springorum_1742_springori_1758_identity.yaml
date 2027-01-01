@@ -1,0 +1,23 @@
+id: clm_strijk_springorum_1742_springori_1758_identity
+claim_type: identity
+subject_id: elisabet_catharina_springorum_1742
+related_id: elisabeth_springori_d1758
+statement: "Mogelijke identiteit tussen de bruid Elisabet Catharina Springorum (ondertrouw 1742) en Elisabeth Springori (begraven 1758 als huisvrouw van Koert Streijk); wegens ontbrekende identiteitscontinuïteit vooralsnog niet samengevoegd."
+status: hypothesis
+backlog_ref: RB-015
+positions:
+- label: "Mogelijke identiteit op basis van namen, echtgenoot en Amsterdam (niet bewezen)"
+  assertion: "Beide primaire akten noemen een Elisabeth/Elisabet Catharina Springorum (Springori) en de ongebruikelijke echtgenotennaam Koert/Coert Strijk/Streijk in Amsterdam, met compatibele chronologie."
+  evidence:
+  - source_id: scan_ondertrouw_strijk_springorum_1742
+    location: "Ondertrouw 26 apr. 1742: Elisabet Catharina Springorum van Ende, 40 jaar; Koert Strijk, 42 jaar"
+  - source_id: scan_begraven_elisabeth_springori_1758
+    location: "DTB Begraven Amsterdam, fol. 23, 12 jan. 1758: Elisabeth Springori, huisvrouw van Koert Streijk"
+- label: "Strikte scheiding bij gebrek aan continuïteitsbewijs (voorkeurspositie)"
+  assertion: "De begraafakte geeft geen leeftijd, huwelijksdatum of expliciete verwijzing naar de ondertrouw van 1742. Naamovereenkomst alleen is volgens de projectregels onvoldoende voor een bewezen merge."
+  evidence:
+  - source_id: scan_ondertrouw_strijk_springorum_1742
+    location: "Ondertrouw 26 apr. 1742 (geen latere levensloop)"
+  - source_id: scan_begraven_elisabeth_springori_1758
+    location: "Begraafinschrijving 12 jan. 1758 (geen leeftijd of huwelijksverwijzing)"
+resolution_criteria: "Een primaire akte die leeftijd, adressen of een expliciete verwijzing geeft en de twee vermeldingen zonder redelijke twijfel aan dezelfde vrouw en echtgenoot koppelt."

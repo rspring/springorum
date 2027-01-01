@@ -1,0 +1,38 @@
+id: koert_strijk_1742
+names:
+  given: Koert
+  surname: Strijk
+  variants:
+  - Coert Strijk
+  - Koert Streijk
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Beoogd echtgenoot van Elisabet Catharina Springorum bij ondertrouw 1742; 42 jaar volgens de akte; geen bewezen lijn naar Reinhard."
+active_period:
+  first_mention: '1742-04-26'
+  last_mention: '1742-04-26'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Elisabet Catharina Springorum
+  person_id: elisabet_catharina_springorum_1742
+  status: hypothesis
+  sources:
+  - source_id: scan_ondertrouw_strijk_springorum_1742
+    location: "DTB Ondertrouw Amsterdam, 26 apr. 1742 (Koert Strijk, 42 jaar)"
+sources:
+- source_id: scan_ondertrouw_strijk_springorum_1742
+  location: "DTB Ondertrouw Amsterdam, 26 apr. 1742, C Z agterburgwal"
+notes: "Alleen de ondertrouwvermelding van 26 april 1742 is primair bewezen; geassisteerd met Tomas
+  Bosman. De partnerrelatie met Elisabet Catharina staat op hypothesis omdat een huwelijksvoltrekking
+  ontbreekt. 'Ouds dood' geeft geen namen of sterfdata van ouders. Geen geboorte- of sterfdatum uit
+  de leeftijd afgeleid. Niet zonder bewijs samengevoegd met de Koert Streijk uit de begraafakte van 1758."

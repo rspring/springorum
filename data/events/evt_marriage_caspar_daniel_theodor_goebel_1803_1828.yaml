@@ -7,10 +7,16 @@ date:
   value: '1828-10-28'
   precision: exact
   date_end: null
-  raw_text: 28 OCT 1828
-place: Herdecke, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: "Caspar Daniel Theodor Goebel, Kaufm. ... Sophie Springorum ... 28 Octobr 1828 — Hulsemann"
+place: null
+status: proven_primary
 sources:
+- source_id: scan_huwelijk_caspar_goebel_sophia_springorum_1828
+  location: "Huwelijksregister 1828, ongenummerde inschrijving tussen nrs. 11 en 12, linker- en rechterpagina"
 - source_id: gedcom_springorum_2026
   location: FAM @F0128@ (MARR)
-notes: Overgenomen uit GEDCOM (FAM @F0128@); primaire bronverificatie volgt.
+notes: "Primair bewezen huwelijksinschrijving van Caspar Daniel Theodor Goebel en Sophie Springorum
+  op 28 oktober 1828, met Hulsemann in de rechterkolom. De registerplaats is niet afzonderlijk
+  bewezen: GEDCOM geeft Herdecke, terwijl de scan Herdecke bij de familie-/oudergegevens van de
+  bruid noemt. De leeftijden (25 jr./7 mnd./9 dg. en 23 jr.) passen bij de secundaire geboortedata,
+  maar zijn geen vervangende geboorte- of doopakten."

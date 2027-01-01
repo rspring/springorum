@@ -2,7 +2,8 @@ id: anna_eva_catharina_gertrud_steinhaus_1739
 names:
   given: Anna Eva Catharina Gertrud
   surname: Steinhaus
-  variants: []
+  variants:
+  - Anna Eva Catharina Gerdrud Steinhous
 sex: female
 branch: dortmund_kirchende
 generation: null
@@ -33,6 +34,15 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0184@
+- source_id: scan_grabplatte_steinhaus_springorum_1790
+  location: "Grafschrift Springorum–Steinhaus, rechter verticale tekst ('D 3 NOV 1739')"
 - source_id: hoefken_vol2_1700_1800
   location: "PDF 29, 37–39 / gedrukt pp. 23, 31–33 (Gut Steinhausen bij Silschede, ouders Johann Peter Steinhaus & Eva Katharina Bertram, † 20 dec. 1772)"
-notes: "Dochter van koopman en grondbezitter Johann Peter Steinhaus (mede-eigenaar Zeche St. Peter und Paul / 'Stenhus Pütt' te Silschede) en Eva Katharina Bertram op Gut Steinhausen (Kirchspiel Wengern); 1e echtgenote van Johann Bernhard Springorum jr. (5 kinderen). Overleed 20 dec. 1772 aan 'auszehrendem Flussfieber' (33 jr. 1 mnd. 17 dg.). Let op geboortedatum-afwijking (ter beoordeling in hoefken_vol2_audit.md): GEDCOM geeft geb. 3 okt. / ged. 16 nov. 1739, Höfken II p. 31 noemt geb. 16 okt. 1739, terwijl de sterfleeftijd op 3 nov. 1739 uitkomt. Primaire verificatie nog vereist."
+notes: "Dochter van koopman en grondbezitter Johann Peter Steinhaus en Eva Katharina Bertram op Gut
+  Steinhausen volgens secundaire literatuur; eerste echtgenote van Johann Bernhard Springorum jr.
+  Haar geboortedatum is open: GEDCOM geeft 3 oktober 1739, Höfken II 16 oktober 1739 en de grafische
+  transcriptie vermeldt 'D 3 NOV 1739' zonder expliciet geboortewoord en met onduidelijke toewijzing.
+  Alle lezingen zijn bewaard in clm_anna_eva_steinhaus_geboortedatum (conflict); het birth-event is
+  niet gepromoveerd. De doop op 16 november 1739 blijft secondary_only. Haar overlijden op 20 december
+  1772 en de leeftijd 33 jr./1 mnd./17 dg. komen uit het secundaire kerkboekcitaat; de grafplaat bevat
+  een vergelijkbare leeftijdsregel maar geen eenduidig leesbare exacte sterfdatum."

@@ -1,0 +1,17 @@
+id: evt_birth_johann_bernhard_springorum_1726
+event_type: birth
+person_ids:
+- johann_bernhard_springorum_1726
+date:
+  value: '1726-10-19'
+  precision: exact
+  date_end: null
+  raw_text: "JOHANN BERNHARD SPRINGORUM IST GEBOHREN D 19 OCT 1726"
+place: null
+status: proven_primary
+sources:
+- source_id: scan_grabplatte_steinhaus_springorum_1790
+  location: "Grafschrift Springorum–Steinhaus, centraal veld ('ist gebohren d 19 Oct 1726')"
+notes: "De grafplaat noemt uitdrukkelijk een geboorte ('ist gebohren') op 19 oktober 1726. De
+  bestaande doop op dezelfde datum blijft een afzonderlijk secondary_only baptism-event; de
+  geboorteplaats Herdecke uit GEDCOM/Höfken is niet letterlijk op de grafplaat vermeld."

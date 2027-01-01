@@ -6,12 +6,17 @@ date:
   value: '1790-11-02'
   precision: exact
   date_end: null
-  raw_text: 2 NOV 1790
-place: Herdecke, Nordrhein-Westfalen, Deutschland
-status: secondary_only
+  raw_text: "JOHANN BERNHARD SPRINGORUM ... UND GESTORBEN 1790 D 2 NOVB"
+place: null
+status: proven_primary
 sources:
+- source_id: scan_grabplatte_steinhaus_springorum_1790
+  location: "Grafschrift Springorum–Steinhaus, centraal veld ('gestorben 1790 d 2 Novb')"
 - source_id: gedcom_springorum_2026
   location: INDI @I0182@ (DEAT)
 - source_id: hoefken_vol2_1700_1800
   location: "PDF 29, 39 / gedrukt pp. 23, 33 (fn. 3: Kirchenbuch Herdecke)"
-notes: "Overleden op 2 nov. 1790 te Herdecke op 64-jarige leeftijd 'an sehr schmerzhaften Colic-Zufällen' (begraven 5 nov. 1790; Höfken II p. 33 fn. 3). Primaire bronverificatie volgt."
+notes: "De grafplaat bewijst primair de sterfdatum 2 november 1790. Höfken II en GEDCOM plaatsen het
+  overlijden te Herdecke en noemen pijnlijke koliekaanvallen; die details staan niet letterlijk op
+  de grafplaat en zijn daarom niet als primaire plaats-/oorzaakgegevens overgenomen. De begrafenis
+  op 5 november 1790 blijft een strikt afzonderlijk secondary_only burial-event."

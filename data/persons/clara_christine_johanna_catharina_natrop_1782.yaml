@@ -3,7 +3,8 @@ names:
   given: Clara Christine Johanna Catharina
   surname: Natrop
   call: Christine
-  variants: []
+  variants:
+  - Christina Natrop
 sex: female
 branch: dortmund_kirchende
 generation: null
@@ -32,5 +33,8 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0174@
-notes: Overgenomen uit GEDCOM (@I0174@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: scan_huwelijk_caspar_goebel_sophia_springorum_1828
+  location: "Huwelijksregister 1828 ('Christina Natrop — Herdecke', moeder van Sophie Springorum)"
+notes: "Zij is primair bewezen als moeder van Sophia Wilhelmina Springorum in de huwelijksinschrijving
+  van 28 oktober 1828, samen met 'weis: Joh. Bern. Springorum'. Haar eigen birth/baptism/death en de
+  huwelijksrelatie met Johann Bernhard (1763) blijven secondary_only; de scan bevat geen eigen vitale akte."

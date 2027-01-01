@@ -1,0 +1,19 @@
+id: evt_mention_joan_diederich_holtzheij_consent_1772
+event_type: mention
+person_ids:
+- joan_diederich_springorum_1732
+- anna_catharina_holtzhey_1738
+date:
+  value: '1772-05-30'
+  precision: exact
+  date_end: null
+  raw_text: "Actum Weesp, den 30 meij 1772 — Joan Diderik Springorum, Jongman van Herdecke en woonende tot Amsterdam, oud 40 Jaaren, met behoorlijck Consent van synen vader J:B: Springorum, met anna Catharina Holtzheij, Weduwe"
+place: Weesp, Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_proclamatie_joan_diederich_holtzheij_1772
+  location: "Weesp, consent op verzoek om drie zondagse proclamaties, 30 mei 1772"
+notes: "Primair bewezen consentakte en verzoek om drie proclamaties voor Joan Diderik Springorum en
+  Anna Catharina Holtzheij. De akte bewijst niet dat de proclamaties daadwerkelijk hebben plaatsgehad
+  en evenmin de latere kerkelijke huwelijksvoltrekking. Joan wordt 'Jongman' genoemd; Anna is weduwe.
+  De eigenlijke huwelijksrelatie blijft daarom secondary_only."

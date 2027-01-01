@@ -1,0 +1,17 @@
+id: evt_office_johann_bernhard_1763_ratsherr
+event_type: office
+person_ids:
+- johann_bernhard_springorum_1763
+date:
+  value: '1805-12-02'
+  precision: exact
+  date_end: null
+  raw_text: "JOHANN BERNHARD SPRINGORUM GEWESENEN RATHMANNS DESER STADT ... DEN 2TEN DECEMBER 1805"
+place: null
+status: proven_primary
+sources:
+- source_id: scan_grabplatte_johann_bernhard_1805
+  location: "Grafschrift Johann Bernhard Springorum 1805, openingsregels"
+notes: "Primair bewezen dat Johann Bernhard Springorum ten tijde van zijn overlijden op 2 december
+  1805 'gewesener Rathmann deser Stadt' was. Dit dateert alleen het ambt op het overlijdensmoment,
+  niet zijn benoeming. De plaatsnaam staat niet letterlijk in de graftekst en is daarom null."

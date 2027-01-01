@@ -1,0 +1,30 @@
+id: pet_joh_wuesterfeld
+names:
+  given: Pet. Joh.
+  surname: Wüstenfeld
+  variants:
+  - "Pet: Joh: Wüstenfeld"
+  - Wuesterfeld
+sex: male
+branch: dortmund_kirchende
+generation: null
+estimated_generation:
+  value: 4
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: "Vader van Maria Catharina Wüstenfeld uit de proclamatie van 1779; aangetrouwde familie zonder bewezen lijn naar Reinhard."
+active_period:
+  first_mention: '1779-05-29'
+  last_mention: '1779-05-29'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses: []
+sources:
+- source_id: scan_proclamatie_johann_david_wuesterfeld_1779
+  location: "Derde proclamatie, inschrijvingsnr. 29, 29 mei 1779 ('Pet: Joh: Wüstenfeld, auf Kitt: als Vater')"
+notes: "Alleen de afgekorte naamvorm uit de primaire proclamatie is vastgelegd. 'Auf Kitt:' is niet
+  geëxpliciteerd en is niet zonder nader onderzoek als plaatsnaam uitgebreid. Geen vitale data afgeleid."

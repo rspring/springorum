@@ -6,12 +6,18 @@ date:
   value: '1775-07-15'
   precision: exact
   date_end: null
-  raw_text: 15 JUL 1775
-place: Herdecke
-status: secondary_only
+  raw_text: "GERDRUT ELISABETH BRENSCHEDE ... GESTORBEN 1775 D 15 JULI ALT 80 JAHR"
+place: null
+status: proven_primary
 sources:
+- source_id: scan_grabplatte_brenschede_springorum_1778
+  location: "Gezamenlijk grafschrift Springorum–Brenschede, sterfdatumveld Gerdrut Elisabeth"
 - source_id: gedcom_springorum_2026
   location: INDI @I0185@ (DEAT)
 - source_id: hoefken_vol2_1700_1800
   location: "PDF 29 / gedrukt p. 23 (Kirchenbuch Herdecke, Pastor Schütte)"
-notes: "Overleden op 15 juli 1775 te Herdecke 'an der Schwachheit des Alters' (begraven 19 juli 1775), volgens Pastor Schütte op een leeftijd van 80 jaar, 6 maanden en 22 dagen (waaruit GEDCOM vermoedelijk geb. 23 dec. 1694 berekende), na 51 jaar, 8 maanden en 20 dagen huwelijk, met 5 levende gehuwde kinderen (Höfken II p. 23). Primaire bronverificatie volgt."
+notes: "De grafplaat bewijst primair de sterfdatum 15 juli 1775 en vermeldt 'alt 80 Jahr'. Höfken II
+  behoudt als secundaire details: Herdecke, 'an der Schwachheit des Alters', 80 jaar/6 maanden/22 dagen
+  en begrafenis op 19 juli 1775. Die begrafenis blijft een strikt afzonderlijk secondary_only event.
+  De geboortelezing 23 dec. 1694 op dezelfde steen is genoteerd maar niet als birth-event gepromoveerd
+  vanwege de open spanning met de secundaire doop van 5 jan. 1696."

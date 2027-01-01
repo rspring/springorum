@@ -6,10 +6,18 @@ date:
   value: '1805-12-02'
   precision: exact
   date_end: null
-  raw_text: 2 DEC 1805
+  raw_text: "ER STARB NACH KURZER EHE VON 1 JAHR 11 MONATE UND 18 TAGEN DEN 2TEN DECEMBER 1805 IM ALTER VON 42 JAHREN 2 MONAT UND 22 TAGEN"
 place: null
-status: secondary_only
+status: proven_primary
 sources:
+- source_id: scan_grabplatte_johann_bernhard_1805
+  location: "Grafschrift Johann Bernhard Springorum 1805, centrale sterftetekst"
 - source_id: gedcom_springorum_2026
   location: INDI @I0173@ (DEAT)
-notes: Overgenomen uit GEDCOM (INDI @I0173@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 46, 52 / gedrukt pp. 40, 46 (overlijdensbericht 3 dec. 1805 Westf. Anzeiger Nr. 98 Sp. 1568)"
+notes: "De grafplaat bewijst primair overlijden op 2 december 1805 op 42 jaar/2 maanden/22 dagen en
+  een huwelijk van 1 jaar/11 maanden/18 dagen. De secundaire Höfken-lezing behoudt het tijdstip 10:00
+  uur en een negen maanden oude dochter Sofie Wilhelmine. De huwelijksduur is consistent met 14 dec.
+  1803, maar die huwelijksdatum staat niet letterlijk op de steen; het marriage-event blijft daarom
+  secondary_only. Uit de leeftijd wordt geen nieuwe geboortedatum afgeleid."

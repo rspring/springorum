@@ -1,0 +1,23 @@
+id: clm_anna_eva_steinhaus_geboortedatum
+claim_type: date
+subject_id: anna_eva_catharina_gertrud_steinhaus_1739
+related_id: null
+statement: "Geboortedatum van Anna Eva Catharina Gertrud Steinhaus: 3 oktober 1739 (GEDCOM), 16 oktober 1739 (Höfken II) of 3 november 1739 (grafische transcriptie met onduidelijke toewijzing)."
+status: conflict
+positions:
+- label: "GEDCOM — 3 oktober 1739"
+  assertion: "De secundaire GEDCOM-geboortedatum is 3 oktober 1739, met Wengern als geboorteplaats."
+  evidence:
+  - source_id: gedcom_springorum_2026
+    location: "INDI @I0184@ (BIRT: 3 OCT 1739)"
+- label: "Höfken II — 16 oktober 1739"
+  assertion: "De secundaire literatuur geeft 16 oktober 1739 als geboortedatum."
+  evidence:
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 37 / gedrukt p. 31"
+- label: "Grafische transcriptie Springorum–Steinhaus — 'D 3 NOV 1739' (onzeker)"
+  assertion: "De verticale tekst noemt 'D 3 NOV 1739', maar bevat geen expliciet woord 'gebohrn' en de layout/toewijzing van de leeftijdsregel is niet eenduidig. Deze lezing is daarom niet als bewezen geboortedatum overgenomen."
+  evidence:
+  - source_id: scan_grabplatte_steinhaus_springorum_1790
+    location: "Rechter verticale tekst en onduidelijke leeftijdsregel"
+resolution_criteria: "Een originele steenfoto met eenduidige tekst of een primaire geboorte-/doopinschrijving die de datum en de toewijzing aan Anna Eva Catharina Gertrud Steinhaus beslecht."

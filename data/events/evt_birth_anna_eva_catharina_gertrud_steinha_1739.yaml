@@ -11,5 +11,13 @@ place: Wengern, Amt Volmarstein, Nordrhein-Westfalen, Deutschland
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
-  location: INDI @I0184@ (BIRT)
-notes: Overgenomen uit GEDCOM (INDI @I0184@); primaire bronverificatie volgt.
+  location: "INDI @I0184@ (BIRT: 3 OCT 1739)"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 37 / gedrukt p. 31 (secundaire lezing 16 okt. 1739)"
+- source_id: scan_grabplatte_steinhaus_springorum_1790
+  location: "Grafische transcriptie Springorum–Steinhaus ('D 3 NOV 1739', zonder expliciet woord 'gebohrn')"
+notes: "De geboortedatum is open en wordt niet als primair bewezen gepresenteerd. GEDCOM geeft
+  3 oktober 1739, Höfken II 16 oktober 1739 en de grafische transcriptie vermeldt 'D 3 NOV 1739'
+  zonder expliciet geboortewoord en met een niet eenduidige layout/toewijzing. Alle drie de lezingen
+  zijn bewaard in clm_anna_eva_steinhaus_geboortedatum (conflict). De bestaande doop op 16 november
+  1739 blijft een afzonderlijk secondary_only baptism-event."

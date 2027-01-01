@@ -13,4 +13,10 @@ status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0332@ (MARR)
-notes: Overgenomen uit GEDCOM (FAM @F0332@); primaire bronverificatie volgt.
+- source_id: krant_overlijden_joan_didrig_1810
+  location: "Amsterdamsche Courant, 6 aug. 1810 (Anna Catharina Holtzhey als weduwe van Joan Didrig)"
+notes: "De huwelijksrelatie en datum blijven secondary_only. De primaire bron
+  scan_proclamatie_joan_diederich_holtzheij_1772 bewijst uitsluitend consent op een verzoek om drie
+  proclamaties op 30 mei 1772, vastgelegd als evt_mention_joan_diederich_holtzheij_consent_1772;
+  zij bewijst niet dat de proclamaties of de kerkelijke voltrekking hebben plaatsgehad. De term
+  'Jongman' conflicteert met de secundaire relatie met Eva Kaa (clm_joan_diederich_jongman_vs_eva_kaa)."

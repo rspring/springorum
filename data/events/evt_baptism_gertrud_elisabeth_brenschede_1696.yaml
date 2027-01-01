@@ -16,4 +16,9 @@ sources:
   location: "PDF 50 / gedrukt p. 37"
 - source_id: gedcom_springorum_2026
   location: "INDI @I0185@ (NB: GEDCOM gaf berekende geboorte 23 dec. 1694 uit sterfleeftijd 1775)"
-notes: "Gedoopt 5 jan. 1696 in de Petrikirche te Dortmund (peters: Jungfer Elsabeth Gertrud Hackenberg, Frau Prokurator Brügmann, Herr Doktor Mellinghaus). NB: De GEDCOM-geboortedatum 23 dec. 1694 is vermoedelijk berekend uit haar opgegeven sterfleeftijd van 80 jaar, 6 maanden en 22 dagen op 15 juli 1775 (Höfken II p. 23); primaire verificatie in doopregister St. Petri nog vereist."
+notes: "Gedoopt 5 jan. 1696 in de Petrikirche te Dortmund volgens secundaire literatuur (peters:
+  Jungfer Elsabeth Gertrud Hackenberg, Frau Prokurator Brügmann, Herr Doktor Mellinghaus). De nieuwe
+  primaire grafschriftregistratie scan_grabplatte_brenschede_springorum_1778 geeft daarentegen een
+  geboorte op 23 dec. 1694. Die primaire geboortelezing is in de bron- en persoonsnotities bewaard,
+  maar niet als birth-event gepromoveerd omdat de combinatie met deze secundaire doopdatum een
+  chronologie-waarschuwing geeft. Primaire verificatie in doopregister St. Petri blijft vereist."

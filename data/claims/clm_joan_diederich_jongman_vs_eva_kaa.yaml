@@ -1,0 +1,21 @@
+id: clm_joan_diederich_jongman_vs_eva_kaa
+claim_type: spouse
+subject_id: joan_diederich_springorum_1732
+related_id: eva_kaa_1725
+statement: "De primaire consentakte van 30 mei 1772 noemt Joan Diederik Springorum 'Jongman', terwijl GEDCOM een eerdere echtgenote Eva Kaa en dochter Johanna Maria (1754) geeft."
+status: conflict
+backlog_ref: RB-015
+positions:
+- label: "Primaire consentakte Weesp 1772 — Jongman"
+  assertion: "Joan Diderik Springorum wordt in de consentakte en het verzoek om proclamaties met Anna Catharina Holtzheij uitdrukkelijk 'Jongman' genoemd; hij is van Herdecke, woont in Amsterdam en is 40 jaar."
+  evidence:
+  - source_id: scan_proclamatie_joan_diederich_holtzheij_1772
+    location: "Weesp, 30 mei 1772 ('Jongman van Herdecke en woonende tot Amsterdam oud 40 Jaaren')"
+- label: "GEDCOM — eerdere relatie met Eva Kaa en dochter Johanna Maria"
+  assertion: "GEDCOM legt een gezin Joan Diederich × Eva Kaa vast met Johanna Maria (gedoopt 1754); de begraafakte van Johanna Maria in 1755 noemt bovendien een Johannus Springorum als vader/aangever."
+  evidence:
+  - source_id: gedcom_springorum_2026
+    location: "INDI @I0925@ / FAM @F0336@ en INDI @I0710@ / FAMC @F0336@"
+  - source_id: scan_begraven_johanna_maria_springorum_1755
+    location: "DTB Begraven Amsterdam, fol. 72, 16 mrt. 1755 (Johannus Springorum / Johanna Maria)"
+resolution_criteria: "Primaire doop- en huwelijksakten van Johanna Maria (1754) en Joan Diederich × Eva Kaa, of een primaire bron die de term 'Jongman' in 1772 verklaart zonder de bestaande gezinsrelaties te weerleggen."

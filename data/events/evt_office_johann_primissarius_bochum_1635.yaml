@@ -1,0 +1,19 @@
+id: evt_office_johann_primissarius_bochum_1635
+event_type: office
+person_ids:
+- johann_springorum_primissarius_bochum
+date:
+  value: '1635-02-17'
+  precision: exact
+  date_end: null
+  raw_text: "17 februari 1635 — benoeming Primissarius Johann volgens Höfken I/Darpe II-B"
+place: Bochum, Noordrijn-Westfalen, Duitsland
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 33 / gedrukt p. 20 (Bürgerbuch Bl. 414; benoeming 17 feb. 1635)"
+- source_id: darpe_2b_bochum
+  location: "PDF 54 / gedrukt p. 275 (secundaire primissariuslijst)"
+notes: "Uitsluitend secundaire benoemingsdatum uit Höfken I en Darpe II-B. De latere primaire
+  Marienborn-instrumenten bewijzen een primissarius/vicarius Johann te Bochum in 1670/1671 en een
+  posthume vermelding in een akte uit 1682; zij bevestigen deze benoemingsdatum niet rechtstreeks."

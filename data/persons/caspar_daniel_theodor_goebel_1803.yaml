@@ -31,12 +31,18 @@ parents:
 spouses:
 - name: Sophia Wilhelmina (Sophie) Springorum
   person_id: sophia_wilhelmina_springorum_1805
-  status: secondary_only
+  status: proven_primary
   sources:
+  - source_id: scan_huwelijk_caspar_goebel_sophia_springorum_1828
+    location: "Huwelijksregister 1828, 28 okt. 1828"
   - source_id: gedcom_springorum_2026
     location: FAM @F0128@
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0454@
-notes: Overgenomen uit GEDCOM (@I0454@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: scan_huwelijk_caspar_goebel_sophia_springorum_1828
+  location: "Huwelijksregister 1828 ('Caspar Daniel Theodor Goebel, Kaufm.', 25 jr./7 mnd./9 dg.)"
+notes: "Het huwelijk met Sophia Wilhelmina Springorum op 28 oktober 1828 is primair bewezen. De
+  vermelde leeftijd past bij de secundaire geboortedatum 19 maart 1803, maar is geen geboorteakte.
+  De scan noemt als ouders 'weis: H. Theodor Goebel' en 'Adolphine Springorum'. Vanwege de onvolledige
+  vadersnaam zijn de bestaande ouder-ID's niet gepromoveerd; zij blijven secondary_only."

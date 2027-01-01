@@ -37,12 +37,14 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0271@
+- source_id: scan_proclamatie_johann_david_wuesterfeld_1779
+  location: "Derde proclamatie, 29 mei 1779 ('Joh: Dav: Springorum' en 'Bernh: Springorum in Unna als Vater')"
 - source_id: hoefken_vol2_1700_1800
   location: 'PDF 60 & 64 / gedrukt pp. 54 & 58 (Anhang I, zoon VI: David Heinrich, get. 16.6.1757, † 26.10.1806)'
-notes: 'HERKOPPELD (Höfken II Batch 5, 2B-3): GEDCOM INDI @I0271@ noemt "Johann David" (geb. 1760) als zoon van
-  Bernhard Gottfried (1740) — chronologisch onmogelijk (vader 20 jaar bij geboorte, gedoopt 1740 en zonder bekend
-  verder leven). Höfken II pp. 54, 58 (PDF 60, 64): David Heinrich, get. 16.6.1757, † 26.10.1806, 6e zoon van Bernhard
-  Friedrich Springorum (1693–1788) uit diens 2e huwelijk (1751, Katharina Vollmer). ∞ 29.3.1779 Maria Katharina
-  Wüstenfeld, woonde op de Winterberg bij Schwelm; zonen Johann Abraham (1777) en Johann Peter Kaspar (1782). De
-  id-suffix 1760 blijft behouden (GEDCOM-geboorte 1760 is vervangen door de Höfken-doopdatum 1757). Primaire verificatie
-  (kerkboek Schwelm/Unna) nog vereist.'
+notes: "HERKOPPELD (Höfken II Batch 5, 2B-3): GEDCOM INDI @I0271@ noemde 'Johann David' (geb. 1760)
+  als zoon van Bernhard Gottfried (1740); Höfken II pp. 54, 58 geeft David Heinrich, get. 16.6.1757,
+  † 26.10.1806, zesde zoon van Bernhard Friedrich Springorum (1693–1788). De id-suffix 1760 blijft
+  behouden. De primaire scan van 29 mei 1779 bewijst de derde proclamatie met Maria Catharina
+  Wüstenfeld en noemt 'Bernh: Springorum in Unna als Vater', maar identificeert niet eenduidig de
+  bestaande vader-ID; die relatie blijft daarom secondary_only. Höfken vermeldt 29 maart 1779 en
+  GEDCOM Wipperfeld; de eigenlijke huwelijksvoltrekking is nog niet primair bewezen."

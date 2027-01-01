@@ -277,30 +277,42 @@ items:
 
   - id: RB-007
     priority: P2
-    status: open
+    status: in_progress
     category: source_conflict
     title: "Primissarius Johann (1635–1668) vs. Mersche-akten LAV NRW D 114u nrs. 73–75 (1667, 1671, 1682)"
-    related_persons: []
-    related_claims: []
+    related_persons:
+      - johann_springorum_primissarius_bochum
+    related_claims:
+      - clm_johann_primissarius_bochum_chronology
     summary: >
-      Höfken I (pp. 20–22) en Darpe II-B (p. 275) geven een primissarius-chronologie van Johann
-      Springorum (1635–1668) gevolgd door Jodocus (1671–1678). De website citeert daarentegen
-      oorkonden uit LAV NRW (Kloster Marienborn, D 114u nrs. 73–75) waarin Johann Primissarius nog
-      in 1671 optreedt en in 1682 als overleden wordt vermeld.
+      De vier lokale bestanden in resources/primary/johannes_springorum/ zijn nu visueel onderzocht:
+      zij bevatten drie unieke schriftelijke instrumenten en één alternatieve bewerking/duplicaat.
+      Een lehnbrief en een revers noemen Johann(em) Springorum als primissarius/vicarius te Bochum in
+      november 1670/1671; een lehnbrief van 1682 vermeldt hem posthuum. Hiervoor is een afzonderlijke
+      losse persoon johann_springorum_primissarius_bochum aangemaakt. Er is geen merge met Pastor
+      Johannes (1625) of een andere bestaande Johannes. Höfken I en Darpe II-B geven secundair
+      Johann 1635–1668 gevolgd door Jodocus 1671–1678.
     conflicts_or_gaps:
-      - "D 114u ontbreekt in lokale PDF-verzameling (het lokale LAV_NRW D002/00181 betreft Kirchspiel Boele 1619–1668, een ander dossier)."
-      - "Darpe II-B is secundair en beslecht het conflict met de primaire Marienborn-oorkonden niet."
+      - "OPEN CONFLICT (clm_johann_primissarius_bochum_chronology): primaire vermeldingen in november 1670/1671 versus de secundaire beëindiging in 1668 en opvolging door Jodocus in 1671–1678."
+      - "ONZEKER JAARTAL: de bestandsnaam van de eerste lehnbrief zegt 1670, terwijl de slotregel november 1671 lijkt; het revers heeft 19 november maar geen betrouwbaar leesbaar jaartal."
+      - "D 114u en de nrs. 73–75 zijn niet zichtbaar op de scans. Nr. 73 (1667) is niet aantoonbaar aanwezig; nrs. 74 en 75 zijn alleen waarschijnlijke kandidaten en geen geverifieerde signaturen."
+      - "De akte van 1682 bewijst uitsluitend dat Johann vóór uitreiking overleden was; zij geeft geen exacte sterf- of begraafdatum in 1682."
+      - "De nieuwe beleende 'Melchior ...' is niet betrouwbaar leesbaar en mag niet met Jodocus of een bestaande persoon worden gelijkgesteld."
     local_sources_checked:
       - "hoefken_1932_vol1 (PDF 33–35 / pp. 20–22)"
       - "darpe_2b_bochum (PDF 54 / p. 275)"
-      - "resources/primary/johannes_springorum/W_Kloster_Marienborn_Urk_075_3599x2291.jpg (te controleren of dit Urk. 75 uit D 114u betreft!)"
+      - "scan_lehnbrief_johann_primissarius_mersche_1670_1671 (lehnbrief aan Johannem Springorum; datum unknown)"
+      - "scan_revers_johann_primissarius_mersche_1670_1671 (eigen revers, 19 november; jaar unknown)"
+      - "scan_lehnbrief_mersche_melchior_1682 (posthume vermelding; w-kloster-marienborn-urk-075-3599x2291_orig.png is duplicaat/alternatieve bewerking)"
     external_sources_needed:
-      - "LAV NRW Abt. Westfalen, D 114u (Kloster Marienborn), Urkunden nrs. 73 (1667), 74 (1671) en 75 (1682)"
+      - "LAV NRW Abt. Westfalen, D 114u (Kloster Marienborn), Urkunden nrs. 73 (1667), 74 (1671) en 75 (1682), inclusief archiefinventaris en volledige transcripties"
     next_actions:
-      - "Inspecteer de lokale bestanden in resources/primary/johannes_springorum/ (o.a. W_Kloster_Marienborn_Urk_075 en akte 1670) op overlap met D 114u nrs. 73–75."
-      - "Transcribeer nrs. 73–75 en toets of Johann Primissarius ook na 1668 in leven was naast Jodocus."
+      - "Vergelijk de drie nieuwe bronrecords met de archiefinventaris en volledige transcripties van D 114u nrs. 73–75."
+      - "Verifieer de jaartallen van de lehnbrief en het revers en de identiteit van 'Melchior ...'; onderzoek afzonderlijk of Jodocus inderdaad de opvolger was."
     acceptance_criteria: >
-      Primaire transcripties van D 114u nrs. 73–75 vergeleken met Höfken I/Darpe II-B.
+      Geverifieerde primaire transcripties en signaturen van D 114u nrs. 73–75, waarmee de jaartallen,
+      de chronologie en de identiteit van Johann en zijn opvolger(s) tegen Höfken I/Darpe II-B kunnen
+      worden getoetst.
 
   - id: RB-008
     priority: P2
@@ -506,33 +518,48 @@ items:
     status: open
     category: dutch_branch_context
     title: "Koppeling Hollandse adresboekinitialen (Höfken II p. 62) & vroege Amsterdamse vermeldingen"
-    related_persons: []
-    related_claims: []
+    related_persons:
+      - joan_diederich_springorum_1732
+      - anna_catharina_holtzhey_1738
+      - eva_kaa_1725
+      - johanna_maria_springorum_1754
+      - elisabet_catharina_springorum_1742
+      - koert_strijk_1742
+      - elisabeth_springori_d1758
+    related_claims:
+      - clm_joan_diederich_jongman_vs_eva_kaa
+      - clm_strijk_springorum_1742_springori_1758_identity
     summary: >
       Höfken II p. 62 noemt vijf Amsterdamse initialen (N.A., wed. A.J., G.C.H., G.J., P.G.) uit
-      een ongedateerd adresboek; daarnaast bevat het lokale archief vroege Nederlandse vermeldingen
-      (Didrich/J.D. Springorum 1755–1761, Johanna Maria begr. 16 mrt. 1755 Kromme Elleboogsteeg,
-      Elisabeth Springori begr. 12 jan. 1758 Bloemstraat, Jacob Jansz Sprinckhooren 1655, en VOC
-      Barent Springhoorn van Onna 1763–1767). In Höfken II Batch 5 zijn 2 van de 5 initialen
-      (G.C.H. & P.G.) direct primair bevestigd op archiefkaarten; in RB-016 Batch 3 zijn de 3
-      notariële akten van Didrig (1755–1761), het overlijdensbericht (1810) en de begraafakten van
-      1755 en 1758 primair gekoppeld, en zijn alle 6 bestanden in resources/primary/voc/ uitgesloten
-      als Noord-Duitse familie Springhorn/Sprinkhoorn uit Hamburg/Elmshorn.
+      een ongedateerd adresboek; daarnaast bevat het lokale archief vroege Nederlandse vermeldingen.
+      In Batch 4 is de consentakte op een verzoek om proclamaties van 30 mei 1772 als `mention`
+      primair gekoppeld: Joan Diderik Springorum wordt 'Jongman van Herdecke en woonende tot
+      Amsterdam', 40 jaar en met consent van vader J.B. Springorum genoemd. Dit ondersteunt de
+      identificatie met Johann Diedrich (ged. 1732) en de Amsterdamse koopman uit 1755–1761. De
+      huwelijksrelatie met Anna Catharina blijft secondary_only. De ondertrouw Strijk–Springorum
+      (1742) is afzonderlijk als `mention` vastgelegd, met partnerrelatie en mogelijke identiteit
+      met Elisabeth Springori (1758) op hypothesis. De ondertrouw Le Feber–Sprinkhoorn (1671) is
+      uitgesloten wegens ontbrekende bewezen koppeling.
     conflicts_or_gaps:
       - "Initialen in Höfken II p. 62: G.C.H. (Marnixkade 55) & P.G. (fruitgrossier) bevestigd; N.A., wed. A.J. en G.J. via gezinskaarten 1893–1939 te bevestigen."
-      - "Didrich in vroeg-Amsterdam (1755–1761, koopman, handel Bremen/Hamburg) vs. Johann Diedrich (ged. 7 mei 1732, Herdecke) blijft nog extern primair te staven (huwelijks-/poorterakte met herkomst Herdecke)."
+      - "OPEN CONFLICT (clm_joan_diederich_jongman_vs_eva_kaa): de primaire vermelding 'Jongman' in 1772 botst met de secundaire GEDCOM-relatie met Eva Kaa en dochter Johanna Maria (1754)."
       - "VOC Barent Springhoorn (schip Nijenburg 1763–1767) staat letterlijk als 'van Onna' (= Unna, Westfalen) en is daarom strikt als hypothesis gekoppeld aan barend_springorum_1742."
-      - "Elisabeth Springori (begr. 12 jan. 1758 Bloemstraat, huisvrouw Koert Streijk) staat los met estimated_generation 3 ±1; huwelijksscan 1742 nog te koppelen."
+      - "OPEN HYPOTHESIS (clm_strijk_springorum_1742_springori_1758_identity): namen en echtgenoot komen sterk overeen, maar de akten geven geen voldoende identiteitscontinuïteit voor een merge."
+      - "Le Feber–Sprinkhoorn 1671 betreft Catlijntje Sprinkhoorn van Antwerpen; zij is uit de Springorum-stamboom gehouden, maar niet-verwantschap is niet bewezen."
     local_sources_checked:
       - "hoefken_vol2_1700_1800 (PDF 68 / p. 62)"
       - "resources/primary/archiefkaarten/, resources/primary/didrig_springorum/ (11/11), resources/primary/voc/ (6/6 uitgesloten) & begraafscans 1755/1758"
+      - "scan_proclamatie_joan_diederich_holtzheij_1772 (Weesp, 30 mei 1772; consent op verzoek, geen bewezen proclamaties of voltrekking)"
+      - "scan_ondertrouw_strijk_springorum_1742 (Amsterdam, 26 apr. 1742; afzonderlijke personen en hypothesis-claim)"
+      - "resources/primary/huwelijken_en_ondertrouw/Ondertrouw - Le Feber - Sprinkhoorn, Catlijntje (18-4-1671).jpg (uitgesloten)"
     external_sources_needed:
-      - "Amsterdamse adresboeken (ca. 1925–1935) en DTB-akten voor Didrich (1755–1761)"
+      - "Amsterdamse adresboeken (ca. 1925–1935) en aanvullende DTB-akten voor Didrich (1755–1761), Joan Diederich × Eva Kaa en de identiteit Strijk/Springori 1742–1758"
     next_actions:
       - "Vergelijk de adressen op p. 62 (Jozef Israëls kade 41, Borgerstraat 254, Marnixstraat 55, Van Brakelstraat 29, Nassaukade 322) met de lokale archiefkaarten in resources/primary/archiefkaarten/."
+      - "Zoek primaire huwelijks-/doopakten om het ‘Jongman’-conflict en de mogelijke Strijk/Springori-identiteit te beslechten; voeg geen merge toe op naamovereenkomst alleen."
     acceptance_criteria: >
       Elke geverifieerde adresmatch vastgelegd als primaire bronverwijzing; onbewezen koppelingen
-      blijven gemarkeerd als hypothesis.
+      blijven gemarkeerd als hypothesis en open conflicten bevatten alle concurrerende posities.
 
   - id: RB-016
     priority: P2

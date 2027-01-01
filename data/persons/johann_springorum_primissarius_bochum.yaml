@@ -1,0 +1,44 @@
+id: johann_springorum_primissarius_bochum
+names:
+  given: Johann
+  surname: Springorum
+  call: Primissarius Johann (Bochum)
+  variants:
+  - Johannes Springorum
+  - Johannem Springorum
+  - Johannis Springorum
+sex: male
+branch: bochum_17c
+generation: null
+estimated_generation:
+  value: 0
+  margin: 2
+  reference: reinhard_springorum_1593
+  basis: "Primissarius/vicarius te Bochum; volgens secundaire literatuur benoemd in 1635, maar geboortejaar, ouders en lijn naar Reinhard zijn onbekend."
+active_period:
+  first_mention: '1635-02-17'
+  last_mention: '1682'
+vital_events:
+  birth: null
+  baptism: null
+  death: evt_death_johann_primissarius_before_deed_1682
+  burial: null
+parents: []
+spouses: []
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 33–35 / gedrukt pp. 20–22 (secundaire primissarius-chronologie)"
+- source_id: scan_lehnbrief_johann_primissarius_mersche_1670_1671
+  location: "Lehnbrief aan 'Johannem Springorum Primissarium zu Bochum', november 1670/1671"
+- source_id: scan_revers_johann_primissarius_mersche_1670_1671
+  location: "Eigen revers 'Ich Johannes Springorum vicarius zu Bochum', 19 november, jaar onzeker"
+- source_id: scan_lehnbrief_mersche_melchior_1682
+  location: "Posthume vermelding 'nach absterben ... Johannis Springorum Primissarii zu Bochum', 1682"
+notes: "Afzonderlijke losse naamdrager voor de Bochumer primissarius/vicarius. De combinatie van naam,
+  ambt, plaats en het goed 'die Mersche' ondersteunt de identiteit over de drie instrumenten, maar
+  bewijst geen familieafstamming. Niet samengevoegd met johannes_springorum_1625 (Pastor Johannes te
+  Wetter/Kirchende) of met Reinhard en andere Bochumse naamdragers. Höfken I en Darpe II-B geven
+  secundair Johann 1635–1668 gevolgd door Jodocus 1671–1678; de primaire vermeldingen in 1670/1671
+  en de posthume vermelding in een akte uit 1682 vormen een open chronologieconflict
+  (clm_johann_primissarius_bochum_chronology).
+  Er is geen bewezen opvolging door Jodocus of Melchior en geen begraafdatum."

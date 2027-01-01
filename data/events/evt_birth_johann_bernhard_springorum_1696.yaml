@@ -3,13 +3,20 @@ event_type: birth
 person_ids:
 - johann_bernhard_springorum_1696
 date:
-  value: '1696-05-19'
+  value: '1695-02-04'
   precision: exact
   date_end: null
-  raw_text: 19 MAY 1696
-place: Wickede, Westphalen, Prussia
-status: secondary_only
+  raw_text: "YOHAN BERNHARD SPRINGORUM ... GEBOHRN 1695 DEN 4 FEBE"
+place: null
+status: proven_primary
 sources:
+- source_id: scan_grabplatte_brenschede_springorum_1778
+  location: "Gezamenlijk grafschrift Springorum–Brenschede, naam-/geboorteveld Johann Bernhard"
 - source_id: gedcom_springorum_2026
-  location: INDI @I0183@ (BIRT)
-notes: Overgenomen uit GEDCOM (INDI @I0183@); primaire bronverificatie volgt.
+  location: "INDI @I0183@ (BIRT: 19 MAY 1696 — afwijkende secundaire lezing)"
+- source_id: hoefken_1932_vol1
+  location: PDF 50 / p. 37 (secundaire lezing 1696, vermoedelijk Wickede)
+notes: "De primaire grafschriftregistratie geeft 4 februari 1695 en wint van de secundaire lezing
+  19 mei 1696 uit GEDCOM/Höfken. Die laatste datum en de plaats Wickede blijven hier als alternatieve
+  lezing behouden. De historische id-suffix 1696 wordt niet gewijzigd; de gestructureerde geboorte-
+  datum en active_period worden wel gecorrigeerd. Er is geen afzonderlijke doopdatum afgeleid."

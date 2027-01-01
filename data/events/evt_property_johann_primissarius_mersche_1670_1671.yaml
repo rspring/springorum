@@ -1,0 +1,19 @@
+id: evt_property_johann_primissarius_mersche_1670_1671
+event_type: property
+person_ids:
+- johann_springorum_primissarius_bochum
+date:
+  value: null
+  precision: unknown
+  date_end: null
+  raw_text: "Lehnbrief aan 'H. Johannem Springorum Primissarium zu Bochum'; slot lijkt 'Novembris Anno Tausend Sechs hundert Siebentzig und Ein' (bestandsnaam 1670)"
+place: null
+status: proven_primary
+sources:
+- source_id: scan_lehnbrief_johann_primissarius_mersche_1670_1671
+  location: "Lehnbrief van abt Ferdinand van Werden/Helmstedt, november 1670/1671"
+notes: "Primair bewezen leenbrief aan Johann Springorum als primissarius te Bochum. Het goed lijkt
+  'die Mersche' en de omgeving Kirchspiel Lütgendortmund, maar beide lezingen zijn niet volledig
+  zeker en daarom is place null. De bestandsnaam zegt 1670 en de slotregel lijkt november 1671; vanwege
+  deze afwijking en het ontbreken van een betrouwbare daglezing is de gestructureerde datum unknown. Een koppeling aan
+  D 114u nr. 74 blijft te verifiëren via de archiefinventaris."
