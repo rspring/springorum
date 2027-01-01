@@ -300,18 +300,18 @@ def build_payload(
             eid = ve.get(vk)
             vital_resolved[vk] = events.get(eid) if eid else None
 
-        # Short lifespan label strictly distinguishing birth/baptism & death/burial
+        # Short lifespan label using standard genealogical symbols (* birth, ~ baptism, † death, □ burial)
         start_lbl = None
         if vital_resolved["birth"]:
-            start_lbl = f"geb. {format_date_short(vital_resolved['birth'])}"
+            start_lbl = f"* {format_date_short(vital_resolved['birth'])}"
         elif vital_resolved["baptism"]:
-            start_lbl = f"ged. {format_date_short(vital_resolved['baptism'])}"
+            start_lbl = f"~ {format_date_short(vital_resolved['baptism'])}"
 
         end_lbl = None
         if vital_resolved["death"]:
             end_lbl = f"† {format_date_short(vital_resolved['death'])}"
         elif vital_resolved["burial"]:
-            end_lbl = f"begr. {format_date_short(vital_resolved['burial'])}"
+            end_lbl = f"□ {format_date_short(vital_resolved['burial'])}"
 
         ap = p.get("active_period") or {}
         if start_lbl and end_lbl:
@@ -940,6 +940,31 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     font-size: 10px;
     font-family: var(--font-mono);
     color: var(--text-light);
+  }
+  .symbol-key {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10.5px;
+    color: var(--text-light);
+    padding-left: 6px;
+    margin-left: 4px;
+    border-left: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  .symbol-key b {
+    color: var(--text-muted);
+    font-weight: 700;
+  }
+  .sex-sym {
+    font-weight: 700;
+    margin-right: 3px;
+  }
+  .sex-m { color: #2563eb; fill: #2563eb; }
+  .sex-f { color: #9333ea; fill: #9333ea; }
+  .node-group.is-highlighted .sex-m,
+  .node-group.is-highlighted .sex-f {
+    fill: #e2e8f0;
   }
 
   /* ===== Main Side-by-Side Flex Workspace ===== */
@@ -1634,10 +1659,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .tree-children.collapsed { display: none; }
 
-  /* ===== Side-by-Side Collapsible Right Sidebar (320px, Geneanet-style) ===== */
+  /* ===== Side-by-Side Collapsible Right Sidebar (340px, Geneanet-style) ===== */
   .sidebar {
-    width: 320px;
-    flex: 0 0 320px;
+    width: 340px;
+    flex: 0 0 340px;
     background: var(--surface);
     border-left: 1px solid var(--border);
     display: flex;
@@ -2731,6 +2756,28 @@ function statusBorderColor(status) {
   return (STATUS_META[status] || STATUS_META.secondary_only).color;
 }
 
+function getSexMeta(sex) {
+  const s = String(sex || "").trim().toLowerCase();
+  if (s === "male" || s === "m") return { sym: "♂", cls: "sex-m", title: "Man" };
+  if (s === "female" || s === "f") return { sym: "♀", cls: "sex-f", title: "Vrouw" };
+  return { sym: "", cls: "", title: "" };
+}
+
+function sexBadgeHtml(sex) {
+  const m = getSexMeta(sex);
+  if (!m.sym) return "";
+  return `<span class="sex-sym ${m.cls}" title="${m.title}">${m.sym}</span>`;
+}
+
+function appendCardNameLine(parentG, cls, x, y, text, sexMeta) {
+  const tEl = svgEl("text", { class: cls, x, y });
+  if (sexMeta && sexMeta.sym) {
+    tEl.appendChild(svgEl("tspan", { class: sexMeta.cls }, sexMeta.sym + " "));
+  }
+  tEl.appendChild(document.createTextNode(text));
+  parentG.appendChild(tEl);
+}
+
 // ===== Topbar / Subbar Rendering =====
 function renderLegend() {
   const bar = document.getElementById("legend-bar");
@@ -2756,6 +2803,12 @@ function renderLegend() {
     });
     bar.appendChild(pill);
   }
+
+  const symKey = document.createElement("span");
+  symKey.className = "symbol-key";
+  symKey.title = "Genealogische symbolen: * geboren, ~ gedoopt, † overleden, □ begraven, ∞ huwelijk";
+  symKey.innerHTML = `<span><b>*</b> geb.</span><span><b>~</b> ged.</span><span><b>†</b> ovl.</span><span><b>□</b> begr.</span><span><b>∞</b> huw.</span>`;
+  bar.appendChild(symKey);
 }
 
 function renderIslandNav() {
@@ -2819,7 +2872,7 @@ function applyTransform() {
 function fitToView(maxScale = 1.02, minScale = 0.25) {
   if (!state.layout) return;
   const container = document.getElementById("canvas-container");
-  const cw = container.clientWidth || (window.innerWidth - (state.sidebarOpen ? 320 : 0));
+  const cw = container.clientWidth || (window.innerWidth - (state.sidebarOpen ? 340 : 0));
   const ch = container.clientHeight || (window.innerHeight - 84);
   const { totalW, totalH } = state.layout;
   const pad = 20;
@@ -2841,7 +2894,7 @@ function fitToIsland(islandId) {
     return;
   }
   const container = document.getElementById("canvas-container");
-  const cw = container.clientWidth || (window.innerWidth - (state.sidebarOpen ? 320 : 0));
+  const cw = container.clientWidth || (window.innerWidth - (state.sidebarOpen ? 340 : 0));
   const ch = container.clientHeight || (window.innerHeight - 84);
   const pad = 24;
   const k = Math.min((cw - pad * 2) / box.w, (ch - pad * 2) / box.h, 0.96);
@@ -3413,7 +3466,7 @@ function renderSvgLayout(layout) {
     });
 
     const statusText = (STATUS_META[p.evidence_status] || {}).label || p.evidence_status;
-    g.appendChild(svgEl("title", {}, `${p.full_name || p.display_name}\n${p.date_summary} · ${p.gen_label}\nBewijsniveau: ${statusText}`));
+    g.appendChild(svgEl("title", {}, `${p.full_name || p.display_name}\n${p.date_summary} · ${p.gen_label}\nBewijsniveau: ${statusText}\n(* geboren · ~ gedoopt · † overleden · □ begraven)`));
 
     g.appendChild(svgEl("rect", {
       class: "node-card",
@@ -3442,26 +3495,27 @@ function renderSvgLayout(layout) {
       fill: statusColor,
     }));
 
-    // Normal compact detail content (full width without avatar!)
+    // Normal compact detail content (full width without avatar, with subtle ♂/♀ symbol)
     const detailG = svgEl("g", { class: "node-detail-group" });
     const textX = 12;
-    const wrapped = wrapCardNameFull(p.display_name, 28);
+    const sexMeta = getSexMeta(p.sex);
+    const wrapped = wrapCardNameFull(p.display_name, sexMeta.sym ? 26 : 28);
     const nameCls = wrapped.size === "xs" ? "node-name-xs" : (wrapped.size === "sm" ? "node-name-sm" : "node-name");
     const dateLines = splitCardDatesNoTruncate(p.date_summary);
 
     if (wrapped.lines.length === 1 && dateLines.length <= 1) {
-      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 24 }, wrapped.lines[0]));
+      appendCardNameLine(detailG, nameCls, textX, 24, wrapped.lines[0], sexMeta);
       if (dateLines[0]) detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 42 }, dateLines[0]));
     } else if (wrapped.lines.length === 1 && dateLines.length > 1) {
-      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 19 }, wrapped.lines[0]));
+      appendCardNameLine(detailG, nameCls, textX, 19, wrapped.lines[0], sexMeta);
       detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 35 }, dateLines[0]));
       detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 48 }, dateLines[1]));
     } else if (wrapped.lines.length > 1 && dateLines.length <= 1) {
-      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 18 }, wrapped.lines[0]));
+      appendCardNameLine(detailG, nameCls, textX, 18, wrapped.lines[0], sexMeta);
       detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 31 }, wrapped.lines[1]));
       if (dateLines[0]) detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 48 }, dateLines[0]));
     } else {
-      detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 16 }, wrapped.lines[0]));
+      appendCardNameLine(detailG, nameCls, textX, 16, wrapped.lines[0], sexMeta);
       detailG.appendChild(svgEl("text", { class: nameCls, x: textX, y: 28 }, wrapped.lines[1]));
       detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 43 }, dateLines[0]));
       detailG.appendChild(svgEl("text", { class: "node-dates", x: textX, y: 55 }, dateLines[1]));
@@ -3729,11 +3783,12 @@ function renderListView() {
 
       const nameEl = document.createElement("span");
       nameEl.className = "tree-name";
-      nameEl.innerHTML = (pid === "reinhard_springorum_1593" ? `<span class="tree-anchor-star">★ </span>` : "") + escapeHtml(p.display_name);
+      nameEl.innerHTML = (pid === "reinhard_springorum_1593" ? `<span class="tree-anchor-star">★ </span>` : "") + sexBadgeHtml(p.sex) + escapeHtml(p.display_name);
       row.appendChild(nameEl);
 
       const datesEl = document.createElement("span");
       datesEl.className = "tree-dates";
+      datesEl.title = "* geboren · ~ gedoopt · † overleden · □ begraven";
       datesEl.textContent = p.date_summary;
       row.appendChild(datesEl);
 
@@ -3760,7 +3815,8 @@ function renderListView() {
         if (!sp) return;
         const chip = document.createElement("button");
         chip.className = "tree-spouse-chip";
-        chip.textContent = `∞ ${sp.display_name}`;
+        chip.title = "∞ Huwelijk / partner";
+        chip.innerHTML = `∞ ${sexBadgeHtml(sp.sex)}${escapeHtml(sp.display_name)}`;
         chip.addEventListener("click", ev => {
           ev.stopPropagation();
           selectPerson(sid, false);
@@ -4014,8 +4070,8 @@ function buildFamilyTabHtml(p) {
       <button class="fam-card" style="border-left-color:${col};" data-jump="${escapeHtml(parObj.id)}">
         <div class="fam-info">
           <div class="fam-role">${roleLbl}</div>
-          <div class="fam-name">${escapeHtml(parObj.display_name)}</div>
-          <div class="fam-sub">${escapeHtml(parObj.date_summary)}</div>
+          <div class="fam-name">${sexBadgeHtml(parObj.sex)}${escapeHtml(parObj.display_name)}</div>
+          <div class="fam-sub" title="* geboren · ~ gedoopt · † overleden · □ begraven">${escapeHtml(parObj.date_summary)}</div>
         </div>
         ${statusBadge(par.status, true)}
       </button>
@@ -4050,8 +4106,8 @@ function buildFamilyTabHtml(p) {
       <button class="fam-card" style="border-left-color:${col};" data-jump="${escapeHtml(spObj.id)}">
         <div class="fam-info">
           <div class="fam-role">${escapeHtml(spObj.spouse_role_label || "Partner")}</div>
-          <div class="fam-name">${escapeHtml(spObj.display_name)}</div>
-          ${marInfo ? `<div class="fam-sub">${escapeHtml(marInfo)}</div>` : ""}
+          <div class="fam-name">${sexBadgeHtml(spObj.sex)}${escapeHtml(spObj.display_name)}</div>
+          ${marInfo ? `<div class="fam-sub" title="∞ huwelijk · * geboren · ~ gedoopt · † overleden · □ begraven">${escapeHtml(marInfo)}</div>` : ""}
         </div>
         ${statusBadge(sp.status, true)}
       </button>
@@ -4069,8 +4125,8 @@ function buildFamilyTabHtml(p) {
     return `
       <button class="fam-card" style="border-left-color:${col};" data-jump="${escapeHtml(ch.id)}">
         <div class="fam-info">
-          <div class="fam-name">${escapeHtml(ch.display_name)}</div>
-          <div class="fam-sub">${escapeHtml(ch.date_summary)}</div>
+          <div class="fam-name">${sexBadgeHtml(ch.sex)}${escapeHtml(ch.display_name)}</div>
+          <div class="fam-sub" title="* geboren · ~ gedoopt · † overleden · □ begraven">${escapeHtml(ch.date_summary)}</div>
         </div>
         ${statusBadge(e.status, true)}
       </button>
@@ -4108,7 +4164,7 @@ function renderPersonSidebar(pid) {
 
   const isl = DATA.islands.find(i => i.id === p.island);
 
-  document.getElementById("sidebar-title").textContent = p.full_name || p.display_name;
+  document.getElementById("sidebar-title").innerHTML = `${sexBadgeHtml(p.sex)}${escapeHtml(p.full_name || p.display_name)}`;
   document.getElementById("sidebar-subtitle").textContent = p.id;
 
   const metaRow = document.getElementById("sidebar-meta-row");
@@ -4187,9 +4243,9 @@ function renderEdgeSidebar(edgeId) {
   body.innerHTML = `
     <div class="sb-section">
       <div class="sb-section-label">Verbonden personen</div>
-      ${p1 ? `<button class="fam-card" style="border-left-color:${statusBorderColor(p1.evidence_status)};" data-jump="${escapeHtml(p1.id)}"><div class="fam-info"><div class="fam-name">${escapeHtml(p1.display_name)}</div><div class="fam-sub">${escapeHtml(p1.date_summary)}</div></div></button>` : ""}
-      ${coParent ? `<button class="fam-card" style="border-left-color:${statusBorderColor(coParent.evidence_status)};" data-jump="${escapeHtml(coParent.id)}"><div class="fam-info"><div class="fam-role">Partner</div><div class="fam-name">${escapeHtml(coParent.display_name)}</div><div class="fam-sub">${escapeHtml(coParent.date_summary)}</div></div></button>` : ""}
-      ${p2 ? `<button class="fam-card" style="border-left-color:${statusBorderColor(p2.evidence_status)};" data-jump="${escapeHtml(p2.id)}"><div class="fam-info"><div class="fam-name">${escapeHtml(p2.display_name)}</div><div class="fam-sub">${escapeHtml(p2.date_summary)}</div></div></button>` : ""}
+      ${p1 ? `<button class="fam-card" style="border-left-color:${statusBorderColor(p1.evidence_status)};" data-jump="${escapeHtml(p1.id)}"><div class="fam-info"><div class="fam-name">${sexBadgeHtml(p1.sex)}${escapeHtml(p1.display_name)}</div><div class="fam-sub">${escapeHtml(p1.date_summary)}</div></div></button>` : ""}
+      ${coParent ? `<button class="fam-card" style="border-left-color:${statusBorderColor(coParent.evidence_status)};" data-jump="${escapeHtml(coParent.id)}"><div class="fam-info"><div class="fam-role">Partner</div><div class="fam-name">${sexBadgeHtml(coParent.sex)}${escapeHtml(coParent.display_name)}</div><div class="fam-sub">${escapeHtml(coParent.date_summary)}</div></div></button>` : ""}
+      ${p2 ? `<button class="fam-card" style="border-left-color:${statusBorderColor(p2.evidence_status)};" data-jump="${escapeHtml(p2.id)}"><div class="fam-info"><div class="fam-name">${sexBadgeHtml(p2.sex)}${escapeHtml(p2.display_name)}</div><div class="fam-sub">${escapeHtml(p2.date_summary)}</div></div></button>` : ""}
     </div>
 
     ${e.claim_id ? `
