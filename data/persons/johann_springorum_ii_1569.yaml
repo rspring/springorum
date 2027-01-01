@@ -12,8 +12,8 @@ estimated_generation:
   value: -1
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Minderjarig in 1565; stadsecretaris & gerechtsschrijver Bochum 1569–1607. Volgens NAP 1965 vader van zowel
-    Sibert als Reinhard (-1).
+  basis: Minderjarig in 1565; stadsecretaris & gerechtsschrijver Bochum 1569–1607. Volgens NAP 1965 vader van
+    zowel Sibert als Reinhard (-1).
 active_period:
   first_mention: '1565-03-20'
   last_mention: '1607'
@@ -48,9 +48,11 @@ spouses:
     location: Nr. 257, PDF 75
   - source_id: gedcom_springorum_2026
     location: FAM @F0386@
+  - source_id: hoefken_1932_vol1
+    location: PDF 23–25 / pp. 10–12 ('Merrie' 14 jan. 1568; 'Maria Beckmann' 27 feb. 1573)
 sources:
 - source_id: hoefken_1932_vol1
-  location: PDF 26–32 / pp. 13–19
+  location: PDF 8 / p. 3 en PDF 23–32 / pp. 10–19 (Naderhof 1565/1573, stadsecretaris 1569–1607)
 - source_id: darpe_3b_urkunden
   location: Nrs. 244, 247, 257, 259, 261, 271, 277
 notes: Op springorum.nl staat foutief Anna von Eickel als moeder; zijn moeder was Margarete.

@@ -2,7 +2,8 @@ id: maria_beckmann_1535
 names:
   given: Maria
   surname: Beckmann
-  variants: []
+  variants:
+  - Merrie
 sex: female
 branch: bochum_early
 generation: null
@@ -10,10 +11,11 @@ estimated_generation:
   value: -1
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Aangetrouwde partner van Johann Springorum (generatie -1 t.o.v. Reinhard = 0); geen bloedverwant van Reinhard.
+  basis: Aangetrouwde partner van Johann Springorum (generatie -1 t.o.v. Reinhard = 0); geen bloedverwant van
+    Reinhard.
 active_period:
   first_mention: '1535'
-  last_mention: '1535'
+  last_mention: '1573-02-27'
 vital_events:
   birth: evt_birth_maria_beckmann_1535
   baptism: null
@@ -27,8 +29,13 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0386@
+  - source_id: hoefken_1932_vol1
+    location: PDF 23–25 / pp. 10–12 (pasgetrouwd vóór 14 jan. 1568; verkoopakte 27 feb. 1573)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0945@
-notes: Overgenomen uit GEDCOM (@I0945@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_1932_vol1
+  location: PDF 23–25 / pp. 10–12 ('Merrie' 14 jan. 1568; 'Maria Beckmann' verkoopakte Naderhof 27 feb. 1573)
+notes: Echtgenote van stadsecretaris Johann Springorum II; als 'Merrie' pasgetrouwd vermeld op 14 jan. 1568 (Bürgerbuch
+  pp. 277–278) en als 'Maria Beckmann' in de verkoopakte van de Naderhof op 27 feb. 1573 (Höfken I PDF 23–25 /
+  pp. 10–12). Geboortejaar ca. 1535 stamt uitsluitend uit GEDCOM (@I0945@).

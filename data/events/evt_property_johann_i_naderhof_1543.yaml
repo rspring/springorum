@@ -1,0 +1,18 @@
+id: evt_property_johann_i_naderhof_1543
+event_type: property
+person_ids:
+- johann_springorum_i_1534
+date:
+  value: '1543-06-26'
+  precision: exact
+  date_end: null
+  raw_text: 26. Juni 1543 (Johan Sprenger, ingesessenen burger der statt Boichem)
+place: Bochum / Hundhamme
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 22 / p. 9 (citeert StA Wanne-Eickel / Symann Nr. 49 & StA Düsseldorf A.IV.13 pp. 92–93)
+- source_id: symann_1925_wanne
+  location: Nr. 49, PDF 34
+notes: Hertog Wilhelm van Kleve verpandt aan 'Johan Sprenger' (Johann Springorum I) jaarlijkse inkomsten uit de
+  Naderhof in Hundhamme voor een oorlogslening van 50 goudgulden tijdens de Bourgondische oorlog.

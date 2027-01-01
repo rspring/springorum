@@ -2,7 +2,8 @@ id: karden_1395
 names:
   given: Karden
   surname: onbekend
-  variants: []
+  variants:
+  - Karde
 sex: female
 branch: bochum_early
 generation: null
@@ -14,7 +15,7 @@ estimated_generation:
     Reinhard.
 active_period:
   first_mention: '1395'
-  last_mention: '1395'
+  last_mention: '1441-02-14'
 vital_events:
   birth: evt_birth_karden_1395
   baptism: null
@@ -28,8 +29,14 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0389@
+  - source_id: hoefken_1932_vol1
+    location: PDF 19 / p. 6 (oorkonde 14 feb. 1441)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0935@
+- source_id: hoefken_1932_vol1
+  location: 'PDF 19 / p. 6 (oorkonde 14 feb. 1441, Darpe UB Nr. 59: ''seine Frau Karde'')'
 notes: Overgenomen uit GEDCOM (@I0935@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+  Primaire verificatie nog vereist. Höfken I (PDF 19 / p. 6) noemt haar 'Karde' (oorkonde 14 feb. 1441); 'Karden
+  von Bockum' in dezelfde akte is de koper/schuldeiser, niet haar meisjesnaam (zie research/notes/hoefken_vol1_audit.md).
+  Geboortejaar ca. 1395 stamt uitsluitend uit GEDCOM.

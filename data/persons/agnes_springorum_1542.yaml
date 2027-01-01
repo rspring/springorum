@@ -26,15 +26,24 @@ parents:
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0994@ / FAMC @F0410@
+  - source_id: hoefken_1932_vol1
+    location: 'PDF 23–24 / pp. 10–11 (Bürgerbuch 14 jan. 1568: ''wilner Johans Springorum und Margrete, Eluden
+      ... eliche Kinder'')'
 - person_id: margarete_wife_of_johann_i
   role: mother
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0994@ / FAMC @F0410@
+  - source_id: hoefken_1932_vol1
+    location: 'PDF 23–24 / pp. 10–11 (Bürgerbuch 14 jan. 1568: ''wilner Johans Springorum und Margrete, Eluden
+      ... eliche Kinder'')'
 spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0994@
-notes: Overgenomen uit GEDCOM (@I0994@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_1932_vol1
+  location: PDF 23–25 / pp. 10–12 (volmacht 14 jan. 1568, testament Keulen 6 sept. 1568, Springorum-Spende)
+notes: Dochter van Johann Springorum I en Margarete (Bürgerbuch 14 jan. 1568, Höfken I PDF 23–25 / pp. 10–12).
+  Overleed in 1568 te Keulen aan de pest; maakte aldaar op 6 sept. 1568 haar testament (stichting 'Springorum-Spende',
+  Darpe UB Nr. 235). Geboortejaar 1542 stamt uitsluitend uit GEDCOM (@I0994@).

@@ -13,8 +13,8 @@ estimated_generation:
   value: -4
   margin: 1
   reference: reinhard_springorum_1593
-  basis: Genoemd als kind in 1441; burgemeester Bochum 1476; laatste zekere akte 1478. Keten naar Reinhard
-    niet bewezen.
+  basis: Genoemd als kind in 1441; burgemeester Bochum 1476; laatste zekere akte 1478. Keten naar Reinhard niet
+    bewezen.
 active_period:
   first_mention: '1441-02-14'
   last_mention: '1478-10-26'
@@ -33,6 +33,16 @@ parents:
     location: Nr. 59, PDF 53 / p. 48*
   - source_id: hoefken_1932_vol1
     location: PDF 19–20 / pp. 6–7
+- person_id: karden_1395
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: 'PDF 19 / p. 6 (oorkonde 14 feb. 1441: ''Dietrich Springorum und seine Frau Karde mit Genehmigung
+      ihrer Kinder Bate und Johann'')'
+  - source_id: darpe_3a_urkunden
+    location: Nr. 59, PDF 53 / p. 48*
 spouses: []
 sources:
 - source_id: darpe_1_bochum
@@ -41,4 +51,7 @@ sources:
   location: Nrs. 59, 113, 114, 115
 - source_id: symann_1925_wanne
   location: Nr. 16, PDF 18
+- source_id: hoefken_1932_vol1
+  location: PDF 8 / p. 3 (zegel 26 okt. 1478) en PDF 19–20 / pp. 6–7 (kind 1441, getuige 1473/1475/1478, burgemeester
+    1476)
 notes: Burgemeester van Bochum (1476); oudste bewaarde zegel 26 okt. 1478.

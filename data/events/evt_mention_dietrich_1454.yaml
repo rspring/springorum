@@ -11,8 +11,8 @@ place: Bochum
 status: secondary_only
 sources:
 - source_id: hoefken_1932_vol1
-  location: PDF 16 / p. 3 en PDF 19 / p. 6 (drukfout 31 aug. op p. 6)
+  location: PDF 8 / p. 3 (correct '31. März 1454') en PDF 19 / p. 6 (drukfout '31. August 1454')
 - source_id: springorum_nl_website
   location: /events/1454_inheritance_dispute_notice/
-notes: Afrekening verkoop 2 gepande paarden; heeft geen eigen zegel. 31 aug. op p. 6 van Höfken I is een
-  aantoonbare drukfout voor Laetare = 31 maart 1454.
+notes: Afrekening verkoop 2 gepande paarden; heeft geen eigen zegel. 31 aug. op p. 6 van Höfken I is een aantoonbare
+  drukfout voor Laetare = 31 maart 1454.

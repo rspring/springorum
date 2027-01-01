@@ -1,0 +1,16 @@
+id: evt_office_johann_i_1548_1549
+event_type: office
+person_ids:
+- johann_springorum_i_1534
+date:
+  value: '1548'
+  precision: between
+  date_end: '1549'
+  raw_text: 1548 Stadtverordneter (Acht von der Gemeinheit); 1549 Armenprovisor
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 23 / p. 10 (citeert Bochumer Heimatbuch Bd. 2 p. 34 & Armenprovisorei-Rechnungen)
+notes: Johann Springorum I was in 1548 lid van de Acht von der Gemeinheit (stadsverordende; getuige 6 juni 1548)
+  en in 1549 Armenprovisor met toezicht op het stedelijk gasthuis aan de Gerberstraße.

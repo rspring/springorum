@@ -7,9 +7,12 @@ date:
   precision: year
   date_end: null
   raw_text: '1568'
-place: null
+place: Keulen
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0994@ (DEAT)
-notes: Overgenomen uit GEDCOM (INDI @I0994@); primaire bronverificatie volgt.
+- source_id: hoefken_1932_vol1
+  location: PDF 25 / p. 12 (pest te Keulen, na testament 6 sept. 1568)
+notes: Volgens Höfken I (PDF 25 / p. 12) in de zomer/herfst van 1568 te Keulen door de pest getroffen; legde op
+  6 sept. 1568 haar testament neer (Darpe UB Nr. 235). Ook in GEDCOM (@I0994@).

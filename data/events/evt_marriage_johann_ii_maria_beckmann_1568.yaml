@@ -1,0 +1,19 @@
+id: evt_marriage_johann_ii_maria_beckmann_1568
+event_type: marriage
+person_ids:
+- johann_springorum_ii_1569
+- maria_beckmann_1535
+date:
+  value: '1568-01-14'
+  precision: before
+  date_end: null
+  raw_text: vóór 14 jan. 1568 ('Johann ir aldester Broder und Merrie syn itzig egelichen Huisfru ... ires itz
+    angefangenen Ehstandes')
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 23–25 / pp. 10–12 (Bürgerbuch pp. 277–278, 14 jan. 1568; volle naam Maria Beckmann in verkoopakte
+    27 feb. 1573)
+notes: In de akte van 14 jan. 1568 worden Johann II en 'Merrie' (Maria Beckmann) vermeld als pasgetrouwd ('ires
+  itz angefangenen Ehstandes').

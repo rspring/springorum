@@ -1,0 +1,19 @@
+id: evt_property_johann_ii_naderhof_1565
+event_type: property
+person_ids:
+- johann_springorum_ii_1569
+date:
+  value: '1565-03-20'
+  precision: exact
+  date_end: null
+  raw_text: 20. März 1565 (Lehnsreversal, Naderhof in Bochum-Hamm)
+place: Werden / Bochum-Hamm
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 8 / p. 3 en PDF 25 / p. 12 (citeert StA Düsseldorf Werden Urk. 1816 & Symann Nr. 85)
+- source_id: symann_1925_wanne
+  location: Nr. 85, PDF 52
+notes: Johann Springorum II laat zich als zoon van wijlen Johann I door abt Hermann van Werden belenen met de
+  Naderhof in Bochum-Hamm (nog zonder eigen zegel; bezegeld door oom en ambtsrichter Wessel von der Hembecke).
+  Op 27 feb. 1573 verkocht hij de hof met zijn echtgenote Maria Beckmann aan Melchior von Loe & Ida von der Recke.

@@ -1,0 +1,16 @@
+id: evt_property_dietrich_1456
+event_type: property
+person_ids:
+- dietrich_springorum_1441
+date:
+  value: '1456-02-16'
+  precision: exact
+  date_end: null
+  raw_text: 16. Februar 1456
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 19 / p. 6 (citeert StA Münster, Archiv Haus Rechen Urk. Nr. 23)
+notes: Dietrich Springorum leent 20 goudgulden aan medeburger Dietrich Splithoff en vrouw Tele tegen een jaarlijkse
+  korenrente van 2 malter (half rogge, half gerst).

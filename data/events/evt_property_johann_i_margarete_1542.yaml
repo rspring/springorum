@@ -1,0 +1,18 @@
+id: evt_property_johann_i_margarete_1542
+event_type: property
+person_ids:
+- johann_springorum_i_1534
+- margarete_wife_of_johann_i
+date:
+  value: '1542-06-09'
+  precision: exact
+  date_end: null
+  raw_text: 9. Juni 1542
+place: Brackel (Dortmund)
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 21 / p. 8 (citeert StA Münster, Msc. VII 5731, Kopiar Brackeler Kommende fol. 23–25)
+notes: Johann Springkorum en echtgenote Margarete von der Heimbach verkopen samen met Degenhard Lappe × Anna von
+  der Heymbach en Ursula + broer Wessel von der Heymbach de erfgoederen Henninck, Kesser, Waterhof en Ackerdille
+  te Brackel aan de Duitse Orde-kommende Brackel.

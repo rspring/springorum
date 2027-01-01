@@ -2,7 +2,8 @@ id: baten_springorum_1439
 names:
   given: Baten
   surname: Springorum
-  variants: []
+  variants:
+  - Bate
 sex: male
 branch: bochum_early
 generation: null
@@ -13,7 +14,7 @@ estimated_generation:
   basis: Geschat op basis van ouder dietrich_springorum_1441 (gen. ~-5) in tak bochum_early.
 active_period:
   first_mention: '1439'
-  last_mention: '1439'
+  last_mention: '1441-02-14'
 vital_events:
   birth: evt_birth_baten_springorum_1439
   baptism: null
@@ -26,15 +27,23 @@ parents:
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0943@ / FAMC @F0389@
+  - source_id: hoefken_1932_vol1
+    location: PDF 19 / p. 6 (oorkonde 14 feb. 1441)
 - person_id: karden_1395
   role: mother
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0943@ / FAMC @F0389@
+  - source_id: hoefken_1932_vol1
+    location: PDF 19 / p. 6 (oorkonde 14 feb. 1441)
 spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0943@
+- source_id: hoefken_1932_vol1
+  location: 'PDF 19 / p. 6 (oorkonde 14 feb. 1441, Darpe UB Nr. 59: ''ihrer Kinder Bate und Johann'')'
 notes: Overgenomen uit GEDCOM (@I0943@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+  Primaire verificatie nog vereist. Höfken I (PDF 19 / p. 6) noemt 'Bate' (meisjesnaam Beata/Beatrix; GEDCOM-geslacht
+  'male' staat ter correctie op auditlijst RB-013 / hoefken_vol1_audit.md). Geb. ca. 1439 stamt uitsluitend uit
+  GEDCOM.

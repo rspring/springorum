@@ -3,6 +3,8 @@ event_type: property
 person_ids:
 - dietrich_springorum_1441
 - johann_springorum_der_aeltere_1476
+- karden_1395
+- baten_springorum_1439
 date:
   value: '1441-02-14'
   precision: circa
@@ -15,5 +17,5 @@ sources:
   location: Nr. 59, PDF 53 / p. 48*
 - source_id: hoefken_1932_vol1
   location: PDF 19 / p. 6
-notes: Dietrich Springorum en vrouw Karde verkopen erfrente met toestemming van hun kinderen Bate en Johann.
-  Darpe meldt rasuur vóór L in het jaartal van origineel Stadtarchiv Bochum Urk. 13.
+notes: Dietrich Springorum en vrouw Karde verkopen erfrente met toestemming van hun kinderen Bate en Johann. Darpe
+  meldt rasuur vóór L in het jaartal van origineel Stadtarchiv Bochum Urk. 13.
