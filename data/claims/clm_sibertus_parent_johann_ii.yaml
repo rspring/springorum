@@ -2,8 +2,8 @@ id: clm_sibertus_parent_johann_ii
 claim_type: parent_child
 subject_id: sibertus_springorum_bochum
 related_id: johann_springorum_ii_1569
-statement: "Afstamming van stadssecretaris Sibertus Springorum (†1636): zoon van stadsschrijver Johann II (Brinkmann 1936 op basis van Stadtrechnung 1620, overgenomen in NAP 1965) vs. broer of zoon opengelaten in Höfken I (1932)."
-status: secondary_only
+statement: "Werkhypothese: stadssecretaris Sibertus Springorum (†1636) is een zoon van stadsschrijver Johann II volgens Brinkmann 1936 fn. 174 en NAP 1965; Höfken I (1932, p. 19) houdt echter zowel 'broer' als 'zoon' open. Definitief bewijs wacht op de Bochumse Stadtrechnung 1620."
+status: hypothesis
 backlog_ref: RB-001
 positions:
 - label: Brinkmann 1936 & NAP 1965

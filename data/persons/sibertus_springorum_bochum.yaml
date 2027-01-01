@@ -27,13 +27,15 @@ vital_events:
 parents:
 - person_id: johann_springorum_ii_1569
   role: father
-  status: secondary_only
+  status: hypothesis
   claim_id: clm_sibertus_parent_johann_ii
   sources:
   - source_id: brinkmann_1936_bochum
     location: "PDF 48 / gedrukt p. 39 (fn. 174: Stadtrechnung von 1620)"
   - source_id: nap_1965_hoefken
     location: PDF 20–21 / getypte p. 16 (fn. 28) en PDF 23 / p. 18
+  - source_id: hoefken_1932_vol1
+    location: "PDF 32 / gedrukt p. 19 ('ob Bruder oder Sohn des Amtsvorgängers Johann Springorum muss dahingestellt bleiben')"
 spouses: []
 sources:
 - source_id: hoefken_1932_vol1
@@ -46,4 +48,18 @@ sources:
   location: PDF 48–49 / gedrukt pp. 39–40 (pest 1636, fn. 180)
 - source_id: nap_1965_hoefken
   location: PDF 20–23 / getypte pp. 16–18
-notes: "Strikt te onderscheiden van Sibert I (minderjarige broer van Johann II in 1568, aan wie Höfken I p. 19 / PDF 32 ook de pachten van 1604/1606 koppelt) en Sibertus burger van Iserlohn (1615). Höfken I (pp. 19–20 / PDF 32–33) laat voor stadssecretaris Sibert uitdrukkelijk open 'ob Bruder oder Sohn des Amtsvorgängers Johann Springorum', vermeldt hem als Secretarius (26 feb. 1626), voogd over het kind van wijlen lutherse predikant Melchior Ebbinghaus (11 jan. 1628 — aanwijzing voor overgang tot de lutherse leer), Gerichtsschreiber (1631) en † 1636 (ambten daarna gesplitst tussen Röttger Sölling en Hans Wirich Schmedden). Relatie tot Reinhard (vader-zoon, broer/halfbroer of onbewezen) is een hypothese (clm_sibertus_reinhard_relation; zie research/notes/RB-001_sibertus_reinhard.md). Er is geen bewezen of secondary_only ouder-kindrelatie."
+notes: >-
+  De ouderlink naar Johann II is een hypothese volgens de zoon-lezing van Brinkmann 1936
+  (PDF 48 / p. 39, fn. 174) en NAP 1965 (PDF 20–21 / p. 16 en PDF 23 / p. 18). Höfken I
+  (1932, PDF 32 / p. 19) houdt zowel 'broer' als 'zoon' open; definitief bewijs wacht op de
+  Bochumse Stadtrechnung 1620. Sibertus wordt daarom niet als vaste broer van Sibert I onder
+  Johann I & Margarete gekoppeld. Sibert I is volgens de zoon-lezing vermoedelijk de oom van
+  Sibertus; Sibertus is dus vermoedelijk zijn neef (hypothetisch). Sibert I was de
+  minderjarige broer van Johann II in 1568; Höfken I koppelt ook de pachten van 1604/1606
+  aan hem (PDF 32 / p. 19). Sibertus burger van Iserlohn (1615) blijft afzonderlijk. Höfken I
+  (pp. 19–20 / PDF 32–33) vermeldt hem als Secretarius (26 feb. 1626), voogd over het kind van
+  wijlen lutherse predikant Melchior Ebbinghaus (11 jan. 1628 — aanwijzing voor overgang tot
+  de lutherse leer), Gerichtsschrijver (1631) en †1636 (ambten daarna gesplitst tussen Röttger
+  Sölling en Hans Wirich Schmedden). Relatie tot Reinhard (vader-zoon, broer/halfbroer of
+  onbewezen) is eveneens een hypothese (clm_sibertus_reinhard_relation; zie
+  research/notes/RB-001_sibertus_reinhard.md). Er is geen bewezen ouder-kindrelatie.
