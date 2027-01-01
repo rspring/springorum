@@ -1,0 +1,19 @@
+id: evt_office_sibertus_bochum_1626_1631
+event_type: office
+person_ids:
+- sibertus_springorum_bochum
+date:
+  value: '1626-02-26'
+  precision: between
+  date_end: '1631'
+  raw_text: 26. Februar 1626 Secretarius der Stadt; 1631 Gerichtsschreiber des Stadtgerichts
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 32 / p. 19 (citeert StA Bochum Akt. 15,2 & Bürgerbuch Bl. 25 R)
+- source_id: darpe_2b_bochum
+  location: PDF 78 / p. 299 (B.-B. Fol. 25)
+notes: Sibertus Springorum wordt op 26 feb. 1626 als Secretarius der Stadt genoemd in een stedelijke schuldbekentenis
+  voor rentmeester Buschdreiss en in 1631 door schout Dietrich Elberts aangesteld tot Gerichtsschreiber van het
+  stadsgericht. Na zijn dood in 1636 werden beide ambten gesplitst (Röttger Sölling resp. Hans Wirich Schmedden).

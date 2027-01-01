@@ -1,0 +1,19 @@
+id: evt_mention_sibertus_guardian_1628
+event_type: mention
+person_ids:
+- sibertus_springorum_bochum
+date:
+  value: '1628-01-11'
+  precision: exact
+  date_end: null
+  raw_text: 11. Januar 1628
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 32–33 / pp. 19–20 (citeert Darpe pp. 230, 238, 267)
+- source_id: darpe_2b_bochum
+  location: PDF 9 / p. 230
+notes: Op 11 jan. 1628 worden Sibertus Springorum en de evangelische burger Johann Northaus door de magistraat van
+  Bochum benoemd tot voogden over het minderjarige kind van wijlen lutherse predikant Melchior Ebbinghaus (†1627).
+  Volgens Höfken I (p. 20 / PDF 33) bewijst dit dat stadssecretaris Sibertus tot het lutherse geloof was overgegaan.

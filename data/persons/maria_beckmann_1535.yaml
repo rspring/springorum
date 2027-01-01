@@ -4,6 +4,7 @@ names:
   surname: Beckmann
   variants:
   - Merrie
+  - Mery Sprynorunhs
 sex: female
 branch: bochum_early
 generation: null
@@ -15,7 +16,7 @@ estimated_generation:
     Reinhard.
 active_period:
   first_mention: '1535'
-  last_mention: '1573-02-27'
+  last_mention: '1586-03-05'
 vital_events:
   birth: evt_birth_maria_beckmann_1535
   baptism: null
@@ -30,12 +31,19 @@ spouses:
   - source_id: gedcom_springorum_2026
     location: FAM @F0386@
   - source_id: hoefken_1932_vol1
-    location: PDF 23–25 / pp. 10–12 (pasgetrouwd vóór 14 jan. 1568; verkoopakte 27 feb. 1573)
+    location: PDF 23–28 / pp. 10–15 (pasgetrouwd vóór 14 jan. 1568; verkoopakte 27 feb. 1573; rentebrief 5 mrt. 1586)
+  - source_id: darpe_3b_urkunden
+    location: Nr. 257, PDF 75 (5 mrt. 1586)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0945@
 - source_id: hoefken_1932_vol1
-  location: PDF 23–25 / pp. 10–12 ('Merrie' 14 jan. 1568; 'Maria Beckmann' verkoopakte Naderhof 27 feb. 1573)
-notes: Echtgenote van stadsecretaris Johann Springorum II; als 'Merrie' pasgetrouwd vermeld op 14 jan. 1568 (Bürgerbuch
-  pp. 277–278) en als 'Maria Beckmann' in de verkoopakte van de Naderhof op 27 feb. 1573 (Höfken I PDF 23–25 /
-  pp. 10–12). Geboortejaar ca. 1535 stamt uitsluitend uit GEDCOM (@I0945@).
+  location: PDF 23–28 / pp. 10–15 ('Merrie' 14 jan. 1568; 'Maria Beckmann' 27 feb. 1573; zuster Dietrich Beckmann; handtekening 'Mery Sprynorunhs' 5 mrt. 1586)
+- source_id: darpe_3b_urkunden
+  location: Nr. 257, PDF 75
+notes: Echtgenote van stadsecretaris Johann Springorum II en zuster van de Bochumse Amtsgerichtsschreiber en keizerlijk
+  notaris Dietrich Beckmann (geb. 1534 te Herne; RKG-akten D 192, StA Münster). Als 'Merrie' pasgetrouwd vermeld op
+  14 jan. 1568 (Bürgerbuch pp. 277–278), als 'Maria Beckmann' in de verkoopakte van de Naderhof op 27 feb. 1573, met
+  Johann te gast bij de bruiloft/Morgensprache van Katharina von Sodingen × Johann Nolle te Dortmund op 13 dec. 1573,
+  en mede-ondertekenaar als 'Mery Sprynorunhs' op de rentebrief van 5 mrt. 1586 (Darpe UB Nr. 257; Höfken I PDF 23–28 /
+  pp. 10–15). Geboortejaar ca. 1535 stamt uitsluitend uit GEDCOM (@I0945@).

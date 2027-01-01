@@ -24,7 +24,7 @@ vital_events:
   burial: null
 parents: []
 spouses:
-- name: Karde (Karden van Beckum)
+- name: Karde
   person_id: karden_1395
   status: secondary_only
   sources:
@@ -32,9 +32,13 @@ spouses:
     location: Nr. 59, PDF 53 / p. 48*
   - source_id: gedcom_springorum_2026
     location: FAM @F0389@
+  - source_id: hoefken_1932_vol1
+    location: 'PDF 19 / p. 6 (oorkonde 14 feb. 1441, Darpe UB Nr. 59: ''seine Frau Karde'')'
 sources:
 - source_id: darpe_3a_urkunden
   location: Nrs. 59, 90, 94
 - source_id: hoefken_1932_vol1
   location: PDF 19–20 / pp. 6–7
-notes: 'Geboortejaar c. 1395 op website is een schatting zonder bron. Kinderen: Bate (meisjesnaam) en Johann.'
+notes: 'Geboortejaar c. 1395 op website is een schatting zonder bron. Kinderen: Bate (meisjesnaam) en Johann. Echtgenote
+  heette ''Karde'' (oorkonde 14 feb. 1441, Darpe UB Nr. 59 / Höfken I p. 6, PDF 19); ''Karden von Bockum'' in dezelfde
+  oorkonde was de koper/schuldeiser van de erfrente, niet haar meisjesnaam.'

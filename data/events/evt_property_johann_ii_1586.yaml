@@ -1,0 +1,21 @@
+id: evt_property_johann_ii_1586
+event_type: property
+person_ids:
+- johann_springorum_ii_1569
+- maria_beckmann_1535
+date:
+  value: '1586-03-05'
+  precision: exact
+  date_end: null
+  raw_text: 5. März 1586
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: PDF 26 / p. 13 (citeert originele oorkonde kath. Pfarrarchiv Bochum, Darpe UB Nr. 257)
+- source_id: darpe_3b_urkunden
+  location: Nr. 257, PDF 75
+notes: Echtelieden Johann Springorum II en Maria Beckmann (eigenhandige handtekeningen 'Johan Springhorum' en 'Mery
+  Sprynorunhs', zonder zegel) lenen 170 daler van de kerkraden van de Propsteikirche tegen 10 daler jaarrente, met
+  verpanding van 9 Scheffelsaat akkerland 'in dem Daale' (onderste Mühlenstraße) en weiden 'zwischen den Becken'
+  (Griesenbruch).
