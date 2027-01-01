@@ -38,7 +38,13 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0277@
-notes: 'Overgenomen uit GEDCOM (@I0277@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist. CHRONOLOGISCHE TEGENSTRIJDIGHEID IN GEDCOM: INDI @I0277@ geeft overlijden 23-03-1820
-  te Dahlhausen/Schwelm, maar in FAM @F0175@ staan nog kinderen uit 1822 en 1827. Sterfdatum is daarom losgekoppeld
-  van vital_events.death en gemarkeerd als conflict tot primaire controle in kerkboek Schwelm.'
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 64 / gedrukt p. 58 (Anhang I, nr. VI: Peter Kaspar, geb. 1782, † 21 mrt. 1853; 1e vrouw Maria Katharina Christine Hagemann † 23 mrt. 1828; 2e huw. 1829 Anna Katharina Voormann)'
+notes: 'Overgenomen uit GEDCOM (@I0277@). CHRONOLOGISCHE TEGENSTRIJDIGHEID IN GEDCOM: INDI @I0277@ geeft overlijden
+  23-03-1820 te Dahlhausen/Schwelm, maar in FAM @F0175@ staan nog kinderen uit 1822 en 1827. VERKLARING UIT HÖFKEN II
+  (PDF 64 / gedrukt p. 58): Peter Kaspar Springorum huwde (1) op de 11e zondag na Trinitatis 1806 Maria Katharina
+  Christine Hagemann uit Niederdahlhausen — die op 23 maart 1828 overleed (23-03-1820 in GEDCOM is vermoedelijk een
+  verschrijving/verwisseling van haar sterfdatum!) — en (2) in 1829 Anna Katharina Voormann; zelf overleed hij op
+  21 maart 1853 met achterlating van 4 meerderjarige kinderen uit het 1e huwelijk (o.a. Caspar Wilhelm 5.3.1817,
+  Johann Caspar Friedrich 9.10.1822, Friedrich Karl 5.12.1827). Conflict-event blijft voorlopig staan tot formele
+  beslissing / primaire controle in kerkboek Schwelm.'

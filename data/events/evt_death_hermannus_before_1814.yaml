@@ -1,0 +1,17 @@
+id: evt_death_hermannus_before_1814
+event_type: death
+person_ids:
+- hermannus_springorum_1743
+date:
+  value: '1814-11-07'
+  precision: before
+  date_end: null
+  raw_text: vor 7.11.1814 ("Hermann war schon vor seinem Sohn [gest. 7.11.1814] gestorben")
+place: Gemarke, Barmen, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 67 / gedrukt p. 61 (Anhang II — Die Nachkommen des Henrichenburger Zweiges)
+notes: 'Terminus ante quem overgenomen uit Höfken II (PDF 67 / gedrukt p. 61): Hermann Springorum, Fassbinder te Gemarke,
+  was reeds overleden vóór de dood van zijn zoon Josef Hermann (7 nov. 1814); zijn 2e weduwe Maria Catharina Scherer
+  hertrouwde daarna kleermaker Caspar Paffenhoff. Primaire akteverificatie nog vereist.'

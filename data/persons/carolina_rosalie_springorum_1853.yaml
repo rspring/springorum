@@ -32,5 +32,11 @@ spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0244@
-notes: Overgenomen uit GEDCOM (@I0244@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 57–58 / gedrukt pp. 51–52 (niet vermeld bij kinderen van Karl Hermann Wilhelm 1824 noch bij Wilhelm August Hermann 1830)
+notes: 'Overgenomen uit GEDCOM (@I0244@, FAMC @F0158@). RB-005 opmerking: het gekoppelde ouderpaar Wilhelm August Hermann
+  Springorum (1830–1909) × Amalie Friedrike Schuberknecht (@I0242@) is volgens Höfken II (PDF 57–58 / pp. 51–52) een
+  GEDCOM-verwisseling met broer Karl Hermann Wilhelm Springorum (1824–1895) × Amalie Philippine Schuberg (1826–1904,
+  ∞ 27 mei 1851). Carolina Rosalie (geb. 9 apr. 1853) wordt niet genoemd door Höfken II; primaire verificatie in de
+  burgerlijke stand/kerkboeken van Düsseldorf/Herdecke is nodig om vast te stellen of zij een jong overleden dochter
+  van Karl Hermann Wilhelm (1824–1895) was of een GEDCOM-artefact.'

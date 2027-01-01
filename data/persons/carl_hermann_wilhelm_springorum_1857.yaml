@@ -2,7 +2,8 @@ id: carl_hermann_wilhelm_springorum_1857
 names:
   given: Carl Hermann Wilhelm
   surname: Springorum
-  variants: []
+  variants:
+  - Karl Christian Wilhelm Springorum
 sex: male
 branch: dortmund_kirchende
 generation: 7
@@ -16,18 +17,18 @@ vital_events:
   death: evt_death_carl_hermann_wilhelm_springorum_18_1911
   burial: null
 parents:
-- person_id: wilhelm_august_hermann_hermann_springorum_1830
+- person_id: carl_hermann_wilhelm_springorum_1824
   role: father
   status: secondary_only
   sources:
-  - source_id: gedcom_springorum_2026
-    location: INDI @I0245@ / FAMC @F0158@
-- person_id: amalie_friedrike_schuberknecht_1824
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 57 / gedrukt p. 51 (zoon van Karl Hermann Wilhelm 1824–1895; herstelt GEDCOM-verwisseling met oom Wilhelm August Hermann 1830–1909, zie RB-005)
+- person_id: amalie_philippine_schuberg_1826
   role: mother
   status: secondary_only
   sources:
-  - source_id: gedcom_springorum_2026
-    location: INDI @I0245@ / FAMC @F0158@
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 57 / gedrukt p. 51 (moeder Amalie Philippine Schuberg; herstelt GEDCOM-dubbeling Amalie Friedrike Schuberknecht, zie RB-005)
 spouses:
 - name: Maria Anna de Gier
   person_id: maria_anna_de_gier_1859
@@ -35,8 +36,16 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0248@
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 57 / gedrukt p. 51 (huw. 7 apr. 1884 met Maria de Gier uit Kaapstad)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0245@
-notes: Overgenomen uit GEDCOM (@I0245@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 57 / gedrukt p. 51 (als Karl Christian Wilhelm, geb. 16 mrt. 1857 Düsseldorf, 1875 naar Zuid-Afrika, koopman Ermelo, † 1911)
+notes: 'Overgenomen uit GEDCOM (@I0245@) als stamvater van de Zuid-Afrika-tak (Ermelo, Transvaal). RB-005 herstel (Höfken II,
+  PDF 57 / gedrukt p. 51, mede op opgave van oudere broer Karl Wilhelm Georg in Detmold): hij was (onder de naam Karl
+  Christian Wilhelm Springorum) de 2e zoon van Karl Hermann Wilhelm Springorum (1824–1895) en Amalie Philippine Schuberg
+  (1826–1904) — en dus NIET een zoon van diens jongere broer Wilhelm August Hermann (1830–1909) en de verbasterde
+  GEDCOM-dubbeling Amalie Friedrike Schuberknecht (@I0242@). Emigreerde in 1875 naar Zuid-Afrika, koopman te Ermelo
+  (Transvaal), 8 kinderen (2 zonen Wilhelm en Friedrich, 6 dochters). Primaire verificatie nog vereist.'

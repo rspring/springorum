@@ -13,4 +13,10 @@ status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0158@ (MARR)
-notes: Overgenomen uit GEDCOM (FAM @F0158@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 57–58 / gedrukt pp. 51–52 (contra-indicatie RB-005)
+notes: 'Overgenomen uit GEDCOM (FAM @F0158@). WAARSCHUWING RB-005: volgens Höfken II (PDF 57–58 / pp. 51–52) trouwde
+  Wilhelm August Hermann Springorum (1830–1909) pas op 24 apr. 1862 voor het eerst (Pauline Becker). Dit huwelijksjaar
+  1851 is vrijwel zeker een GEDCOM-dubbeling van het huwelijk op 27 mei 1851 van zijn oudere broer Karl Hermann Wilhelm
+  (1824–1895) met Amalie Philippine Schuberg (1826–1904). Primaire verificatie vereist alvorens FAM @F0158@ definitief
+  op te schonen.'

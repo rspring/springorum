@@ -38,5 +38,8 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0268@
-notes: Overgenomen uit GEDCOM (@I0268@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 63–64 / gedrukt pp. 57–58 (Anhang I, nr. II.3.B: Regierungsrat in Koblenz)'
+notes: 'Overgenomen uit GEDCOM (@I0268@). Volgens Höfken II (PDF 63–64 / gedrukt pp. 57–58) Regierungsrat in Koblenz;
+  zonen: Friedrich († 10 jan. 1889 op Java), Karl Ludwig Eduard (1858–1912, Bürgermeister St. Wendel) en Karl Gustav
+  (1862–1927, Regierungspräsident Kassel). Primaire verificatie nog vereist.'

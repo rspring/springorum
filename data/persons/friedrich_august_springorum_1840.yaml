@@ -52,6 +52,8 @@ spouses:
     location: FAM @F0403@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: hoefken_vol2_1700_1800
+    location: 'PDF 67 / gedrukt p. 61 (Anhang II: Laura Goldenberg, dochter fabrikant Theodor Goldenberg in Barmen)'
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0971@
@@ -59,5 +61,10 @@ sources:
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
 - source_id: hoefken_1932_vol1
   location: PDF 39 / p. 26 ('Friedrich August (geb. 3.11.1840)', overleefde beide ouders)
-notes: Overgenomen uit GEDCOM (@I0971@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 67 / gedrukt p. 61 (Anhang II: Kaufmann, † 3 juni 1917, 6 kinderen o.w. Dr. jur. Alfred Theodor Karl geb. 3 jan. 1887)'
+notes: 'Overgenomen uit GEDCOM (@I0971@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken II
+  (Anhang II, PDF 67 / p. 61) koopman in Barmen, zette als enige van 7 kinderen de Gemarke/Barmen-lijn voort; kreeg met
+  Laura Goldenberg 6 kinderen, onder wie Dr. jur. Alfred Theodor Karl Springorum (geb. 3 jan. 1887, Regierungsrat en
+  hoofd Finanzamt Schwelm, Sedanstr. 67 Barmen, ongehuwd — vgl. Höfken I p. 26). Primaire verificatie nog vereist (zie
+  RB-016).'

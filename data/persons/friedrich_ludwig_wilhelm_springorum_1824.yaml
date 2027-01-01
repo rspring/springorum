@@ -9,11 +9,11 @@ generation: 6
 estimated_generation: null
 active_period:
   first_mention: '1824-11-05'
-  last_mention: '1824-12-15'
+  last_mention: '1859-03-19'
 vital_events:
   birth: evt_birth_friedrich_ludwig_wilhelm_springoru_1824
   baptism: evt_baptism_friedrich_ludwig_wilhelm_springoru_1824
-  death: null
+  death: evt_death_friedrich_ludwig_wilhelm_1859
   burial: null
 parents:
 - person_id: moritz_cardel_wilhelm_springorum_springorum_1775
@@ -22,15 +22,21 @@ parents:
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0450@ / FAMC @F0171@
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 64 / gedrukt p. 58 (Anhang I, nr. II.3.C)
 - person_id: johanna_wilhelmina_mummenhoff_1791
   role: mother
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0450@ / FAMC @F0171@
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 64 / gedrukt p. 58 (Anhang I, nr. II.3.C)
 spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0450@
-notes: Overgenomen uit GEDCOM (@I0450@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 64 / gedrukt p. 58 (Anhang I, nr. II.3.C: geb. 5.11.1824, gest. 19.3.1859, Kaufmann in Brüssel)'
+notes: 'Overgenomen uit GEDCOM (@I0450@). Volgens Höfken II (PDF 64 / gedrukt p. 58) koopman in Brussel, overleden op
+  19 maart 1859. Primaire verificatie nog vereist.'

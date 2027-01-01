@@ -14,11 +14,11 @@ estimated_generation:
     van Reinhard.
 active_period:
   first_mention: '1815-12-27'
-  last_mention: '1841-08-20'
+  last_mention: '1901-01'
 vital_events:
   birth: evt_birth_anna_amalia_renckhoff_1815
   baptism: evt_baptism_anna_amalia_renckhoff_1815_1816
-  death: null
+  death: evt_death_anna_amalia_renckhoff_1901
   burial: null
 parents: []
 spouses:
@@ -28,8 +28,14 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0223@
+  - source_id: hoefken_vol2_1700_1800
+    location: 'PDF 62 / gedrukt p. 56 (Anhang I, nr. II.1.C: huw. 20 aug. 1841)'
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0436@
-notes: Overgenomen uit GEDCOM (@I0436@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 62 / gedrukt p. 56 (gest. Jan. 1901; bevat drukfout 'geb. 27.12.1865' voor 1815, zie RB-012)
+notes: 'Overgenomen uit GEDCOM (@I0436@, geb. 27 dec. 1815). Overlijdensmaand jan. 1901 aangevuld uit Höfken II (PDF 62 /
+  gedrukt p. 56). RB-012 interne drukfout in Höfken II p. 56: vermeldt foutief "geb. 27.12.1865" (zetfout voor 1815 —
+  onmogelijk gezien haar huwelijk op 20 aug. 1841 en geboorte van zoon Karl op 21 mrt. 1842). Primaire verificatie nog
+  vereist.'

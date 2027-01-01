@@ -45,5 +45,8 @@ sources:
   location: INDI @I0969@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0969@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 67 / gedrukt p. 61 (Anhang II: Josef Hermann, † 7 nov. 1814 op leeftijd 23¾ jaar)'
+notes: 'Overgenomen uit GEDCOM (@I0969@) en website-inventarisatie voor de tak henrichenburg_nl. Bevestigd door Höfken II
+  (Anhang II, PDF 67 / p. 61): zoon uit 2e huwelijk met Maria Catharina Scherer, overleden op 7 nov. 1814 op leeftijd
+  van 23¾ jaar. Primaire verificatie nog vereist (zie RB-016).'

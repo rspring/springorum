@@ -1,0 +1,19 @@
+id: evt_property_bernhard_friedrich_unna_1731_1752
+event_type: property
+person_ids:
+- bernhard_friedrich_springorum_1693
+date:
+  value: '1731-07-05'
+  precision: between
+  date_end: '1752-01-04'
+  raw_text: 5. Juli 1731 (Bürgeraufnahmebuch Stadt Unna 1623–1808) & 4. Januar 1752 (Duisburger Adresse- und Intelligenzzettel)
+place: Unna, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 60 / gedrukt p. 54 (Anhang I — Bernhard Friedrich Springorum in Unna)
+notes: 'Secundaire vermelding uit Höfken II (Anhang I, p. 54 / PDF 60): Bernhard Friedrich Springorum verwierf op 5 juli
+  1731 het burgerrecht van de stad Unna (Bürgeraufnahmebuch Stadt Unna 1623–1808). Na zijn 2e huwelijk (1751 met
+  Katharina Vollmer, weduwe Reinersmann) boden zij op 4 januari 1752 in het Duisburger Adresse- und Intelligenzzettel
+  "ihr Reinermannsches Wohnhaus an der Hertingstrasse" te koop aan. Primaire archiefverificatie in Stadtarchiv Unna
+  volgt.'

@@ -14,11 +14,11 @@ estimated_generation:
     aansluiting op Reinhard (0) hangt af van clm_two_johann_heinrichs_identity (RB-002).
 active_period:
   first_mention: '1777-11-16'
-  last_mention: '1777-11-16'
+  last_mention: '1814-11-07'
 vital_events:
   birth: null
   baptism: null
-  death: null
+  death: evt_death_hermannus_before_1814
   burial: null
 parents:
 - person_id: johann_joseph_springorum_1711
@@ -60,6 +60,8 @@ spouses:
     location: FAM @F0401@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: hoefken_vol2_1700_1800
+    location: 'PDF 67 / gedrukt p. 61 (Anhang II: 2e huwelijk; zij hertrouwde na zijn dood kleermaker Caspar Paffenhoff)'
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0720@
@@ -67,6 +69,10 @@ sources:
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
 - source_id: hoefken_1932_vol1
   location: PDF 39 / p. 26 ('Dessen Bruder Hermann heiratete 1777 die reformierte Maria Elisabeth Spiess in Gemarke und zog dorthin')
-notes: Overgenomen uit GEDCOM (@I0720@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken I
-  (PDF 39 / p. 26) trouwde hij in 1777 met de gereformeerde Maria Elisabeth Spiess in Gemarke en vestigde zich aldaar.
-  Primaire verificatie nog vereist (zie RB-016).
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 67 / gedrukt p. 61 (Anhang II: Fassbinder in Gemarke, † vóór zoon Josef Hermann op 7 nov. 1814)'
+notes: 'Overgenomen uit GEDCOM (@I0720@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken I (PDF 39 /
+  p. 26) en Höfken II (Anhang II, PDF 67 / p. 61) kuiper (Fassbinder) in Gemarke; ondertrouw nov. 1777 met de
+  gereformeerde Maria Elisabeth Spiess (dochter van Eberhard Spiess uit Buschhütten, Ksp. Ferndorf; † 23 juni 1788) en
+  in 2e huwelijk met Maria Catharina Scherer (die na zijn overlijden kleermaker Caspar Paffenhoff trouwde). Hij overleed
+  vóór zijn zoon Josef Hermann (7 nov. 1814). Primaire verificatie nog vereist (zie RB-016).'

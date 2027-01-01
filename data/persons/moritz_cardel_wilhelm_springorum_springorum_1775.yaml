@@ -2,18 +2,19 @@ id: moritz_cardel_wilhelm_springorum_springorum_1775
 names:
   given: Moritz Cardel Wilhelm Springorum
   surname: Springorum
-  variants: []
+  variants:
+  - Moritz Karl Wilhelm Springorum
 sex: male
 branch: dortmund_kirchende
 generation: 5
 estimated_generation: null
 active_period:
   first_mention: '1775-05-05'
-  last_mention: '1815-02-23'
+  last_mention: '1838-08-21'
 vital_events:
   birth: evt_birth_moritz_cardel_wilhelm_springorum_s_1775
   baptism: evt_baptism_moritz_cardel_wilhelm_springorum_s_1775
-  death: null
+  death: evt_death_moritz_karl_wilhelm_1838
   burial: null
 parents:
 - person_id: thomas_melchior_springorum_1736
@@ -38,5 +39,9 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0266@
-notes: Overgenomen uit GEDCOM (@I0266@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 63 / gedrukt p. 57 (Anhang I, nr. II.3: Moritz Karl Wilhelm, geb. 5.5.1775, gest. 21.8.1838, Leutnant 1813 Landwehr, Dortmund)'
+notes: 'Overgenomen uit GEDCOM (@I0266@, waar de voornaam de verschrijving "Cardel" en dubbele achternaam "Springorum"
+  bevat). Volgens Höfken II (PDF 63 / p. 57): Moritz Karl Wilhelm Springorum (geb. 5 mei 1775, gest. 21 aug. 1838),
+  luitenant in de Landwehr (1813), woonde in Dortmund, gehuwd 23 feb. 1815 met Johanna Wilhelmine Mummenhoff. Primaire
+  verificatie nog vereist.'

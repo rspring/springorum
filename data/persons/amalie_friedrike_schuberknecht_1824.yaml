@@ -31,5 +31,14 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0242@
-notes: Overgenomen uit GEDCOM (@I0242@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 57–58 / gedrukt pp. 51–52 (contra-indicatie RB-005: geen huwelijk van Wilhelm August Hermann vóór 1862; echtgenote van broer Karl Hermann Wilhelm in 1851 was Amalie Philippine Schuberg)'
+notes: 'WAARSCHUWING VERMOEDELIJKE GEDCOM-DUBBELING (RB-005): volgens Höfken II (PDF 57–58 / gedrukt pp. 51–52) is
+  Amalie Friedrike Schuberknecht (@I0242@, FAM @F0158@) een verbasterde GEDCOM-dubbeling van Amalie Philippine Schuberg
+  (amalie_philippine_schuberg_1826, ∞ 27 mei 1851 met Karl Hermann Wilhelm Springorum 1824–1895). Zij kreeg in GEDCOM
+  zelfs de geboortedatum van Karl Hermann Wilhelm zelf (21 juli 1824) en het huwelijksjaar 1851 mee, terwijl oom
+  Wilhelm August Hermann Springorum (1830–1909) pas in 1862 voor het eerst trouwde (Pauline Becker). De zonen
+  carl_wilhelm_georg_springorum_1852 en carl_hermann_wilhelm_springorum_1857 zijn inmiddels correct hergekoppeld aan
+  carl_hermann_wilhelm_springorum_1824 × amalie_philippine_schuberg_1826. Dit record blijft voorlopig behouden vanwege
+  resterende verwijzing vanuit carolina_rosalie_springorum_1853 (geb. 9 apr. 1853, FAMC @F0158@) in afwachting van
+  primaire verificatie.'

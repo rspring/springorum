@@ -60,7 +60,11 @@ sources:
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
 - source_id: hoefken_1932_vol1
   location: PDF 39 / p. 26 ('Heinrich, geb. 29.1.179[3] in Henrichenburg', Schreiner in Gemarke, † 31 juli 1849 Barmen, ∞ 13 mei 1822)
-notes: Overgenomen uit GEDCOM (@I0100@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken I
-  (PDF 39 / p. 26) trok hij naar Gemarke, oefende daar het meubelmakers-/schrijnwerkersambacht (Schreinerhandwerk)
-  uit, huwde op 13 mei 1822 Anna Maria Regina Kebbe en overleed op 31 juli 1849 in Barmen. Primaire verificatie nog
-  vereist (zie RB-016).
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 67 / gedrukt p. 61 (Anhang II: overgang naar gereformeerde kerk in Gemarke, woonde 'im Werth No. 238', 7 kinderen)"
+notes: 'Overgenomen uit GEDCOM (@I0100@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken I (PDF 39 /
+  p. 26) en Höfken II (Anhang II, PDF 67 / p. 61) trok hij naar Gemarke, ging daar over tot de gereformeerde kerk,
+  oefende het meubelmakers-/schrijnwerkersambacht (Schreinerhandwerk) uit, woonde "im Werth No. 238", huwde op 13 mei
+  1822 Anna Maria Regina Kebbe (ouders Johann Engelbert Kebbe & Maria Elisabeth Plathe zu Rittershausen), kreeg 7
+  kinderen (van wie enkel Friedrich August 1840–1917 de lijn voortzette) en overleed op 31 juli 1849 in Barmen.
+  Primaire verificatie nog vereist (zie RB-016).'

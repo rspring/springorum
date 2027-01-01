@@ -2,14 +2,16 @@ id: carl_wilhelm_georg_springorum_1852
 names:
   given: Carl Wilhelm Georg
   surname: Springorum
-  variants: []
+  variants:
+  - Karl Wilhelm Georg Springorum
+  - Georg Springorum
 sex: male
 branch: dortmund_kirchende
 generation: 7
 estimated_generation: null
 active_period:
   first_mention: '1852-03-19'
-  last_mention: '1889-09-21'
+  last_mention: '1932'
 vital_events:
   birth: evt_birth_carl_wilhelm_georg_springorum_1852
   baptism: null
@@ -21,25 +23,17 @@ parents:
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
-    location: INDI @I0478@ / FAMC @F0156@, @F0158@
+    location: INDI @I0478@ / FAMC @F0156@
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 57 / gedrukt p. 51 (1e zoon van Karl Hermann Wilhelm 1824–1895; foutieve 2e ouderlijn FAMC @F0158@ verwijderd, RB-005)
 - person_id: amalie_philippine_schuberg_1826
   role: mother
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
-    location: INDI @I0478@ / FAMC @F0156@, @F0158@
-- person_id: wilhelm_august_hermann_hermann_springorum_1830
-  role: father
-  status: secondary_only
-  sources:
-  - source_id: gedcom_springorum_2026
-    location: INDI @I0478@ / FAMC @F0156@, @F0158@
-- person_id: amalie_friedrike_schuberknecht_1824
-  role: mother
-  status: secondary_only
-  sources:
-  - source_id: gedcom_springorum_2026
-    location: INDI @I0478@ / FAMC @F0156@, @F0158@
+    location: INDI @I0478@ / FAMC @F0156@
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 57 / gedrukt p. 51 (moeder Amalie Philippine Schuberg; foutieve 2e ouderlijn FAMC @F0158@ verwijderd, RB-005)
 spouses:
 - name: Sabine Luise Marianne Schartow
   person_id: sabine_luise_marianne_schartow_1856
@@ -47,8 +41,15 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0249@
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 57 / gedrukt p. 51 (huw. 21 sept. 1889, Sabine Schartow † 17 jan. 1932)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0478@
-notes: Overgenomen uit GEDCOM (@I0478@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 57, 59 / gedrukt pp. 51, 53 (Karl Wilhelm Georg, geb. 19 mrt. 1852 Düsseldorf, rentenier te Detmold)
+notes: 'Overgenomen uit GEDCOM (@I0478@). RB-005 herstel (Höfken II, PDF 57 / gedrukt p. 51): de dubbele/foutieve
+  ouderkoppeling uit GEDCOM (FAMC @F0158@: oom Wilhelm August Hermann 1830–1909 × Amalie Friedrike Schuberknecht) is
+  verwijderd zodat uitsluitend het juiste ouderpaar Karl Hermann Wilhelm (1824–1895) × Amalie Philippine Schuberg
+  (1826–1904) overblijft. Leefde volgens Höfken II (1932, p. 51, 53) als rentenier (Georg Springorum) te Detmold en
+  diende als rechtstreekse familie-informant voor de tak. Primaire verificatie nog vereist.'

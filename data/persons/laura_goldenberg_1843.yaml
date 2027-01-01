@@ -30,10 +30,16 @@ spouses:
     location: FAM @F0403@
   - source_id: springorum_nl_website
     location: /people/johann_heinrich_springorum/
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 67 / gedrukt p. 61 (Anhang II)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0972@
 - source_id: springorum_nl_website
   location: /people/johann_heinrich_springorum/ (Henrichenburg/Amsterdam-tak)
-notes: Overgenomen uit GEDCOM (@I0972@) en website-inventarisatie voor de tak henrichenburg_nl. Primaire
-  verificatie via OpenArchieven en/of Stadsarchief Amsterdam volgt (zie RB-016).
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 67 / gedrukt p. 61 (Anhang II: geb. 1 juni 1843, † 20 jan. 1908, dochter van fabrikant Theodor Goldenberg in Barmen)'
+notes: 'Overgenomen uit GEDCOM (@I0972@) en website-inventarisatie voor de tak henrichenburg_nl. Volgens Höfken II
+  (Anhang II, PDF 67 / p. 61) dochter van fabrikant Theodor Goldenberg in Barmen (geb. 1 juni 1843, † 20 jan. 1908),
+  moeder van 6 kinderen onder wie Dr. jur. Alfred Theodor Karl Springorum (geb. 1887). Primaire verificatie nog vereist
+  (zie RB-016).'
