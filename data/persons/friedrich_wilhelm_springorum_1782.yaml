@@ -44,5 +44,6 @@ spouses:
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0207@
-notes: Overgenomen uit GEDCOM (@I0207@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_1932_vol1
+  location: PDF 50 / p. 37 (10e kind van Johann Bernhard jr.; koopman Schwelm, geb. 10 jan. 1782 Herdecke, † 6 mei 1838 Schwelm)
+notes: "Tiende kind van Johann Bernhard Springorum jr.; koopman te Schwelm (geb. 10 jan. 1782 Herdecke, † 6 mei 1838 Schwelm; volgens Höfken I PDF 50 / p. 37 stamvader van de in 1932 in het Familienverband verenigde Springorums). Overige data uit GEDCOM (@I0207@); primaire verificatie nog vereist."

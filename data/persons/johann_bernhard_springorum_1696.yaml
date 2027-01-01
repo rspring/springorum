@@ -22,12 +22,16 @@ parents:
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0183@ / FAMC @F0122@
+  - source_id: hoefken_1932_vol1
+    location: PDF 50 / p. 37
 - person_id: anna_margaretha_mayland_1659
   role: mother
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0183@ / FAMC @F0122@
+  - source_id: hoefken_1932_vol1
+    location: PDF 50 / p. 37
 spouses:
 - name: Gertrud Elisabeth Brenschede
   person_id: gertrud_elisabeth_brenschede_1694
@@ -35,8 +39,12 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0120@
+  - source_id: hoefken_1932_vol1
+    location: PDF 50 / p. 37
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0183@
-notes: Overgenomen uit GEDCOM (@I0183@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_1932_vol1
+  location: PDF 50 / p. 37 (geb. 1696 vermoedelijk Wickede, † 13 sept. 1778 Herdecke; koopman & senator/raadsheer)
+notes: Grondlegger van de vooraanstaande koopmans- en raadsheersfamilie Springorum te Herdecke (geb. 1696 vermoedelijk
+  Wickede, † 13 sept. 1778 Herdecke; Höfken I PDF 50 / p. 37 en GEDCOM @I0183@). Primaire verificatie nog vereist.

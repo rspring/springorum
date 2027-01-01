@@ -1,0 +1,17 @@
+id: evt_office_johannes_kirchende_1660_1694
+event_type: office
+person_ids:
+- johannes_springorum_1625
+date:
+  value: '1660-06-02'
+  precision: between
+  date_end: '1694-02-11'
+  raw_text: "Ordination 2. Juni 1660; kurfürstliche Bestätigung Cleve 19. März 1661; Pfarrer in Kirchende bis 11. Februar 1694"
+place: Kirchende (Herdecke-Ende)
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 47–49 / pp. 34–36 (StA Düsseldorf Kleve-Mark XVI gen. 142b Bl. 41–42 & XVI spec. 45; Synode Wetter 23 juli 1692)"
+- source_id: bauks_1980_pfarrer
+  location: "PDF 511 / p. 483, nr. 5988"
+notes: "In 1660 beroepen als luthers predikant te Kirchende (opvolger van Gottschalk von der Borg), op 2 juni 1660 geordineerd door Davidis en op 19 mrt. 1661 te Kleef bevestigd door keurvorst Friedrich Wilhelm (met patronaatsrecht van Heinrich von Vaerst auf Haus Kallenberg en vicarie Beatae Mariae Virginis te Boele). De confessionele strijd met de gereformeerden (Simultaneum 24 apr. 1661; rapport 5 juni 1666) werd op 6 mei 1672 met het Religionsrezess ten gunste van de lutheranen beslecht. Op 23 juli 1692 verkreeg hij op de synode van Wetter 10 Rtlr. bouwsteun voor een nieuwe pastorie."

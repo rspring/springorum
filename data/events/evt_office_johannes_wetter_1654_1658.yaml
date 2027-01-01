@@ -1,0 +1,17 @@
+id: evt_office_johannes_wetter_1654_1658
+event_type: office
+person_ids:
+- johannes_springorum_1625
+date:
+  value: '1654-03-15'
+  precision: between
+  date_end: '1658-10-14'
+  raw_text: "Actum Wetter, den 15. Marty 1654 (Schuldiener und Vicarius); Ordination Unna 14. Oktober 1658"
+place: Wetter an der Ruhr
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 46 / p. 33 (citeert Buschmann 1901 pp. 174, 348, 350 & von Steinen p. 1454)"
+- source_id: bauks_1980_pfarrer
+  location: "PDF 511 / p. 483, nr. 5988"
+notes: "Op 15 mrt. 1654 door burgemeester en raad van Wetter aangesteld als Schuldiener en vicaris (Rector Scholae, ingaande Pasen 1654, met Beneficium St. Vincentii en vrij wonen). In 1658 beroepen tot luthers vicaris te Wetter ter ondersteuning van Johann Ernesti en op 14 okt. 1658 (Dom. 17 post Trinitatis) te Unna geordineerd door generaal-inspecteur Pfarrer Davidis."

@@ -1,0 +1,15 @@
+id: evt_mention_johannes_vasolt_guardian_1679
+event_type: mention
+person_ids:
+- johannes_springorum_1625
+date:
+  value: '1679-04-11'
+  precision: exact
+  date_end: null
+  raw_text: "11. April 1679 (Vormünderbuch Dortmund, Dortm. Beitr. 13 p. 335)"
+place: Dortmund
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / p. 36 (incl. fn. 6: Vormünderbuch, Dortm. Beitr. 13 p. 335)"
+notes: "Op 11 apr. 1679 door de raad van Dortmund beëdigd als voogd over de minderjarige kinderen van zijn oom Rentmeister a.D. Jacob Vasolt (begr. 8 jan. 1678), naast pastor Hermann Wassmann (Heeren), Johann Vasolt en Wilhelm Brabeck. Pastor Johannes stond eerder in Dortmund ook peter bij neven en kennissen: Quinquagesima 1663 (St. Petri, Johann Hermann Vasolt), 15 aug. 1675 (St. Reinoldi, Johann Christoph Vasolt) en 14 juli 1678 (St. Reinoldi, Joh. Diedrich Holtey)."

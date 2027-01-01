@@ -28,8 +28,12 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0225@
+  - source_id: hoefken_1932_vol1
+    location: PDF 49 / p. 36 (gehuwd 14 mei 1706)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0459@
-notes: Overgenomen uit GEDCOM (@I0459@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_1932_vol1
+  location: PDF 49 / p. 36
+notes: Echtgenoot van Anna Sophie Adelheid Springorum (huwelijk 14 mei 1706 volgens Höfken I PDF 49 / p. 36 en GEDCOM
+  @I0459@). Primaire verificatie nog vereist.

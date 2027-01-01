@@ -28,8 +28,12 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0166@
+  - source_id: hoefken_1932_vol1
+    location: PDF 48 / p. 35 ('Jost Hansemann in Kirchende')
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0460@
-notes: Overgenomen uit GEDCOM (@I0460@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
+- source_id: hoefken_1932_vol1
+  location: PDF 48 / p. 35
+notes: Echtgenoot van Klara Christine Elisabeth Springorum in Kirchende (Höfken I PDF 48 / p. 35; GEDCOM @I0460@).
   Primaire verificatie nog vereist.

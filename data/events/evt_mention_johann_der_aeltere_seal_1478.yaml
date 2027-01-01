@@ -1,0 +1,15 @@
+id: evt_mention_johann_der_aeltere_seal_1478
+event_type: mention
+person_ids:
+- johann_springorum_der_aeltere_1476
+date:
+  value: '1478-10-26'
+  precision: exact
+  date_end: null
+  raw_text: 26. Oktober 1478 (Pergamenturkunde Archiv Haus Rechen)
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 8 / p. 3 & Nachtrag PDF 10–11 / pp. 1–2 (StA Münster, Archiv Haus Rechen)"
+notes: "Oudste bewaarde familiezegel van de familie Springorum (huismerk in vorm van een Andreaskruis met heraldisch rechtsboven doorgekruiste balk): Johann Springorum der Ältere treedt naast burgemeester Johann Brekelvelt op als zegelende oorkondegetuige bij de verpanding van de weidekamp 'die Tecke' (ten zuiden van Bochum) door ridder von Galen (Johanns zoon) aan stadsschout Wennemar Paschendael voor 17 goudgulden."

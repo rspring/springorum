@@ -2,14 +2,15 @@ id: johan_dietrich_springorum_1690
 names:
   given: Johan Dietrich
   surname: Springorum
-  variants: []
+  variants:
+  - Johann Dietrich Matthias Springorum
 sex: male
 branch: dortmund_kirchende
 generation: 3
 estimated_generation: null
 active_period:
   first_mention: '1690-12-10'
-  last_mention: '1690-12-10'
+  last_mention: '1713-10-22'
 vital_events:
   birth: evt_birth_johan_dietrich_springorum_1690
   baptism: null
@@ -22,15 +23,21 @@ parents:
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0255@ / FAMC @F0122@
+  - source_id: hoefken_1932_vol1
+    location: PDF 50 / p. 37
 - person_id: anna_margaretha_mayland_1659
   role: mother
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0255@ / FAMC @F0122@
+  - source_id: hoefken_1932_vol1
+    location: PDF 50 / p. 37
 spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0255@
-notes: Overgenomen uit GEDCOM (@I0255@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_1932_vol1
+  location: PDF 50 / p. 37 ('Johann Dietrich Matthias, lebte in Wickede, war am 22.10.1713 Pate in Ende')
+notes: Volgens Höfken I (PDF 50 / p. 37) leefde Johann Dietrich Matthias in Wickede en stond op 22 okt. 1713 peter in
+  Ende (Kirchende). Geboortedatum uit GEDCOM (@I0255@); primaire verificatie nog vereist.

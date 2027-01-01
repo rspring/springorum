@@ -28,8 +28,11 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0120@
+  - source_id: hoefken_1932_vol1
+    location: PDF 50 / p. 37
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0185@
-notes: Overgenomen uit GEDCOM (@I0185@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_1932_vol1
+  location: "PDF 50 / p. 37 ('get. 5. Januar 1696 in Dortmund', ouders Joh. Christoph Brenschede & Anna Gertrud Hackenberg)"
+notes: "Dochter van Joh. Christoph Brenschede en Anna Gertrud Hackenberg (huis I. Kampstraße 105 te Dortmund, v.d. Berken). Let op secundaire datumafwijking: GEDCOM (@I0185@) geeft geboortedatum 23 dec. 1694, terwijl Höfken I (PDF 50 / p. 37) doopdatum 5 jan. 1696 te Dortmund vermeldt (zie hoefken_vol1_audit.md). Primaire verificatie nog vereist."

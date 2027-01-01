@@ -28,8 +28,11 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0195@
+  - source_id: hoefken_1932_vol1
+    location: PDF 49 / p. 36 (gehuwd 25 feb. 1710)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0458@
-notes: Overgenomen uit GEDCOM (@I0458@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_1932_vol1
+  location: PDF 49 / p. 36 ('Anna Josine Guda Vaerst aus Ende, geb. 1693, begr. 2. Januar 1763')
+notes: "Tweede echtgenote van Johann Friedrich Springorum ('aus Ende, geb. 1693, begr. 2. Januar 1763', huwelijk 25 feb. 1710 volgens Höfken I PDF 49 / p. 36). Let op: GEDCOM (@I0458@) voerde 2 jan. 1763 zowel als sterf- als begrafenisdatum op; volgens Höfken betreft 2 jan. 1763 de begrafenis (zie hoefken_vol1_audit.md). Primaire verificatie nog vereist."

@@ -28,8 +28,13 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0196@
+  - source_id: hoefken_1932_vol1
+    location: PDF 49 / p. 36 ('heiratete 1705 (?) Margarete Bolte, Erbin des Boltenhofes in Langendreer')
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0524@
-notes: Overgenomen uit GEDCOM (@I0524@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / p. 36 (incl. fn. 1: Boltenhof behoorde tot Stift Essen / Oberhof Nünning)"
+notes: Erfgename van de Boltenhof in Langendreer (behorend tot het voormalige Stift Essen, Oberhof Nünning); gehuwd
+  ca. 1705 (?) met Bernhard Jacob Springorum, wiens nakomelingen de naam Bolte aannamen (Höfken I PDF 49 / p. 36;
+  GEDCOM @I0524@). Primaire verificatie nog vereist.

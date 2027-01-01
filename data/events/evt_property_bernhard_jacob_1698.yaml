@@ -1,0 +1,15 @@
+id: evt_property_bernhard_jacob_1698
+event_type: property
+person_ids:
+- bernhard_jacob_springorum_langendreer
+date:
+  value: '1698-12-18'
+  precision: exact
+  date_end: null
+  raw_text: "18. Dezember 1698 (Verkauf zweier Grundstücke zwischen Neu- und Ostentor in Dortmund)"
+place: Dortmund
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 49 / p. 36 (incl. fn. 1)"
+notes: "Bernhard Jacob Springorum (in 1698 leraar en later gerechtsschrijver te Langendreer) verkocht op 18 dec. 1698 twee (vermoedelijk van zijn grootvader Reinhard geërfde) percelen tussen de Neu- en Ostentor in Dortmund aan kleermaker Heinrich von dem Berge."

@@ -1,0 +1,17 @@
+id: evt_mention_sibertus_bochum_pistorius_1629
+event_type: mention
+person_ids:
+- sibertus_springorum_bochum
+date:
+  value: '1629-04-12'
+  precision: exact
+  date_end: null
+  raw_text: "Actum am 12. aprilis Ao. 1629 — Ego Sibertus Springorum Not. et Secretarius manu propria sub(scripsi)"
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "Nachtrag PDF 12–17 / pp. 3–7 (perkamentoorkonde familiearchief Dr. Springorum)"
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 8–9 / gedrukt pp. 3–4"
+notes: "Eigenhandig door stadssecretaris en notaris Sibertus Springorum namens burgemeester en raad van Bochum uitgevaardigde en ondertekende aanbevelings- en getuigenisbrief voor de katholieke pastoor Friedrich Pistorius (uit het stift Paderborn, 16 jaar werkzaam te Bochum, in 1627 bij Steele zwaar mishandeld door keizerlijke ruiters van het regiment Westerholt en onderweg tussen Hamm en Soest opnieuw beroofd)."
