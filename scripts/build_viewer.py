@@ -2374,12 +2374,114 @@ const ISLAND_PAD_BOT = 24;
 const ISLAND_GAP = 72;
 const LEFT_AXIS_W = 76;
 
+let hypothesisAwareRowsCache = null;
+
+function getHypothesisAwareRows() {
+  if (hypothesisAwareRowsCache) return hypothesisAwareRowsCache;
+
+  const persons = DATA.persons;
+  const ids = Object.keys(persons);
+  const baseRows = {};
+  const rows = {};
+  const adjacency = {};
+  const constraints = [];
+
+  ids.forEach(pid => {
+    baseRows[pid] = persons[pid].gen_row;
+    rows[pid] = persons[pid].gen_row;
+    adjacency[pid] = new Set();
+  });
+
+  DATA.edges.forEach(e => {
+    if (!persons[e.source] || !persons[e.target]) return;
+    if (e.edge_type === "parent_child" && e.status !== "conflict") {
+      const baseDelta = baseRows[e.target] - baseRows[e.source];
+      // Every hypothesis is a real downward generation step. Other parent links
+      // keep at least their documented relative distance.
+      const requiredDelta = e.status === "hypothesis" ? Math.max(1, baseDelta) : baseDelta;
+      constraints.push({ source: e.source, target: e.target, delta: requiredDelta });
+      adjacency[e.source].add(e.target);
+      adjacency[e.target].add(e.source);
+    } else if (e.edge_type === "spouse") {
+      // Keep existing couples together when a hypothesis moves a family row.
+      const baseDelta = baseRows[e.target] - baseRows[e.source];
+      constraints.push({ source: e.source, target: e.target, delta: baseDelta });
+      constraints.push({ source: e.target, target: e.source, delta: -baseDelta });
+      adjacency[e.source].add(e.target);
+      adjacency[e.target].add(e.source);
+    }
+  });
+
+  // Longest-path relaxation: children move only as far as the constraints require.
+  let converged = ids.length === 0;
+  for (let iteration = 0; iteration < ids.length && !converged; iteration++) {
+    converged = true;
+    for (const c of constraints) {
+      const candidate = rows[c.source] + c.delta;
+      if (candidate > rows[c.target]) {
+        rows[c.target] = candidate;
+        converged = false;
+      }
+    }
+  }
+  if (!converged) {
+    // A positive constraint cycle has no valid top-to-bottom layout.
+    console.warn("Hypothesis-layouts: constraintcyclus gevonden; basisgeneraties behouden.");
+    hypothesisAwareRowsCache = baseRows;
+    return hypothesisAwareRowsCache;
+  }
+
+  // Normalize each connected family component independently. The most common
+  // offset among fixed generations keeps documented anchor rows in place without
+  // moving unrelated islands.
+  const unseen = new Set(ids);
+  while (unseen.size) {
+    const start = unseen.values().next().value;
+    const stack = [start];
+    const component = [];
+    unseen.delete(start);
+    while (stack.length) {
+      const pid = stack.pop();
+      component.push(pid);
+      adjacency[pid].forEach(next => {
+        if (unseen.delete(next)) stack.push(next);
+      });
+    }
+
+    const offsets = new Map();
+    component.forEach(pid => {
+      const generation = persons[pid].generation;
+      if (generation === null || generation === undefined) return;
+      const offset = baseRows[pid] - rows[pid];
+      offsets.set(offset, (offsets.get(offset) || 0) + 1);
+    });
+
+    let shift = 0;
+    let bestCount = -1;
+    offsets.forEach((count, offset) => {
+      const betterTie = count === bestCount && (
+        Math.abs(offset) < Math.abs(shift) ||
+        (Math.abs(offset) === Math.abs(shift) && offset < shift)
+      );
+      if (count > bestCount || betterTie) {
+        shift = offset;
+        bestCount = count;
+      }
+    });
+    component.forEach(pid => { rows[pid] += shift; });
+  }
+
+  hypothesisAwareRowsCache = rows;
+  return hypothesisAwareRowsCache;
+}
+
 function computeLayout() {
   const hidden = getHiddenPersons();
   const visiblePersons = Object.values(DATA.persons).filter(p => !hidden.has(p.id));
   const visibleIds = new Set(visiblePersons.map(p => p.id));
+  const genRows = getHypothesisAwareRows();
 
-  const allRows = visiblePersons.map(p => p.gen_row);
+  const allRows = visiblePersons.map(p => genRows[p.id]);
   const minRow = allRows.length ? Math.min(...allRows) : -6;
   const maxRow = allRows.length ? Math.max(...allRows) : 4;
 
@@ -2394,8 +2496,9 @@ function computeLayout() {
 
     const byRow = {};
     members.forEach(m => {
-      if (!byRow[m.gen_row]) byRow[m.gen_row] = [];
-      byRow[m.gen_row].push(m);
+      const genRow = genRows[m.id];
+      if (!byRow[genRow]) byRow[genRow] = [];
+      byRow[genRow].push(m);
     });
     const rows = Object.keys(byRow).map(Number).sort((a, b) => a - b);
 
@@ -2566,15 +2669,17 @@ function computeFocusSubset(focusId) {
 function computeFocusLayout(focusId) {
   const includedIds = computeFocusSubset(focusId);
   const visiblePersons = [...includedIds].map(id => DATA.persons[id]).filter(Boolean);
+  const genRows = getHypothesisAwareRows();
 
-  const allRows = visiblePersons.map(p => p.gen_row);
+  const allRows = visiblePersons.map(p => genRows[p.id]);
   const minRow = allRows.length ? Math.min(...allRows) : 0;
   const maxRow = allRows.length ? Math.max(...allRows) : 0;
 
   const byRow = {};
   visiblePersons.forEach(p => {
-    if (!byRow[p.gen_row]) byRow[p.gen_row] = [];
-    byRow[p.gen_row].push(p);
+    const genRow = genRows[p.id];
+    if (!byRow[genRow]) byRow[genRow] = [];
+    byRow[genRow].push(p);
   });
   const rows = Object.keys(byRow).map(Number).sort((a, b) => a - b);
 
@@ -3267,6 +3372,18 @@ function renderSvgLayout(layout) {
     }
   });
 
+  function hypothesisTargetOffsetX(e) {
+    if (e.status !== "hypothesis") return 0;
+    const parentEdges = pcEdgesByChild[e.target] || [];
+    if (parentEdges.length < 2) return 0;
+    const hypothesisEdges = parentEdges.filter(parentEdge => parentEdge.status === "hypothesis");
+    const laneIndex = hypothesisEdges.findIndex(parentEdge => parentEdge.id === e.id);
+    const rawOffset = hypothesisEdges.length > 1
+      ? (laneIndex - (hypothesisEdges.length - 1) / 2) * 12
+      : 8;
+    return Math.max(-CARD_W / 2 + 8, Math.min(CARD_W / 2 - 8, rawOffset));
+  }
+
   for (const [childId, cEdges] of Object.entries(pcEdgesByChild)) {
     if (cEdges.length < 2) continue;
     for (let i = 0; i < cEdges.length; i++) {
@@ -3275,6 +3392,9 @@ function renderSvgLayout(layout) {
         const eb = cEdges[j];
         const mid = layout.coupleMidpoints[`${ea.source}__${eb.source}`];
         if (!mid) continue;
+        // Never hide a hypothesis inside a shared couple edge. Mixed and double
+        // hypothesis parents get independent routes and target lanes below.
+        if (ea.status === "hypothesis" || eb.status === "hypothesis") continue;
         const primaryEdge = ea.source === mid.primaryId ? ea : eb;
         const spouseEdge = ea.source === mid.primaryId ? eb : ea;
         coupleChildSkipEdges.add(spouseEdge.id);
@@ -3292,6 +3412,29 @@ function renderSvgLayout(layout) {
     }
   }
 
+  // A hypothesis with one recorded parent can still start at a visible marriage
+  // node. This changes routing only; it does not infer a second parent relation.
+  for (const e of DATA.edges) {
+    if (e.edge_type !== "parent_child" || e.status !== "hypothesis" || coupleChildOrigin[e.id]) continue;
+    if (!layout.nodePos[e.source] || !layout.nodePos[e.target]) continue;
+    if ((pcEdgesByChild[e.target] || []).length > 1) continue;
+    const midpoints = (allSpousesOf[e.source] || [])
+      .map(spId => layout.coupleMidpoints[`${e.source}__${spId}`])
+      .filter(Boolean);
+    if (midpoints.length !== 1) continue;
+    const mid = midpoints[0];
+    coupleChildOrigin[e.id] = {
+      x: mid.x,
+      y: mid.y + 7.5,
+      primaryId: mid.primaryId,
+      spouseId: mid.spouseId,
+      partnerEdge: null,
+    };
+    if (state.activeStatuses.has(e.status)) {
+      coupleHasVisibleChildren.add(`${mid.primaryId}__${mid.spouseId}`);
+    }
+  }
+
   const familyBucketsByRow = {};
   const edgeFamilyMeta = {};
 
@@ -3302,7 +3445,7 @@ function renderSvgLayout(layout) {
     const p1 = layout.nodePos[e.source];
     const p2 = layout.nodePos[e.target];
     if (!p1 || !p2) continue;
-    const treatSameTree = isFocusMode || !e.cross_island;
+    const treatSameTree = isFocusMode || !e.cross_island || e.status === "hypothesis";
     if (!treatSameTree || (p2.y - p1.y) < 16) continue;
 
     const coupleOrig = coupleChildOrigin[e.id];
@@ -3313,7 +3456,19 @@ function renderSvgLayout(layout) {
     const oy = coupleOrig ? (coupleOrig.y + 9) : (p1.y + CARD_H);
     const parentRowY = Math.round(p1.y);
 
-    edgeFamilyMeta[e.id] = { ox, oy, famKey, parentRowY, coParentId: coupleOrig ? coupleOrig.spouseId : "" };
+    const otherCoParentEdge = (pcEdgesByChild[e.target] || []).find(other =>
+      other.id !== e.id && spouseEdgeByPair[`${e.source}__${other.source}`]
+    );
+    edgeFamilyMeta[e.id] = {
+      ox,
+      oy,
+      famKey,
+      parentRowY,
+      targetOffsetX: hypothesisTargetOffsetX(e),
+      coParentId: coupleOrig && coupleOrig.partnerEdge
+        ? coupleOrig.spouseId
+        : (otherCoParentEdge ? otherCoParentEdge.source : ""),
+    };
     if (!familyBucketsByRow[parentRowY]) familyBucketsByRow[parentRowY] = {};
     if (!familyBucketsByRow[parentRowY][famKey]) {
       familyBucketsByRow[parentRowY][famKey] = { famKey, ox, minChildY: p2.y };
@@ -3419,17 +3574,76 @@ function renderSvgLayout(layout) {
 
     if (fmeta) {
       const { ox, oy, famKey, parentRowY } = fmeta;
-      const x2 = p2.cx;
+      const x2 = p2.cx + (fmeta.targetOffsetX || 0);
       const y2 = p2.y;
       const busY = familyBusY[`${parentRowY}::${famKey}`];
-      if (Math.abs(ox - x2) < 1) {
+      if (e.status === "hypothesis" && (y2 - p1.y) > ROW_H + 1) {
+        // Cross intermediate generation rows via clear horizontal corridors and
+        // a vertical channel that does not intersect any intervening card.
+        const parentBusY = Math.max(
+          p1.y + CARD_H + 12,
+          Math.min(busY, p1.y + ROW_H - 12)
+        );
+        const childBusY = y2 - 12;
+        const intermediate = Object.entries(layout.nodePos).filter(([pid, pos]) =>
+          pid !== e.source && pid !== e.target && pos.y > p1.y && pos.y < p2.y
+        );
+        const hitsCard = x => intermediate.some(([, pos]) => x > pos.x && x < pos.x + CARD_W);
+        const candidates = [x2, ox];
+        intermediate.forEach(([, pos]) => {
+          candidates.push(pos.x - 6, pos.x + CARD_W + 6, pos.cx);
+        });
+        if (intermediate.length) {
+          const xs = intermediate.flatMap(([, pos]) => [pos.x, pos.x + CARD_W]);
+          candidates.push(Math.min(...xs) - 6, Math.max(...xs) + 6);
+        }
+        const channelX = [...new Set(candidates)]
+          .filter(x => !hitsCard(x))
+          .sort((a, b) => {
+            const scoreA = Math.abs(a - x2) + Math.abs(a - ox) * 0.01;
+            const scoreB = Math.abs(b - x2) + Math.abs(b - ox) * 0.01;
+            return scoreA - scoreB || a - b;
+          })[0] ?? x2;
+        const routePoints = [
+          { x: ox, y: oy },
+          { x: ox, y: parentBusY },
+          { x: channelX, y: parentBusY },
+          { x: channelX, y: childBusY },
+          { x: x2, y: childBusY },
+          { x: x2, y: y2 },
+        ].filter((point, index, points) =>
+          index === 0 || point.x !== points[index - 1].x || point.y !== points[index - 1].y
+        );
+        dPath = routePoints.map((point, index) =>
+          `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`
+        ).join(" ");
+        midX = x2;
+        midY = childBusY;
+      } else if (Math.abs(ox - x2) < 1) {
         dPath = `M ${ox} ${oy} L ${x2} ${y2}`;
         midX = x2;
         midY = (oy + y2) / 2;
       } else {
         dPath = `M ${ox} ${oy} L ${ox} ${busY} L ${x2} ${busY} L ${x2} ${y2}`;
         midX = x2;
-        midY = (busY + y2) / 2;
+        midY = e.status === "hypothesis" ? busY : (busY + y2) / 2;
+      }
+    } else if (e.edge_type === "parent_child" && e.status === "hypothesis") {
+      // Fallback for a hypothesis without family metadata: never route it as a
+      // horizontal sibling/identity link.
+      const x1 = p1.cx;
+      const y1 = p1.y + CARD_H;
+      const x2 = p2.cx + hypothesisTargetOffsetX(e);
+      const y2 = p2.y;
+      const busY = y1 + Math.max(12, (y2 - y1) / 2);
+      if (Math.abs(x1 - x2) < 1) {
+        dPath = `M ${x1} ${y1} L ${x2} ${y2}`;
+        midX = x2;
+        midY = (y1 + y2) / 2;
+      } else {
+        dPath = `M ${x1} ${y1} L ${x1} ${busY} L ${x2} ${busY} L ${x2} ${y2}`;
+        midX = x2;
+        midY = busY;
       }
     } else if (e.edge_type === "parent_child" && (isFocusMode || !e.cross_island)) {
       const leftToRight = p1.cx <= p2.cx;
