@@ -1,8 +1,8 @@
 # Inventarisatie en structurele koppeling van lokale primaire bronnen (`resources/primary/`)
 
-- **Laatste bijwerking:** 2027-01-01 (RB-016 Batch 2: Henrichenburg-zijtak *Joannes Henricus Josephus 1753*, 1739–1815)
+- **Laatste bijwerking:** 2027-01-01 (RB-016 Batch 3: maritieme dossiers Barend, Didrig, VOC en vroeg-Amsterdam 1755/1758)
 - **Totaal gescande bestanden in `resources/primary/` (strikt read-only):** **502**
-- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **149** *(bovenop 2 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941` en `knipsel_overlijden_maria_degenkamp_springorum_1894`)*
+- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **160** *(bovenop 4 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`)*
 - **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 3 open bronconflicten**
 
 ## 1. Dekking per submap
@@ -11,9 +11,9 @@
 |---|---:|---:|---:|---:|---:|
 | `archiefkaarten` | 29 | 28 | 0 | 0 | 1 |
 | `archiefregister_1766` | 7 | 0 | 0 | 7 | 0 |
-| `barend_springorum` | 34 | 2 | 5 | 27 | 0 |
+| `barend_springorum` | 34 | 9 | 25 | 0 | 0 |
 | `bevolkingsregister_en_registraties` | 27 | 1 | 0 | 25 | 1 |
-| `didrig_springorum` | 11 | 0 | 0 | 11 | 0 |
+| `didrig_springorum` | 11 | 3 | 8 | 0 | 0 |
 | `dopen_en_getuigen` | 67 | 38 | 2 | 21 | 6 |
 | `familiefotos` | 1 | 0 | 0 | 1 | 0 |
 | `geboorten` | 34 | 23 | 2 | 2 | 7 |
@@ -25,10 +25,10 @@
 | `kranten` | 53 | 1 | 0 | 47 | 5 |
 | `lav_nrw` | 61 | 0 | 0 | 61 | 0 |
 | `overige_akten` | 8 | 0 | 0 | 8 | 0 |
-| `overlijden_en_begraven` | 72 | 32 | 2 | 11 | 27 |
+| `overlijden_en_begraven` | 72 | 35 | 2 | 8 | 27 |
 | `verjaardagskalender` | 12 | 0 | 0 | 12 | 0 |
-| `voc` | 6 | 0 | 0 | 6 | 0 |
-| **Totaal** | **502** | **150** | **14** | **278** | **60** |
+| `voc` | 6 | 0 | 0 | 0 | 6 |
+| **Totaal** | **502** | **163** | **42** | **231** | **66** |
 
 ## 2. Samenvatting van gekoppelde batches
 
@@ -51,6 +51,13 @@
 - **Huwelijken (`huwelijken_en_ondertrouw/`, 2 scans):** beide huwelijken van `joannes_henricus_josephus_springorum_1753` (23 nov. 1779 × *Maria Gertrud Postkemper* en 4 feb. 1791 × *Angela Springmüller*) primair gekoppeld.
 - **Overlijdens/begrafenissen (`overlijden_en_begraven/`, 2 scans gekoppeld + 2 vroeg-Amsterdamse akten gescheiden):** `Overlijden - Springorum, Fransiscus Jospeph (28-2-1814)` bevestigt dubbele begrafenis: (1) pag. 2, 28 feb. 1814 koster **`franciscus_joseph_springorum_1780`** (33 jr., strikt `burial` i.p.v. `death`), en (2) pag. 3, 31 juli 1815 nieuw ontdekte begrafenis van **`franciscus_wilhelmus_springorum_1795`** (20 jr. 7 mnd.)! Tevens schoonmoeder *Anna Catharina Springmülen nata Pils* (begr. 14 dec. 1798, 59 jr.) gekoppeld aan `angela_springmuller_1768`. De scans `Maria (16-3-1755)` en `Elisabeth Catharina (1758)` blijken **vroeg-Amsterdamse begraafakten** (niet Henrichenburg) en blijven bewust gescheiden onder **RB-015**.
 - **Netto resultaat Batch G:** **+17** `primary` bronrecords, **+1** nieuw primair bewezen persoon (`henricus_springorum_1800`), **+25** `proven_primary` gebeurtenissen (8 nieuw + 17 gepromoveerd, 1 obsoleet `death`-event vervangen door `burial`), **+20** ouder-kindrelaties en **+2** huwelijken gepromoveerd naar `proven_primary`.
+
+### Batch H — RB-016 Batch 3: Maritieme dossiers Barend, Didrig, VOC en vroeg-Amsterdam 1755/1758 (+13 bronrecords: 11 `primary`, 2 `secondary`)
+- **Barend Springorum (`barend_springorum/`, alle 34/34 verwerkt):** 3 primaire Amsterdamse notariële akten uit 1782 (*Procuratie Schermer* 19 jan., *Kwitantie* 11 apr., *Procuratie Likman* 3 okt.) bewijzen primair zijn adres (Binnen Brouwersstraat) en beroep (**slaapbaas** voor o.a. bemanning van *De Triton* en kaperschip *De Spion*); maritieme contextstukken (*NL-HaNA 1.01.46 inv. 1330*, *Notaris Mijlius No. 544/597*, *Scheepsverklaring Olhof*, *Amsterdamsche Courant* 31 aug. 1782) als contextbronnen gekoppeld; `Overlijden - Springorum Barend.jpg` visueel bevestigd als duplicaat van `scan_begraven_barend_1787`. **VOC *Nijenburg* (8 mei 1763 – 26 aug. 1767):** leest letterlijk *"`Barent Springhoorn van Onna`"* (= Unna, Westfalen) en is daarom strikt als **`hypothesis`** (`evt_mention_voc_barent_springhoorn_1763`) gekoppeld aan `barend_springorum_1742`.
+- **Johan Diederich "Didrig" Springorum (`didrig_springorum/`, alle 11/11 verwerkt + krant 1810):** 3 primaire Amsterdamse notariële akten (*Scheepsverklaring* 11 juli 1755, *Kwitantie* 16 sept. 1755 met eigenhandige handtekening, *Insinuatie* 15 mei 1761 Nieuwstraat) bewijzen primair koopman *Johan Diderich/Diederik Springorum* te Amsterdam (verfhout/Hamburg/Bremen-handel); *Amsterdamsche Courant* 6 aug. 1810 (`krant_overlijden_joan_didrig_1810`, `secondary`) bevestigt overlijdensbericht van weduwe *Anna Catharina Holtzhey*.
+- **VOC-map (`voc/`, alle 6/6 uitgesloten):** alle 6 scheepssoldijboeken blijken de Noord-Duitse familie **Springhorn / Sprinkhoorn / Sprinkhooven / Sprinkhorm** uit **Hamburg** en **Elmshorn (Holstein)** — niet Westfaalse *Springorum*!
+- **Vroeg-Amsterdamse begraafakten 1755 & 1758 (RB-015):** `Maria (16-3-1755)` is primair gekoppeld als **`burial`** (`evt_burial_johanna_maria_springorum_1755`, vervangt GEDCOM `death`) van `johanna_maria_springorum_1754` (vader *Johannus Springorum*, Kromme Elleboogsteeg); `Elisabeth Catharina (1758)` is opgenomen als nieuw los record `elisabeth_springori_d1758` (`estimated_generation: 3 ±1`, huisvrouw *Koert Streijk*, Bloemstraat, begr. 12 jan. 1758).
+- **Netto resultaat Batch H:** **+13** bronrecords (11 `primary`, 2 `secondary`), **+1** nieuw persoon (`elisabeth_springori_d1758`), **+8** `proven_primary` events (1 obsoleet `death`-event vervangen door `burial`), **+1** `hypothesis` VOC-event, en **6** niet-Springorum VOC-scans uitgesloten.
 
 ## 3. Paleografische en chronologische correcties t.o.v. GEDCOM / bestandsnamen
 
@@ -76,15 +83,17 @@
 | `Doop - Springorum, Henricus (16-2-1800).jpeg` | Ontbrak volledig in GEDCOM | **Nieuw persoon `henricus_springorum_1800`** (geb. & ged. `1800-02-16`) | St. Lambertus pag. 64: zoon van *Henr. Springorum & Angela Springmülen* |
 | `franciscus_joseph_springorum_1780` & `franciscus_wilhelmus_springorum_1795` | `death` `1814-02-28` (GEDCOM) / overlijden onbekend | **`burial` `1814-02-28`** (koster, 33 jr.) & **nieuw `burial` `1815-07-31`** (20 jr. 7 mnd.) | Dubbele begraafscan St. Lambertus pag. 2 (`Sepultus ... Custos`) & pag. 3 (`Sepultus Francisc. Springorum`) |
 | `theodor_henrig_springorum_1782` & `maria_susanna_springorum_1788` | Alleen `baptism` in GEDCOM | **Aparte `birth` + `baptism`** (`1782-10-25`/`25`; `1788-07-15`/`16`) | St. Lambertus pag. 8 & pag. 28 vermelden expliciet *Natus/Nata* én *Baptizatus/Baptizata* |
-| `Overlijden - Springorum, Maria (16-3-1755).jpg` & `Elisabeth Catharina (1758).jpg` | Ongelabeld tussen Henrichenburg-scans | **Vroeg-Amsterdamse begraafakten** (niet Henrichenburg — **RB-015**) | Fol. 72 (16 mrt. 1755 *Johannus Springorum / Johanna Maria*, Kromme Elleboogsteeg) & fol. 23 (12 jan. 1758 *Elisabeth Springori*, vrouw Koert Streijk, Bloemstraat) |
+| `Overlijden - Springorum, Maria (16-3-1755).jpg` & `Elisabeth Catharina (1758).jpg` | Ongelabeld tussen Henrichenburg-scans / GEDCOM `death` | **`burial` `1755-03-16`** (`johanna_maria_springorum_1754`) & **nieuw `elisabeth_springori_d1758`** (`burial` `1758-01-12`) | Amsterdam DTB fol. 72 (*Johannus Springorum / Johanna Maria*, Kromme Elleboogsteeg) & fol. 23 (*Elisabeth Springori*, vrouw Koert Streijk, Bloemstraat) |
+| `VOC - Barent Springhoorn (8-5-1763)` | Ongenuanceerd toegeschreven aan Barend (Henrichenburg) | **Herkomst letterlijk `"van Onna"` (= Unna, Westfalen) → strikt `hypothesis`** | VOC *Nijenburg* fol. 300 (1763–1767, *botteliersmaat*); mogelijke naamgenoot uit Unna-tak |
+| `resources/primary/voc/` (alle 6 bestanden) | Ongecontroleerde VOC-kandidaten | **Alle 6 uitgesloten (`uitgesloten/geen Springorum`)** | Noord-Duitse *Springhorn / Sprinkhoorn / Sprinkhooven / Sprinkhorm* uit **Hamburg** en **Elmshorn (Holstein)** |
+| `barend_springorum/` notariële akten (1782) & `didrig_springorum/` (1755–1761) | Nog niet gekoppeld | **6 primaire notariële akten gekoppeld (`proven_primary`)** | Barend = **slaapbaas** (Binnen Brouwersstraat 1782); Didrig = **koopman** (Hamburg/Bremen-handel 1755–1761, Nieuwstraat) |
 | Spook- / niet-Springorum-scans | `Benedictus (1742)`, `Hasemkamp (1738)`, `Springmüller`, `Sprinkhoven`, `Springerom`, `Morssink 1902` | **Uitgesloten** (`uitgesloten/geen Springorum`) | Voorkomt vervuiling van `data/persons/` |
 
 ## 4. Resterende prioriteiten voor vervolgbatches
 
-1. **Resterende Henrichenburg doopgetuigen (1770–1778) & Herdecke/Unna-doopscans (1726–1809)** (`dopen_en_getuigen/` 21 overig, `huwelijken_en_ondertrouw/` 5 overig incl. Wüstenfeld 1779 & Strijk 1742, `overlijden_en_begraven/` 11 overig incl. 7 tienjarentafels en 1755/1758 vroeg-Amsterdam).
-2. **Maritieme dossiers *Barend Springorum (1742–1787)*** (`barend_springorum/` 27 overige bestanden) + `didrig_springorum/` (11 bestanden) + `voc/` (6 bestanden).
-3. **Duitse archief- en grafsteendossiers** (`lav_nrw/` 61 scans, `grafstenen_herdecke/` 25 foto's, `grafstenen_kirchende_herdecke/` 5 overige foto's, `johannes_springorum/` 4 bestanden, `archiefregister_1766/` 7 PDF's, `kerkboeken_henrichenburg/` KB001b_1 & KB001b_3).
-4. **Krantenknipsels, bevolkingsregisters, overige akten en verjaardagskalender** (`kranten/` 47 overig, `bevolkingsregister_en_registraties/` 25 overig, `overige_akten/` 8, `verjaardagskalender/` 12) + tienjarentafels (`geboorten/` 2, `overlijden_en_begraven/` 7).
+1. **Resterende Henrichenburg doopgetuigen (1770–1778) & Herdecke/Unna-doopscans (1726–1809)** (`dopen_en_getuigen/` 21 overig, `huwelijken_en_ondertrouw/` 5 overig incl. Wüstenfeld 1779, Holtzheij 1772 & Strijk 1742, `overlijden_en_begraven/` 8 overig incl. 7 tienjarentafels).
+2. **Duitse archief- en grafsteendossiers** (`lav_nrw/` 61 scans, `grafstenen_herdecke/` 25 foto's, `grafstenen_kirchende_herdecke/` 3 overige foto's, `johannes_springorum/` 4 bestanden, `archiefregister_1766/` 7 PDF's, `kerkboeken_henrichenburg/` KB001b_1 & KB001b_3).
+3. **Krantenknipsels, bevolkingsregisters, overige akten en verjaardagskalender** (`kranten/` 47 overig, `bevolkingsregister_en_registraties/` 25 overig, `overige_akten/` 8, `verjaardagskalender/` 12) + tienjarentafels (`geboorten/` 2, `overlijden_en_begraven/` 7).
 
 ## 5. Volledige inventarisatie van alle 502 bestanden in `resources/primary/`
 
@@ -134,43 +143,43 @@
 | `resources/primary/archiefregister_1766/0-66-part0006.pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/archiefregister_1766/0-66-part0007.pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
 
-### `barend_springorum/` (34 bestanden — 2 geheel, 5 deels, 27 niet gekoppeld, 0 uitgesloten)
+### `barend_springorum/` (34 bestanden — 9 geheel, 25 deels, 0 niet gekoppeld, 0 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
-| `resources/primary/barend_springorum/Kwitantie - Springorum (11-4-1782) a.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Kwitantie - Springorum (11-4-1782) b.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Kwitantie - Springorum (11-4-1782) c - HC.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Kwitantie - Springorum (11-4-1782) c.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Kwitantie - Springorum (11-4-1782).pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/NL-HaNA_1.01.46_1330_0079-groot.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/NL-HaNA_1.01.46_1330_0080-groot.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Overeenkomst verdeling buit II.pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Overeenkomst verdeling buit.pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Overlijden - Springorum Barend.jpg` | *(bij `scan_begraven_barend_1787`)* | Mogelijke duplicaat-/alternatieve scan van overlijden Barend (1787); handmatig te checken | `deels gekoppeld` |
-| `resources/primary/barend_springorum/Procuratie - Springorum, Likman (3-10-1782) a.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Procuratie - Springorum, Likman (3-10-1782) b.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Procuratie - Springorum, Likman (3-10-1782) c.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Procuratie - Springorum, Likman (3-10-1782) detail.png` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Procuratie - Springorum, Schermer (19-1-1782) a.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Procuratie - Springorum, Schermer (19-1-1782) b.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Procuratie - Springorum, Schermer (19-1-1782) c.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Procuratie - Springorum, Schermer (19-1-1782).pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Scheepsverklaring - Olhof, Jan (26-9-1782) a.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Scheepsverklaring - Olhof, Jan (26-9-1782) b.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Scheepsverklaring - Olhof, Jan (26-9-1782) c.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Scheepsverklaring - Olhof, Jan (26-9-1782) d.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Scheepsverklaring - Olhof, Jan (26-9-1782) e.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/barend_springorum/Kwitantie - Springorum (11-4-1782) a.jpg` | `scan_kwitantie_barend_schermer_1782` | **Personen (1):** `barend_springorum_1742`; **Events (1):** `evt_mention_barend_kwitantie_schermer_1782` (eigenhandige handtekening, ƒ 300) | `geheel gekoppeld` |
+| `resources/primary/barend_springorum/Kwitantie - Springorum (11-4-1782) b.jpg` | *(bij `scan_kwitantie_barend_schermer_1782`)* | Vervolgpagina b van gekoppelde kwitantie 11 apr. 1782 | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Kwitantie - Springorum (11-4-1782) c - HC.jpg` | *(bij `scan_kwitantie_barend_schermer_1782`)* | Hoog-contrast detailscan pagina c van gekoppelde kwitantie 11 apr. 1782 | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Kwitantie - Springorum (11-4-1782) c.jpg` | *(bij `scan_kwitantie_barend_schermer_1782`)* | Vervolgpagina c (handtekening) van gekoppelde kwitantie 11 apr. 1782 | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Kwitantie - Springorum (11-4-1782).pdf` | *(bij `scan_kwitantie_barend_schermer_1782`)* | PDF-bundel van gekoppelde kwitantie 11 apr. 1782 | `deels gekoppeld` |
+| `resources/primary/barend_springorum/NL-HaNA_1.01.46_1330_0079-groot.jpg` | `scan_kapercommissies_triton_spion_1781_1782` | Maritieme contextbron bij `evt_mention_barend_procuratie_schermer_1782` & `evt_office_barend_slaapbaas_likman_1782` (kapercommissies *De Triton* & *De Spion*) | `geheel gekoppeld` |
+| `resources/primary/barend_springorum/NL-HaNA_1.01.46_1330_0080-groot.jpg` | *(bij `scan_kapercommissies_triton_spion_1781_1782`)* | Vervolgblad fol. 156–157 (*De Triton* 29 nov. 1781 & *De Spion* 7 mei 1782) | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Overeenkomst verdeling buit II.pdf` | *(bij `scan_context_spion_prijzen_1781_1782`)* | Contextstuk Notaris Mijlius No. 597 (20 sept. 1782, verklaring *De Spion* met schrijver Hendrik Schermer) | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Overeenkomst verdeling buit.pdf` | `scan_context_spion_prijzen_1781_1782` | Maritieme contextbron bij `evt_office_barend_slaapbaas_likman_1782` (Notaris Mijlius No. 544, 2 aug. 1781: conventie prijzengeld *De Dolphijn/Triton/Spion*) | `geheel gekoppeld` |
+| `resources/primary/barend_springorum/Overlijden - Springorum Barend.jpg` | *(bij `scan_begraven_barend_1787`)* | Visueel bevestigd als exacte duplicaatscan van Karthuizer Kerkhof fol. 102 (5 jan. 1787, *Barend Springorum — brouwerstraat*) | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Procuratie - Springorum, Likman (3-10-1782) a.jpg` | `scan_procuratie_barend_likman_1782` | **Personen (1):** `barend_springorum_1742`; **Events (1):** `evt_office_barend_slaapbaas_likman_1782` (beroep slaapbaas, matroos *De Spion*) | `geheel gekoppeld` |
+| `resources/primary/barend_springorum/Procuratie - Springorum, Likman (3-10-1782) b.jpg` | *(bij `scan_procuratie_barend_likman_1782`)* | Vervolgpagina b van gekoppelde procuratie 3 okt. 1782 | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Procuratie - Springorum, Likman (3-10-1782) c.jpg` | *(bij `scan_procuratie_barend_likman_1782`)* | Vervolgpagina c van gekoppelde procuratie 3 okt. 1782 | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Procuratie - Springorum, Likman (3-10-1782) detail.png` | *(bij `scan_procuratie_barend_likman_1782`)* | Detailuitsnede van gekoppelde procuratie 3 okt. 1782 | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Procuratie - Springorum, Schermer (19-1-1782) a.jpg` | `scan_procuratie_barend_schermer_1782` | **Personen (1):** `barend_springorum_1742`; **Events (1):** `evt_mention_barend_procuratie_schermer_1782` (Binnen Brouwersstraat, schip *Triton*) | `geheel gekoppeld` |
+| `resources/primary/barend_springorum/Procuratie - Springorum, Schermer (19-1-1782) b.jpg` | *(bij `scan_procuratie_barend_schermer_1782`)* | Vervolgpagina b van gekoppelde procuratie 19 jan. 1782 | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Procuratie - Springorum, Schermer (19-1-1782) c.jpg` | *(bij `scan_procuratie_barend_schermer_1782`)* | Vervolgpagina c van gekoppelde procuratie 19 jan. 1782 | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Procuratie - Springorum, Schermer (19-1-1782).pdf` | *(bij `scan_procuratie_barend_schermer_1782`)* | PDF-bundel van gekoppelde procuratie 19 jan. 1782 | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Scheepsverklaring - Olhof, Jan (26-9-1782) a.jpg` | *(bij `scan_context_spion_prijzen_1781_1782`)* | Contextstuk Notaris Mijlius (1 okt. 1782, vervolg-scheepsverklaring kapt. Jan Olhoff *De Spion* over sloep *The Janny*) | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Scheepsverklaring - Olhof, Jan (26-9-1782) b.jpg` | *(bij `scan_context_spion_prijzen_1781_1782`)* | Vervolgpagina b van scheepsverklaring *De Spion* | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Scheepsverklaring - Olhof, Jan (26-9-1782) c.jpg` | *(bij `scan_context_spion_prijzen_1781_1782`)* | Vervolgpagina c van scheepsverklaring *De Spion* | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Scheepsverklaring - Olhof, Jan (26-9-1782) d.jpg` | *(bij `scan_context_spion_prijzen_1781_1782`)* | Vervolgpagina d van scheepsverklaring *De Spion* | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Scheepsverklaring - Olhof, Jan (26-9-1782) e.jpg` | *(bij `scan_context_spion_prijzen_1781_1782`)* | Vervolgpagina e van scheepsverklaring *De Spion* | `deels gekoppeld` |
 | `resources/primary/barend_springorum/Testament - Springorum - Altmans (27-12-1786) a.jpg` | `scan_testament_barend_1786` | **Personen (2):** `barend_springorum_1742`, `wilhelmina_altmans`; **Events (1):** `evt_will_barend_altmans_1786` | `geheel gekoppeld` |
 | `resources/primary/barend_springorum/Testament - Springorum - Altmans (27-12-1786) b detail.png` | *(bij `scan_testament_barend_1786`)* | Detailuitsnede van pagina b van gekoppeld testament | `deels gekoppeld` |
 | `resources/primary/barend_springorum/Testament - Springorum - Altmans (27-12-1786) b.jpg` | *(bij `scan_testament_barend_1786`)* | Vervolgpagina b van gekoppeld testament (a–d gelezen in RB-016) | `deels gekoppeld` |
 | `resources/primary/barend_springorum/Testament - Springorum - Altmans (27-12-1786) c.jpg` | *(bij `scan_testament_barend_1786`)* | Vervolgpagina c van gekoppeld testament (a–d gelezen in RB-016) | `deels gekoppeld` |
 | `resources/primary/barend_springorum/Testament - Springorum - Altmans (27-12-1786) d.jpg` | *(bij `scan_testament_barend_1786`)* | Vervolgpagina d van gekoppeld testament (a–d gelezen in RB-016) | `deels gekoppeld` |
-| `resources/primary/barend_springorum/VOC - Barent Springhoorn (8-5-1763) L.png` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/VOC - Barent Springhoorn (8-5-1763) R.png` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/VOC - Barent Springhoorn (8-5-1763).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/VOC - Barent Springhoorn (8-5-1763).png` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/barend_springorum/Veiling buit - Amsterdamse courant (31-08-1782).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/barend_springorum/VOC - Barent Springhoorn (8-5-1763) L.png` | *(bij `scan_voc_barent_springhoorn_1763`)* | Linkerhelft fol. 300 VOC *Nijenburg* (*Barent Springhoorn van Onna*) | `deels gekoppeld` |
+| `resources/primary/barend_springorum/VOC - Barent Springhoorn (8-5-1763) R.png` | *(bij `scan_voc_barent_springhoorn_1763`)* | Rechterhelft fol. 300 VOC *Nijenburg* (*botteliersmaat*, 1763–1767) | `deels gekoppeld` |
+| `resources/primary/barend_springorum/VOC - Barent Springhoorn (8-5-1763).jpg` | `scan_voc_barent_springhoorn_1763` | **Events (1):** `evt_mention_voc_barent_springhoorn_1763` (strikt `hypothesis`: *Barent Springhoorn van Onna* = Unna vs. Henrichenburg) | `geheel gekoppeld` |
+| `resources/primary/barend_springorum/VOC - Barent Springhoorn (8-5-1763).png` | *(bij `scan_voc_barent_springhoorn_1763`)* | PNG-versie van gekoppelde VOC-scan fol. 300 | `deels gekoppeld` |
+| `resources/primary/barend_springorum/Veiling buit - Amsterdamse courant (31-08-1782).jpg` | `krant_veiling_buit_spion_1782` | Secundair krantenbericht (context bij `evt_office_barend_slaapbaas_likman_1782`: veiling prijzen *De Spion*, 2 sept. 1782) | `geheel gekoppeld` |
 | `resources/primary/barend_springorum/boetes op trouwen - Springorum Barend.jpg` | `scan_boetes_trouwen_barend_1779` | **Personen (2):** `barend_springorum_1742`, `wilhelmina_altmans`; **Events (1):** `evt_marriage_barend_springorum_1742_1779` | `geheel gekoppeld` |
 
 ### `bevolkingsregister_en_registraties/` (27 bestanden — 1 geheel, 0 deels, 25 niet gekoppeld, 1 uitgesloten)
@@ -205,21 +214,21 @@
 | `resources/primary/bevolkingsregister_en_registraties/Registratie - Sprinkhorn, Nicolaus (21-9-1853).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/bevolkingsregister_en_registraties/Registratie - Sprinkhorn, Nicolaus (9-9-1850).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 
-### `didrig_springorum/` (11 bestanden — 0 geheel, 0 deels, 11 niet gekoppeld, 0 uitgesloten)
+### `didrig_springorum/` (11 bestanden — 3 geheel, 8 deels, 0 niet gekoppeld, 0 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
-| `resources/primary/didrig_springorum/Insinuatie - Springorum, J.D. (15-5-1761) a.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/didrig_springorum/Insinuatie - Springorum, J.D. (15-5-1761) b.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/didrig_springorum/Insinuatie - Springorum, J.D. (15-5-1761) c.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/didrig_springorum/Kwitantie - Springorum, J.D. (16-9-1755) a.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/didrig_springorum/Kwitantie - Springorum, J.D. (16-9-1755) b.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/didrig_springorum/Kwitantie - Springorum, J.D. (16-9-1755) c.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) a.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) b.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) c detail.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) c.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) d.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/didrig_springorum/Insinuatie - Springorum, J.D. (15-5-1761) a.jpg` | `scan_insinuatie_didrig_1761` | **Personen (1):** `joan_diederich_springorum_1732`; **Events (1):** `evt_mention_didrig_insinuatie_1761` (Notaris De Bruijn No. 1391, Nieuwstraat) | `geheel gekoppeld` |
+| `resources/primary/didrig_springorum/Insinuatie - Springorum, J.D. (15-5-1761) b.jpg` | *(bij `scan_insinuatie_didrig_1761`)* | Vervolgpagina b van insinuatie 15 mei 1761 | `deels gekoppeld` |
+| `resources/primary/didrig_springorum/Insinuatie - Springorum, J.D. (15-5-1761) c.jpg` | *(bij `scan_insinuatie_didrig_1761`)* | Vervolgpagina c (antwoord & slot) van insinuatie 15 mei 1761 | `deels gekoppeld` |
+| `resources/primary/didrig_springorum/Kwitantie - Springorum, J.D. (16-9-1755) a.jpg` | `scan_kwitantie_didrig_1755` | **Personen (1):** `joan_diederich_springorum_1732`; **Events (1):** `evt_mention_didrig_kwitantie_1755` (Notaris Coymans No. 415, koopman Amsterdam) | `geheel gekoppeld` |
+| `resources/primary/didrig_springorum/Kwitantie - Springorum, J.D. (16-9-1755) b.jpg` | *(bij `scan_kwitantie_didrig_1755`)* | Vervolgpagina b van kwitantie 16 sept. 1755 | `deels gekoppeld` |
+| `resources/primary/didrig_springorum/Kwitantie - Springorum, J.D. (16-9-1755) c.jpg` | *(bij `scan_kwitantie_didrig_1755`)* | Vervolgpagina c (eigenhandige handtekening) van kwitantie 16 sept. 1755 | `deels gekoppeld` |
+| `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) a.jpg` | `scan_scheepsverklaring_didrig_1755` | **Personen (1):** `joan_diederich_springorum_1732`; **Events (1):** `evt_mention_didrig_scheepsverklaring_1755` (Notaris Verleij No. 225, verfhout Hamburg) | `geheel gekoppeld` |
+| `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) b.jpg` | *(bij `scan_scheepsverklaring_didrig_1755`)* | Vervolgpagina b van scheepsverklaring 11 juli 1755 | `deels gekoppeld` |
+| `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) c detail.jpg` | *(bij `scan_scheepsverklaring_didrig_1755`)* | Detailscan pagina c van scheepsverklaring 11 juli 1755 | `deels gekoppeld` |
+| `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) c.jpg` | *(bij `scan_scheepsverklaring_didrig_1755`)* | Vervolgpagina c van scheepsverklaring 11 juli 1755 | `deels gekoppeld` |
+| `resources/primary/didrig_springorum/Scheepsverklaring - Springorum, J.D. (11-7-1755) d.jpg` | *(bij `scan_scheepsverklaring_didrig_1755`)* | Vervolgpagina d van scheepsverklaring 11 juli 1755 | `deels gekoppeld` |
 
 ### `dopen_en_getuigen/` (67 bestanden — 38 geheel, 2 deels, 21 niet gekoppeld, 6 uitgesloten)
 
@@ -580,7 +589,7 @@
 | `resources/primary/overige_akten/Tewerkgesteld - Morssink, Herman 1914 B.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/overige_akten/Tewerkgesteld - Morssink, Herman 1914.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 
-### `overlijden_en_begraven/` (72 bestanden — 32 geheel, 2 deels, 11 niet gekoppeld, 27 uitgesloten)
+### `overlijden_en_begraven/` (72 bestanden — 35 geheel, 2 deels, 8 niet gekoppeld, 27 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
@@ -611,7 +620,7 @@
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Christopffer (18-8-1637) & Elisabeth (26-8-1637).jpg` | `scan_begraven_kinderen_reinhard_1637` | **Personen (4):** `christoph_springorum_1628`, `elisabeth_springorum_d1637`, `hermann_springorum_1637`, `reinhard_springorum_1593`; **Events (3):** `evt_burial_christoph_1637`, `evt_burial_elisabeth_1637`, `evt_burial_hermann_1637` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Doortje (19-4-1813).jpg` | `scan_overlijden_doortje_1813` | **Personen (1):** `theodora_springorum_1790`; **Events (1):** `evt_death_theodora_springorum_1790` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Doortje (6-3-1789).jpg` | `scan_begraven_doortje_1784` | **Personen (1):** `petronella_dorothea_springorum_1779`; **Events (1):** `evt_burial_petronella_dorothea_springorum_1779` | `geheel gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Elisabeth Catharina (1758).jpg` | *ontbreekt* | Visueel gelezen: Amsterdam DTB Begraven fol. 23, 12 jan. 1758 (*Elisabeth Springori, huijsvrouw van Koert Streijk, Bloemstraat*, graf 331) — vroeg-Amsterdam (niet Henrichenburg), overgedragen naar **RB-015** | `nog niet gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Elisabeth Catharina (1758).jpg` | `scan_begraven_elisabeth_springori_1758` | **Personen (1):** `elisabeth_springori_d1758` *(nieuw, RB-015)*; **Events (1):** `evt_burial_elisabeth_springori_1758` (DTB fol. 23, 12 jan. 1758, huisvrouw Koert Streijk, Bloemstraat) | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Else (27-11-1644).jpg` | `scan_begraven_else_1644` | **Personen (1):** `else_springorum_1639`; **Events (1):** `evt_burial_else_1644` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Fransiscus Jospeph (28-2-1814).jpeg` | `scan_begraven_franciscus_joseph_1814_franciscus_1815` | **Personen (2):** `franciscus_joseph_springorum_1780`, `franciscus_wilhelmus_springorum_1795`; **Events (2):** `evt_burial_franciscus_joseph_1814` (pag. 2, 28 feb. 1814, Custos, 33 jr.), `evt_burial_franciscus_wilhelmus_1815` (pag. 3, 31 juli 1815, 20 jr. 7 mnd.) | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Gerardus (14-11-1823).jpg` | `scan_overlijden_gerardus_1823` | **Personen (1):** `gerardus_springorum_1783`; **Events (1):** `evt_death_gerardus_springorum_1783` | `geheel gekoppeld` |
@@ -622,11 +631,11 @@
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Helena Wilhelmina (29-9-1854).jpg` | `scan_overlijden_helena_wilhelmina_1854` | **Personen (2):** `abram_kappelhoff_1808`, `helena_wilhelmina_springorum_1808`; **Events (1):** `evt_death_helena_wilhelmina_springorum_1808` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Hendricus Bern. 1785.jpg` | `scan_begraven_hendricus_bernardus_1785` | **Personen (1):** `hendricus_bernardus_springorum_1784`; **Events (1):** `evt_burial_hendricus_bernardus_1785` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Henrig (29-7-1800).jpeg` | `scan_begraven_henrig_custos_1800` | **Personen (1):** `henricus_josephus_springorum_1751`; **Events (1):** `evt_burial_henricus_josephus_1800` | `geheel gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Joan Didrig 6-8-1810 - Amsterdamsche Courant.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Joan Didrig 6-8-1810 - Amsterdamsche Courant.jpg` | `krant_overlijden_joan_didrig_1810` | **Personen (1):** `joan_diederich_springorum_1732`; **Events (1):** `evt_death_joan_diederich_springorum_1732_1810` *(secundair krantenbericht weduwe A.C. Holtzhey)* | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Johann Heinrich (20-2-1742).jpg` | *ontbreekt* | Herdecke-zijtak (1-jarig kind van raadslid J.B. Springorum sr.; uitgesloten als koster Henrichenburg, zie RB-002) | `nog niet gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Johannes 07-01-1850.jpg` | `scan_overlijden_johannes_1913` | **Personen (5):** `gerardus_hendricus_springorum_1816`, `gezina_pronk_1820`, `johannes_springorum_1850`, `maria_brigitta_bohm_1828`, `maria_theresia_lucia_bohm_1857`; **Events (1):** `evt_death_johannes_springorum_1850` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Joseph (23-9-1795).jpeg` | `scan_begraven_joseph_1795` | **Personen (1):** `johann_joseph_springorum_1711`; **Events (2):** `evt_birth_joseph_1711`, `evt_burial_joseph_1795` | `geheel gekoppeld` |
-| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Maria (16-3-1755).jpg` | *ontbreekt* | Visueel gelezen: Amsterdam DTB Begraven fol. 72, zondag 16 mrt. 1755 (*Johannus Springorum / Johanna Maria*, Kromme Elleboogsteeg) — vroeg-Amsterdam (niet Henrichenburg), overgedragen naar **RB-015** | `nog niet gekoppeld` |
+| `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Maria (16-3-1755).jpg` | `scan_begraven_johanna_maria_springorum_1755` | **Personen (1):** `johanna_maria_springorum_1754`; **Events (1):** `evt_burial_johanna_maria_springorum_1755` (DTB fol. 72, 16 mrt. 1755, *Johannus Springorum / Johanna Maria*, Kromme Elleboogsteeg) | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Maria (28-11-1785) detail.jpg` | *(bij `scan_begraven_maria_1785`)* | Detailuitsnede van gekoppelde begraafscan Maria (1785) | `deels gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Maria (28-11-1785).jpg` | `scan_begraven_maria_1785` | **Personen (1):** `maria_springorum_d1785`; **Events (1):** `evt_burial_maria_springorum_d1785` | `geheel gekoppeld` |
 | `resources/primary/overlijden_en_begraven/Overlijden - Springorum, Paulina Henriette Anna (30-8-1934).jpeg` | `scan_overlijden_paulina_1934` | **Personen (3):** `arnoldus_bernardus_antonius_springorum_1887`, `maria_wilhelmina_antoinette_kattenbelt_1888`, `paulina_henriette_anna_springorum_1913`; **Events (1):** `evt_death_paulina_henriette_anna_springorum_1913` | `geheel gekoppeld` |
@@ -674,13 +683,13 @@
 | `resources/primary/verjaardagskalender/11.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 | `resources/primary/verjaardagskalender/12.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
 
-### `voc/` (6 bestanden — 0 geheel, 0 deels, 6 niet gekoppeld, 0 uitgesloten)
+### `voc/` (6 bestanden — 0 geheel, 0 deels, 0 niet gekoppeld, 6 uitgesloten)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
-| `resources/primary/voc/VoC - Springhorn, Coenraad Johan Peter (20-5-1756) b.jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/voc/VoC - Springhorn, Coenraad Johan Peter (20-5-1756).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/voc/VoC - Sprinkhoorn, Claas (18-11-1750).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/voc/VoC - Sprinkhoorn, Claas (3-10-1752).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/voc/VoC - Sprinkhooven, Nicolaas (10-3-1737).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/voc/VoC - Sprinkhorm, Johan (8-6-1771 o 20-10-1771).jpg` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/voc/VoC - Springhorn, Coenraad Johan Peter (20-5-1756) b.jpg` | *uitgesloten* | Schip *d'Oranje Zaal* fol. 170 (20 mei 1756): *Coenraad Johan Peter Springhorn van Hamburg* (Noord-Duitse familie *Springhorn*, geen *Springorum*) | `uitgesloten/geen Springorum` |
+| `resources/primary/voc/VoC - Springhorn, Coenraad Johan Peter (20-5-1756).jpg` | *uitgesloten* | Schip *Zuijderburgh* fol. 313 (6 sept. 1756): *Coenraad Johan Peter Springhorn van Hamburg* (Noord-Duitse familie *Springhorn*, geen *Springorum*) | `uitgesloten/geen Springorum` |
+| `resources/primary/voc/VoC - Sprinkhoorn, Claas (18-11-1750).jpg` | *uitgesloten* | Schip *Griessenburgh* fol. 52 (18 nov. 1750): *Claas Sprinkhoorn van Elmshooren* [Elmshorn, Holstein] (geen Westfaalse *Springorum*) | `uitgesloten/geen Springorum` |
+| `resources/primary/voc/VoC - Sprinkhoorn, Claas (3-10-1752).jpg` | *uitgesloten* | Schip *De Drie Heuvelen* fol. 47 (17 aug. 1752): *Claas Sprinkhoorn van Elmshooren* [Elmshorn, Holstein] (geen Westfaalse *Springorum*) | `uitgesloten/geen Springorum` |
+| `resources/primary/voc/VoC - Sprinkhooven, Nicolaas (10-3-1737).jpg` | *uitgesloten* | Schip *De Diemermeer* fol. 139 (10 mrt. 1737): *Nicolaas Sprinkhooven van Almskooren* [Elmshorn, Holstein] (geen Westfaalse *Springorum*) | `uitgesloten/geen Springorum` |
+| `resources/primary/voc/VoC - Sprinkhorm, Johan (8-6-1771 o 20-10-1771).jpg` | *uitgesloten* | Schip *Biekvliet* fol. 65 (5 apr. – 20 okt. 1771): *Johan Sprinkhorm van Elmsholm* [Elmshorn, Holstein] (geen Westfaalse *Springorum*) | `uitgesloten/geen Springorum` |

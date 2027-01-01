@@ -12,4 +12,7 @@ status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0925@ (DEAT)
-notes: Overgenomen uit GEDCOM (INDI @I0925@); primaire bronverificatie volgt.
+- source_id: krant_overlijden_joan_didrig_1810
+  location: 'Amsterdamsche Courant, 6 aug. 1810 ("Heden overleed ... JOAN DIDRIG SPRINGORUM ... Amsterdam, den 6den van Oogstmaand 1810")'
+notes: 'Overlijdensdatum 6 augustus 1810 bevestigd door krantenbericht van weduwe Anna Catharina Holtzhey (Amsterdamsche
+  Courant, 6 aug. 1810; secundair familiebericht, status blijft secondary_only tot primaire DTB-begraafakte).'

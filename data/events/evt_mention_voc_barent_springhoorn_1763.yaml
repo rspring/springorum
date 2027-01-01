@@ -1,0 +1,20 @@
+id: evt_mention_voc_barent_springhoorn_1763
+event_type: mention
+person_ids:
+- barend_springorum_1742
+date:
+  value: '1763-05-08'
+  precision: between
+  date_end: '1767-08-26'
+  raw_text: "In't Schip Nijenburg A° 1762/63 voor Hoorn — Barent Springhoorn van Onna, matroos (bevorderd tot botteliersmaat; uitbetaald 26 aug. 1767)"
+place: Hoorn / Batavia (VOC schip Nijenburg)
+status: hypothesis
+sources:
+- source_id: scan_voc_barent_springhoorn_1763
+  location: 'Nationaal Archief VOC Scheepssoldijboek schip Nijenburg (Kamer Hoorn), fol. 300 (1763–1767)'
+notes: 'WERKHYPOTHESE (niet primair bewezen als barend_springorum_1742!): het primaire VOC-scheepssoldijboek vermeldt
+  letterlijk "Barent Springhoorn van Onna" (= Unna, Westfalen, ca. 30 km van Henrichenburg, waar de Unna-tak van
+  Bernhard Friedrich Springorum woonde met drie zonen Bernhard!). Hij voer uit op 8 mei 1763 met de Nijenburg (Kamer
+  Hoorn), werd botteliersmaat, bereikte Batavia op 30 aug. 1764, diende op De Hoop/Wiltrijk en ontving op 26 aug. 1767
+  persoonlijk ƒ 442-8-9. Zolang geen tweede akte het verband met Henrichenburg staaft, blijft deze koppeling strikt
+  status hypothesis.'

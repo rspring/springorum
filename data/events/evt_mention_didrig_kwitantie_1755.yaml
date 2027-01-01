@@ -1,0 +1,17 @@
+id: evt_mention_didrig_kwitantie_1755
+event_type: mention
+person_ids:
+- joan_diederich_springorum_1732
+date:
+  value: '1755-09-16'
+  precision: exact
+  date_end: null
+  raw_text: '16 September 1755: De Heer Johan Diderich Springorum koopman binnen deese Stadt (procuratie Bremen, schip De Eendragt, ƒ 117:4)'
+place: Amsterdam, Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_kwitantie_didrig_1755
+  location: 'Notaris Abraham Coymans, Amsterdam, No. 415, 16 sept. 1755 (scans a–c)'
+notes: 'Primaire notariële kwitantie met eigenhandige handtekening van Johan Diderich Springorum, koopman te Amsterdam,
+  als gevolmachtigde van Otto Meijer te Bremen (procuratie 14 aug. 1755) voor ontvangst van ƒ 117:4 uit de nalatenschap
+  van kuiper Willem Smalk van Bremen (overl. te Suriname, schip De Eendragt, boekhouder Willem Beth).'

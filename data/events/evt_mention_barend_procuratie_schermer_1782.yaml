@@ -1,0 +1,19 @@
+id: evt_mention_barend_procuratie_schermer_1782
+event_type: mention
+person_ids:
+- barend_springorum_1742
+date:
+  value: '1782-01-19'
+  precision: exact
+  date_end: null
+  raw_text: '19 januari 1782: Hendrik Schermer (op vertrek met schip Triton naar Curaçao) machtigt Barend Springorum aan de Binnen Brouwersstraat'
+place: Amsterdam (Binnen Brouwersstraat), Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_procuratie_barend_schermer_1782
+  location: 'Notaris Anthonij Mijlius, Amsterdam, 19 jan. 1782 (scans a–c & PDF)'
+- source_id: scan_kapercommissies_triton_spion_1781_1782
+  location: 'NL-HaNA 1.01.46 inv. 1330, fol. 156 (context: kapercommissie De Triton, kapt. F.J. van der Biest, 29 nov. 1781)'
+notes: 'Primaire notariële procuratie: Hendrik Schermer, op het punt te vertrekken met het schip Triton (kapt. J.F. van
+  der Biest) naar Curaçao, machtigt Barend Springorum (woonachtig aan de Binnen Brouwersstraat te Amsterdam) om een
+  legaat van ƒ 300 te innen bij Martinus de Neff.'

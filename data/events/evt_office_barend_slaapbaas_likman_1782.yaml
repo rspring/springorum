@@ -1,0 +1,23 @@
+id: evt_office_barend_slaapbaas_likman_1782
+event_type: office
+person_ids:
+- barend_springorum_1742
+date:
+  value: '1782-10-03'
+  precision: exact
+  date_end: null
+  raw_text: '3 oktober 1782: matroos Barend Likman (kaperschip De Spion, kapt. Jan Olhof) machtigt zijn slaapbaas Barend Springorum'
+place: Amsterdam, Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_procuratie_barend_likman_1782
+  location: 'Notaris Nicolaas Brahe, Amsterdam, 3 okt. 1782 (scans a–c & detail.png)'
+- source_id: scan_kapercommissies_triton_spion_1781_1782
+  location: 'NL-HaNA 1.01.46 inv. 1330, fol. 157 (context: kapercommissie De Spion, kapt. Jan Olhof, 7 mei 1782)'
+- source_id: scan_context_spion_prijzen_1781_1782
+  location: 'Notaris Anthonij Mijlius, No. 544 (2 aug. 1781), No. 597 (20 sept. 1782) & 1 okt. 1782 (context prijzengeld De Spion)'
+- source_id: krant_veiling_buit_spion_1782
+  location: 'Amsterdamsche Courant, 31 aug. 1782 (context veiling buit De Spion op Kattenburg)'
+notes: 'Bevestigt primair het beroep van Barend Springorum te Amsterdam als slaapbaas (logementhouder voor zeelieden):
+  matroos Barend Likman van het kaperschip De Spion (kapt. Jan Olhof) machtigt hem tot het innen van zijn aandeel in het
+  prijzengeld en van ƒ 34 verschuldigd door mede-matroos Dirk Meijer.'

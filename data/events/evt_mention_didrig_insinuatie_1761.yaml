@@ -1,0 +1,17 @@
+id: evt_mention_didrig_insinuatie_1761
+event_type: mention
+person_ids:
+- joan_diederich_springorum_1732
+date:
+  value: '1761-05-15'
+  precision: exact
+  date_end: null
+  raw_text: '15 Maij 1761: Insinuatie aan De Heer Johan Diederik Springorum ten huize van Anthony Wijnands in de Nieuwstraat'
+place: Amsterdam (Nieuwstraat), Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_insinuatie_didrig_1761
+  location: 'Notaris Jelmer de Bruijn, Amsterdam, No. 1391 (inv. 14072), 15 mei 1761 (scans a–c)'
+notes: 'Primaire notariële insinuatie namens Wed. de Ravallet & Zoon aan Johan Diederik Springorum (logerende/wonende
+  ten huize van Anthony Wijnands in de Nieuwstraat te Amsterdam) inzake drie vaten koopmanschappen van Caspar Cornelius
+  te Bremen tegen betaling van ƒ 200.'

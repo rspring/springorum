@@ -1,0 +1,16 @@
+id: evt_mention_barend_kwitantie_schermer_1782
+event_type: mention
+person_ids:
+- barend_springorum_1742
+date:
+  value: '1782-04-11'
+  precision: exact
+  date_end: null
+  raw_text: '11 april 1782: Barend Springorum kwiteert Martinus de Neff voor ontvangst van ƒ 300 namens Hendrik Schermer'
+place: Amsterdam, Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_kwitantie_barend_schermer_1782
+  location: 'Notaris Anthonij Mijlius, Amsterdam, 11 apr. 1782 (scans a–c, c-HC & PDF)'
+notes: 'Primaire notariële kwitantie met eigenhandige handtekening van Barend Springorum: verklaart namens Hendrik
+  Schermer (krachtens procuratie van 19 jan. 1782) ƒ 300 legaat te hebben ontvangen van executeur Martinus de Neff.'

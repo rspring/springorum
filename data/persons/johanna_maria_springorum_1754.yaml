@@ -13,8 +13,8 @@ active_period:
 vital_events:
   birth: evt_birth_johanna_maria_springorum_1754
   baptism: evt_baptism_johanna_maria_springorum_1754
-  death: evt_death_johanna_maria_springorum_1754_1755
-  burial: null
+  death: null
+  burial: evt_burial_johanna_maria_springorum_1755
 parents:
 - person_id: joan_diederich_springorum_1732
   role: father
@@ -22,6 +22,8 @@ parents:
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0710@ / FAMC @F0336@
+  - source_id: scan_begraven_johanna_maria_springorum_1755
+    location: 'DTB Begraven Amsterdam, fol. 72 (16 mrt. 1755: vader/aangever Johannus Springorum)'
 - person_id: eva_kaa_1725
   role: mother
   status: secondary_only
@@ -32,5 +34,8 @@ spouses: []
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0710@
-notes: Overgenomen uit GEDCOM (@I0710@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: scan_begraven_johanna_maria_springorum_1755
+  location: 'DTB Begraven Amsterdam, fol. 72 (zondag 16 mrt. 1755: Johannus Springorum / Johanna Maria, Kromme Elleboogsteeg)'
+notes: 'Begrafenis op 16 maart 1755 primair geverifieerd via DTB Begraven Amsterdam fol. 72 (strikt burial i.p.v. GEDCOM
+  death; vermeldt Johannus Springorum en Johanna Maria aan de Kromme Elleboogsteeg). Doopscan 20 okt. 1754 nog te
+  verifiëren voor primaire bevestiging van ouders.'

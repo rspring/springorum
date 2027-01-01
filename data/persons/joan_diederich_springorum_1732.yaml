@@ -3,7 +3,11 @@ names:
   given: Joan Diederich
   surname: Springorum
   call: Didrig
-  variants: []
+  variants:
+  - Johan Diderich Springorum
+  - Johan Diederik Springorum
+  - Joan Didrig Springorum
+  - J.D. Springorum
 sex: male
 branch: dortmund_kirchende
 generation: 4
@@ -47,9 +51,17 @@ sources:
   location: INDI @I0925@
 - source_id: hoefken_vol2_1700_1800
   location: PDF 30 / gedrukt p. 24 (get. 7.5.1732; leefde 1775 buiten Herdecke)
-notes: 'Volgens Höfken II (PDF 30 / p. 24): gedoopt 7 mei 1732, leefde in 1775 nog
-  buiten Herdecke. NB bronkritiek: Höfken II p. 24 concludeerde ten onrechte dat hij
-  vóór zijn vader (1778) overleed, door een rekenfout in de aantallen overlevende
-  kinderen (1775: 5 levend; 1777 overleed zus Anna Katharina Elisabeth → 1778 nog
-  4 levend, inclusief Johann Diedrich!). GEDCOM plaatst zijn huwelijk in Weesp (1772)
-  en overlijden te Amsterdam (1810); zie hoefken_vol2_audit.md.'
+- source_id: scan_scheepsverklaring_didrig_1755
+  location: 'Notaris Jan Verleij, Amsterdam, No. 225, 11 juli 1755 (de Heer J.D.k Springorum, verfhout uit Hamburg)'
+- source_id: scan_kwitantie_didrig_1755
+  location: 'Notaris Abraham Coymans, Amsterdam, No. 415, 16 sept. 1755 (Johan Diderich Springorum, koopman te Amsterdam, eigenhandige handtekening)'
+- source_id: scan_insinuatie_didrig_1761
+  location: 'Notaris Jelmer de Bruijn, Amsterdam, No. 1391, 15 mei 1761 (Johan Diederik Springorum, Nieuwstraat)'
+- source_id: krant_overlijden_joan_didrig_1810
+  location: 'Amsterdamsche Courant, 6 aug. 1810 (familiebericht weduwe Anna Catharina Holtzhey)'
+notes: 'Volgens Höfken II (PDF 30 / p. 24): gedoopt 7 mei 1732 te Herdecke, leefde in 1775 nog buiten Herdecke (Höfkens
+  conclusie dat hij vóór 1778 stierf berustte op een rekenfout). Drie Amsterdamse notariële akten (1755–1761) bewijzen
+  primair een koopman Johan Diderich/Diederik Springorum in Amsterdam (verfhout- en Bremen/Hamburg-handel, woonachtig/
+  logerend Nieuwstraat in 1761); overlijdensbericht Amsterdamsche Courant 6 aug. 1810 noemt hem Joan Didrig Springorum,
+  echtgenoot van Anna Catharina Holtzhey. Bronkritiek (RB-015): de identificatie van de Amsterdamse koopman met Johann
+  Diedrich (ged. 1732 Herdecke) blijft nog extern primair te staven via huwelijks-/poorterakte met herkomstvermelding.'

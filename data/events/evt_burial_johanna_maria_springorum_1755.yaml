@@ -1,0 +1,18 @@
+id: evt_burial_johanna_maria_springorum_1755
+event_type: burial
+person_ids:
+- johanna_maria_springorum_1754
+date:
+  value: '1755-03-16'
+  precision: exact
+  date_end: null
+  raw_text: '16 [Maart 1755]: Johannus Springorum — Johanna Maria — Crom Eboog [Kromme Elleboogsteeg]'
+place: Amsterdam (Kromme Elleboogsteeg), Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_begraven_johanna_maria_springorum_1755
+  location: 'DTB Begraven Amsterdam, fol. 72 (zondag 16 maart 1755)'
+- source_id: gedcom_springorum_2026
+  location: 'INDI @I0710@ (DEAT: 16 MAR 1755 — strikt omgezet naar burial)'
+notes: 'Strikt geregistreerd als begrafenisdatum (burial, 16 maart 1755), corrigeert GEDCOM DEAT. DTB-begraafregister
+  vermeldt vader/aangever Johannus Springorum en overledene Johanna Maria aan de Kromme Elleboogsteeg te Amsterdam.'

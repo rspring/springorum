@@ -63,6 +63,12 @@ sources:
   location: "Cassa Debet sept. 1779, fol. 67"
 - source_id: scan_testament_barend_1786
   location: "Notaris Nicolaas Brahe, Amsterdam, 27 dec. 1786"
+- source_id: scan_procuratie_barend_schermer_1782
+  location: "Notaris Anthonij Mijlius, Amsterdam, 19 jan. 1782 (Binnen Brouwersstraat; gevolmachtigde Hendrik Schermer, schip Triton)"
+- source_id: scan_kwitantie_barend_schermer_1782
+  location: "Notaris Anthonij Mijlius, Amsterdam, 11 apr. 1782 (eigenhandige handtekening; ontvangst ƒ 300 legaat)"
+- source_id: scan_procuratie_barend_likman_1782
+  location: "Notaris Nicolaas Brahe, Amsterdam, 3 okt. 1782 (beroep slaapbaas; gevolmachtigde matroos Barend Likman op kaperschip De Spion)"
 - source_id: scan_begraven_barend_1787
   location: "DTB Begraven Karthuizer Kerkhof Amsterdam, p. 102 (5 jan. 1787)"
-notes: "8 aug. 1742 is strikt de doopdatum; 5 jan. 1787 is strikt de begrafenisdatum (overleden tussen testament 27 dec. 1786 en begrafenis 5 jan. 1787). Het testament van 27 dec. 1786 bevestigt primair dat zijn ouders Joseph Springorum en Anna Maria Stratmanns te Henrichenburg in Vest Recklinghausen (Kurköln) woonden. Ondertrouw op 19 aug. 1779 vond plaats te Amsterdam (niet Buiksloot), geassisteerd door broer Willem Springorum. Zie research/notes/RB-016_familie_barend_springorum.md."
+notes: "8 aug. 1742 is strikt de doopdatum; 5 jan. 1787 is strikt de begrafenisdatum (overleden tussen testament 27 dec. 1786 en begrafenis 5 jan. 1787). Het testament van 27 dec. 1786 bevestigt primair dat zijn ouders Joseph Springorum en Anna Maria Stratmanns te Henrichenburg in Vest Recklinghausen (Kurköln) woonden. Ondertrouw op 19 aug. 1779 vond plaats te Amsterdam (niet Buiksloot), geassisteerd door broer Willem Springorum. De notariële akten van 1782 (Mijlius & Brahe) bewijzen primair zijn woonadres aan de Binnen Brouwersstraat en beroep als slaapbaas voor zeelieden (o.a. bemanning van De Triton en kaperschip De Spion). De mogelijke VOC-reis op de Nijenburg (1763–1767, 'Barent Springhoorn van Onna' = Unna!) blijft strikt een werkhypothese (hypothesis) wegens de afwijkende herkomstplaats. Zie research/notes/RB-016_familie_barend_springorum.md."

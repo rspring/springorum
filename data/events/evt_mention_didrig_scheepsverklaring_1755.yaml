@@ -1,0 +1,19 @@
+id: evt_mention_didrig_scheepsverklaring_1755
+event_type: mention
+person_ids:
+- joan_diederich_springorum_1732
+date:
+  value: '1755-07-11'
+  precision: exact
+  date_end: null
+  raw_text: '11 Julij 1755: scheepsverklaring schip De Vrouw Susanna Maria (uit Hamburg) inzake 93 stukken verfhout voor de Heer J: D:k Springorum'
+place: Amsterdam, Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_scheepsverklaring_didrig_1755
+  location: 'Notaris Jan Verleij, Amsterdam, No. 225, 11 juli 1755 (scans a–d & c detail)'
+notes: 'Vroegste primaire Amsterdamse vermelding van koopman J.D. Springorum: nam in juni 1755 aan boord van De Vrouw
+  Susanna Maria (schipper Laurens Hottinga, uit Hamburg) 17 stukken verfhout (CDF) in ontvangst om bij het Tuchthuis te
+  laten malen, en haalde met schuitevoerder Harmen Schrijver en de heer Harmen Bake de resterende 76 stukken af. NB: de
+  gelijkstelling van deze Amsterdamse koopman met Johann Diedrich (ged. 7 mei 1732 Herdecke) berust op GEDCOM/secundaire
+  reconstructie (zie RB-015).'

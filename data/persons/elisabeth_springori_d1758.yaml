@@ -1,0 +1,38 @@
+id: elisabeth_springori_d1758
+names:
+  given: Elisabeth
+  surname: Springorum
+  variants:
+  - Elisabeth Springori
+  - Elisabeth Catharina Springorum
+sex: female
+branch: henrichenburg_nl
+generation: null
+estimated_generation:
+  value: 3
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: 'Vroeg-Amsterdamse naamdrager (begraven 12 jan. 1758 als huisvrouw van Koert Streijk in de Bloemstraat;
+    RB-015); geen bewezen bloedverwantschap met de Henrichenburg- of Kirchende-tak.'
+active_period:
+  first_mention: '1758-01-12'
+  last_mention: '1758-01-12'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: evt_burial_elisabeth_springori_1758
+parents: []
+spouses:
+- name: Koert Streijk
+  person_id: null
+  status: proven_primary
+  sources:
+  - source_id: scan_begraven_elisabeth_springori_1758
+    location: 'DTB Begraven Amsterdam, fol. 23, 12 jan. 1758 ("Elisabeth Springori, huijsvrouw van Koert Streijk")'
+sources:
+- source_id: scan_begraven_elisabeth_springori_1758
+  location: 'DTB Begraven Amsterdam, fol. 23, graf 331 (12 jan. 1758)'
+notes: 'Nieuw opgenomen uit primaire DTB-begraafscan Amsterdam (RB-015): begraven 12 jan. 1758 als "Elisabeth Springori,
+  huijsvrouw van Koert Streijk, in de Bloemstraat, gk [graf 331]". Vgl. nog te koppelen huwelijksscan Springorum–Strijk
+  (1742) in huwelijken_en_ondertrouw/. Bloedverwantschap met de Henrichenburg- of Herdecke-takken is onbewezen.'

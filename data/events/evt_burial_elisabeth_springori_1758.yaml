@@ -1,0 +1,16 @@
+id: evt_burial_elisabeth_springori_1758
+event_type: burial
+person_ids:
+- elisabeth_springori_d1758
+date:
+  value: '1758-01-12'
+  precision: exact
+  date_end: null
+  raw_text: '12 [Januarij 1758]: Elisabeth Springori, huijsvrouw van Koert Streijk, in de Bloemstraat, gk [graf 331]'
+place: Amsterdam (Bloemstraat), Noord-Holland, Nederland
+status: proven_primary
+sources:
+- source_id: scan_begraven_elisabeth_springori_1758
+  location: 'DTB Begraven Amsterdam, fol. 23, graf 331 (12 januari 1758)'
+notes: 'Primaire DTB-begraafinschrijving (RB-015 vroeg-Amsterdam): begraven 12 januari 1758 als Elisabeth Springori,
+  huisvrouw van Koert Streijk, in de Bloemstraat te Amsterdam.'
