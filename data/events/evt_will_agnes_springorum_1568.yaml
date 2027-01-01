@@ -2,19 +2,37 @@ id: evt_will_agnes_springorum_1568
 event_type: will
 person_ids:
 - agnes_springorum_1542
+- johann_springorum_ii_1569
+- gerhard_springorum_sr_1568
+- anna_springorum_1568
+- ursula_sittardt_1568
+- sibert_springorum_i_1568
+- dietrich_springorum_ii_1568
 date:
   value: '1568-09-06'
   precision: exact
   date_end: null
-  raw_text: 6. September 1568 (notaris Lukas Wintzler, Keulen)
+  raw_text: "auf Montagh den 6. September 1568 ungeferlich umb 7 Uhren Nachmittags (notaris Lucas Wintzler von Reckelinckhuisen, Keulen)"
 place: Keulen
 status: secondary_only
 sources:
-- source_id: hoefken_1932_vol1
-  location: PDF 25 / p. 12 (citeert Darpe UB Nr. 235)
 - source_id: darpe_3b_urkunden
-  location: Nr. 235, PDF 57–58 / pp. 154*–155*
-notes: 'Testament op haar sterfbed aan de pest te Keulen: jongste broers Sibert en Dietrich als hoofderfgenamen,
-  legaten aan Johann, Gerhard, Anna en nicht Ursula, en stichting van 100 daler voor de ''Springorum-Spende''
-  ten behoeve van het armen-gasthuis in Bochum (vgl. ook wederzijds testament met broer Gert op 14 jan. 1568,
-  Bürgerbuch pp. 277–278).'
+  location: "Nr. 235, PDF 57–58 / gedrukt pp. 154*–155* (oorspr. Stadtarchiv Bochum Urk. 34)"
+- source_id: hoefken_1932_vol1
+  location: "PDF 25 / gedrukt p. 12 (citeert Darpe UB Nr. 235)"
+- source_id: nap_1965_hoefken
+  location: "PDF 14 / getypte p. 11 (Springorum-Spende)"
+notes: >-
+  Testament op haar sterfbed aan de pest te Keulen (in het huis van Meister Wilhelm von Duiz bij
+  St. Marien Parthen, 'uff der hinderster Khamern'). Familiebeschikkingen: jongste broers Sibert (I)
+  en Dietherich als universele erfgenamen; broer Johan als executeur-testamentair + 100 Thaler;
+  broer Gerrich (Gerhard) 100 Thaler; zuster Anna 1 goudgulden en haar 'rossetten Fueke' (roze
+  mantel/huik); nichtje Ursula ('Annen Tochter') 25 Thaler; en stichting van 100 Thaler voor de
+  'Springorum-Spende' ten behoeve van het armengasthuis in Bochum (jaarlijks bruidsschat voor een
+  arme dienstmaagd of uitdeling aan de armen). Overige genoemde Keulse derden/getuigen (niet als
+  persoonsrecords opgenomen): legatarissen Susen (dochter van Meister Dietherich Duven: kleren en
+  paar damasten mouwen) en Dietherich (zoon van Meister Wilhelm von Duiz: stuk zilver); gastheer,
+  geapprobeerd notaris & getuige Meister Wilhelm von Duiz/Dutz; getuigen Hern Dietherich Scholl
+  von Duißborgh (baccalaureus in de rechten, kapelaan St. Columben) en Adolff von Gladbach
+  (burger te Keulen); notaris Lucas Wintzler von Reckelinckhuisen. Vgl. de voorafgaande Bochumer
+  akte van 14 jan. 1568 (evt_will_gerhard_agnes_springorum_1568).

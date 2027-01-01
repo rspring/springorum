@@ -1,0 +1,70 @@
+id: gerhard_springorum_sr_1568
+names:
+  given: Gerhard
+  surname: Springorum
+  call: Gerhard (Gert)
+  variants:
+  - Gerrich Springorum
+  - Gerrich Sprinckhorum
+  - Gerhardt Springorum
+  - Gerrit Springhorum
+  - Gerit Springorum
+  - Gert Springorum
+sex: male
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -1
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Broer van Johann Springorum II en Agnes Springorum; zoon van Johann Springorum I (gen. ~-2) in tak bochum_early.
+active_period:
+  first_mention: '1568-01-14'
+  last_mention: '1608'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_springorum_i_1534
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 23–25 / gedrukt pp. 10–12 (Bürgerbuch 14 jan. 1568: 'Gerhardt und Agnes Springorum, wilner Johans Springorum und Margrete, Eluden ... eliche Kinder')"
+  - source_id: darpe_3b_urkunden
+    location: "Nr. 235, PDF 57–58 / gedrukt pp. 154*–155* (6 sept. 1568: 'Gerrich Spr., auch ihren lieben Broder')"
+- person_id: margarete_wife_of_johann_i
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 23–25 / gedrukt pp. 10–12 (Bürgerbuch 14 jan. 1568: 'wilner Johans Springorum und Margrete, Eluden ... eliche Kinder')"
+spouses:
+- name: Katharina (vermeld 1585 & 1591)
+  person_id: null
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 30–31 / gedrukt pp. 17–18 (getuigenverhoor 19 aug. 1585 RKG D.196; koopakte Breloh 6 mei 1591)"
+sources:
+- source_id: darpe_3b_urkunden
+  location: "Nr. 235, PDF 57–58 / gedrukt pp. 154*–155* (testament Agnes, 6 sept. 1568)"
+- source_id: hoefken_1932_vol1
+  location: "PDF 22–25, 30–31 / gedrukt pp. 9–12, 17–18"
+- source_id: nap_1965_hoefken
+  location: "PDF 14 / getypte p. 11 (burgereed 1569)"
+- source_id: gedcom_springorum_2026
+  location: "INDI @I0938@"
+notes: >-
+  Zoon van Johann Springorum I en Margarete; broer van stadsecretaris Johann II en Agnes.
+  Stelde op 14 jan. 1568 samen met Agnes voor vertrek op reis een generale volmacht en wederzijdse
+  beschikking causa mortis op te Bochum (Bürgerbuch pp. 277–278; Höfken I pp. 10–12). Ontving in
+  Agnes' Keulse testament van 6 sept. 1568 (Darpe UB Nr. 235) een legaat van 100 Thaler. Volgens
+  Höfken I (pp. 17–18) burger van Bochum in 1570 (NAP 1965 p. 11 noemt 1569), herbergier,
+  pachter van stedelijke accijnzen (1579–1604; in 1579 met borg Hermann Sittart), gehuwd met
+  Katharina (1585, koopakte 6 mei 1591), vader van Gerhard 'der jüngere' (1600/1604), en nog
+  in 1608 als borg vermeld.

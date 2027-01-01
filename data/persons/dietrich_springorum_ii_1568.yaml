@@ -1,0 +1,57 @@
+id: dietrich_springorum_ii_1568
+names:
+  given: Dietrich
+  surname: Springorum
+  call: Dietherich (Dietrich)
+  variants:
+  - Dietherich Sprinckhorum
+  - Dirich Springorum
+  - Dietrich Springorum
+sex: male
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -1
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Minderjarige jongere broer van Johann Springorum II en Agnes in 1568; zoon van Johann Springorum I (gen. ~-2) in tak bochum_early.
+active_period:
+  first_mention: '1568-01-14'
+  last_mention: '1568-09-06'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_springorum_i_1534
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 22–25 / gedrukt pp. 9–12 (Bürgerbuch 14 jan. 1568: 'Sybert und Dirich ihre jüngste Broder')"
+  - source_id: darpe_3b_urkunden
+    location: "Nr. 235, PDF 58 / gedrukt p. 155* (6 sept. 1568: 'Sibert unnd Dietherich Sprinckhorum, ihre liebe Brodern')"
+- person_id: margarete_wife_of_johann_i
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 22–25 / gedrukt pp. 9–12 (jongere broer van Gerhard & Agnes, wettige kinderen van Johann I & Margarete)"
+spouses: []
+sources:
+- source_id: darpe_3b_urkunden
+  location: "Nr. 235, PDF 57–58 / gedrukt pp. 154*–155* (testament Agnes, 6 sept. 1568)"
+- source_id: hoefken_1932_vol1
+  location: "PDF 22–25, 32 / gedrukt pp. 9–12, 19"
+- source_id: gedcom_springorum_2026
+  location: "INDI @I0940@"
+notes: >-
+  Minderjarige jongste broer van Johann II, Gerhard, Anna, Agnes en Sibert (I) Springorum. In de
+  Bochumer akte van 14 jan. 1568 bedacht met 50 Thaler; in Agnes' Keulse testament van 6 sept. 1568
+  (Darpe UB Nr. 235) samen met zijn broer Sibert benoemd tot hoofderfgenaam van het restant der
+  nalatenschap. Volgens Höfken I (PDF 32 / p. 19) wordt hij na 1568 niet meer in Bochumse oorkonden
+  vermeld (mogelijk elders gevestigd). Strikt te onderscheiden van naamgenoot Dietrich Springorum
+  (dietrich_springorum_1441), een eeuw eerder te Bochum.

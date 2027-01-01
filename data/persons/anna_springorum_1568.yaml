@@ -1,0 +1,62 @@
+id: anna_springorum_1568
+names:
+  given: Anna
+  surname: Springorum
+  call: Anna
+  variants:
+  - Anne Sprinckhorum
+  - Annen Spr.
+sex: female
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -1
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Zuster van Johann Springorum II, Gerhard en Agnes Springorum; dochter van Johann Springorum I (gen. ~-2) in tak bochum_early.
+active_period:
+  first_mention: '1568-01-14'
+  last_mention: '1568-09-06'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_springorum_i_1534
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 22–25 / gedrukt pp. 9–12 (Bürgerbuch 14 jan. 1568: 'Hermann Sittardt und Anna syner Huisfru iren Schwager und Schwester')"
+  - source_id: darpe_3b_urkunden
+    location: "Nr. 235, PDF 57–58 / gedrukt pp. 154*–155* (6 sept. 1568: 'Annen Spr., ihrer lieber Suster')"
+- person_id: margarete_wife_of_johann_i
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 22–25 / gedrukt pp. 9–12 (zuster van Gerhard & Agnes, wettige kinderen van Johann I & Margarete)"
+spouses:
+- name: Hermann Sittardt
+  person_id: hermann_sittardt_1568
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 23–24 / gedrukt pp. 10–11 (Bürgerbuch 14 jan. 1568: 'Hermann Sittardt und Anna syner Huisfru iren Schwager und Schwester')"
+sources:
+- source_id: darpe_3b_urkunden
+  location: "Nr. 235, PDF 57–58 / gedrukt pp. 154*–155* (testament Agnes, 6 sept. 1568)"
+- source_id: hoefken_1932_vol1
+  location: "PDF 22–25 / gedrukt pp. 9–12"
+- source_id: gedcom_springorum_2026
+  location: "INDI @I0941@ / FAMS @F0391@"
+notes: >-
+  Dochter van Johann Springorum I en Margarete; zuster van Agnes, Johann II, Gerhard, Sibert (I)
+  en Dietrich. Gehuwd met Hermann Sittardt (akte 14 jan. 1568, Bürgerbuch pp. 277–278: ontvangen
+  beiden 1 goudgulden als 'Erkenntnis oder Verramung'). Ontving in Agnes' Keulse testament van
+  6 sept. 1568 (Darpe UB Nr. 235) 1 goudgulden en haar 'rossetten Fueke' (roze mantel/huik —
+  in Höfken I p. 12: 'rosetten Hueke'; de vertaling 'rosette shoes' in GEDCOM @N0016@ is onjuist).
+  Moeder van dochter Ursula (legaat 25 Thaler in 1568).

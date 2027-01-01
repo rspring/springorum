@@ -1,0 +1,43 @@
+id: hermann_sittardt_1568
+names:
+  given: Hermann
+  surname: Sittardt
+  call: Hermann Sittardt
+  variants:
+  - Hermann Sittard
+  - Hermann Sittart
+sex: male
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -1
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Aangetrouwde partner (zwager) van Anna Springorum (gen. ~-1 t.o.v. Reinhard = 0); geen bloedverwant van Reinhard.
+active_period:
+  first_mention: '1568-01-14'
+  last_mention: '1604'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents: []
+spouses:
+- name: Anna Springorum
+  person_id: anna_springorum_1568
+  status: secondary_only
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 23–24 / gedrukt pp. 10–11 (Bürgerbuch 14 jan. 1568: 'Hermann Sittardt und Anna syner Huisfru iren Schwager und Schwester')"
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 23–24, 31–32 / gedrukt pp. 10–11, 18–19 (zwager 14 jan. 1568; borg voor Gerhard 1579 en Sibert 1604)"
+notes: >-
+  Echtgenoot van Anna Springorum en zwager van Gerhard, Agnes, Johann II, Sibert (I) en Dietrich
+  Springorum. In de Bochumer akte van 14 jan. 1568 (Bürgerbuch pp. 277–278; Höfken I pp. 10–11)
+  genoemd als 'Hermann Sittardt und Anna syner Huisfru iren Schwager und Schwester' (elk bedacht
+  met 1 goudgulden). Trad later in Bochum ook op als borg voor zijn zwagers Gerhard Springorum
+  (25 nov. 1579, Kettelzise & Wegegeld) en Sibert Springorum (1604, Hallenakzise; Höfken I
+  pp. 18–19). In Agnes' Keulse testament van 6 sept. 1568 (Darpe UB Nr. 235) wordt hij zelf niet
+  bij naam genoemd.

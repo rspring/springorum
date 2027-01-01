@@ -1,0 +1,31 @@
+id: evt_will_gerhard_agnes_springorum_1568
+event_type: will
+person_ids:
+- gerhard_springorum_sr_1568
+- agnes_springorum_1542
+- johann_springorum_ii_1569
+- maria_beckmann_1535
+- sibert_springorum_i_1568
+- dietrich_springorum_ii_1568
+- anna_springorum_1568
+- hermann_sittardt_1568
+date:
+  value: '1568-01-14'
+  precision: exact
+  date_end: null
+  raw_text: "Actum op Samstag, den 14. Januarij a° 68 (Bochumer Bürgerbuch pp. 277–278)"
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_1932_vol1
+  location: "PDF 23–25 / gedrukt pp. 10–12 (letterlijk citaat uit Bochumer Bürgerbuch pp. 277–278)"
+notes: >-
+  Generale volmacht en wederzijdse beschikking causa mortis ('per modum donationis causa mortis')
+  opgesteld voor burgemeesters en raad van Bochum door broer en zuster Gerhard (Gerrit) en Agnes
+  Springorum ('wilner Johans Springorum und Margrete, Eluden ... eliche Kinder') vóór hun vertrek
+  op reis. Volmacht aan oudste broer Johann Springorum II en neef ('Vedder') Reynhardt Berswordt
+  tot beheer van hun erfdeel en aflossing van schulden (o.a. aan Hermann Hugenpoet & Jutta), met
+  instemming van hun voogden Dethmar Berswordt en rechter Wessel van der Hembecke. Bij overlijden
+  van een van beiden verkrijgt de langstlevende huis en hof + 100 Thaler; jongste broers Sybert (I)
+  en Dirich elk 50 Thaler; oudste broer Johann II en zijn pasgetrouwde vrouw Merrie (Maria Beckmann)
+  het restant; en zwager Hermann Sittardt en zuster Anna elk 1 goudgulden.

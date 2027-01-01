@@ -1,0 +1,59 @@
+id: sibert_springorum_i_1568
+names:
+  given: Sibert
+  surname: Springorum
+  call: Sibert (I)
+  variants:
+  - Sibert Sprinckhorum
+  - Sybert Springorum
+  - Sibertus Springorum
+sex: male
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: -1
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Minderjarige jongere broer van Johann Springorum II en Agnes in 1568; zoon van Johann Springorum I (gen. ~-2) in tak bochum_early.
+active_period:
+  first_mention: '1568-01-14'
+  last_mention: '1606-06-04'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: johann_springorum_i_1534
+  role: father
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 22–25 / gedrukt pp. 9–12 (Bürgerbuch 14 jan. 1568: 'Sybert und Dirich ihre jüngste Broder')"
+  - source_id: darpe_3b_urkunden
+    location: "Nr. 235, PDF 58 / gedrukt p. 155* (6 sept. 1568: 'Sibert unnd Dietherich Sprinckhorum, ihre liebe Brodern')"
+- person_id: margarete_wife_of_johann_i
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 22–25 / gedrukt pp. 9–12 (jongere broer van Gerhard & Agnes, wettige kinderen van Johann I & Margarete)"
+spouses: []
+sources:
+- source_id: darpe_3b_urkunden
+  location: "Nr. 235, PDF 57–58 / gedrukt pp. 154*–155* (testament Agnes, 6 sept. 1568)"
+- source_id: hoefken_1932_vol1
+  location: "PDF 22–25, 32 / gedrukt pp. 9–12, 19 (1568; pacht Hallenakzise 1604 & Stadtgraben 4 juni 1606)"
+- source_id: gedcom_springorum_2026
+  location: "INDI @I0939@ (foutieve geboorteplaats 'Bovenkarspel' aldaar nadrukkelijk niet overgenomen)"
+notes: >-
+  Minderjarige jongere broer van Johann II, Gerhard en Agnes Springorum. In de Bochumer akte van
+  14 jan. 1568 bedacht met 50 Thaler; in Agnes' Keulse testament van 6 sept. 1568 (Darpe UB Nr. 235)
+  samen met zijn broer Dietherich benoemd tot hoofderfgenaam van het restant der nalatenschap.
+  Volgens Höfken I (PDF 32 / p. 19) pachtte hij in 1604 de Hallenakzise (borgen: Hermann Sittart
+  en Johann Springorum) en op 4 juni 1606 een deel van de Stadtgraben. Strikt te onderscheiden van
+  zijn neef stadssecretaris Sibertus Springorum (sibertus_springorum_bochum, †1636; zie RB-001) en
+  van Sibertus, burger te Iserlohn (1615). De evidente GEDCOM-fout ('Bovenkarspel, Noord-Holland'
+  bij @I0939@) is niet overgenomen.

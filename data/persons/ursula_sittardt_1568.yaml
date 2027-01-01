@@ -1,0 +1,53 @@
+id: ursula_sittardt_1568
+names:
+  given: Ursula
+  surname: Sittardt
+  call: Ursula
+  variants:
+  - Ursula (Annen Tochter)
+sex: female
+branch: bochum_early
+generation: null
+estimated_generation:
+  value: 0
+  margin: 1
+  reference: reinhard_springorum_1593
+  basis: Dochter van Anna Springorum (gen. ~-1 t.o.v. Reinhard = 0) in tak bochum_early; vermeld als nichtje in testament 6 sept. 1568.
+active_period:
+  first_mention: '1568-09-06'
+  last_mention: '1568-09-06'
+vital_events:
+  birth: null
+  baptism: null
+  death: null
+  burial: null
+parents:
+- person_id: anna_springorum_1568
+  role: mother
+  status: secondary_only
+  claim_id: null
+  sources:
+  - source_id: darpe_3b_urkunden
+    location: "Nr. 235, PDF 57 / gedrukt p. 154* (6 sept. 1568: 'Annen Tochter, gnant Ursula, 25 Thaler')"
+  - source_id: hoefken_1932_vol1
+    location: "PDF 25 / gedrukt p. 12 ('deren Tochter Ursula 25 Thaler')"
+- person_id: hermann_sittardt_1568
+  role: father
+  status: hypothesis
+  claim_id: null
+  sources:
+  - source_id: hoefken_1932_vol1
+    location: "PDF 23–25 / gedrukt pp. 10–12 (Hermann Sittardt op 14 jan. 1568 genoemd als echtgenoot van Anna; vaderschap van Ursula niet expliciet vermeld in Darpe Nr. 235)"
+spouses: []
+sources:
+- source_id: darpe_3b_urkunden
+  location: "Nr. 235, PDF 57 / gedrukt p. 154* (testament Agnes, 6 sept. 1568)"
+- source_id: hoefken_1932_vol1
+  location: "PDF 25 / gedrukt p. 12"
+- source_id: gedcom_springorum_2026
+  location: "INDI @I0942@ / FAMC @F0391@"
+notes: >-
+  Nichtje van Agnes Springorum; ontving in het Keulse testament van 6 sept. 1568 (Darpe UB Nr. 235,
+  PDF 57 / p. 154*) een legaat van 25 Thaler als 'Annen Tochter, gnant Ursula'. Haar achternaam en
+  vaderschap door Hermann Sittardt zijn niet expliciet genoemd in het testament zelf en zijn daarom
+  op basis van Anna's huwelijk met Hermann Sittardt (14 jan. 1568) als 'hypothesis' gemarkeerd.
