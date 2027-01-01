@@ -16,11 +16,11 @@ estimated_generation:
   reference: reinhard_springorum_1593
   basis: Minderjarige jongere broer van Johann Springorum II en Agnes in 1568; zoon van Johann Springorum I (gen. ~-2) in tak bochum_early.
 estimated_birth:
-  earliest: 1548
-  latest: 1568
-  midpoint: 1558
+  earliest: 1550
+  latest: 1560
+  midpoint: 1555
   basis: >-
-    A2: jongste minderjarige broer in 1568 (0–20 jaar); geen latere eigen akte; zie research/notes/bochum_early_chronology.md §3.
+    Aangescherpt scenario binnen de bredere ankerband 1548–1568, geen hard bronfeit: jongste minderjarige broer in 1568 (8–18 jaar); zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1568-01-14'
   last_mention: '1568-09-06'

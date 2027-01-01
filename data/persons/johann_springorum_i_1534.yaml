@@ -15,11 +15,11 @@ estimated_generation:
   reference: reinhard_springorum_1593
   basis: Burger van Bochum 1534, overleden kort vóór 20 maart 1565. Ouders niet bewezen in Höfken I.
 estimated_birth:
-  earliest: 1494
+  earliest: 1510
   latest: 1514
-  midpoint: 1504
+  midpoint: 1512
   basis: >-
-    A1: volburger 1534 (20–40 jaar), begrensd door latere akten en overlijden vóór 1565; zie research/notes/bochum_early_chronology.md §3.
+    Aangescherpt scenario binnen de bredere ankerband 1494–1514, geen hard bronfeit: jongere kant gekozen zodat volburger in 1534 circa 20–24 jaar is; zie research/notes/bochum_early_chronology.md §3.
 active_period:
   first_mention: '1534'
   last_mention: '1565-03-20'
