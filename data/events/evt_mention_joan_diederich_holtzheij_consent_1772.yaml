@@ -13,7 +13,10 @@ status: proven_primary
 sources:
 - source_id: scan_proclamatie_joan_diederich_holtzheij_1772
   location: "Weesp, consent op verzoek om drie zondagse proclamaties, 30 mei 1772"
+- source_id: archiefregister_1766_part0002_proclamatie_1772
+  location: "0-66-part0002.pdf, PDF p. 43, folio 69; index part0001 PDF p. 9: 'Joan Diderik Springorum — 69'"
 notes: "Primair bewezen consentakte en verzoek om drie proclamaties voor Joan Diderik Springorum en
-  Anna Catharina Holtzheij. De akte bewijst niet dat de proclamaties daadwerkelijk hebben plaatsgehad
-  en evenmin de latere kerkelijke huwelijksvoltrekking. Joan wordt 'Jongman' genoemd; Anna is weduwe.
-  De eigenlijke huwelijksrelatie blijft daarom secondary_only."
+  Anna Catharina Holtzheij. De aanvullende registerscan op folio 69 en de indexverwijzing bevestigen
+  dezelfde akte; hiervoor is geen nieuw event aangemaakt. De akte bewijst niet dat de proclamaties
+  daadwerkelijk hebben plaatsgehad en evenmin de latere kerkelijke huwelijksvoltrekking. Joan wordt
+  'Jongman' genoemd; Anna is weduwe. De eigenlijke huwelijksrelatie blijft daarom secondary_only."

@@ -1,16 +1,16 @@
 # Inventarisatie en structurele koppeling van lokale primaire bronnen (`resources/primary/`)
 
-- **Laatste bijwerking:** 2027-01-01 (Batch M: overige_akten, 8 bestanden)
+- **Laatste bijwerking:** 2027-01-01 (Batch N: archiefregister_1766, part0002 en indexcontrole)
 - **Totaal gescande bestanden in `resources/primary/` (strikt read-only):** **502**
-- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **204** *(bovenop 4 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`)*
-- **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 7 open bronconflicten**
+- **Primaire bronrecords in `data/sources/` (`source_type: primary`):** **205** *(bovenop 4 secundaire krantenknipsels opgeslagen in `resources/primary/`: `krant_geboorte_dick_springorum_1941`, `knipsel_overlijden_maria_degenkamp_springorum_1894`, `krant_veiling_buit_spion_1782` en `krant_overlijden_joan_didrig_1810`)*
+- **Validatie:** `python3 scripts/validate_tree.py --strict` → **0 fouten, 0 waarschuwingen, 8 open bronconflicten**
 
 ## 1. Dekking per submap
 
 | Submap (`resources/primary/...`) | Totaal | Geheel gekoppeld | Deels gekoppeld | Nog niet gekoppeld | Uitgesloten / geen Springorum |
 |---|---:|---:|---:|---:|---:|
 | `archiefkaarten` | 29 | 28 | 0 | 0 | 1 |
-| `archiefregister_1766` | 7 | 0 | 0 | 7 | 0 |
+| `archiefregister_1766` | 7 | 1 | 1 | 0 | 5 |
 | `barend_springorum` | 34 | 9 | 25 | 0 | 0 |
 | `bevolkingsregister_en_registraties` | 27 | 1 | 0 | 25 | 1 |
 | `didrig_springorum` | 11 | 3 | 8 | 0 | 0 |
@@ -28,7 +28,7 @@
 | `overlijden_en_begraven` | 72 | 40 | 2 | 0 | 30 |
 | `verjaardagskalender` | 12 | 0 | 0 | 12 | 0 |
 | `voc` | 6 | 0 | 0 | 0 | 6 |
-| **Totaal** | **502** | **200** | **51** | **178** | **73** |
+| **Totaal** | **502** | **201** | **52** | **171** | **78** |
 
 ## 2. Samenvatting van gekoppelde batches
 
@@ -91,6 +91,11 @@
 - **Morssink (1942–1943):** transportlijst en GAB-kaart bevestigen Hermanus Petrus Maria Morssinks vertrek op **5 november 1942** voor tewerkstelling in Duitsland. De kaart uit 1943 noemt **E.J.M. Morssink-Springorum** als begunstigde op Rustenburgerstraat 288 te Amsterdam en is afzonderlijk aan Elisabeth Johanna Maria Springorum gekoppeld. Het relatieveld heeft alleen een vinkje; deze scan is geen zelfstandig nieuw huwelijksbewijs.
 - **Uitsluiting:** `Patientenregister - Sprinkhoorn, Hendrik (1818).jpg` betreft **Hendrik Sprinkhoorn uit Hannover**, een andere naam en herkomst. Geen bronrecord, persoon of event aangemaakt; daarmee heeft `overige_akten/` nu **0 open bestanden**.
 
+### Batch N — RB-015 `archiefregister_1766`: part0002 gekoppeld en indexcontrole overige delen
+- **Netto resultaat:** **+1** `primary` bronrecord (`archiefregister_1766_part0002_proclamatie_1772`), **0 nieuwe events** en **1 bestaand 1772-event aangevuld**. `0-66-part0002.pdf`, **PDF p. 43 / folio 69**, is visueel geverifieerd als dezelfde consentakte van Joan Diderik Springorum en Anna Catharina Holtzheij van **30 mei 1772** als de reeds gekoppelde losse scan.
+- **Positieve index:** `0-66-part0001.pdf`, **PDF p. 9**, vermeldt expliciet **‘Joan Diderik Springorum — 69’**. Daarom is part0001 niet als ‘geen Springorum’ uitgesloten, maar als **deels gekoppeld via de index** geregistreerd. De twijfelachtige regel **H.B. Sprangors — 239** is niet als Springorum geteld.
+- **Negatief via de index:** `part0003` t/m `part0007` zijn als **doorzocht/uitgesloten via de index** gemarkeerd; er zijn geen aanvullende Springorum-verwijzingen gevonden. Een negatief indexresultaat sluit een vermelding als **getuige of ouder in de niet-doorzoekbare scans niet uit**. Daarmee zijn alle zeven delen administratief afgerond, zonder de vijf negatief doorzochte delen als absoluut bewezen afwezig te presenteren.
+
 ## 3. Paleografische en chronologische correcties t.o.v. GEDCOM / bestandsnamen
 
 | Persoon | Oude waarde (GEDCOM / bestandsnaam) | Gecorrigeerde primaire waarde | Reden / scan |
@@ -147,9 +152,9 @@
 ## 4. Resterende prioriteiten voor vervolgbatches
 
 1. **Open identificaties uit `dopen_en_getuigen` Batch L:** Bernd, An Cath, Elberina/Elbermina en Joan Henr. zijn niet toegewezen; Johann Joseph (1776/1778), Joannes Henricus (1777) en Anna Maria (1778) blijven `hypothesis`. Ook Issabel/Elis (1772/1773) vraagt nader onderzoek. De map zelf heeft **0 open bestanden**.
-2. **Duitse archief- en grafsteendossiers** (`lav_nrw/` 61 scans, `grafstenen_herdecke/` 25 foto's, `archiefregister_1766/` 7 PDF's) + externe inventaris/transcripties van Marienborn D 114u nrs. 73–75 (RB-007).
+2. **Duitse archief- en grafsteendossiers** (`lav_nrw/` 61 scans, `grafstenen_herdecke/` 25 foto's) + externe inventaris/transcripties van Marienborn D 114u nrs. 73–75 (RB-007). `archiefregister_1766/` is met Batch N via de index afgerond; alleen part0002 is als akte gekoppeld.
 3. **Krantenknipsels, bevolkingsregisters en verjaardagskalender** (`kranten/` 47 overig, `bevolkingsregister_en_registraties/` 25 overig, `verjaardagskalender/` 12). `overige_akten/` is met Batch M op 0 open bestanden.
-4. **Open bronkritische vragen uit Batches I–L:** Strijk 1742 vs. Elisabeth Springori 1758 (`hypothesis`), ‘Jongman’ vs. Eva Kaa, Anna Eva geb. 3 okt./16 okt./3 nov. 1739 (`conflict`), Gertrud geb. 1694 vs. doop 1696, Wüstenfeld-voltrekking en exacte Bernhard-vader, de Marienborn-chronologie/inventaris (RB-007/RB-015), de niet-bevestigde doop-/geboorteplaatsen in 1779/1806/1809, en de niet-geïdentificeerde getuige **J. Springorum** bij de copulatie van 27 juli 1741 (KB001b_3, PDF p. 9/fol. 98), en het voornaamconflict **Petrus Jacobus / Pieter Johannes** uit Batch M.
+4. **Open bronkritische vragen uit Batches I–N:** Strijk 1742 vs. Elisabeth Springori 1758 (`hypothesis`), ‘Jongman’ vs. Eva Kaa, Anna Eva geb. 3 okt./16 okt./3 nov. 1739 (`conflict`), Gertrud geb. 1694 vs. doop 1696, Wüstenfeld-voltrekking en exacte Bernhard-vader, de Marienborn-chronologie/inventaris (RB-007/RB-015), de niet-bevestigde doop-/geboorteplaatsen in 1779/1806/1809, en de niet-geïdentificeerde getuige **J. Springorum** bij de copulatie van 27 juli 1741 (KB001b_3, PDF p. 9/fol. 98), en het voornaamconflict **Petrus Jacobus / Pieter Johannes** uit Batch M, alsmede de secundaire doopdatumlezing **10 versus 16 juni 1757** voor David Heinrich (RB-005).
 
 ## 5. Volledige inventarisatie van alle 502 bestanden in `resources/primary/`
 
@@ -187,17 +192,19 @@
 | `resources/primary/archiefkaarten/Archiefkaart - Torren, van der, Josina Wilhelmina (24-4-1905).jpg` | `scan_archiefkaart_van_der_torren_1905` | **Personen (2):** `johannes_gerardus_maria_springorum_1904`, `josina_wilhelmina_van_der_torren_1905`; **Events (4):** `evt_birth_josina_wilhelmina_van_der_torren_1905`, `evt_death_johannes_gerardus_maria_springorum_1904`, `evt_death_josina_wilhelmina_van_der_torren_1905`, `evt_marriage_johannes_gerardus_maria__1929` | `geheel gekoppeld` |
 | `resources/primary/archiefkaarten/Archiefkaart - Vloothuis, Johanna Maria Helena (23-8-1888).jpg` | `scan_archiefkaart_vloothuis_1888` | **Personen (2):** `gerardus_cornelis_henricus_springorum_1884`, `johanna_maria_helena_vloothuis_1888`; **Events (2):** `evt_birth_johanna_maria_helena_vloothuis_1888`, `evt_marriage_gerardus_cornelis_henric_1910` | `geheel gekoppeld` |
 
-### `archiefregister_1766/` (7 bestanden — 0 geheel, 0 deels, 7 niet gekoppeld, 0 uitgesloten)
+### `archiefregister_1766/` (7 bestanden — 1 geheel, 1 deels, 0 niet gekoppeld, 5 uitgesloten via index)
 
 | Bestand / lokaal pad | Bronrecord (`source_id`) | Gekoppelde personen & gebeurtenissen / toelichting | Status |
 |---|---|---|---|
-| `resources/primary/archiefregister_1766/0-66-part0001.pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/archiefregister_1766/0-66-part0002.pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/archiefregister_1766/0-66-part0003.pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/archiefregister_1766/0-66-part0004.pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/archiefregister_1766/0-66-part0005.pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/archiefregister_1766/0-66-part0006.pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
-| `resources/primary/archiefregister_1766/0-66-part0007.pdf` | *ontbreekt* | — | `nog niet gekoppeld` |
+| `resources/primary/archiefregister_1766/0-66-part0001.pdf` | *geen eigen bronrecord* | **Positieve index:** PDF p. 9 vermeldt ‘Joan Diderik Springorum — 69’ en verwijst naar part0002 p. 43/folio 69. H.B. Sprangors — 239 is niet als Springorum geteld | `deels gekoppeld (index)` |
+| `resources/primary/archiefregister_1766/0-66-part0002.pdf` | `archiefregister_1766_part0002_proclamatie_1772` | PDF p. 43/folio 69: dezelfde consentakte van 30 mei 1772; toegevoegd aan `evt_mention_joan_diederich_holtzheij_consent_1772`, geen nieuw event | `geheel gekoppeld` |
+| `resources/primary/archiefregister_1766/0-66-part0003.pdf` | *geen eigen bronrecord* | Doorzocht via de index; geen aanvullende Springorum-verwijzing gevonden | `uitgesloten via index` |
+| `resources/primary/archiefregister_1766/0-66-part0004.pdf` | *geen eigen bronrecord* | Doorzocht via de index; geen aanvullende Springorum-verwijzing gevonden | `uitgesloten via index` |
+| `resources/primary/archiefregister_1766/0-66-part0005.pdf` | *geen eigen bronrecord* | Doorzocht via de index; geen aanvullende Springorum-verwijzing gevonden | `uitgesloten via index` |
+| `resources/primary/archiefregister_1766/0-66-part0006.pdf` | *geen eigen bronrecord* | Doorzocht via de index; geen aanvullende Springorum-verwijzing gevonden | `uitgesloten via index` |
+| `resources/primary/archiefregister_1766/0-66-part0007.pdf` | *geen eigen bronrecord* | Doorzocht via de index; geen aanvullende Springorum-verwijzing gevonden | `uitgesloten via index` |
+
+**Indexvoorbehoud:** een negatief indexresultaat sluit een vermelding als getuige of ouder in de niet-doorzoekbare scans niet uit. ‘Uitgesloten via index’ is daarom een zoekstatus, geen bewezen afwezigheid. Part0001 is wegens de positieve indexverwijzing niet als ‘geen Springorum’ gemarkeerd.
 
 ### `barend_springorum/` (34 bestanden — 9 geheel, 25 deels, 0 niet gekoppeld, 0 uitgesloten)
 

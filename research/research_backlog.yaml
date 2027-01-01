@@ -563,17 +563,21 @@ items:
       Anna Catharina blijft secondary_only. De ondertrouw Strijk–Springorum
       (1742) is afzonderlijk als `mention` vastgelegd, met partnerrelatie en mogelijke identiteit
       met Elisabeth Springori (1758) op hypothesis. De ondertrouw Le Feber–Sprinkhoorn (1671) is
-      uitgesloten wegens ontbrekende bewezen koppeling.
+      uitgesloten wegens ontbrekende bewezen koppeling. Archiefregister 1766 part0002 (PDF p. 43 /
+      folio 69) bevestigt dezelfde consentakte; de index in part0001 (PDF p. 9) vermeldt expliciet
+      'Joan Diderik Springorum — 69'. Het bestaande 1772-event is aangevuld zonder nieuw event.
     conflicts_or_gaps:
       - "Initialen in Höfken II p. 62: G.C.H. (Marnixkade 55) & P.G. (fruitgrossier) bevestigd; N.A., wed. A.J. en G.J. via gezinskaarten 1893–1939 te bevestigen."
       - "OPEN CONFLICT (clm_joan_diederich_jongman_vs_eva_kaa): de primaire vermelding 'Jongman' in 1772 botst met de primair bewezen ouderrelaties met Eva Kaa en Johanna Maria (doop 1754); de doop bewijst echter geen huwelijksvoltrekking."
       - "VOC Barent Springhoorn (schip Nijenburg 1763–1767) staat letterlijk als 'van Onna' (= Unna, Westfalen) en is daarom strikt als hypothesis gekoppeld aan barend_springorum_1742."
       - "OPEN HYPOTHESIS (clm_strijk_springorum_1742_springori_1758_identity): namen en echtgenoot komen sterk overeen, maar de akten geven geen voldoende identiteitscontinuïteit voor een merge."
       - "Le Feber–Sprinkhoorn 1671 betreft Catlijntje Sprinkhoorn van Antwerpen; zij is uit de Springorum-stamboom gehouden, maar niet-verwantschap is niet bewezen."
+      - "INDEXVOORBEHOUD (archiefregister 1766): part0001 heeft een positieve verwijzing naar folio 69 en is deels gekoppeld; part0003–part0007 zijn negatief via de index. Een negatief indexresultaat sluit vermeldingen als getuige of ouder in niet-doorzoekbare scans niet uit."
     local_sources_checked:
       - "hoefken_vol2_1700_1800 (PDF 68 / p. 62)"
       - "resources/primary/archiefkaarten/, resources/primary/didrig_springorum/ (11/11), resources/primary/voc/ (6/6 uitgesloten) & begraafscans 1755/1758"
       - "scan_proclamatie_joan_diederich_holtzheij_1772 (Weesp, 30 mei 1772; consent op verzoek, geen bewezen proclamaties of voltrekking)"
+      - "archiefregister_1766_part0002_proclamatie_1772 (PDF p. 43 / folio 69) en index part0001 PDF p. 9 ('Joan Diderik Springorum — 69'); zelfde akte, geen nieuw event"
       - "scan_doop_johanna_maria_1754 (DTB-invoer 78, 20 okt. 1754; primair bewijs van beide ouder-kindrelaties, geen huwelijksvoltrekking)"
       - "scan_ondertrouw_strijk_springorum_1742 (Amsterdam, 26 apr. 1742; afzonderlijke personen en hypothesis-claim)"
       - "resources/primary/huwelijken_en_ondertrouw/Ondertrouw - Le Feber - Sprinkhoorn, Catlijntje (18-4-1671).jpg (uitgesloten)"
@@ -649,7 +653,7 @@ items:
       en 2 ouderrelaties primair bevorderd. Hendrik Sprinkhoorn uit Hannover is uitgesloten.
       Het primaire voornaamconflict Petrus Jacobus versus Pieter Johannes blijft open.
     conflicts_or_gaps:
-      - "AFGEROND (Batches A–M incl. archiefkaarten, BS, Henrichenburg-zijtak, maritieme/Didrig/VOC-dossiers, huwelijken/grafstenen/Marienborn, registers, doop-/getuigenscans Batch 1–2 en overige_akten): 204 lokale primaire bronrecords gekoppeld in data/sources/."
+      - "AFGEROND (Batches A–N incl. archiefkaarten, BS, Henrichenburg-zijtak, maritieme/Didrig/VOC-dossiers, huwelijken/grafstenen/Marienborn, registers, doop-/getuigenscans Batch 1–2, overige_akten en archiefregister_1766): 205 lokale primaire bronrecords gekoppeld in data/sources/."
       - "OPEN (gezin Barend): RK-trouwakte sept. 1779, doopakte Maria (< 28 nov. 1785, moeder Willemina nog secondary_only), verdere levensloop & voornamen 'Clara Christina Johanna' (1783), en doop Bevergern + overlijden (> 1791) van Willemina Altmans."
       - "OPEN (discrepantie archiefkaarten 1940): huwelijk Johannes Henricus Joseph Maria Springorum × E.A.P. Fritz staat als '20 Mrt 40' op vaders archiefkaart (BS 3-156v) vs. '20 Nov 40' op eigen 2e ex. archiefkaart (6-71); BS-huwelijksakte 1940 nog te checken."
       - "OPEN (overige lokale bestanden): dopen_en_getuigen is met Batch L op 0 open bestanden; bevolkingsregisters/kranten, Duitse grafstenen/LAV NRW en BS-akten die nog niet lokaal aanwezig zijn (o.a. overlijden Maria Johanna Hendrika 1894, huwelijk Arnoldus 1911 BS-akte)."
@@ -672,6 +676,7 @@ items:
       - "Batch K / dopen_en_getuigen Batch 1 (+11 primary bronrecords): 12 bestanden uit 1726–1809; 11 unieke scans gekoppeld en 1 detailuitsnede als duplicaat gemarkeerd; 13 events en 14 ouder-kindrelaties gepromoveerd, 1 reeds primaire vaderrelatie aangevuld; 9 getuigenscans blijven voor Batch 2"
       - "Batch L / dopen_en_getuigen Batch 2 (+9 primary bronrecords): alle 9 getuigenscans behandeld; 8 nieuwe mention-events (4 proven_primary, 4 hypothesis), 1 nieuwe losse persoon en 0 gepromoveerde bestaande events; 4 scans geheel en 5 deels gekoppeld vanwege open identificaties/Springmüller-context"
       - "Batch M / overige_akten (+7 primary bronrecords): alle 8 bestanden behandeld; 7 nieuwe mention-events, 1 nieuwe conflictclaim, 1 bestaand geboorteevent en 2 ouderrelaties gepromoveerd, 2 bestaande geboorteevents aangevuld en 1 Sprinkhoorn-scan uitgesloten"
+      - "Batch N / archiefregister_1766 (+1 primary bronrecord): part0002 PDF p. 43/folio 69 aan bestaand 1772-event gekoppeld; part0001 positief via index (deels gekoppeld), part0003–part0007 negatief via index met uitdrukkelijk voorbehoud voor getuige-/oudervermeldingen"
     external_sources_needed:
       - "Stadsarchief Amsterdam — RK-trouwakte Barend × Willemina Altmans (ca. sept. 1779), doopakte Maria Springorum (1780–1785), BS-huwelijksakte 1940 (J.H.J.M. Springorum × E.A.P. Fritz) en ontbrekende BS-akten (o.a. huwelijk 1911, overlijden 1916)"
       - "Bistumsarchiv Münster / Matricula — Doop Wilhelmina Altmans in St. Marien Bevergern (Münsterland, ca. 1740–1758)"
@@ -679,7 +684,7 @@ items:
       - "Standesamt / kerkboeken Barmen/Gemarke voor de Duitse zijtak Hermannus (ca. 1743) en Theodorus Henricus (1793–1849) (vgl. RB-009)"
       - "Matricula / St. Lambertus KB001b_2 — ontbrekende p. 74 en aanvullende doop-, trouw- en sterberegisters voor de open getuige-identiteiten en Issabel/Elis uit Batch L"
     next_actions:
-      - "Verwerk als volgende lokale batch de Amsterdamse bevolkingsregisters of de Duitse grafstenen/LAV NRW; dopen_en_getuigen en overige_akten staan na Batches L–M op 0 open bestanden."
+      - "Verwerk als volgende lokale batch de Amsterdamse bevolkingsregisters of de Duitse grafstenen/LAV NRW; dopen_en_getuigen, overige_akten en archiefregister_1766 zijn na Batches L–N administratief afgerond. Negatieve indexresultaten blijven geen absoluut afwezigheidbewijs voor getuige- of oudervermeldingen."
       - "Zoek aanvullende primaire akten voor de open getuige-identiteiten uit Batch L en voor Issabel/Elis; voeg geen merges toe op naamovereenkomst alleen."
       - "Identificeer de getuige 'J. Springorum' van 27 juli 1741 alleen via aanvullende primaire akten; leid geen voornaam of person_id af uit de initiaal."
       - "Verifieer extern de openstaande BS-akten (o.a. huwelijk 1940 ter beslechting van 20 mrt. vs. 20 nov. 1940, BS Overlijden Baarn 13 jan. 1894, en geboorte/overlijden van Petrus/Pieter ter beslechting van het voornaamconflict uit Batch M)."
