@@ -961,11 +961,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     margin-right: 3px;
   }
   .sex-m { color: #2563eb; fill: #2563eb; }
-  .sex-f { color: #9333ea; fill: #9333ea; }
-  .node-group.is-highlighted .sex-m,
-  .node-group.is-highlighted .sex-f {
-    fill: #e2e8f0;
-  }
+  .sex-f { color: #ec4899; fill: #ec4899; }
+  .node-group.is-highlighted .sex-m { fill: #93c5fd; }
+  .node-group.is-highlighted .sex-f { fill: #f9a8d4; }
 
   /* ===== Main Side-by-Side Flex Workspace ===== */
   .workspace {
@@ -2758,8 +2756,8 @@ function statusBorderColor(status) {
 
 function getSexMeta(sex) {
   const s = String(sex || "").trim().toLowerCase();
-  if (s === "male" || s === "m") return { sym: "♂", cls: "sex-m", title: "Man" };
-  if (s === "female" || s === "f") return { sym: "♀", cls: "sex-f", title: "Vrouw" };
+  if (s === "male" || s === "m") return { sym: "♂\uFE0E", cls: "sex-m", title: "Man" };
+  if (s === "female" || s === "f") return { sym: "♀\uFE0E", cls: "sex-f", title: "Vrouw" };
   return { sym: "", cls: "", title: "" };
 }
 
