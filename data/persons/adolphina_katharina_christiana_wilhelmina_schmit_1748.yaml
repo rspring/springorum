@@ -28,8 +28,11 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0121@
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 29, 39 / gedrukt pp. 23, 33 (gehuwd 9 okt. 1774 te Herdecke)"
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0202@
-notes: Overgenomen uit GEDCOM (@I0202@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 29, 34, 39–45 / gedrukt pp. 23, 28, 33–39 (enige dochter Pastor Johann Adolf Schmitz †2 dec. 1748; weduwe 1790–1819, bezoek Pastor Schwager juli 1802)"
+notes: "Enige dochter van de lutherse predikant Johann Adolf Schmitz te Herdecke (1739–†2 dec. 1748; kleindochter van vicaris Theodor Johann Schmitz te Oberwenigern). Tweede echtgenote van Johann Bernhard Springorum jr. (8 kinderen); bestuurde als 'Witwe Springorum' vanaf 1790 het vermogen en de handelszaak (1000 Rtlr. lening aan Herdecke 1793, aankoop weide 1797, Dörhof-pacht 1801) en ontving in juli 1802 met zoon Carl de reizende predikant Johann Moritz Schwager (Höfken II pp. 33–39). Primaire verificatie nog vereist."

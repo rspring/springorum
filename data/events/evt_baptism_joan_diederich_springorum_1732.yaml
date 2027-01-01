@@ -7,9 +7,13 @@ date:
   precision: exact
   date_end: null
   raw_text: 7 MAY 1732
-place: null
+place: Herdecke
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0925@ (CHR)
-notes: Overgenomen uit GEDCOM (INDI @I0925@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 30 / gedrukt p. 24 (get. 7.5.1732)
+notes: Doopdatum bevestigd door Höfken II (PDF 30 / gedrukt p. 24 (get. 7.5.1732));
+  dubbele GEDCOM-geboortedatum verwijderd conform AGENTS.md regel 2. Primaire bronverificatie
+  nog vereist.

@@ -13,4 +13,6 @@ status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0121@ (MARR)
-notes: Overgenomen uit GEDCOM (FAM @F0121@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 29, 39 / gedrukt pp. 23, 33 (9 okt. 1774 te Herdecke)"
+notes: "Tweede huwelijk van Johann Bernhard Springorum jr. op 9 okt. 1774 te Herdecke met predikantsdochter Adolfine Katharina Christine Wilhelmine Schmitz (na vaststelling Kindesteil van 3000 Rtlr. voor de 5 voorkinderen; Höfken II pp. 23, 33). Primaire bronverificatie volgt."

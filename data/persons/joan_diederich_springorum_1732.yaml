@@ -12,7 +12,7 @@ active_period:
   first_mention: '1732-05-07'
   last_mention: '1810-08-06'
 vital_events:
-  birth: evt_birth_joan_diederich_springorum_1732
+  birth: null
   baptism: evt_baptism_joan_diederich_springorum_1732
   death: evt_death_joan_diederich_springorum_1732_1810
   burial: null

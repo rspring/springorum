@@ -9,10 +9,10 @@ generation: 4
 estimated_generation: null
 active_period:
   first_mention: '1724-12-16'
-  last_mention: '1801'
+  last_mention: '1803-04-28'
 vital_events:
-  birth: evt_birth_anna_helena_gertrud_springorum_172_1724
-  baptism: null
+  birth: null
+  baptism: evt_baptism_anna_helena_gertrud_springorum_1724
   death: evt_death_anna_helena_gertrud_springorum_172_1801
   burial: null
 parents:

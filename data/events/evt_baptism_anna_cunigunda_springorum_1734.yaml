@@ -12,4 +12,8 @@ status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0251@ (CHR)
-notes: Overgenomen uit GEDCOM (INDI @I0251@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 30 / gedrukt p. 24 (get. 10.4.1734)
+notes: Doopdatum bevestigd door Höfken II (PDF 30 / gedrukt p. 24 (get. 10.4.1734));
+  dubbele GEDCOM-geboortedatum verwijderd conform AGENTS.md regel 2. Primaire bronverificatie
+  nog vereist.

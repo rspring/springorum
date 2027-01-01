@@ -1,0 +1,15 @@
+id: evt_office_johann_bernhard_jr_public_1768_1788
+event_type: office
+person_ids:
+- johann_bernhard_springorum_1726
+date:
+  value: '1768'
+  precision: between
+  date_end: '1788-06-09'
+  raw_text: "1768 Kirchenprovisor; 1782 Bau-Deputatus; 9. Juni 1788 Begrüßung König Friedrich Wilhelm II. am Stadttor"
+place: Herdecke
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 32, 37 / gedrukt pp. 26, 31 (GStA Berlin, Gen.Dir. Mark Titel 120 Bl. 5)"
+notes: "Openbare en kerkelijke ambten van Johann Bernhard Springorum jr. te Herdecke: kerkprovisor van de lutherse gemeente (1768), Ratsmann en Gemeinheitsvorsteher, Markenrezeptor (als bezitter van de Dörhof), in 1782 samen met burgemeester Lutterodt aangesteld als Bau-Deputatus, en op 9 juni 1788 lid van het magistraat dat koning Friedrich Wilhelm II aan de stadspoort van Herdecke begroette."

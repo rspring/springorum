@@ -1,0 +1,19 @@
+id: evt_burial_johann_dietrich_springorum_1728_1732
+event_type: burial
+person_ids:
+- johann_dietrich_springorum_1728
+date:
+  value: '1732-02-24'
+  precision: exact
+  date_end: null
+  raw_text: 24 FEB 1732
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0249@ (DEAT)
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 29 / gedrukt p. 23 (begr. 24.2.1732)
+notes: 'Omgezet van GEDCOM death naar burial conform AGENTS.md regel 2: Höfken II
+  (PDF 29 / gedrukt p. 23 (begr. 24.2.1732)) vermeldt uitdrukkelijk een begrafenisdatum
+  (begr.). Oorspronkelijke GEDCOM-bron behouden; primaire verificatie nog vereist.'

@@ -1,0 +1,15 @@
+id: evt_property_johann_bernhard_jr_houses_1773_1783
+event_type: property
+person_ids:
+- johann_bernhard_springorum_1726
+date:
+  value: '1773-11-25'
+  precision: between
+  date_end: '1783-11-11'
+  raw_text: "25.11.1773 Kauf Haus Nr. 15 (550 Rtlr.); 27.10.1774 Kauf Haus Nr. 8 am Markt (2200 Rtlr.); 11.11.1783 Pachtverlängerung Dörhof"
+place: Herdecke
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 35–38 / gedrukt pp. 29–32 (StA Münster, Reg. Arnsberg Fach 373 Nr. 24 & Urk. 152/154)"
+notes: "Belangrijkste vastgoed- en mijnbezit van Johann Bernhard jr.: op 25 nov. 1773 aankoop huis Nr. 15 (smidse, Sonnenscheinstr. 1, 550 Rtlr.); op 27 okt. 1774 aankoop van het grote woonhuis op de Markt (Haus Nr. 8, Hauptstraße 3, later 'altes Rathaus', 1700 + 500 Rtlr., bijna 100 jaar in familiebezit); op 11 nov. 1783 18-jarige pachtverlenging van de oude Dörhof. Tevens mede-eigenaar (kuxen) van mijnen 'Mit Gott gewagt' (petitie 1770), 'Senksbank' en (via 1e huwelijk) 'St. Peter und Paul' ('Stenhus Pütt' te Silschede)."

@@ -3,13 +3,17 @@ event_type: death
 person_ids:
 - anna_cunigunda_springorum_1734
 date:
-  value: '1786-04-03'
+  value: '1786-03-04'
   precision: exact
   date_end: null
-  raw_text: 3 APR 1786
+  raw_text: gest. 4.3.1786
 place: null
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0251@ (DEAT)
-notes: Overgenomen uit GEDCOM (INDI @I0251@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 30 / gedrukt p. 24
+notes: Gecorrigeerd naar 4 mrt. 1786 op basis van Höfken II (PDF 30 / p. 24); oude
+  GEDCOM-opgave (INDI @I0399@) was 3 apr. 1786 (vermoedelijke MM/DD-omkering). Primaire
+  bronverificatie nog vereist.

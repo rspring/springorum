@@ -4,13 +4,16 @@ person_ids:
 - johann_abraham_eickelkamp_1720
 - anna_helena_gertrud_springorum_1724
 date:
-  value: '1744-06-14'
+  value: '1744-06-19'
   precision: exact
   date_end: null
-  raw_text: 14 JUN 1744
+  raw_text: 19.6.1744
 place: Schwelm, Nordrhein-Westfalen, Deutschland
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0141@ (MARR)
-notes: Overgenomen uit GEDCOM (FAM @F0141@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 29 / gedrukt p. 23
+notes: Gecorrigeerd naar 19 juni 1744 op basis van Höfken II (PDF 29 / p. 23); oude
+  GEDCOM-opgave (FAM @F0161@) was 14 juni 1744. Primaire bronverificatie nog vereist.

@@ -3,13 +3,19 @@ event_type: death
 person_ids:
 - anna_catharina_elisabeth_springorum_1736
 date:
-  value: '1777-11-12'
+  value: '1777-11-13'
   precision: exact
   date_end: null
-  raw_text: 12 NOV 1777
-place: null
+  raw_text: den 13. Nov. 1777 starb des hiesigen Gastwirts Overweg Ehefrau (Kirchenbuch
+    Westhofen)
+place: Westhofen
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0252@ (DEAT)
-notes: Overgenomen uit GEDCOM (INDI @I0252@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: 'PDF 30 / gedrukt p. 24 (incl. fn. 1: letterlijk kerkboekcitaat Westhofen)'
+notes: Gecorrigeerd naar 13 nov. 1777 te Westhofen (overleden aan bloedverlies tijdens
+  zwangerschap, 41 jaar) volgens letterlijk kerkboekcitaat in Höfken II p. 24 fn.
+  1; oude GEDCOM-opgave (INDI @I0400@) was 12 nov. 1777 (en Höfken II p. 6 noemde
+  foutief 1778 — RB-012). Primaire bronverificatie nog vereist.

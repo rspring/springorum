@@ -11,10 +11,10 @@ active_period:
   first_mention: '1741-01-17'
   last_mention: '1742-02-20'
 vital_events:
-  birth: evt_birth_johan_heinrich_wilhelm_springorum_1741
-  baptism: null
-  death: evt_death_johan_heinrich_wilhelm_springorum_1742
-  burial: null
+  birth: null
+  baptism: evt_baptism_johan_heinrich_wilhelm_springorum_1741
+  death: null
+  burial: evt_burial_johan_heinrich_wilhelm_springorum_1742
 parents:
 - person_id: johann_bernhard_springorum_1696
   role: father

@@ -1,0 +1,15 @@
+id: evt_property_witwe_adolphina_1793_1801
+event_type: property
+person_ids:
+- adolphina_katharina_christiana_wilhelmina_schmit_1748
+date:
+  value: '1793-09-30'
+  precision: between
+  date_end: '1801-11-09'
+  raw_text: "30.9.1793 Obligation 1000 Rtlr. an Stadt Herdecke; 1797 Kauf Weide; 9.11.1801 Pachtverlängerung Dörhof (10 Jahre)"
+place: Herdecke
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 34, 40–45 / gedrukt pp. 28, 34–39 (StA Herdecke Budget Mairie 1810; Reisebeschreibung Pastor J.M. Schwager 1804)"
+notes: "Vermogensbeheer als 'Witwe Springorum' na het overlijden van haar man (1790): verstrekte op 30 sept. 1793 een lening van 1000 Rtlr. (à 5%) aan de stad Herdecke voor straatherstel, ondertekende in 1797 de petitie voor behoud van de oude korenmarkt, kocht in 1797 een weide 'an der krummen Ruhr' (800 Rtlr.) en verlengde op 9 nov. 1801 de Dörhof-pacht met 10 jaar. Ontving in juli 1802 (o.a. 4 juli 1802) met haar zoon Carl Springorum de reizende predikant Johann Moritz Schwager."

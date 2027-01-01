@@ -3,13 +3,17 @@ event_type: death
 person_ids:
 - anna_helena_gertrud_springorum_1724
 date:
-  value: '1801'
-  precision: year
+  value: '1803-04-28'
+  precision: exact
   date_end: null
-  raw_text: '1801'
-place: null
+  raw_text: gest. 28.4.1803 in Barmen
+place: Barmen
 status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0210@ (DEAT)
-notes: Overgenomen uit GEDCOM (INDI @I0210@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 29 / gedrukt p. 23
+notes: Gecorrigeerd naar 28 apr. 1803 te Barmen op basis van Höfken II (PDF 29 / p.
+  23); oude GEDCOM-opgave (INDI @I0398@) was enkel het jaartal 1801. Primaire bronverificatie
+  nog vereist.

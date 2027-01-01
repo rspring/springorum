@@ -11,10 +11,10 @@ active_period:
   first_mention: '1728-09-04'
   last_mention: '1732-02-24'
 vital_events:
-  birth: evt_birth_johann_dietrich_springorum_1728
+  birth: null
   baptism: evt_baptism_johann_dietrich_springorum_1728
-  death: evt_death_johann_dietrich_springorum_1728_1732
-  burial: null
+  death: null
+  burial: evt_burial_johann_dietrich_springorum_1728_1732
 parents:
 - person_id: johann_bernhard_springorum_1696
   role: father

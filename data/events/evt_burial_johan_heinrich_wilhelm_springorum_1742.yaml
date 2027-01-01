@@ -1,0 +1,19 @@
+id: evt_burial_johan_heinrich_wilhelm_springorum_1742
+event_type: burial
+person_ids:
+- johan_heinrich_wilhelm_springorum_1741
+date:
+  value: '1742-02-20'
+  precision: exact
+  date_end: null
+  raw_text: 20 FEB 1742
+place: Herdecke, Nordrhein-Westfalen, Deutschland
+status: secondary_only
+sources:
+- source_id: gedcom_springorum_2026
+  location: INDI @I0253@ (DEAT)
+- source_id: hoefken_vol2_1700_1800
+  location: PDF 30 / gedrukt p. 24 (begr. 20.2.1742)
+notes: 'Omgezet van GEDCOM death naar burial conform AGENTS.md regel 2: Höfken II
+  (PDF 30 / gedrukt p. 24 (begr. 20.2.1742)) vermeldt uitdrukkelijk een begrafenisdatum
+  (begr.). Oorspronkelijke GEDCOM-bron behouden; primaire verificatie nog vereist.'

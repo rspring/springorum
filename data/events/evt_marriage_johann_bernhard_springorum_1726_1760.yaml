@@ -13,4 +13,6 @@ status: secondary_only
 sources:
 - source_id: gedcom_springorum_2026
   location: FAM @F0114@ (MARR)
-notes: Overgenomen uit GEDCOM (FAM @F0114@); primaire bronverificatie volgt.
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 29, 37 / gedrukt pp. 23, 31 (28 mei 1760 te Herdecke)"
+notes: "Eerste huwelijk van Johann Bernhard Springorum jr. op 28 mei 1760 te Herdecke met Anna Eva Katharina Gertrud Steinhaus van Gut Steinhausen (Höfken II pp. 23, 31 & GEDCOM FAM @F0114@). Primaire bronverificatie volgt."

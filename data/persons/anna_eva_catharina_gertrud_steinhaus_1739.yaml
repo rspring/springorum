@@ -28,8 +28,11 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0114@
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 29, 37 / gedrukt pp. 23, 31 (gehuwd 28 mei 1760 te Herdecke)"
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0184@
-notes: Overgenomen uit GEDCOM (@I0184@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 29, 37–39 / gedrukt pp. 23, 31–33 (Gut Steinhausen bij Silschede, ouders Johann Peter Steinhaus & Eva Katharina Bertram, † 20 dec. 1772)"
+notes: "Dochter van koopman en grondbezitter Johann Peter Steinhaus (mede-eigenaar Zeche St. Peter und Paul / 'Stenhus Pütt' te Silschede) en Eva Katharina Bertram op Gut Steinhausen (Kirchspiel Wengern); 1e echtgenote van Johann Bernhard Springorum jr. (5 kinderen). Overleed 20 dec. 1772 aan 'auszehrendem Flussfieber' (33 jr. 1 mnd. 17 dg.). Let op geboortedatum-afwijking (ter beoordeling in hoefken_vol2_audit.md): GEDCOM geeft geb. 3 okt. / ged. 16 nov. 1739, Höfken II p. 31 noemt geb. 16 okt. 1739, terwijl de sterfleeftijd op 3 nov. 1739 uitkomt. Primaire verificatie nog vereist."

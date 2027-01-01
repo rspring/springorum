@@ -9,12 +9,12 @@ generation: 4
 estimated_generation: null
 active_period:
   first_mention: '1726-10-19'
-  last_mention: '1790-11-02'
+  last_mention: '1790-11-05'
 vital_events:
-  birth: evt_birth_johann_bernhard_springorum_1726
+  birth: null
   baptism: evt_baptism_johann_bernhard_springorum_1726
   death: evt_death_johann_bernhard_springorum_1726_1790
-  burial: null
+  burial: evt_burial_johann_bernhard_springorum_1790
 parents:
 - person_id: johann_bernhard_springorum_1696
   role: father
@@ -35,19 +35,27 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0114@
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 29, 37 / gedrukt pp. 23, 31 (28 mei 1760)
 - name: Adolphina Katharina Christiana Wilhelmina Schmitz
   person_id: adolphina_katharina_christiana_wilhelmina_schmit_1748
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0121@
+  - source_id: hoefken_vol2_1700_1800
+    location: PDF 29, 39 / gedrukt pp. 23, 33 (9 okt. 1774)
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0182@
 - source_id: hoefken_vol2_1700_1800
-  location: PDF 29–30 / gedrukt pp. 23–24 (get. 19.10.1726 Herdecke, † 2.11.1790,
-    Ratsherr & Kauf- und Handelsherr; ∞1 28.5.1760 Steinhaus, ∞2 9.10.1774 Schmitz)
-notes: 'Kaufmann en Ratsherr te Herdecke (Johann Bernhard jr.). Volgens Höfken II
-  (PDF 29 / p. 23): gedoopt 19 okt. 1726 te Herdecke (GEDCOM voert 19 okt. 1726 dubbel
-  op als birth en baptism), † 2 nov. 1790; uitvoerig behandeld in Höfken II pp. 24–52.
-  Primaire verificatie nog vereist.'
+  location: PDF 29–39, 69 / gedrukt pp. 23–33 (get. 19.10.1726, Provisor 1768, Haus
+    Nr. 8 am Markt 1774, Bau-Deputatus 1782, † 2.11. / begr. 5.11.1790)
+notes: Kaufmann (graan-/wolhandel) en Ratsherr te Herdecke (Johann Bernhard jr.).
+  Gedoopt 19 okt. 1726 te Herdecke (dubbele GEDCOM-geboortedatum verwijderd); kerkprovisor
+  (1768), Bau-Deputatus (1782), Markenrezeptor (Dörhof-pacht 1783), mede-eigenaar
+  mijnen Mit Gott gewagt, Senksbank en St. Peter und Paul (Silschede). Kocht 25 nov.
+  1773 Haus Nr. 15 en 27 okt. 1774 het familiewoonhuis Haus Nr. 8 am Markt (Hauptstraße
+  3, later altes Rathaus). Begroette 9 juni 1788 koning Friedrich Wilhelm II. Overleden
+  2 nov. 1790 aan pijnlijke koliekaanvallen en begraven 5 nov. 1790 te Herdecke (Höfken
+  II pp. 23–33). Primaire verificatie nog vereist.

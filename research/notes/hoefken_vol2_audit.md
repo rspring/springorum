@@ -115,18 +115,12 @@ Alle 11 onderstaande GEDCOM-events bij de 10 bestaande personen (`secondary_only
 
 ### 2. Beoordelingspunten & nieuwe kandidaten uit Batch 2 (nog NIET automatisch gewijzigd)
 
-#### A. GEDCOM-datumtype- & datumcorrecties bij de 8 kinderen van `johann_bernhard_springorum_1696` (pp. 23–24)
-1. **Verkeerde datumtypes (`birth`→`baptism` / `death`→`burial`, 5 events):**
-   - `anna_helena_gertrud_springorum_1724`: `1724-12-16` = **`get.`** (`baptism` te Wetter).
-   - `johann_dietrich_springorum_1728`: `1732-02-24` = **`begr.`** (`burial`).
-   - `johan_heinrich_wilhelm_springorum_1741`: `1741-01-17` = **`get.`** (`baptism`) en `1742-02-20` = **`begr.`** (`burial`).
-2. **Dubbele `birth` = `baptism` (identieke doopdatum ook als `birth` in GEDCOM, 5 personen):**
-   - `johann_bernhard_springorum_1726` (`1726-10-19`), `johann_dietrich_springorum_1728` (`1728-09-04`), `joan_diederich_springorum_1732` (`1732-05-07`), `anna_cunigunda_springorum_1734` (`1734-04-10`), `anna_catharina_elisabeth_springorum_1736` (`1736-10-05`) — Höfken II geeft voor allen uitsluitend de doopdatum (`get.`).
-3. **Concrete datumverschillen (GEDCOM vs. Höfken II kerkboekcitaten):**
-   - `anna_helena_gertrud_springorum_1724`: ovl. `1801` (GEDCOM) vs. **`28 apr. 1803 in Barmen`** (Höfken II p. 23); 1e huwelijk `1744-06-14` vs. **`1744-06-19`**.
-   - `anna_cunigunda_springorum_1734`: ovl. `1786-04-03` (GEDCOM, MM/DD-omkering) vs. **`1786-03-04`** (Höfken II p. 24).
-   - `anna_catharina_elisabeth_springorum_1736`: ovl. `1777-11-12` (GEDCOM) / `1778` (Höfken II p. 6, **RB-012**) vs. letterlijk kerkboekcitaat Westhofen **`1777-11-13`** (Höfken II p. 24 fn. 1).
-4. **Rekenfout van Höfken II bij `joan_diederich_springorum_1732` (p. 24):** Höfken schreef ten onrechte *"Er starb vor seinem Vater"* (1778), omdat hij vergat dat zus Anna Katharina Elisabeth (†13 nov. 1777) het verschil verklaart tussen 5 levende kinderen in 1775 en 4 levende kinderen in 1778.
+#### A. [AFGEROND] GEDCOM-datumtype- & datumcorrecties bij de 8 kinderen van `johann_bernhard_springorum_1696` (pp. 23–24)
+Alle drie de goedgekeurde punten uit Batch 2 zijn doorgevoerd (strikt `secondary_only`, oude GEDCOM-waarden bewaard in `notes`):
+1. **4 verkeerde datumtypes omgezet (`birth`→`baptism` / `death`→`burial`):** `anna_helena_gertrud_springorum_1724` (`1724-12-16` → `baptism`), `johann_dietrich_springorum_1728` (`1732-02-24` → `burial`), `johan_heinrich_wilhelm_springorum_1741` (`1741-01-17` → `baptism` en `1742-02-20` → `burial`).
+2. **5 dubbele `birth`-events verwijderd (enkel `baptism` behouden + `hoefken_vol2_1700_1800` gekoppeld):** `johann_bernhard_springorum_1726` (`1726-10-19`), `johann_dietrich_springorum_1728` (`1728-09-04`), `joan_diederich_springorum_1732` (`1732-05-07`), `anna_cunigunda_springorum_1734` (`1734-04-10`), `anna_catharina_elisabeth_springorum_1736` (`1736-10-05`).
+3. **4 datumcorrecties volgens Höfken II kerkboekcitaten:** `anna_helena_gertrud_springorum_1724` (ovl. `1801` → **`1803-04-28`** te Barmen; 1e huwelijk `1744-06-14` → **`1744-06-19`**), `anna_cunigunda_springorum_1734` (ovl. `1786-04-03` → **`1786-03-04`**), `anna_catharina_elisabeth_springorum_1736` (ovl. `1777-11-12` → **`1777-11-13`** te Westhofen).
+4. **Rekenfout van Höfken II bij `joan_diederich_springorum_1732` (p. 24):** gedocumenteerd in persoonsnotitie (5 levende kinderen in 1775 minus zus Overweg †1777 = 4 levende kinderen in 1778, inclusief Johann Diedrich).
 
 #### B. Nieuwe kandidaat-personen uit Batch 2 (nog niet aangemaakt)
 1. **Joh. Henrich Oberste Frielinghaus** (geb. 4 juli 1728 in Herbede, † 17 dec. 1801, hofbezitter te Bommern) — **2e echtgenoot** van `anna_cunigunda_springorum_1734` (huwelijk **10 aug. 1779**, p. 24 / PDF 30).
@@ -146,3 +140,45 @@ Alle 11 onderstaande GEDCOM-events bij de 10 bestaande personen (`secondary_only
 - **Verrijkte bestaande gebeurtenissen & persoonsrecords (`secondary_only`):**
   - Events: `evt_marriage_johann_bernhard_springorum_1696_1725`, `evt_death_johann_bernhard_springorum_1696_1778`, `evt_death_gertrud_elisabeth_brenschede_1694_1775` (+ `place: Herdecke`), `evt_marriage_georg_philipp_overweg_1722_1758`.
   - Personen: `johann_bernhard_springorum_1696`, `gertrud_elisabeth_brenschede_1694`, `georg_philipp_overweg_1722` en alle 8 kinderen van Johann Bernhard sr. (`anna_helena_gertrud_springorum_1724` t/m `johan_heinrich_wilhelm_springorum_1741`).
+
+---
+
+## Batch 3 — Johann Bernhard Springorum junior (deel 1): boek pp. 25–39 (PDF pp. 31–45)
+
+- **Behandeld bereik:** Hoofdstuk *Johann Bernhard Springorum junior, Kaufmann und Ratsherr in Herdecke* (deel 1): textiel- & graanhandel en korenmarktconflict (pp. 25–28 / PDF 31–34), mijnbezit, aankoop Haus Nr. 15 (1773) en Haus Nr. 8 am Markt / *"altes Rathaus"* (1774, pp. 29–30 / PDF 35–36), ambten & Dörhof-pacht 1783 (p. 31 / PDF 37), beide huwelijken (Steinhaus 1760 & Schmitz 1774) en overlijden/begrafenis 1790 (pp. 31–33 / PDF 37–39), Franse revolutiejaren & vermogensbeheer van weduwe Adolphina (p. 34 / PDF 40), en de uitgebreide reisbeschrijving van Pastor **Johann Moritz Schwager** over zijn bezoek aan weduwe Springorum en zoon Carl in **juli 1802** (pp. 34–39 / PDF 40–45).
+- **Volgende bereik (Batch 4):** **boek pp. 40–53 (PDF pp. 46–59)** — *Johann Bernhard Springorum junior* (deel 2: Freiheitskriege, subhastaties 1820/1823, *Die Kinder des Johann Bernhard Springorum junior und ihre Nachkommen* pp. 46–52, en *Übersicht über die heute lebenden Träger des Namens Springorum des Herdecker Zweiges* p. 53).
+
+### 1. Vergelijkingstabel Batch 3 (boek pp. 25–39 / PDF pp. 31–45)
+
+| Boek / PDF | Kort citaat / kernfeit (Höfken II) | Persoon (`person_id`) & gebeurtenis | Huidige stand in `data/` vs. Höfken II | Actie |
+|---|---|---|---|---|
+| **pp. 25–28 / PDF 31–34** | Economische context Herdecke (wolweverij, bevaarbaarmaking Ruhr 1776–1780, kunstwegen); **9 juni 1788** begroeting koning Friedrich Wilhelm II aan de stadspoort van Herdecke (o.a. Ratsmann Springorum); weerlegging familietraditie (via Georg Springorum, Detmold) dat Springorums *Tuchfabrikanten* waren — wél **wol- en graanhandel** (*Kornmarkt*-conflict 1796–1800, petitie 1797 mede door *Witwe Springorum*); nieuwbouw appretuurhuis 1804 door **Karl Springorum** (vervolg Batch 4). | `johann_bernhard_springorum_1726`, `adolphina_katharina_christiana_wilhelmina_schmit_1748` · *(nieuw: `evt_office_johann_bernhard_jr_public_1768_1788`)* | Nog niet als gestructureerd `office`-event vastgelegd. | `aanvullen (secondary_only)` |
+| **pp. 29–31 / PDF 35–37** | **Vastgoed, mijnen & ambten Johann Bernhard jr.:** mede-eigenaar (kuxen) mijnen *Mit Gott gewagt* (petitie **1770**), *Senksbank* (Asbeck) en *St. Peter und Paul* (*Stenhus Pütt*, Silschede, via 1e echtgenote); hypotheek Böving **1771** (200 Rtlr.); aankoop **Haus Nr. 15** (smidse, *Sonnenscheinstr. 1*) op **25 nov. 1773** (550 Rtlr.); aankoop **Haus Nr. 8 am Markt** (*Hauptstraße 3*, later *"altes Rathaus"*, Renaissance-deur, bijna 100 jaar in de familie) van erven Dr. Philipp Lütgert op **27 okt. 1774** (2200 Rtlr.); pachtverlenging **Dörhof** op **11 nov. 1783** (18 jr., StA Münster Reg. Arnsberg Fach 373 Nr. 24); proces *Haselacker* 1780/81; **kerkprovisor 1768**, **Bau-Deputatus 1782**. | `johann_bernhard_springorum_1726` · *(nieuw: `evt_property_johann_bernhard_jr_houses_1773_1783`, `evt_office_johann_bernhard_jr_public_1768_1788`)* | Nog niet als aparte events vastgelegd; nu als twee heldere `secondary_only`-events gekoppeld. | `aanvullen (secondary_only)` |
+| **pp. 31–33 / PDF 37–39** | **1e echtgenote Anna Eva Katharina Gertrud Steinhaus** (∞ **28 mei 1760** Herdecke, 5 kinderen): dochter van koopman/grondbezitter **Johann Peter Steinhaus** (Gut Steinhausen, Kirchspiel Wengern; *Stenhus Pütt*) & **Eva Katharina Bertram**; volgens p. 31 **`geboren am 16. Oktober 1739`**; overleden **20 dec. 1772** (*"des Nachts nach 12 Uhr"*) aan *"auszehrendem Flussfieber"* na *"33 Jahre 1 Monat 17 Tage"* (letterlijk kerkboekcitaat p. 33 fn. 1 → berekend **`3 nov. 1739`**!). | `anna_eva_catharina_gertrud_steinhaus_1739` · `evt_marriage_johann_bernhard_springorum_1726_1760`, `evt_death_anna_eva_catharina_gertrud_steinha_1772` | Persoon, huwelijk en overlijden verrijkt met `hoefken_vol2_1700_1800` & kerkboekcitaat. **Geboortedatum-afwijking (ter beoordeling):** GEDCOM heeft `birth: 1739-10-03` & `baptism: 1739-11-16`, Höfken II p. 31 noemt `16. Okt. 1739`, terwijl het sterfregister op `3 nov. 1739` uitkomt. | `aanvullen (secondary_only)` *(+ geboortedatum-afwijking op beoordelingslijst)* |
+| **p. 33 / PDF 39** | **2e echtgenote Adolfine Katharina Christine Wilhelmine Schmitz** (∞ **9 okt. 1774** Herdecke, 8 kinderen; *Kindesteil* voor 5 voorkinderen = 3000 Rtlr.): enige dochter van luthers predikant **Johann Adolf Schmitz** te Herdecke (1739–†2 dec. 1748; zoon van vicaris Theodor Johann Schmitz te Oberwenigern 1708–1738). **Overlijden & begrafenis Johann Bernhard jr.:** overleden **2 nov. 1790** (*"an sehr schmerzhaften Colic-Zufällen"*, 64 jr.), **begraven 5 nov. 1790** (letterlijk kerkboekcitaat p. 33 fn. 3). | `adolphina_katharina_christiana_wilhelmina_schmit_1748`, `johann_bernhard_springorum_1726` · `evt_marriage_johann_bernhard_springorum_1726_1774`, `evt_death_johann_bernhard_springorum_1726_1790`, *(nieuw: `evt_burial_johann_bernhard_springorum_1790`)* | Begrafenis **5 nov. 1790** ontbrak nog als apart `burial`-event! Nu aangemaakt en gekoppeld aan `johann_bernhard_springorum_1726` (`last_mention: '1790-11-05'`). | `aanvullen (secondary_only)` |
+| **pp. 34–39 / PDF 40–45** | **Weduwe Adolphina Springorum (1790–1819) & bezoek Pastor Johann Moritz Schwager (juli 1802):** lening **1000 Rtlr.** aan stad Herdecke op **30 sept. 1793**, aankoop weide *"an der krummen Ruhr"* in **1797** (800 Rtlr.), 10-jarige pachtverlenging **Dörhof** op **9 nov. 1801**; roofoverval op zwager *Oberste-Frielinghaus* in Bommern (nacht 17 mei 1798, p. 35 fn. 1); uitvoerig verslag van Pastor Schwagers bezoek in **juli 1802** (o.a. 4 juli 1802) bij *"Madame Springorum"* en zoon **Carl Springorum** (bezoek aan broers Harkort, Wetter en ruïne Hohensyburg; p. 38 fn. 2 corrigeert Schwagers fout dat Pastor Georg Heinrich Schütte haar broer zou zijn). | `adolphina_katharina_christiana_wilhelmina_schmit_1748` · *(nieuw: `evt_property_witwe_adolphina_1793_1801`)* | Vermogensbeheer 1793–1801 & Schwager-bezoek 1802 vastgelegd als nieuw `property`-event en in persoonsnotitie. | `aanvullen (secondary_only)` |
+
+---
+
+### 2. Beoordelingspunten & nieuwe kandidaten uit Batch 3
+1. **Geboortedatum `anna_eva_catharina_gertrud_steinhaus_1739` (p. 31 & p. 33 fn. 1 vs. GEDCOM):**
+   - *GEDCOM (`@I0184@`):* `birth: 1739-10-03`, `baptism: 1739-11-16` (Wengern).
+   - *Höfken II (p. 31):* `geboren am 16. Oktober 1739`.
+   - *Kerkboekcitaat overlijden (p. 33 fn. 1):* 20 dec. 1772 minus `33 Jahre 1 Monat 17 Tage` = `3 november 1739`.
+   - *Voorstel:* voorlopig geen van de secundaire data overschrijven; bij latere primaire controle van het kerkboek Wengern (okt.–nov. 1739) definitief beslechten.
+2. **Aangetrouwde schoonfamilies (optioneel voor later):** ouders van 1e vrouw (*Johann Peter Steinhaus* & *Eva Katharina Bertram*, Gut Steinhausen) en 2e vrouw (*Pastor Johann Adolf Schmitz* 1739–†2 dec. 1748 Herdecke).
+3. **Nagekomen naamdragers in de voetnoten (volgen in Batch 4/5):** *Georg Springorum* (Detmold, p. 26 & 30), *Fabrikdirektor Dr. jur. Kurt Springorum* (p. 30 fn. 4), *Karl Springorum* (appreturhuis 1804 & Schwager 1802), en de 4 Herdecker huishoudens in de belastinglijst van 1819 (*Witwe Springorum, Karl, Wilhelm, Witwe Bernhard junior*, p. 33).
+
+---
+
+### 3. Direct doorgevoerde ondubbelzinnige aanvullingen (`secondary_only`) in Batch 3
+*(Geen enkel `proven_primary`-feit is aangeraakt of overschreven.)*
+- **Afgeronde Deel A-opschoning uit Batch 2:** 4 verkeerde `birth`/`death`-events omgezet naar `baptism`/`burial`, 5 dubbele GEDCOM-`birth`-events verwijderd (met koppeling van `hoefken_vol2_1700_1800` op de behouden `baptism`-events), en 4 datumcorrecties doorgevoerd (`1803-04-28`, `1744-06-19`, `1786-03-04`, `1777-11-13`) met behoud van de oude GEDCOM-waarden in `notes`.
+- **Nieuwe gebeurtenissen Batch 3 (`data/events/`, 4 stuks, `secondary_only`):**
+  1. `evt_burial_johann_bernhard_springorum_1790` — 5 nov. 1790, begrafenis Johann Bernhard jr. te Herdecke (PDF 39 / p. 33 fn. 3).
+  2. `evt_property_johann_bernhard_jr_houses_1773_1783` — 25 nov. 1773 (Haus Nr. 15), 27 okt. 1774 (Haus Nr. 8 am Markt / *altes Rathaus*), 11 nov. 1783 (Dörhof-pacht) & mijnbezit (PDF 35–38 / pp. 29–32).
+  3. `evt_office_johann_bernhard_jr_public_1768_1788` — kerkprovisor 1768, Bau-Deputatus 1782, Ratsmann bij bezoek koning Friedrich Wilhelm II 9 juni 1788 (PDF 32, 37 / pp. 26, 31).
+  4. `evt_property_witwe_adolphina_1793_1801` — vermogensbeheer weduwe Adolphina (lening 1000 Rtlr. 30 sept. 1793, weide 1797, Dörhof-pacht 9 nov. 1801 & Schwager-bezoek 1802; PDF 34, 40–45 / pp. 28, 34–39).
+- **Verrijkte bestaande gebeurtenissen & persoonsrecords (`secondary_only`):**
+  - Events: `evt_death_johann_bernhard_springorum_1726_1790`, `evt_death_anna_eva_catharina_gertrud_steinha_1772`, `evt_marriage_johann_bernhard_springorum_1726_1760`, `evt_marriage_johann_bernhard_springorum_1726_1774`.
+  - Personen: `johann_bernhard_springorum_1726` (+ `burial`, `last_mention: '1790-11-05'`), `anna_eva_catharina_gertrud_steinhaus_1739`, `adolphina_katharina_christiana_wilhelmina_schmit_1748`.

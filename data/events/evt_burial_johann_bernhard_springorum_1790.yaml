@@ -1,0 +1,15 @@
+id: evt_burial_johann_bernhard_springorum_1790
+event_type: burial
+person_ids:
+- johann_bernhard_springorum_1726
+date:
+  value: '1790-11-05'
+  precision: exact
+  date_end: null
+  raw_text: "Am 5. November 1790 wurde begraben der hochedle und hochachtbare Herr Johann Bernhard Springorum (Kirchenbuch Herdecke)"
+place: Herdecke
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 39 / gedrukt p. 33 (fn. 3: letterlijk kerkboekcitaat Herdecke)"
+notes: "Begrafenis op 5 nov. 1790 te Herdecke (drie dagen na zijn overlijden op 2 nov. 1790 aan pijnlijke koliekaanvallen). Strikt gescheiden van zijn overlijdensdatum (death)."
