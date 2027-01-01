@@ -4,6 +4,7 @@ names:
   surname: Mayland
   variants:
   - Anna Margarete Mailand
+  - Anna Catharina Mayland (Höfken II p. 9 / RB-012)
 sex: female
 branch: dortmund_kirchende
 generation: null
@@ -31,9 +32,13 @@ spouses:
     location: FAM @F0122@
   - source_id: hoefken_1932_vol1
     location: PDF 50 / p. 37 ('Anna Margarete Mailand in Wickede')
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 15 / gedrukt p. 9 ('Anna Catharina Mayland', via Familienbuch Zahn 1850; huw. ca. 1685)"
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0187@
 - source_id: hoefken_1932_vol1
   location: PDF 50 / p. 37 (geb. 1659 Wickede, † 3 feb. 1736 bij zoon Johann Bernhard in Herdecke)
-notes: "Echtgenote van Caspar Reinhard Springorum; volgens Höfken I (PDF 50 / p. 37) vermoedelijk afkomstig van de boerderij Mailand in Wickede (Kreis Dortmund), geb. 1659, overleden op 3 feb. 1736 bij haar zoon Johann Bernhard te Herdecke. Overige details uit GEDCOM (@I0187@); primaire verificatie nog vereist."
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 15 / gedrukt p. 9 (geb. sept. 1659, † 3 feb. 1736; voornaam 'Anna Catharina' — RB-012)"
+notes: "Echtgenote van Caspar Reinhard Springorum; afkomstig van de boerderij Mayland in Wickede (Kreis Dortmund), geb. sept. 1659, overleden op 3 feb. 1736 bij haar zoon Johann Bernhard te Herdecke. Intern voornaamverschil (RB-012): Höfken I p. 37 noemt haar 'Anna Margarete Mailand', Höfken II p. 9 (naar Pastor Zahns Familienbuch 1850) 'Anna Catharina Mayland'. Primaire verificatie nog vereist."

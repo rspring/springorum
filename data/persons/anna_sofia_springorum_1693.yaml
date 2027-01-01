@@ -22,12 +22,16 @@ parents:
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0254@ / FAMC @F0122@
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 15 / gedrukt p. 9 (Familienbuch Zahn 1850)"
 - person_id: anna_margaretha_mayland_1659
   role: mother
   status: secondary_only
   sources:
   - source_id: gedcom_springorum_2026
     location: INDI @I0254@ / FAMC @F0122@
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 15 / gedrukt p. 9"
 spouses:
 - name: Johann Melchior Rath
   person_id: johann_melchior_rath_1675
@@ -35,8 +39,11 @@ spouses:
   sources:
   - source_id: gedcom_springorum_2026
     location: FAM @F0164@
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 15 / gedrukt p. 9 (24 mrt. 1726 lutherse kerk Hagen, weduwnaar Melchior Braucke gen. Rath in Eckesey)"
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0254@
-notes: Overgenomen uit GEDCOM (@I0254@) als Categorie 1 historische kandidaat (zie research/notes/gedcom_diff_audit.md).
-  Primaire verificatie nog vereist.
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 15 / gedrukt p. 9 (geb. 4 nov. 1693, getrouwd 24 mrt. 1726 Hagen)"
+notes: "Volgens Höfken II (PDF 15 / p. 9, via Familienbuch Zahn 1850) geb. 4 nov. 1693 en op 24 mrt. 1726 in de lutherse kerk te Hagen getrouwd met weduwnaar Melchior Braucke genannt Rath te Eckesey (Kreis Hagen). Primaire verificatie nog vereist."

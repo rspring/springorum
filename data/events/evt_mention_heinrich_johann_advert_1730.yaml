@@ -1,0 +1,15 @@
+id: evt_mention_heinrich_johann_advert_1730
+event_type: mention
+person_ids:
+- heinrich_johann_springorum_1698
+date:
+  value: '1730-08-29'
+  precision: exact
+  date_end: null
+  raw_text: "29.8.1730 Inserat im 'Duisburger Adresse- und Intelligenzzettel': Meister Henrich Johann Springorum, ein Schuster in Herdicke"
+place: Herdecke
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 14 / gedrukt p. 8 (tevens peter 4 sept. 1728 Herdecke & huisverkoop Hagen 1770, Hypothekenbuch p. 105b)"
+notes: "Schoenmakermeester Heinrich Johann Springorum te Herdecke plaatste op 29 aug. 1730 een advertentie in de 'Duisburger Adresse- und Intelligenzzettel' waarin hij 2 à 3 bekwame gezellen zocht. Verhuisde na 1741 naar Hagen (fourniturenzaak), waar zijn inboedel en huis in 1770 door schuldeiser Caspari publiek werden verkocht (overgegaan op Bergfiskal Davidis)."

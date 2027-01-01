@@ -1,0 +1,15 @@
+id: evt_mention_johann_der_aeltere_1477
+event_type: mention
+person_ids:
+- johann_springorum_der_aeltere_1476
+date:
+  value: '1477-11-04'
+  precision: exact
+  date_end: null
+  raw_text: "1477. 4. November Johann Spryngorum ... Urkundszeugen ('Standgenossen') bei gerichtlichen Verträgen"
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 9 / gedrukt p. 4 (Nachtrag: Ergänzungen zum 1. Teil, Archiv Brünninghausen)"
+notes: "Johann Spryngorum (der Ältere, burgemeester van Bochum 1476) vermeld als oorkondegetuige ('Standgenosse') bij een gerechtelijk verdrag op 4 nov. 1477."

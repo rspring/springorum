@@ -1,0 +1,15 @@
+id: evt_mention_reinhard_witness_1629
+event_type: mention
+person_ids:
+- reinhard_springorum_1593
+date:
+  value: '1629-03-08'
+  precision: exact
+  date_end: null
+  raw_text: "8. März 1629 — unterzeichnet von 'Reinert Springhorum' (einzige erhaltene Unterschrift)"
+place: Dortmund
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 9 / gedrukt p. 4 (Archiv Brünninghausen)"
+notes: "Reinhard Springorum treedt op 8 mrt. 1629 (naast notaris Heinrich Vethacke en Adolf im Sypen) op als oorkondegetuige voor Kaspar von Romberg bij de aankoop van 1½ Gaben Mastgerechtigkeit in de Benninghauser Becke aan de Emscher (Amt Hörde) van Johann von Hövel. Bevat de volgens Höfken II enige bewaarde eigenhandige handtekening 'Reinert Springhorum'."

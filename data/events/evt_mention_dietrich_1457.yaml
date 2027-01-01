@@ -1,0 +1,15 @@
+id: evt_mention_dietrich_1457
+event_type: mention
+person_ids:
+- dietrich_springorum_1441
+date:
+  value: '1457-05-16'
+  precision: exact
+  date_end: null
+  raw_text: "1457. 16. Mai sind Diederich Springorum ... Urkundszeugen ('Standgenossen') bei gerichtlichen Verträgen"
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 9 / gedrukt p. 4 (Nachtrag: Ergänzungen zum 1. Teil, Archiv Brünninghausen)"
+notes: "Diederich Springorum vermeld als oorkondegetuige ('Standgenosse') bij een gerechtelijk verdrag op 16 mei 1457 (aanvulling uit Archiv Brünninghausen in Höfken II p. 4)."

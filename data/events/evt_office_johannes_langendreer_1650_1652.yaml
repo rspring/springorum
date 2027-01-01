@@ -1,0 +1,15 @@
+id: evt_office_johannes_langendreer_1650_1652
+event_type: office
+person_ids:
+- johannes_springorum_1625
+date:
+  value: '1650'
+  precision: between
+  date_end: '1652-10-17'
+  raw_text: "Schreiber auf Haus Langendreer (Michaelis 1650 – Michaelis 1651); Überfall Stockumer Heide 30.6.1652; Memoriale 12./17.10.1652"
+place: Haus Langendreer
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 9–10 / gedrukt pp. 4–5 (Archiv Brünninghausen: Akten 1647 & 12./17. okt. 1652)"
+notes: "Volgens Höfken II ('kann wohl mit Sicherheit annehmen') betreft de in 1647 (getuige Haus Bladenhorst) en 1652 genoemde schrijver Johann Springorum de latere Pastor Johannes: van Michaelis 1650 tot Michaelis 1651 schrijver op Haus Langendreer in dienst van Alhard Philipp von der Borg (†1652). Op 30 juni 1652 werd hij op de Stockumer Heide (dienstreis naar Iserlohn/Altena) door rovers beroofd van o.a. een zilveren zegelring ('Silberpetschaft', waarde 2½ Rtlr.) en diende op 12 en 17 okt. 1652 zijn onkostenverzoek ('memoriale') in bij voogd Philipp von Romberg."

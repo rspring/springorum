@@ -1,0 +1,15 @@
+id: evt_mention_philipp_hermann_notary_1655_1656
+event_type: mention
+person_ids:
+- philipp_hermann_springorum_bochum
+date:
+  value: '1655-12-31'
+  precision: between
+  date_end: '1656-11-29'
+  raw_text: "31. Dezember 1655 (Haus Strünkede) & 29. November 1656 (Sodingen)"
+place: Bochum
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 9 / gedrukt p. 4 (Nachtrag: zwei notarielle Akte in Abschrift, Archiv Brünninghausen)"
+notes: "Twee in afschrift bewaarde notariële akten van Philipp Hermann Springorum: op 31 dec. 1655 protesteerde Gottfried von Strünkede op Haus Strünkede voor hem tegen drost Joh. Diederich von Syberg; op 29 nov. 1656 nam hij op verzoek van ridderschapssyndicus Bertram Hillebrand Kumpsthoff het verhoor af van de echtelieden Rötger Schmidt in Sodingen."

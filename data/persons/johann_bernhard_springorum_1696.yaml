@@ -41,10 +41,14 @@ spouses:
     location: FAM @F0120@
   - source_id: hoefken_1932_vol1
     location: PDF 50 / p. 37
+  - source_id: hoefken_vol2_1700_1800
+    location: "PDF 15 / gedrukt p. 9 (getrouwd 8 jan. 1725 St. Petri Dortmund)"
 sources:
 - source_id: gedcom_springorum_2026
   location: INDI @I0183@
 - source_id: hoefken_1932_vol1
   location: PDF 50 / p. 37 (geb. 1696 vermoedelijk Wickede, † 13 sept. 1778 Herdecke; koopman & senator/raadsheer)
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 15 / gedrukt p. 9 (geb. 19 mei 1696, ∞ 8 jan. 1725 St. Petri Dortmund)"
 notes: Grondlegger van de vooraanstaande koopmans- en raadsheersfamilie Springorum te Herdecke (geb. 1696 vermoedelijk
   Wickede, † 13 sept. 1778 Herdecke; Höfken I PDF 50 / p. 37 en GEDCOM @I0183@). Primaire verificatie nog vereist.

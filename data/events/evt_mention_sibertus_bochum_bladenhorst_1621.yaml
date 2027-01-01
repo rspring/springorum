@@ -1,0 +1,15 @@
+id: evt_mention_sibertus_bochum_bladenhorst_1621
+event_type: mention
+person_ids:
+- sibertus_springorum_bochum
+date:
+  value: '1621'
+  precision: year
+  date_end: null
+  raw_text: "1621 Bevollmächtigter des Philipp von Viermunt (Haus Bladenhorst) für Belehnung in Wengern"
+place: Haus Bladenhorst
+status: secondary_only
+sources:
+- source_id: hoefken_vol2_1700_1800
+  location: "PDF 9 / gedrukt p. 4 (incl. fn. 2, Archiv Brünninghausen)"
+notes: "Sibertus Springorum (later stadssecretaris van Bochum) werd in 1621 door Philipp von Viermunt (heer van Haus Bladenhorst) aangesteld als gevolmachtigde en legde in diens naam de leenhuldiging af bij leenheer Johann von der Recke zu Steinfurt voor meerdere hoven in Wengern. Volgens Höfken II (p. 4 fn. 2) schreef hij vermoedelijk ook de gezegelde brief van aug. 1620 (Mallinckrodt UB II Nr. 658)."
