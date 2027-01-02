@@ -1199,6 +1199,17 @@ function computeTree() {
     }
   }
 
+  // Partnerlijn op de focusrij ook zonder (zichtbare) kinderen — anders ontbreekt
+  // het verbindingsstreepje tussen focus en partner als er geen kam aan hangt
+  // (marriage-links worden anders alleen voor groepen mét kinderen aangemaakt).
+  partners.forEach(pid => {
+    if (links.some(L => L.kind === "marriage" && L.b === pid)) return;
+    const rowCy0 = rowY(0) + CARD_H / 2;
+    const laneRank = partnerLaneRank.get(pid) || 0;
+    const lineY = partners.length > 1 ? rowCy0 + (partners.length - 1 - laneRank) * PARTNER_LANE_DY : rowCy0;
+    links.push({ kind: "marriage", a: focus, b: pid, lineY, stemX: focusCx, laneY: rowY(0) + CARD_H + 6, combCX: focusCx, busY: (rowY(0) + CARD_H + rowY(1)) / 2, children: [], childPartners: {}, childRow: 1 });
+  });
+
   // Hypothese-claim-edges (edge_clm_*): beide gerelateerden zichtbaar houden, ook
   // cross-island — de partner die niet in de focusboom zit, komt als losse kaart
   // op dezelfde rij, rechts van de rechtse kaart van die rij.
