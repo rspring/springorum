@@ -880,6 +880,7 @@ function rowLabel(r) {
 // Rij 0 = focus; negatieve rijen (voorouders) erboven, positieve (afstammelingen) eronder.
 // layoutOff is een globale layout-verschuiving (ankerpunt), NIET de pan/zoom-transform:
 // zo blijft een kaart op exact dezelfde canvas-positie staan bij klik/selectie.
+// De Y-offset wordt in rowY() meegenomen; de X-offset als post-pass onderin computeTree().
 let layoutOff = { x: 0, y: 0 };
 function rowY(r) { return MARGIN_TOP + (state.depthUp + r) * V_GAP + layoutOff.y; }
 
@@ -890,8 +891,7 @@ function computeTree() {
   const links = [];        // {kind, ...} met person-id's; coordinaten bij render
   const setNode = (pid, x, row) => {
     const y = rowY(row);
-    const xo = x + layoutOff.x;
-    nodes.set(pid, { x: xo, y, row, cx: xo + CARD_W / 2, cy: y + CARD_H / 2 });
+    nodes.set(pid, { x, y, row, cx: x + CARD_W / 2, cy: y + CARD_H / 2 });
   };
 
   // --- Middenrij: (half)broers/zussen + focus + partner(s) ---
@@ -1137,6 +1137,15 @@ function computeTree() {
       });
     }
   }
+
+  // Anker-offset (klik/selectie) als globale X-verschuiving toepassen over alle
+  // nodes en link-coördinaten; de Y-offset zit al in rowY() verwerkt.
+  nodes.forEach(n => { n.x += layoutOff.x; n.cx += layoutOff.x; });
+  links.forEach(L => {
+    if (typeof L.coupleX === "number") L.coupleX += layoutOff.x;
+    if (typeof L.stemX === "number") L.stemX += layoutOff.x;
+    if (typeof L.combCX === "number") L.combCX += layoutOff.x;
+  });
 
   return { nodes, links };
 }
