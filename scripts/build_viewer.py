@@ -878,7 +878,10 @@ function rowLabel(r) {
   return DOWN_NAMES[r] || `Generatie +${r}`;
 }
 // Rij 0 = focus; negatieve rijen (voorouders) erboven, positieve (afstammelingen) eronder.
-function rowY(r) { return MARGIN_TOP + (state.depthUp + r) * V_GAP; }
+// layoutOff is een globale layout-verschuiving (ankerpunt), NIET de pan/zoom-transform:
+// zo blijft een kaart op exact dezelfde canvas-positie staan bij klik/selectie.
+let layoutOff = { x: 0, y: 0 };
+function rowY(r) { return MARGIN_TOP + (state.depthUp + r) * V_GAP + layoutOff.y; }
 
 // ===== Layout: focusboom =====
 function computeTree() {
@@ -887,7 +890,8 @@ function computeTree() {
   const links = [];        // {kind, ...} met person-id's; coordinaten bij render
   const setNode = (pid, x, row) => {
     const y = rowY(row);
-    nodes.set(pid, { x, y, row, cx: x + CARD_W / 2, cy: y + CARD_H / 2 });
+    const xo = x + layoutOff.x;
+    nodes.set(pid, { x: xo, y, row, cx: xo + CARD_W / 2, cy: y + CARD_H / 2 });
   };
 
   // --- Middenrij: (half)broers/zussen + focus + partner(s) ---
@@ -1427,12 +1431,23 @@ function fitToView() {
 }
 
 // ===== Bediening: focus + generatietellers =====
+// Anker de volgende render zo dat `pid` op exact dezelfde canvas-positie blijft
+// als `prevPos` (de positie in de huidige layout). Zo verplaatst een klik/selectie
+// de kaart niet op het canvas; alleen de rest van de boom schuift mee.
+function keepPositionFrom(prevPos, pid) {
+  if (!prevPos) return; // persoon nu niet in beeld: layout-offset ongemoeid laten
+  layoutOff = { x: 0, y: 0 };
+  const nf = computeTree().nodes.get(pid); // positie in de nieuwe layout, zonder offset
+  if (nf) layoutOff = { x: prevPos.cx - nf.cx, y: prevPos.cy - nf.cy };
+}
 function setFocus(pid) {
   if (!DATA.persons[pid]) return;
+  const prevPos = computeTree().nodes.get(pid); // positie in de HUIDIGE layout (oude focus)
   state.focusId = pid;
   state.selectedId = pid;
-  // Pan/zoom (state.transform) bewust ongewijzigd laten bij focuswissel;
-  // fitten kan met de ⊡-knop of bij de eerste init.
+  keepPositionFrom(prevPos, pid);
+  // Pan/zoom (state.transform) én de canvas-positie van de kaart blijven bewust
+  // ongewijzigd bij focuswissel; fitten kan met de ⊡-knop.
   render();
 }
 function initControls() {
@@ -1441,10 +1456,15 @@ function initControls() {
   up.value = state.depthUp;
   down.value = state.depthDown;
   const apply = () => {
+    // eerst de huidige positie van de focus-kaart onthouden (oude diepte)...
+    const prevPos = computeTree().nodes.get(state.focusId);
     state.depthUp = Math.max(0, Math.min(10, parseInt(up.value, 10) || 0));
     state.depthDown = Math.max(0, Math.min(10, parseInt(down.value, 10) || 0));
     up.value = state.depthUp;
     down.value = state.depthDown;
+    // ...daarna de nieuwe layout verankeren: ook bij een diepte-wijziging blijft
+    // de focus-kaart op zijn canvas-positie staan
+    keepPositionFrom(prevPos, state.focusId);
     render();
   };
   document.querySelectorAll("[data-step]").forEach(btn => {
