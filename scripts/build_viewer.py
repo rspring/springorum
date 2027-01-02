@@ -726,6 +726,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .node-name, .node-surname, .node-dates { overflow-wrap: break-word; word-break: break-word; }
   .rel { fill: none; stroke-linecap: round; stroke-linejoin: round; }
   .rel-neutral { fill: none; stroke: #94a3b8; stroke-width: 1.5; }
+  /* hypothese-claim-splines: amber, gestippeld, in eigen voorgrondlaag boven de kaarten */
+  .hyp-spline { fill: none; stroke: #d97706; stroke-width: 2; stroke-dasharray: 7 5; stroke-linecap: round; }
+  .hyp-hit { fill: none; stroke: transparent; stroke-width: 14; pointer-events: stroke; cursor: pointer; }
+  .badge.hyp { color: #d97706; border-color: #d97706; border-style: dashed; }
+  .claim-pos { margin: 8px 0; padding: 6px 10px; background: #fffbeb; border-left: 3px solid #d97706; border-radius: 4px; }
+  .claim-pos p { margin: 4px 0; font-size: 12px; }
 </style>
 </head>
 <body>
@@ -783,6 +789,7 @@ const state = {
   depthUp: 3,
   depthDown: 2,
   selectedId: null,
+  selectedClaim: null,
   transform: { x: 40, y: 30, k: 1 },
   justDragged: false,
 };
@@ -1138,6 +1145,21 @@ function computeTree() {
     }
   }
 
+  // Hypothese-claim-edges (edge_clm_*): beide gerelateerden zichtbaar houden, ook
+  // cross-island — de partner die niet in de focusboom zit, komt als losse kaart
+  // op dezelfde rij, rechts van de rechtse kaart van die rij.
+  DATA.edges.forEach(e => {
+    if (!(e.id || "").startsWith("edge_clm_") || e.status !== "hypothesis") return;
+    if (!DATA.persons[e.source] || !DATA.persons[e.target]) return;
+    const hasA = nodes.has(e.source), hasB = nodes.has(e.target);
+    if (hasA === hasB) return; // beide zichtbaar, of geen van beide in beeld
+    const vis = hasA ? e.source : e.target;
+    const miss = hasA ? e.target : e.source;
+    const vn = nodes.get(vis);
+    const rowMax = Math.max(...[...nodes.values()].filter(n => n.row === vn.row).map(n => n.x + CARD_W));
+    setNode(miss, rowMax + H_GAP, vn.row);
+  });
+
   // Anker-offset (klik/selectie) als globale X-verschuiving toepassen over alle
   // nodes en link-coördinaten; de Y-offset zit al in rowY() verwerkt.
   nodes.forEach(n => { n.x += layoutOff.x; n.cx += layoutOff.x; });
@@ -1199,6 +1221,7 @@ function render() {
   const edgeLayer = svgEl("g", { id: "layer-edges" });
   const nodeLayer = svgEl("g", { id: "layer-nodes" });
   const axisLayer = svgEl("g", { id: "layer-axis" });
+  const hypLayer = svgEl("g", { id: "layer-hyp" }); // voorgrondlaag boven de kaarten
 
   // Alleen generatie-labels aan de zijkant; de achtergrond blijft schoon/effen
   // (geen horizontale/verticale gridlijnen over het canvas).
@@ -1376,9 +1399,54 @@ function render() {
     track(box.x + CARD_W, box.y + CARD_H);
   });
 
+  // --- hypothese-claim-splines (edge_clm_* met status hypothesis) ---
+  // Kubische Bézier van kaartrand naar kaartrand in een aparte voorgrondlaag
+  // BOVEN de kaarten. De boog ligt in de rij-/kolom-gap, zodat geen kaarttekst
+  // wordt bedekt; de spline eindigt exact op de kaartrand en is klikbaar
+  // (tooltip "Hypothese", opent de claim in het detailpaneel).
+  DATA.edges.forEach(e => {
+    if (!(e.id || "").startsWith("edge_clm_") || e.status !== "hypothesis") return;
+    const A = tree.nodes.get(e.source), B = tree.nodes.get(e.target);
+    if (!A || !B) return;
+    const cl = DATA.claims[e.claim_id] || {};
+    const dx = B.cx - A.cx, dy = B.cy - A.cy;
+    const L = 34;
+    let pA, pB, c1, c2;
+    if (Math.abs(dx) >= Math.abs(dy)) {
+      // horizontale verbinding via de zijkanten; boog in de gap boven/onder de rij
+      pA = dx >= 0 ? [A.x + CARD_W, A.cy] : [A.x, A.cy];
+      pB = dx >= 0 ? [B.x, B.cy] : [B.x + CARD_W, B.cy];
+      const dirY = Math.min(A.cy, B.cy) > rowY(-state.depthUp) + 40 ? -1 : 1;
+      c1 = [pA[0], pA[1] + dirY * L];
+      c2 = [pB[0], pB[1] + dirY * L];
+    } else {
+      // verticale verbinding via onder/bovenkant; boog opzij in de kolom-gap
+      pA = dy >= 0 ? [A.cx, A.y + CARD_H] : [A.cx, A.y];
+      pB = dy >= 0 ? [B.cx, B.y] : [B.cx, B.y + CARD_H];
+      const dirX = Math.min(A.cx, B.cx) > MARGIN_X + CARD_W + 40 ? -1 : 1;
+      c1 = [pA[0] + dirX * L, pA[1]];
+      c2 = [pB[0] + dirX * L, pB[1]];
+    }
+    const d = `M ${pA[0]} ${pA[1]} C ${c1[0]} ${c1[1]} ${c2[0]} ${c2[1]} ${pB[0]} ${pB[1]}`;
+    const g = svgEl("g", { class: "hyp-claim", "data-claim": e.claim_id || "" });
+    g.appendChild(svgEl("title", {}, `Hypothese: ${DATA.persons[e.source].display_name} ↔ ${DATA.persons[e.target].display_name}\n${cl.statement || e.claim_id || ""}`));
+    g.appendChild(svgEl("path", { class: "hyp-hit", d }));
+    g.appendChild(svgEl("path", { class: "hyp-spline", d }));
+    g.addEventListener("click", ev => {
+      ev.stopPropagation();
+      if (state.justDragged) { state.justDragged = false; return; } // was een pan
+      state.selectedClaim = e.claim_id || null;
+      renderSidebar();
+    });
+    hypLayer.appendChild(g);
+    track(Math.min(pA[0], pB[0], c1[0], c2[0]), Math.min(pA[1], pB[1], c1[1], c2[1]));
+    track(Math.max(pA[0], pB[0], c1[0], c2[0]), Math.max(pA[1], pB[1], c1[1], c2[1]));
+  });
+
   vp.appendChild(axisLayer);
   vp.appendChild(edgeLayer);
   vp.appendChild(nodeLayer);
+  vp.appendChild(hypLayer); // splines als laatste: voorgrond boven de kaarten
   applyTransform();
 
   document.getElementById("focus-name").textContent = DATA.persons[state.focusId].display_name;
@@ -1454,6 +1522,7 @@ function setFocus(pid) {
   const prevPos = computeTree().nodes.get(pid); // positie in de HUIDIGE layout (oude focus)
   state.focusId = pid;
   state.selectedId = pid;
+  state.selectedClaim = null; // klik op een kaart sluit een geopende claim
   keepPositionFrom(prevPos, pid);
   // Pan/zoom (state.transform) én de canvas-positie van de kaart blijven bewust
   // ongewijzigd bij focuswissel; fitten kan met de ⊡-knop.
@@ -1500,8 +1569,36 @@ function personLink(pid, label) {
   const p = DATA.persons[pid];
   return `<li><a data-focus="${pid}">${esc(label || (p ? p.display_name : pid))}</a></li>`;
 }
+// Detailpaneel voor een hypothese-claim (via klik op een amber spline):
+// statement, gerelateerden, alle positions met bronverwijzingen (evidence).
+function renderClaimPanel(cid) {
+  const sb = document.getElementById("sidebar");
+  const c = DATA.claims[cid];
+  if (!c) { state.selectedClaim = null; renderSidebar(); return; }
+  let html = `<h2>Hypothese-claim</h2>`;
+  html += `<div class="sub">${esc(cid)}${c.backlog_ref ? " · " + esc(c.backlog_ref) : ""}</div>`;
+  html += `<span class="badge hyp">Hypothese</span> `;
+  html += `<button id="sb-close-claim">Terug naar persoon</button>`;
+  html += `<h3>Statement</h3><p>${esc(c.statement || "")}</p>`;
+  html += `<h3>Gerelateerden</h3><ul>${[c.subject_id, c.related_id].filter(Boolean).map(personLink).join("")}</ul>`;
+  html += `<h3>Posities</h3>`;
+  html += (c.positions || []).map((pos, i) => `
+    <div class="claim-pos"><b>${i + 1}. ${esc(pos.label || "")}</b>
+    <p>${esc(pos.assertion || "")}</p>
+    <ul>${(pos.evidence || []).map(ev => {
+      const src = DATA.sources[ev.source_id];
+      return `<li><b>${esc(ev.source_id)}</b>${src && src.title ? " — " + esc(src.title) : ""}<br><span class="sub">${esc(ev.location || "")}</span></li>`;
+    }).join("")}</ul></div>`).join("");
+  if (c.resolution_criteria) html += `<h3>Oploscriteria</h3><p>${esc(c.resolution_criteria)}</p>`;
+  sb.innerHTML = html;
+  sb.classList.add("open");
+  sb.querySelectorAll("a[data-focus]").forEach(a => a.addEventListener("click", () => setFocus(a.dataset.focus)));
+  const cb = document.getElementById("sb-close-claim");
+  if (cb) cb.addEventListener("click", () => { state.selectedClaim = null; renderSidebar(); });
+}
 function renderSidebar() {
   const sb = document.getElementById("sidebar");
+  if (state.selectedClaim && DATA.claims[state.selectedClaim]) { renderClaimPanel(state.selectedClaim); return; }
   const pid = state.selectedId;
   if (!pid || !DATA.persons[pid]) { sb.classList.remove("open"); sb.innerHTML = ""; return; }
   const p = DATA.persons[pid];
@@ -1557,6 +1654,7 @@ function renderLegend() {
     ["#2563eb", 2, "", "Secundair"],
     ["#475569", 1, "", "Onbewezen / GEDCOM"],
     ["#64748b", 1, "5 4", "Hypothese / conflict"],
+    ["#d97706", 2, "7 5", "Hypothese-claim (spline, klikbaar)"],
   ];
   lg.innerHTML = items.map(([c, w, dash, label]) =>
     `<div><svg width="34" height="6"><line x1="0" y1="3" x2="34" y2="3" stroke="${c}" stroke-width="${w}"${dash ? ` stroke-dasharray="${dash}"` : ""} /></svg>${label}</div>`
