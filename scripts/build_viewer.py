@@ -1044,18 +1044,25 @@ function computeTree() {
       const r = nodes.get(middle[pi]);
       return (l.x + CARD_W + r.x) / 2;
     };
-    // Kammen links->rechts op stamX-volgorde, zonder overlap; elke groep krijgt
-    // een eigen lane onder de kaarten én een eigen balk-baan (busY), zodat lijnen
-    // van verschillende huwelijken elkaar nooit kruisen of in elkaar overvloeien.
+    // Elke kam hangt direct aan zijn stam (de zichtbare gap naast de
+    // partnerkaart, aan de focus-zijde) en groeit vandaar VAN DE FOCUS WEG:
+    // een blok links van de focus loopt naar links (rechterkind pal onder de
+    // stam), een blok rechts van de focus naar rechts (linkerkind pal onder de
+    // stam). Een enkel kind staat pal onder de stam; een groep zonder
+    // partnerkaart centreert onder de focus. Elke groep krijgt een eigen lane
+    // onder de kaarten én een eigen balk-baan (busY), zodat lijnen van
+    // verschillende huwelijken elkaar nooit kruisen of in elkaar overvloeien.
     active.sort((a, b) => stemXOf(a) - stemXOf(b));
-    let gx = MARGIN_X;
     active.forEach((g, gi) => {
       const widths = g.children.map(k => descWidth(k, state.depthDown - 1));
       const kidsW = widths.reduce((a, b) => a + b, 0) + (g.children.length - 1) * H_GAP;
-      const w = Math.max(kidsW, CARD_W);
       const stemX = stemXOf(g);
-      const combCX = Math.max(stemX, gx + w / 2); // kam onder de stam, anders naar rechts schuiven
-      const startX = combCX - w / 2;
+      const n = g.children.length;
+      let kx;
+      if (!g.partner) kx = focusCx - kidsW / 2; // geen partnerkaart: centreer onder de focus
+      else if (n === 1) kx = stemX - widths[0] / 2; // enkel kind: pal onder de stam
+      else if (stemX <= focusCx) kx = stemX - kidsW + widths[n - 1] / 2; // blok naar links, rechterkant op de stam
+      else kx = stemX - widths[0] / 2; // blok naar rechts, linkerkant op de stam
       const laneY = rowBottom + 6 + gi * 10; // per-groep lane onder de kaarten
       const busY = (rowBottom + rowY(1)) / 2 + gi * COMB_BUS_DY; // per-groep balk-baan
       // Partnerlijn per partner op een eigen baan in de kaartband: de verste
@@ -1068,14 +1075,32 @@ function computeTree() {
       } else {
         lineY = rowBottom; // kam zonder partnerkaart: vanaf de onderkant van de focus
       }
-      links.push({ kind: "marriage", a: focus, b: g.partner, lineY, stemX, laneY, combCX, busY, children: g.children, childRow: 1 });
-      let kx = startX + (w - kidsW) / 2;
+      links.push({ kind: "marriage", a: focus, b: g.partner, lineY, stemX, laneY, combCX: stemX, busY, children: g.children, childRow: 1 });
       g.children.forEach((k, i) => {
         placeDesc(k, kx + widths[i] / 2, 1, state.depthDown - 1);
         kx += widths[i] + H_GAP;
       });
-      gx = startX + w + H_GAP;
     });
+    // Collision-sweep over de afstammeling-rijen: aan stam verankerde blokken
+    // mogen niet over elkaar heen vallen. Bij overlap schuift het blok
+    // (inclusief de hele subboom eronder) minimaal naar rechts.
+    const treeKids = {};
+    nodes.forEach((n, pid) => {
+      treeKids[pid] = chronoIds((childrenLinks[pid] || []).map(c => c.pid)).filter(id => nodes.has(id));
+    });
+    const shiftSub = (pid, dx) => {
+      const n = nodes.get(pid);
+      n.x += dx; n.cx += dx;
+      (treeKids[pid] || []).forEach(cid => shiftSub(cid, dx));
+    };
+    for (let r = 1; r <= state.depthDown; r++) {
+      const rowNodes = [...nodes.values()].filter(n => n.row === r).sort((a, b) => a.x - b.x);
+      let prev = null;
+      rowNodes.forEach(n => {
+        if (prev && n.x - (prev.x + CARD_W) < COUPLE_GAP) shiftSub(n.pid, prev.x + CARD_W + COUPLE_GAP - n.x);
+        prev = n;
+      });
+    }
   }
 
   return { nodes, links };
