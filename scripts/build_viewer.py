@@ -764,6 +764,7 @@ const DATA = __DATA_JSON__;
 // ===== Constantes & statusstijlen =====
 const CARD_W = 200, CARD_H = 64, H_GAP = 48, COUPLE_GAP = 24, V_GAP = 132, MARGIN_X = 70, MARGIN_TOP = 80;
 const PARTNER_LANE_DY = 10; // verticale afstand tussen opeenvolgende partner-banen in de kaartband
+const COMB_BUS_DY = 14;     // verticale afstand tussen kinderbalken van opeenvolgende huwelijken
 const ANCHOR_ID = DATA.persons["reinhard_springorum_1593"] ? "reinhard_springorum_1593" : Object.keys(DATA.persons)[0];
 
 const STATUS_META = {
@@ -890,7 +891,18 @@ function computeTree() {
   const pSet = new Set(pSpouses);
   (spouseLinks[focus] || []).forEach(s => { if (DATA.persons[s.pid] && !pSet.has(s.pid)) { pSpouses.push(s.pid); pSet.add(s.pid); } });
   const partners = pSpouses;
-  const middle = [...siblings, focus, ...partners];
+  // Binnen het echtpaarcluster staan mannen vóór vrouwen. De onderlinge
+  // volgorde binnen elk geslacht blijft gelijk aan de YAML-/huwelijksvolgorde.
+  // Bij onbekend geslacht of slechts één geslacht blijft alles ongemoeid.
+  const couple = [focus, ...partners];
+  const coupleSexes = couple.map(pid => DATA.persons[pid].sex);
+  const orderedCouple = coupleSexes.every(sex => sex === "male" || sex === "female")
+    ? couple
+        .map((pid, index) => ({ pid, index, sex: DATA.persons[pid].sex }))
+        .sort((a, b) => (a.sex === b.sex ? a.index - b.index : a.sex === "male" ? -1 : 1))
+        .map(entry => entry.pid)
+    : couple;
+  const middle = [...siblings, ...orderedCouple];
   let mx = MARGIN_X;
   // Echtpaar-cluster (focus + partners) compact bij elkaar; broers/zussen en
   // andere eenheden op dezelfde rij staan losser (H_GAP).
@@ -902,6 +914,18 @@ function computeTree() {
   });
   const midKids = [...siblings, focus]; // kaarten die aan de ouderbalk hangen
   const focusCx = nodes.get(focus).cx;
+  // Banen worden bepaald door de visuele afstand tot de focus, niet door de
+  // positie in de YAML-lijst: partners kunnen nu ook links van de focus staan.
+  const partnerIndex = new Map(partners.map((pid, index) => [pid, index]));
+  const partnerLaneRank = new Map(
+    [...partners]
+      .sort((a, b) => {
+        const distanceA = Math.abs(nodes.get(a).cx - focusCx);
+        const distanceB = Math.abs(nodes.get(b).cx - focusCx);
+        return distanceA - distanceB || partnerIndex.get(a) - partnerIndex.get(b);
+      })
+      .map((pid, index) => [pid, index])
+  );
 
   // --- Voorouders (boven) ---
   // Breedte van het voorouderblok boven een persoon (inclusief eigen kaart).
@@ -1005,23 +1029,25 @@ function computeTree() {
     const rowCy = rowY(0) + CARD_H / 2;
     const nPartners = partners.length;
     let gx = MARGIN_X;
-    active.forEach(g => {
+    active.forEach((g, gi) => {
       const widths = g.children.map(k => descWidth(k, state.depthDown - 1));
       const kidsW = widths.reduce((a, b) => a + b, 0) + (g.children.length - 1) * H_GAP;
       const w = Math.max(kidsW, CARD_W);
       const partnerCx = g.partner ? nodes.get(g.partner).cx : focusCx;
       const marriageX = (focusCx + partnerCx) / 2;
       let startX = Math.max(marriageX - w / 2, gx);
-      // Houd de kam zoveel mogelijk onder het huwelijkspunt, maar zonder overlap
-      const busY = (rowBottom + rowY(1)) / 2;
-      // Partnerlijn per partner op een eigen baan in de kaartband: de VERSTE
-      // partner op kaartniveau (cy — achter tussenliggende partnerkaarten
-      // langs), elke dichtere partner een baan steeds net lager. Bij één
-      // partner gewoon op cy (recht in de partner-gap).
+      // Houd de kam zoveel mogelijk onder het huwelijkspunt, maar zonder overlap.
+      // Elke huwelijk krijgt además een EIGEN balk-baan (busY oplopend per groep),
+      // zodat balken van verschillende huwelijken nooit in elkaar overvloeien.
+      const busY = (rowBottom + rowY(1)) / 2 + gi * COMB_BUS_DY;
+      // Partnerlijn per partner op een eigen baan in de kaartband: de verste
+      // partner op kaartniveau (cy), elke dichtere partner een baan steeds net
+      // lager. De afstand tot de focus bepaalt de baan, zodat dit ook werkt als
+      // de partners links van de focus staan. Bij één partner gewoon op cy.
       let lineY;
       if (g.partner) {
-        const gi = partners.indexOf(g.partner);
-        lineY = nPartners > 1 ? rowCy + (nPartners - 1 - gi) * PARTNER_LANE_DY : rowCy;
+        const laneRank = partnerLaneRank.get(g.partner) || 0;
+        lineY = nPartners > 1 ? rowCy + (nPartners - 1 - laneRank) * PARTNER_LANE_DY : rowCy;
       } else {
         lineY = rowBottom; // kam zonder partnerkaart: vanaf de onderkant van de focus
       }
@@ -1167,16 +1193,16 @@ function render() {
       const a = tree.nodes.get(L.a), b = L.b ? tree.nodes.get(L.b) : null;
       const st = L.b ? weakestStatus((spouseLinks[L.a] || []).filter(s => s.pid === L.b).map(s => s.status)) : "unverified";
       if (b) {
-        // Partnerlijn: rechte horizontale lijn op de eigen baan (L.lineY), van
-        // de rechterkant van de focus-kaart naar de linkerkant van de
-        // partnerkaart. Bij meerdere partners loopt de lijn naar de verste
-        // partner op kaartniveau (cy) ACHTER de tussenliggende partnerkaarten
-        // langs — de edge-laag ligt onder de node-laag, dus de kaarten dekken
-        // de lijn af — en krijgt elke dichtere partner een baan steeds net
-        // lager (nooit dwars zichtbaar door een kaart heen).
-        drawRel(`M ${a.x + CARD_W} ${L.lineY} L ${b.x} ${L.lineY}`, st, linkTitle(L.a, L.b, st, "huwelijk"));
-        track(a.x + CARD_W, L.lineY);
-        track(b.x, L.lineY);
+        // Verbind de dichtstbijzijnde kaartkanten, ongeacht of de partner links
+        // of rechts van de focus staat. Bij meerdere partners loopt elke lijn
+        // op een eigen baan; de edge-laag ligt onder de node-laag, zodat
+        // tussenliggende kaarten het achterliggende lijngedeelte afdekken.
+        const focusIsLeft = a.cx <= b.cx;
+        const startX = focusIsLeft ? a.x + CARD_W : a.x;
+        const endX = focusIsLeft ? b.x : b.x + CARD_W;
+        drawRel(`M ${startX} ${L.lineY} L ${endX} ${L.lineY}`, st, linkTitle(L.a, L.b, st, "huwelijk"));
+        track(startX, L.lineY);
+        track(endX, L.lineY);
       }
       // kam: stam van het huwelijkspunt naar de balk, balk, drops naar de kinderen
       const childCxs = L.children.map(id => tree.nodes.get(id).cx);
