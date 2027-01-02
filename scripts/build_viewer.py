@@ -944,21 +944,50 @@ function computeTree() {
   // de (half)broers/zussen — anders "springt" de focus bij elke klik naar het
   // einde van de rij.
   const coupleSet = new Set([focus, ...partners]);
-  const middle = [];
-  chronoIds([...sibSet, focus]).forEach(pid => {
-    if (pid === focus) orderedCouple.forEach(p => middle.push(p));
-    else middle.push(pid);
+  // Broers/zussen krijgen óók altijd hun partner(s) naast zich op de focusrij
+  // (zelfde man-vóór-vrouw-volgorde als bij de focus). Een partner die al in
+  // het focus-cluster zit of zelf een getoonde broer/zus is, wordt niet dubbel
+  // geplaatst.
+  const siblingPartners = {}; // sib -> [partnerIds]
+  const siblingGroups = {};     // sib -> [sib, ...partners] in man-vóór-vrouw volgorde
+  const usedAsPartner = new Set(coupleSet);
+  siblings.forEach(sib => {
+    const sp = [];
+    (DATA.persons[sib].spouses || []).forEach(s => {
+      if (DATA.persons[s.person_id] && !usedAsPartner.has(s.person_id) && !sibSet.has(s.person_id)) { sp.push(s.person_id); usedAsPartner.add(s.person_id); }
+    });
+    (spouseLinks[sib] || []).forEach(s => {
+      if (DATA.persons[s.pid] && !usedAsPartner.has(s.pid) && !sibSet.has(s.pid) && !sp.includes(s.pid)) { sp.push(s.pid); usedAsPartner.add(s.pid); }
+    });
+    const grp = [sib, ...sp];
+    const sexes = grp.map(pid => DATA.persons[pid].sex);
+    const ord = sexes.every(s => s === "male" || s === "female")
+      ? grp.map((pid, i) => ({ pid, i, sex: DATA.persons[pid].sex }))
+          .sort((a, b) => (a.sex === b.sex ? a.i - b.i : a.sex === "male" ? -1 : 1))
+          .map(e => e.pid)
+      : grp;
+    siblingGroups[sib] = ord;
+    siblingPartners[sib] = ord.filter(p => p !== sib); // de broer/zus zelf niet als "partner"
   });
+  // Middenrij als groepen: het focus-cluster en per broer/zus een eigen
+  // koppelgroep, op de chronologische plek van de persoon tussen de anderen.
+  const middleGroups = [];
+  chronoIds([...sibSet, focus]).forEach(pid => {
+    if (pid === focus) middleGroups.push(orderedCouple);
+    else middleGroups.push(siblingGroups[pid]);
+  });
+  const middle = [];
+  const groupOf = new Map();
+  middleGroups.forEach((g, gi) => g.forEach(pid => { middle.push(pid); groupOf.set(pid, gi); }));
   let mx = MARGIN_X;
-  // Echtpaar-cluster (focus + partners) compact bij elkaar; broers/zussen en
-  // andere eenheden op dezelfde rij staan losser (H_GAP).
+  // Binnen een koppelgroep compact (COUPLE_GAP); tussen groepen losser (H_GAP).
   middle.forEach((pid, i) => {
     setNode(pid, mx, 0);
-    const inCouple = coupleSet.has(pid);
-    const nextInCouple = i + 1 < middle.length && coupleSet.has(middle[i + 1]);
-    mx += CARD_W + (inCouple && nextInCouple ? COUPLE_GAP : H_GAP);
+    const sameGroup = i + 1 < middle.length && groupOf.get(middle[i + 1]) === groupOf.get(pid);
+    mx += CARD_W + (sameGroup ? COUPLE_GAP : H_GAP);
   });
   partners.forEach(p => { headOfMap[p] = focus; });
+  Object.keys(siblingPartners).forEach(sib => siblingPartners[sib].forEach(p => { headOfMap[p] = sib; }));
   const midKids = [...siblings, focus]; // kaarten die aan de ouderbalk hangen
   const focusCx = nodes.get(focus).cx;
   // Banen worden bepaald door de visuele afstand tot de focus, niet door de
@@ -1210,6 +1239,24 @@ function computeTree() {
     links.push({ kind: "marriage", a: focus, b: pid, lineY, stemX: focusCx, laneY: rowY(0) + CARD_H + 6, combCX: focusCx, busY: (rowY(0) + CARD_H + rowY(1)) / 2, children: [], childPartners: {}, childRow: 1 });
   });
 
+  // Partnerlijn op de focusrij voor élke broer/zus met partner (altijd tonen).
+  // Bij meerdere partners: verste partner op kaartniveau (cy), elke dichtere
+  // partner een baan steeds net lager — zelfde regel als bij de focus.
+  Object.keys(siblingPartners).forEach(sib => {
+    const ps = siblingPartners[sib];
+    if (!ps.length || !nodes.has(sib)) return;
+    const rowCy0 = rowY(0) + CARD_H / 2;
+    const sibCx = nodes.get(sib).cx;
+    const rankOf = new Map([...ps]
+      .sort((a, b) => Math.abs(nodes.get(a).cx - sibCx) - Math.abs(nodes.get(b).cx - sibCx))
+      .map((p, i) => [p, i]));
+    ps.forEach(p => {
+      if (links.some(L => L.kind === "marriage" && L.b === p)) return;
+      const lineY = ps.length > 1 ? rowCy0 + (ps.length - 1 - (rankOf.get(p) || 0)) * PARTNER_LANE_DY : rowCy0;
+      links.push({ kind: "marriage", a: sib, b: p, lineY, stemX: sibCx, laneY: rowY(0) + CARD_H + 6, combCX: sibCx, busY: (rowY(0) + CARD_H + rowY(1)) / 2, children: [], childPartners: {}, childRow: 1 });
+    });
+  });
+
   // Hypothese-claim-edges (edge_clm_*): beide gerelateerden zichtbaar houden, ook
   // cross-island — de partner die niet in de focusboom zit, komt als losse kaart
   // op dezelfde rij, rechts van de rechtse kaart van die rij.
@@ -1223,6 +1270,24 @@ function computeTree() {
     const vn = nodes.get(vis);
     const rowMax = Math.max(...[...nodes.values()].filter(n => n.row === vn.row).map(n => n.x + CARD_W));
     setNode(miss, rowMax + H_GAP, vn.row);
+    // Partner(s) van de bijgezette kaart óók tonen op dezelfde rij
+    // (COUPLE_GAP ernaast, eigen huwelijkslijn per partner).
+    const mSp = [];
+    (DATA.persons[miss].spouses || []).forEach(s => {
+      if (DATA.persons[s.person_id] && !nodes.has(s.person_id) && s.person_id !== focus) mSp.push(s.person_id);
+    });
+    (spouseLinks[miss] || []).forEach(s => {
+      if (DATA.persons[s.pid] && !nodes.has(s.pid) && s.pid !== focus && !mSp.includes(s.pid)) mSp.push(s.pid);
+    });
+    let px = rowMax + H_GAP + CARD_W + COUPLE_GAP;
+    mSp.forEach(sp => { setNode(sp, px, vn.row); headOfMap[sp] = miss; px += CARD_W + COUPLE_GAP; });
+    const mCx = nodes.get(miss).cx;
+    const mRank = new Map([...mSp].sort((a, b) => Math.abs(nodes.get(a).cx - mCx) - Math.abs(nodes.get(b).cx - mCx)).map((p, i) => [p, i]));
+    mSp.forEach(sp => {
+      const rowCy = rowY(vn.row) + CARD_H / 2;
+      const lineY = mSp.length > 1 ? rowCy + (mSp.length - 1 - (mRank.get(sp) || 0)) * PARTNER_LANE_DY : rowCy;
+      links.push({ kind: "marriage", a: miss, b: sp, lineY, stemX: mCx, laneY: rowY(vn.row) + CARD_H + 6, combCX: mCx, busY: (rowY(vn.row) + CARD_H + rowY(vn.row + 1)) / 2, children: [], childPartners: {}, childRow: vn.row + 1 });
+    });
   });
 
   // Anker-offset (klik/selectie) als globale X-verschuiving toepassen over alle
