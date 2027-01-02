@@ -723,11 +723,15 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   /* SVG */
   .gen-line { stroke: #e2e8f0; stroke-width: 1; }
   .gen-label { fill: #94a3b8; font-size: 11px; }
-  .node-card { fill: #fff; stroke: #cbd5e1; stroke-width: 1; }
+  .node-card { fill: #fff; stroke: #cbd5e1; stroke-width: 1.5; }
+  /* kaart-rand in de kleur van het bewijs: groen = primair, blauw = secundair, grijs = onbewezen */
+  .node-card.ev-proven_primary { stroke: #16a34a; }
+  .node-card.ev-secondary_only { stroke: #2563eb; }
+  .node-card.ev-gray { stroke: #64748b; }
   .node-group.sex-male .node-card { border-left: 3px solid #93c5fd; }
   .node-group.sex-female .node-card { border-left: 3px solid #f9a8d4; }
-  .node-group.focus .node-card { stroke: #0f766e; stroke-width: 2.5; fill: #f0fdfa; }
-  .node-group.selected .node-card { stroke: #1e293b; stroke-width: 2; }
+  .node-group.focus .node-card { stroke-width: 3; fill: #f0fdfa; }
+  .node-group.selected .node-card { stroke-width: 2.5; }
   .node-group { cursor: pointer; }
   .node-name { font-size: 13px; font-weight: 600; fill: #0f172a; }
   .node-surname { font-size: 12px; fill: #334155; }
@@ -1524,7 +1528,10 @@ function render() {
       ? `Gen. ${p.generation}`
       : (p.estimated_generation ? `Gen. ~${p.estimated_generation.value} ±${p.estimated_generation.margin || 0} (schatting)` : "");
     g.appendChild(svgEl("title", {}, `${p.full_name || p.display_name}\n${p.date_summary}\n${genTxt}\nBewijs: ${statusStyle(p.evidence_status).label}`));
-    g.appendChild(svgEl("rect", { class: "node-card", width: CARD_W, height: CARD_H, rx: 6 }));
+    // randkleur = bewijsstatus van de persoon (groen/blauw/grijs)
+    const evClass = p.evidence_status === "proven_primary" ? "ev-proven_primary"
+      : p.evidence_status === "secondary_only" ? "ev-secondary_only" : "ev-gray";
+    g.appendChild(svgEl("rect", { class: "node-card " + evClass, width: CARD_W, height: CARD_H, rx: 6 }));
     const d = cardDates(p);
     const startTxt = d.start === null ? "?" : (d.startCa ? `ca ${d.start}` : d.start);
     const endTxt = d.end === null ? "?" : (d.endCa ? `ca ${d.end}` : d.end);
@@ -1818,14 +1825,18 @@ function renderSidebar() {
 function renderLegend() {
   const lg = document.getElementById("legend");
   const items = [
-    ["#16a34a", 2, "", "Primair bewezen"],
-    ["#2563eb", 2, "", "Secundair"],
-    ["#475569", 1, "", "Onbewezen / GEDCOM"],
-    ["#64748b", 1, "5 4", "Hypothese / conflict"],
-    ["#d97706", 2, "7 5", "Hypothese-claim (spline, klikbaar)"],
+    ["#16a34a", 2, "", "Primair bewezen", false],
+    ["#2563eb", 2, "", "Secundair", false],
+    ["#475569", 1, "", "Onbewezen / GEDCOM", false],
+    ["#64748b", 1, "5 4", "Hypothese / conflict", false],
+    ["#d97706", 2, "7 5", "Hypothese-claim (spline, klikbaar)", false],
+    ["#16a34a", 2, "", "kaart-rand: primair bewezen", true],
+    ["#2563eb", 2, "", "kaart-rand: secundair", true],
+    ["#64748b", 1.5, "", "kaart-rand: onbewezen", true],
   ];
-  lg.innerHTML = items.map(([c, w, dash, label]) =>
-    `<div><svg width="34" height="6"><line x1="0" y1="3" x2="34" y2="3" stroke="${c}" stroke-width="${w}"${dash ? ` stroke-dasharray="${dash}"` : ""} /></svg>${label}</div>`
+  lg.innerHTML = items.map(([c, w, dash, label, card]) => card
+    ? `<div><svg width="34" height="12"><rect x="1" y="1" width="30" height="10" rx="3" fill="#fff" stroke="${c}" stroke-width="${w}" /></svg>${label}</div>`
+    : `<div><svg width="34" height="6"><line x1="0" y1="3" x2="34" y2="3" stroke="${c}" stroke-width="${w}"${dash ? ` stroke-dasharray="${dash}"` : ""} /></svg>${label}</div>`
   ).join("");
 }
 
