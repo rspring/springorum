@@ -1028,22 +1028,39 @@ function computeTree() {
     const rowBottom = rowY(0) + CARD_H;
     const rowCy = rowY(0) + CARD_H / 2;
     const nPartners = partners.length;
+    const focusIdx = middle.indexOf(focus);
+    // De kam-stam vertrekt uit de ZICHTBARE gap direct naast de partnerkaart
+    // (aan de focus-zijde) — nooit vanachter een tussenliggende kaart. Bij een
+    // partner zonder partnerkaart (null-groep) vanaf het midden van de focus.
+    const stemXOf = g => {
+      if (!g.partner) return focusCx;
+      const pi = middle.indexOf(g.partner);
+      if (pi < focusIdx) {
+        const l = nodes.get(middle[pi]);
+        const r = nodes.get(middle[pi + 1]);
+        return (l.x + CARD_W + r.x) / 2;
+      }
+      const l = nodes.get(middle[pi - 1]);
+      const r = nodes.get(middle[pi]);
+      return (l.x + CARD_W + r.x) / 2;
+    };
+    // Kammen links->rechts op stamX-volgorde, zonder overlap; elke groep krijgt
+    // een eigen lane onder de kaarten én een eigen balk-baan (busY), zodat lijnen
+    // van verschillende huwelijken elkaar nooit kruisen of in elkaar overvloeien.
+    active.sort((a, b) => stemXOf(a) - stemXOf(b));
     let gx = MARGIN_X;
     active.forEach((g, gi) => {
       const widths = g.children.map(k => descWidth(k, state.depthDown - 1));
       const kidsW = widths.reduce((a, b) => a + b, 0) + (g.children.length - 1) * H_GAP;
       const w = Math.max(kidsW, CARD_W);
-      const partnerCx = g.partner ? nodes.get(g.partner).cx : focusCx;
-      const marriageX = (focusCx + partnerCx) / 2;
-      let startX = Math.max(marriageX - w / 2, gx);
-      // Houd de kam zoveel mogelijk onder het huwelijkspunt, maar zonder overlap.
-      // Elke huwelijk krijgt además een EIGEN balk-baan (busY oplopend per groep),
-      // zodat balken van verschillende huwelijken nooit in elkaar overvloeien.
-      const busY = (rowBottom + rowY(1)) / 2 + gi * COMB_BUS_DY;
+      const stemX = stemXOf(g);
+      const combCX = Math.max(stemX, gx + w / 2); // kam onder de stam, anders naar rechts schuiven
+      const startX = combCX - w / 2;
+      const laneY = rowBottom + 6 + gi * 10; // per-groep lane onder de kaarten
+      const busY = (rowBottom + rowY(1)) / 2 + gi * COMB_BUS_DY; // per-groep balk-baan
       // Partnerlijn per partner op een eigen baan in de kaartband: de verste
       // partner op kaartniveau (cy), elke dichtere partner een baan steeds net
-      // lager. De afstand tot de focus bepaalt de baan, zodat dit ook werkt als
-      // de partners links van de focus staan. Bij één partner gewoon op cy.
+      // lager. Bij één partner gewoon op cy.
       let lineY;
       if (g.partner) {
         const laneRank = partnerLaneRank.get(g.partner) || 0;
@@ -1051,7 +1068,7 @@ function computeTree() {
       } else {
         lineY = rowBottom; // kam zonder partnerkaart: vanaf de onderkant van de focus
       }
-      links.push({ kind: "marriage", a: focus, b: g.partner, lineY, jointX: marriageX, jointY: lineY, busY, children: g.children, childRow: 1 });
+      links.push({ kind: "marriage", a: focus, b: g.partner, lineY, stemX, laneY, combCX, busY, children: g.children, childRow: 1 });
       let kx = startX + (w - kidsW) / 2;
       g.children.forEach((k, i) => {
         placeDesc(k, kx + widths[i] / 2, 1, state.depthDown - 1);
@@ -1204,21 +1221,24 @@ function render() {
         track(startX, L.lineY);
         track(endX, L.lineY);
       }
-      // kam: stam van het huwelijkspunt naar de balk, balk, drops naar de kinderen
+      // kam: stam uit de ZICHTBARE gap naast de partner (op de partnerlijn) naar
+      // beneden, via de eigen lane onder de kaarten naar het kam-midden, dan
+      // naar de eigen balk-baan; drops naar alléén de eigen kinderen.
       const childCxs = L.children.map(id => tree.nodes.get(id).cx);
       if (childCxs.length) {
-        const busMin = Math.min(L.jointX, ...childCxs);
-        const busMax = Math.max(L.jointX, ...childCxs);
+        const busMin = Math.min(L.combCX, ...childCxs);
+        const busMax = Math.max(L.combCX, ...childCxs);
         const childTop = rowY(L.childRow);
-        drawRel(elbow([[L.jointX, L.jointY], [L.jointX, L.busY], [busMax, L.busY]]), "neutral", "");
-        drawRel(elbow([[L.jointX, L.busY], [busMin, L.busY]]), "neutral", "");
+        drawRel(elbow([[L.stemX, L.lineY], [L.stemX, L.laneY], [L.combCX, L.laneY], [L.combCX, L.busY], [busMax, L.busY]]), "neutral", "");
+        drawRel(elbow([[L.combCX, L.busY], [busMin, L.busY]]), "neutral", "");
         L.children.forEach(cid => {
           const ccx = tree.nodes.get(cid).cx;
           const st2 = weakestStatus((parentLinks[cid] || []).map(p => p.status));
           drawRel(`M ${ccx} ${L.busY} L ${ccx} ${childTop}`, st2, linkTitle(L.a, cid, st2, "ouder → kind"));
           track(ccx, childTop);
         });
-        track(L.jointX, L.busY);
+        track(L.stemX, L.laneY);
+        track(L.combCX, L.busY);
       }
     }
   });
