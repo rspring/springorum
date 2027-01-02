@@ -1480,7 +1480,13 @@ function initPanZoom() {
   });
   window.addEventListener("mouseup", () => {
     // Was dit een echte pan? Dan mag de click die volgt géén focus-wissel veroorzaken.
-    if (drag && drag.moved) state.justDragged = true;
+    if (drag && drag.moved) {
+      state.justDragged = true;
+      // Wordt de muis boven lege canvas losgelaten, dan volgt er géén click op een
+      // kaart die de vlag consumeert — ruim hem dan zelf op, anders slik de volgende
+      // klik hem op en moet je twee keer klikken. (Een click vuurt vóór deze timeout.)
+      setTimeout(() => { state.justDragged = false; }, 0);
+    }
     drag = null;
   });
   svg.addEventListener("wheel", ev => {
