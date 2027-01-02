@@ -946,15 +946,20 @@ function computeTree() {
     const w = parts.reduce((a, b) => a + b, 0) + (ps.length - 1) * COUPLE_GAP;
     return Math.max(coupleW, w);
   }
-  function layoutParents(ps, depth, anchorCx, row, childIds) {
+  function layoutParents(ps, depth, anchorCx, row, childIds, dir = 1) {
     if (!ps.length || depth < 1) return;
     const W = unitWidth(ps, depth);
-    // collision-check: schuif het blok naar rechts als het binnen H_GAP van een
-    // al geplaatst blok op deze rij zou komen (de subboom erboven schuift mee,
-    // omdat die op dit blok gecentreerd wordt).
+    // collision-check: schuif het blok van de al geplaatste blokken op deze rij
+    // weg (standaard naar rechts; dir=-1 schuift naar links) als het binnen
+    // H_GAP zou komen. De subboom erboven schuift mee, omdat die op dit blok
+    // gecentreerd wordt.
     let cx = anchorCx;
     (rowUnits[row] || []).forEach(u => {
-      if (cx - W / 2 < u.maxX + H_GAP) cx = u.maxX + H_GAP + W / 2;
+      if (dir >= 0) {
+        if (cx - W / 2 < u.maxX + H_GAP) cx = u.maxX + H_GAP + W / 2;
+      } else {
+        if (cx + W / 2 > u.minX - H_GAP) cx = u.minX - H_GAP - W / 2;
+      }
     });
     (rowUnits[row] = rowUnits[row] || []).push({ minX: cx - W / 2, maxX: cx + W / 2 });
     const placed = [];
@@ -969,8 +974,8 @@ function computeTree() {
       if (depth > 1) {
         const gps0 = (parentLinks[ps[0].pid] || []).filter(q => DATA.persons[q.pid]);
         const gps1 = (parentLinks[ps[1].pid] || []).filter(q => DATA.persons[q.pid]);
-        if (gps0.length) layoutParents(gps0, depth - 1, pcx0, row - 1, [ps[0].pid]);
-        if (gps1.length) layoutParents(gps1, depth - 1, pcx1, row - 1, [ps[1].pid]);
+        if (gps0.length) layoutParents(gps0, depth - 1, pcx0, row - 1, [ps[0].pid], dir);
+        if (gps1.length) layoutParents(gps1, depth - 1, pcx1, row - 1, [ps[1].pid], dir);
       }
     } else {
       const pcx = cx;
@@ -978,7 +983,7 @@ function computeTree() {
       placed.push({ link: ps[0], pcx });
       if (depth > 1) {
         const gps = (parentLinks[ps[0].pid] || []).filter(q => DATA.persons[q.pid]);
-        if (gps.length) layoutParents(gps, depth - 1, pcx, row - 1, [ps[0].pid]);
+        if (gps.length) layoutParents(gps, depth - 1, pcx, row - 1, [ps[0].pid], dir);
       }
     }
     const childRow = row + 1;
@@ -990,6 +995,20 @@ function computeTree() {
     const spanL = nodes.get(midKids[0]).cx;
     const spanR = nodes.get(midKids[midKids.length - 1]).cx;
     layoutParents(pars, state.depthUp, (spanL + spanR) / 2, -1, midKids);
+  }
+  // Voorouders van de partner(s): elke partner krijgt een eigen voorouderblok
+  // boven zijn kaart, op dezelfde rijen als de eigen voorouders. Bij collision
+  // schuift het blok van de focus weg: een partner links van de focus schuift
+  // naar links (dir=-1), rechts van de focus naar rechts.
+  if (state.depthUp >= 1) {
+    partners
+      .slice()
+      .sort((a, b) => nodes.get(a).cx - nodes.get(b).cx)
+      .forEach(pid => {
+        const pPars = (parentLinks[pid] || []).filter(p => DATA.persons[p.pid]);
+        if (!pPars.length) return;
+        layoutParents(pPars, state.depthUp, nodes.get(pid).cx, -1, [pid], nodes.get(pid).cx < focusCx ? -1 : 1);
+      });
   }
 
   // --- Afstammelingen (onder): per huwelijk een kam onder het huwelijkspunt ---
