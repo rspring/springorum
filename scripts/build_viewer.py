@@ -832,9 +832,21 @@ const chronoIds = ids => ids.map(id => DATA.persons[id]).filter(Boolean).sort(co
 
 function weakestStatus(statuses) {
   const rank = { proven_primary: 0, secondary_only: 1, unverified: 2, legacy_import: 2, hypothesis: 3, conflict: 4 };
+  if (!statuses.length) return "unverified";
   let worst = "proven_primary", wr = -1;
   statuses.forEach(s => { const r = rank[s] !== undefined ? rank[s] : 2; if (r > wr) { wr = r; worst = s; } });
   return worst;
+}
+// Sterkste status wint — zelfde ranking als de spouse-merge hierboven
+// (conflict > proven_primary > secondary_only > unverified/legacy > hypothesis).
+// Wordt gebruikt voor GEDEELDE lijnstukken (stam/balk): als er minstens één
+// kind met primair bewijs aan hangt, is het gemeenschappelijke stuk groen.
+function strongestStatus(statuses) {
+  const rank = { conflict: 4, proven_primary: 3, secondary_only: 2, unverified: 1, legacy_import: 1, hypothesis: 0 };
+  if (!statuses.length) return "neutral";
+  let best = "hypothesis", br = -1;
+  statuses.forEach(s => { const r = rank[s] !== undefined ? rank[s] : 1; if (r > br) { br = r; best = s; } });
+  return best;
 }
 
 // ===== Kaartdatum: alleen jaartallen =====
@@ -1208,6 +1220,13 @@ function render() {
       const parentBottom = rowY(parentRow) + CARD_H;
       const parentCy = rowY(parentRow) + CARD_H / 2;
       const childTop = rowY(L.childRow);
+      // Per-kind status van de verticale drop; de GEDEELDE stam/balk krijgt de
+      // sterkste status onder alle kinderen aan deze balk (groen dominant, dan
+      // blauw, dan grijs).
+      const dropSt = {};
+      L.childIds.forEach(cid => { dropSt[cid] = weakestStatus((parentLinks[cid] || []).map(p => p.status)); });
+      const busSt = strongestStatus(L.childIds.map(cid => dropSt[cid]));
+      const busTitle = `gedeelde ouderbalk: ${statusStyle(busSt).label}`;
       if (L.parents.length === 2) {
         // 1. één korte horizontale lijn tussen beide ouderkaartjes, op halve hoogte
         const pa = tree.nodes.get(L.parents[0].pid);
@@ -1219,18 +1238,17 @@ function render() {
         drawRel(`M ${left.x + CARD_W} ${parentCy} L ${right.x} ${parentCy}`, spStatus,
           linkTitle(L.parents[0].pid, L.parents[1].pid, sp ? sp.status : "unverified", "huwelijk"));
         // 2. de kinderlijn vertrekt exact in het midden van die horizontale ouderlijn
-        drawRel(elbow([[L.coupleX, parentCy], [L.coupleX, L.busY], [busMax, L.busY]]), "neutral", "");
+        drawRel(elbow([[L.coupleX, parentCy], [L.coupleX, L.busY], [busMax, L.busY]]), busSt, busTitle);
       } else {
         // losse ouder: recht vanaf het midden van de onderkant van die ene kaart
         const p0 = tree.nodes.get(L.parents[0].pid);
-        drawRel(elbow([[p0.cx, parentBottom], [p0.cx, L.busY], [busMax, L.busY]]), "neutral", "");
+        drawRel(elbow([[p0.cx, parentBottom], [p0.cx, L.busY], [busMax, L.busY]]), busSt, busTitle);
       }
-      drawRel(elbow([[L.coupleX, L.busY], [busMin, L.busY]]), "neutral", "");
+      drawRel(elbow([[L.coupleX, L.busY], [busMin, L.busY]]), busSt, busTitle);
       // drops naar elk kind, recht op het midden van de bovenkant van het kindkaartje
       L.childIds.forEach(cid => {
         const ccx = tree.nodes.get(cid).cx;
-        const st = weakestStatus((parentLinks[cid] || []).map(p => p.status));
-        drawRel(`M ${ccx} ${L.busY} L ${ccx} ${childTop}`, st, linkTitle(cid, L.parents[0].pid, st, "ouder → kind"));
+        drawRel(`M ${ccx} ${L.busY} L ${ccx} ${childTop}`, dropSt[cid], linkTitle(cid, L.parents[0].pid, dropSt[cid], "ouder → kind"));
         track(ccx, childTop);
       });
       track(L.coupleX, L.busY);
@@ -1241,12 +1259,16 @@ function render() {
       const busMax = Math.max(pcx, ...childCxs);
       const parentBottom = rowY(L.childRow - 1) + CARD_H;
       const childTop = rowY(L.childRow);
-      drawRel(elbow([[pcx, parentBottom], [pcx, L.busY], [busMax, L.busY]]), "neutral", "");
-      drawRel(elbow([[pcx, L.busY], [busMin, L.busY]]), "neutral", "");
+      // Gedeelde stam/balk: sterkste status onder alle kinderen aan deze balk.
+      const dropSt = {};
+      L.children.forEach(cid => { dropSt[cid] = weakestStatus((parentLinks[cid] || []).filter(p => p.pid === L.parent).map(p => p.status)); });
+      const busSt = strongestStatus(L.children.map(cid => dropSt[cid]));
+      const busTitle = `gedeelde ouderbalk: ${statusStyle(busSt).label}`;
+      drawRel(elbow([[pcx, parentBottom], [pcx, L.busY], [busMax, L.busY]]), busSt, busTitle);
+      drawRel(elbow([[pcx, L.busY], [busMin, L.busY]]), busSt, busTitle);
       L.children.forEach(cid => {
         const ccx = tree.nodes.get(cid).cx;
-        const st = weakestStatus((parentLinks[cid] || []).filter(p => p.pid === L.parent).map(p => p.status));
-        drawRel(`M ${ccx} ${L.busY} L ${ccx} ${childTop}`, st, linkTitle(L.parent, cid, st, "ouder → kind"));
+        drawRel(`M ${ccx} ${L.busY} L ${ccx} ${childTop}`, dropSt[cid], linkTitle(L.parent, cid, dropSt[cid], "ouder → kind"));
         track(ccx, childTop);
       });
       track(pcx, L.busY);
@@ -1273,12 +1295,17 @@ function render() {
         const busMin = Math.min(L.combCX, ...childCxs);
         const busMax = Math.max(L.combCX, ...childCxs);
         const childTop = rowY(L.childRow);
-        drawRel(elbow([[L.stemX, L.lineY], [L.stemX, L.laneY], [L.combCX, L.laneY], [L.combCX, L.busY], [busMax, L.busY]]), "neutral", "");
-        drawRel(elbow([[L.combCX, L.busY], [busMin, L.busY]]), "neutral", "");
+        // Gedeelde kam (stam + balk): sterkste status onder alle kinderen van
+        // dit huwelijk; de drops houden hun eigen per-kind status.
+        const dropSt = {};
+        L.children.forEach(cid => { dropSt[cid] = weakestStatus((parentLinks[cid] || []).map(p => p.status)); });
+        const busSt = strongestStatus(L.children.map(cid => dropSt[cid]));
+        const busTitle = `gedeelde kinderbalk: ${statusStyle(busSt).label}`;
+        drawRel(elbow([[L.stemX, L.lineY], [L.stemX, L.laneY], [L.combCX, L.laneY], [L.combCX, L.busY], [busMax, L.busY]]), busSt, busTitle);
+        drawRel(elbow([[L.combCX, L.busY], [busMin, L.busY]]), busSt, busTitle);
         L.children.forEach(cid => {
           const ccx = tree.nodes.get(cid).cx;
-          const st2 = weakestStatus((parentLinks[cid] || []).map(p => p.status));
-          drawRel(`M ${ccx} ${L.busY} L ${ccx} ${childTop}`, st2, linkTitle(L.a, cid, st2, "ouder → kind"));
+          drawRel(`M ${ccx} ${L.busY} L ${ccx} ${childTop}`, dropSt[cid], linkTitle(L.a, cid, dropSt[cid], "ouder → kind"));
           track(ccx, childTop);
         });
         track(L.stemX, L.laneY);
