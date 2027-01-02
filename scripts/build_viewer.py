@@ -909,6 +909,11 @@ function computeTree() {
     const y = rowY(row);
     nodes.set(pid, { pid, x, y, row, cx: x + CARD_W / 2, cy: y + CARD_H / 2 });
   };
+  // headOfMap: van elk koppel-blok is de head de geplaatste persoon zelf; partners
+  // wijzen naar hun head. blockOf: afstammelingen van één huwelijk delen één
+  // block-id (nodig voor de collision-sweep: een hele kam schuift als geheel mee)
+  const headOfMap = {};
+  const blockOf = {};
 
   // --- Middenrij: (half)broers/zussen + focus + partner(s) ---
   const pars = (parentLinks[focus] || []).filter(p => DATA.persons[p.pid]);
@@ -934,16 +939,26 @@ function computeTree() {
         .sort((a, b) => (a.sex === b.sex ? a.index - b.index : a.sex === "male" ? -1 : 1))
         .map(entry => entry.pid)
     : couple;
-  const middle = [...siblings, ...orderedCouple];
+  // Het hele echtpaar-cluster (focus + partners, in de gebruikelijke
+  // man-vóór-vrouw-volgorde) staat op de chronologische plek van de focus tussen
+  // de (half)broers/zussen — anders "springt" de focus bij elke klik naar het
+  // einde van de rij.
+  const coupleSet = new Set([focus, ...partners]);
+  const middle = [];
+  chronoIds([...sibSet, focus]).forEach(pid => {
+    if (pid === focus) orderedCouple.forEach(p => middle.push(p));
+    else middle.push(pid);
+  });
   let mx = MARGIN_X;
   // Echtpaar-cluster (focus + partners) compact bij elkaar; broers/zussen en
   // andere eenheden op dezelfde rij staan losser (H_GAP).
   middle.forEach((pid, i) => {
     setNode(pid, mx, 0);
-    const inCouple = i >= siblings.length;
-    const nextInCouple = i + 1 < middle.length && i + 1 >= siblings.length;
+    const inCouple = coupleSet.has(pid);
+    const nextInCouple = i + 1 < middle.length && coupleSet.has(middle[i + 1]);
     mx += CARD_W + (inCouple && nextInCouple ? COUPLE_GAP : H_GAP);
   });
+  partners.forEach(p => { headOfMap[p] = focus; });
   const midKids = [...siblings, focus]; // kaarten die aan de ouderbalk hangen
   const focusCx = nodes.get(focus).cx;
   // Banen worden bepaald door de visuele afstand tot de focus, niet door de
@@ -1062,23 +1077,25 @@ function computeTree() {
   // Plaatst een persoon + eventuele partner(s) als één blok gecentreerd op cx
   // (COUPLE_GAP binnen het blok), en recursief de kinderen eronder — elk kind
   // dus mét eigen partner(s) zichtbaar.
-  function placeDescUnit(pid, cx, row, depth) {
+  function placeDescUnit(pid, cx, row, depth, block) {
     const partners = partnersOf(pid).filter(id => !nodes.has(id));
     const w = CARD_W + partners.length * (CARD_W + COUPLE_GAP);
     let px = cx - w / 2;
     setNode(pid, px, row);
     px += CARD_W + COUPLE_GAP;
     partners.forEach(sp => { setNode(sp, px, row); px += CARD_W + COUPLE_GAP; });
-    if (depth <= 0) return;
+    partners.forEach(sp => { headOfMap[sp] = pid; });
+    if (block !== undefined) { blockOf[pid] = block; partners.forEach(sp => { blockOf[sp] = block; }); }
+    if (depth <= 0) return partners;
     const kids = chronoIds((childrenLinks[pid] || []).map(c => c.pid)).filter(k => DATA.persons[k]);
-    if (!kids.length) return;
+    if (!kids.length) return partners;
     const widths = kids.map(k => descWidth(k, depth - 1));
     const total = widths.reduce((a, b) => a + b, 0) + (kids.length - 1) * H_GAP;
     const busY = (rowY(row) + CARD_H + rowY(row + 1)) / 2;
     const childPartners = {};
     let kx = cx - total / 2;
     kids.forEach((k, i) => {
-      childPartners[k] = placeDescUnit(k, kx + widths[i] / 2, row + 1, depth - 1);
+      childPartners[k] = placeDescUnit(k, kx + widths[i] / 2, row + 1, depth - 1, block);
       kx += widths[i] + H_GAP;
     });
     links.push({ kind: "descBus", parent: pid, partners, children: kids, childPartners, busY, childRow: row + 1 });
@@ -1130,8 +1147,8 @@ function computeTree() {
       let kx;
       if (!g.partner) kx = focusCx - kidsW / 2; // geen partnerkaart: centreer onder de focus
       else if (n === 1) kx = stemX - widths[0] / 2; // enkel kind: pal onder de stam
-      else if (stemX <= focusCx) kx = stemX - kidsW + widths[n - 1] / 2; // blok naar links, rechterkant op de stam
-      else kx = stemX - widths[0] / 2; // blok naar rechts, linkerkant op de stam
+      else if (active.length === 1) kx = stemX - kidsW / 2; // enig blok: gecentreerd onder de stam
+      else kx = stemX - kidsW + widths[n - 1] / 2; // meerdere blokken: rechterkant op de stam, naar links (kruisingsvrij t.o.v. latere stammen)
       const laneY = rowBottom + 6 + gi * 10; // per-groep lane onder de kaarten
       const busY = (rowBottom + rowY(1)) / 2 + gi * COMB_BUS_DY; // per-groep balk-baan
       // Partnerlijn per partner op een eigen baan in de kaartband: de verste
@@ -1145,34 +1162,39 @@ function computeTree() {
         lineY = rowBottom; // kam zonder partnerkaart: vanaf de onderkant van de focus
       }
       const childPartners = {};
+      const blockId = "g" + gi;
       g.children.forEach((k, i) => {
-        childPartners[k] = placeDescUnit(k, kx + widths[i] / 2, 1, state.depthDown - 1);
+        childPartners[k] = placeDescUnit(k, kx + widths[i] / 2, 1, state.depthDown - 1, blockId);
         kx += widths[i] + H_GAP;
       });
       links.push({ kind: "marriage", a: focus, b: g.partner, lineY, stemX, laneY, combCX: stemX, busY, children: g.children, childPartners, childRow: 1 });
     });
-    // Collision-sweep over de afstammeling-rijen: aan stam verankerde blokken
-    // mogen niet over elkaar heen vallen. Bij overlap schuift het blok
-    // (inclusief partner(s) en de hele subboom eronder) minimaal naar rechts.
-    const treeKids = {};
+    // Collision-sweep over de afstammeling-rijen, per KAM-BLOK (één huwelijk incl.
+    // partners en subboom): blokken mogen niet over elkaar heen vallen. Bij overlap
+    // schuift het hele blok minimaal naar rechts.
+    const blockMembers = {}; // block-id -> [node, ...] (alle rijen)
     nodes.forEach((n, pid) => {
-      treeKids[pid] = chronoIds((childrenLinks[pid] || []).map(c => c.pid)).filter(id => nodes.has(id))
-        .concat(partnersOf(pid).filter(id => nodes.has(id)));
+      const b = blockOf[pid] !== undefined ? blockOf[pid] : (headOfMap[pid] || pid);
+      (blockMembers[b] = blockMembers[b] || []).push(n);
     });
-    const shiftSub = (pid, dx, seen = new Set()) => {
-      if (seen.has(pid)) return; // partner↔persoon cyclus abonneren
-      seen.add(pid);
-      const n = nodes.get(pid);
-      if (!n) return;
-      n.x += dx; n.cx += dx;
-      (treeKids[pid] || []).forEach(cid => shiftSub(cid, dx, seen));
-    };
+    const shiftBlock = (b, dx) => (blockMembers[b] || []).forEach(n => { n.x += dx; n.cx += dx; });
     for (let r = 1; r <= state.depthDown; r++) {
-      const rowNodes = [...nodes.values()].filter(n => n.row === r).sort((a, b) => a.x - b.x);
-      let prev = null;
-      rowNodes.forEach(n => {
-        if (prev && n.x - (prev.x + CARD_W) < COUPLE_GAP) shiftSub(n.pid, prev.x + CARD_W + COUPLE_GAP - n.x);
-        prev = n;
+      const byBlock = {};
+      [...nodes.values()].filter(n => n.row === r).forEach(n => {
+        const b = blockOf[n.pid] !== undefined ? blockOf[n.pid] : (headOfMap[n.pid] || n.pid);
+        (byBlock[b] = byBlock[b] || []).push(n);
+      });
+      const blocks = Object.keys(byBlock)
+        .map(b => ({ b, minX: Math.min(...byBlock[b].map(m => m.x)), maxX: Math.max(...byBlock[b].map(m => m.x + CARD_W)) }))
+        .sort((a, b2) => a.minX - b2.minX);
+      let prevMax = null;
+      blocks.forEach(u => {
+        if (prevMax !== null && u.minX < prevMax + COUPLE_GAP) {
+          shiftBlock(u.b, prevMax + COUPLE_GAP - u.minX);
+          u.minX = prevMax + COUPLE_GAP;
+          u.maxX = Math.max(...blockMembers[u.b].map(m => m.x + CARD_W));
+        }
+        prevMax = Math.max(prevMax === null ? -Infinity : prevMax, u.maxX);
       });
     }
   }
@@ -1257,6 +1279,17 @@ function render() {
     if (!ns.length) return 0;
     return (Math.min(...ns.map(n => n.x)) + Math.max(...ns.map(n => n.x + CARD_W))) / 2;
   };
+  // korte huwelijkslijn(en) tussen opeenvolgende kaarten van een koppel, op halve kaart hoogte
+  const drawCoupleLines = mates => {
+    for (let i = 0; i + 1 < mates.length; i++) {
+      const A = tree.nodes.get(mates[i]), B = tree.nodes.get(mates[i + 1]);
+      if (!A || !B) continue;
+      const sp = (spouseLinks[mates[i]] || []).find(s => s.pid === mates[i + 1]);
+      drawRel(`M ${A.x + CARD_W} ${A.cy} L ${B.x} ${A.cy}`, sp ? sp.status : "neutral",
+        linkTitle(mates[i], mates[i + 1], sp ? sp.status : "unverified", "huwelijk"));
+      track(A.x + CARD_W, A.cy); track(B.x, A.cy);
+    }
+  };
   const edgeLayer = svgEl("g", { id: "layer-edges" });
   const nodeLayer = svgEl("g", { id: "layer-nodes" });
   const axisLayer = svgEl("g", { id: "layer-axis" });
@@ -1329,30 +1362,29 @@ function render() {
       track(L.coupleX, L.busY);
     } else if (L.kind === "descBus") {
       const coupleX = coupleCXOf(L.parent, L.partners); // midden van ouderpaar-blok
-      // huwelijkslijn(en) tussen het ouderpaar, op halve kaart hoogte
-      const mates = [L.parent, ...(L.partners || [])];
-      for (let i = 0; i + 1 < mates.length; i++) {
-        const A = tree.nodes.get(mates[i]), B = tree.nodes.get(mates[i + 1]);
-        if (!A || !B) continue;
-        const sp = (spouseLinks[mates[i]] || []).find(s => s.pid === mates[i + 1]);
-        drawRel(`M ${A.x + CARD_W} ${A.cy} L ${B.x} ${A.cy}`, sp ? sp.status : "neutral",
-          linkTitle(mates[i], mates[i + 1], sp ? sp.status : "unverified", "huwelijk"));
-        track(A.x + CARD_W, A.cy); track(B.x, A.cy);
-      }
+      drawCoupleLines([L.parent, ...(L.partners || [])]); // streepje tussen het ouderpaar
       const childCxs = L.children.map(cid => coupleCXOf(cid, (L.childPartners || {})[cid])); // midden van elk kind-koppel
       const busMin = Math.min(coupleX, ...childCxs);
       const busMax = Math.max(coupleX, ...childCxs);
-      const parentBottom = rowY(L.childRow - 1) + CARD_H;
+      const parentRow = L.childRow - 1;
+      const parentBottom = rowY(parentRow) + CARD_H;
+      const parentCy = rowY(parentRow) + CARD_H / 2;
       const childTop = rowY(L.childRow);
       // Gedeelde stam/balk: sterkste status onder alle kinderen aan deze balk.
       const dropSt = {};
       L.children.forEach(cid => { dropSt[cid] = weakestStatus((parentLinks[cid] || []).filter(p => p.pid === L.parent).map(p => p.status)); });
       const busSt = strongestStatus(L.children.map(cid => dropSt[cid]));
       const busTitle = `gedeelde ouderbalk: ${statusStyle(busSt).label}`;
-      drawRel(elbow([[coupleX, parentBottom], [coupleX, L.busY], [busMax, L.busY]]), busSt, busTitle);
-      drawRel(elbow([[coupleX, L.busY], [busMin, L.busY]]), busSt, busTitle);
+      // stam vertrekt uit het verbindingsstreepje (midden koppel) als de ouder een
+      // partnerkaart heeft, anders uit het midden van de onderkant van de kaart
+      const hasMates = (L.partners || []).length > 0;
+      const tx = hasMates ? coupleX : tree.nodes.get(L.parent).cx;
+      const ty = hasMates ? parentCy : parentBottom;
+      drawRel(elbow([[tx, ty], [tx, L.busY], [busMax, L.busY]]), busSt, busTitle);
+      drawRel(elbow([[tx, L.busY], [busMin, L.busY]]), busSt, busTitle);
       L.children.forEach((cid, i) => {
         const ccx = childCxs[i];
+        drawCoupleLines([cid, ...((L.childPartners || {})[cid] || [])]); // streepje binnen elk kind-koppel
         drawRel(`M ${ccx} ${L.busY} L ${ccx} ${childTop}`, dropSt[cid], linkTitle(L.parent, cid, dropSt[cid], "ouder → kind"));
         track(ccx, childTop);
       });
@@ -1390,6 +1422,7 @@ function render() {
         drawRel(elbow([[L.combCX, L.busY], [busMin, L.busY]]), busSt, busTitle);
         L.children.forEach((cid, i) => {
           const ccx = childCxs[i];
+          drawCoupleLines([cid, ...((L.childPartners || {})[cid] || [])]); // streepje binnen elk kind-koppel
           drawRel(`M ${ccx} ${L.busY} L ${ccx} ${childTop}`, dropSt[cid], linkTitle(L.a, cid, dropSt[cid], "ouder → kind"));
           track(ccx, childTop);
         });
