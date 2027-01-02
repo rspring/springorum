@@ -1374,7 +1374,9 @@ function render() {
     } else if (L.kind === "descBus") {
       const coupleX = coupleCXOf(L.parent, L.partners); // midden van ouderpaar-blok
       drawCoupleLines([L.parent, ...(L.partners || [])]); // streepje tussen het ouderpaar
-      const childCxs = L.children.map(cid => coupleCXOf(cid, (L.childPartners || {})[cid])); // midden van elk kind-koppel
+      // ALTIJD het midden van de kindkaart zelf — óók als het kind een partner
+      // heeft (de drop loopt dan níét naar het verbindingsstreepje van kind+partner)
+      const childCxs = L.children.map(cid => nodes_cx(tree, cid));
       const busMin = Math.min(coupleX, ...childCxs);
       const busMax = Math.max(coupleX, ...childCxs);
       const parentRow = L.childRow - 1;
@@ -1418,7 +1420,9 @@ function render() {
       // kam: stam uit de ZICHTBARE gap naast de partner (op de partnerlijn) naar
       // beneden, via de eigen lane onder de kaarten naar het kam-midden, dan
       // naar de eigen balk-baan; drops naar alléén de eigen kinderen.
-      const childCxs = L.children.map(cid => coupleCXOf(cid, (L.childPartners || {})[cid])); // midden van elk kind-koppel (kind + partner)
+      // ALTIJD het midden van de kindkaart zelf — óók als het kind een partner
+      // heeft (de drop loopt dan níét naar het verbindingsstreepje van kind+partner)
+      const childCxs = L.children.map(cid => nodes_cx(tree, cid));
       if (childCxs.length) {
         const busMin = Math.min(L.combCX, ...childCxs);
         const busMax = Math.max(L.combCX, ...childCxs);
